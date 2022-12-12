@@ -86,6 +86,7 @@ namespace FiveMinuteChat.UI
                 Logger.Log($"FiveMinuteChat: Got {nameof(Connection.ChannelJoined)} event for channel {channelInfo.Name} but already joined it previously. Ignoring...");
                 return;
             }
+
             
             var ci = NextColorIndex;    
             
@@ -163,6 +164,7 @@ namespace FiveMinuteChat.UI
                     channel.Value.Button.transform.Find("Close Button").GetComponent<Button>().colors = InactiveTabCloseButtonColors;
                     channel.Value.Button.GetComponentInChildren<Text>().color = InactiveTabTextColor;
                 }
+                
             }
         }
     }

@@ -20,37 +20,42 @@ public class chat_inst_handler : MonoBehaviour
         chat_id = chanel_;
 
         Debug.Log("chat channel " + chat_id);
-      cat_behaviour.ChannelJoined += OnChannelJoined;
-
+   
         
+        cat_behaviour.ChannelJoined += OnChannelJoined;
+        if (!created) StartCoroutine(init_chat_server());
     }
 
-    private void OnChannelJoined(ChannelInfo channelInfo, bool canLeave, bool isSilenced)
+  
+    public void OnChannelJoined(ChannelInfo channelInfo, bool canLeave, bool isSilenced)
     {
-        Debug.Log(channelInfo.Name);
-       StartCoroutine(init_chat_server());
-
+        Debug.Log("Joined " + channelInfo.Name);
+     if(channelInfo.Name == chat_id) created = true;
+       
     }
+   public bool created = false;
     IEnumerator init_chat_server()
     {
         Debug.Log("creating channel " + chat_id);
+        yield return new WaitForSeconds(.5f);
+        while (!created)
+        {
 
+            yield return new WaitForSeconds(.1f);
+
+            cat_behaviour.CreateChannel(chat_id);
+
+
+            yield return new WaitForSeconds(.1f);
+
+
+            cat_behaviour.JoinChannel(chat_id);
+
+            yield return new WaitForSeconds(5);
+        }
        
 
-        yield return new WaitForSeconds(.1f);
+        //  transform.Find("Global").gameObject.SetActive(false);
 
-        cat_behaviour.CreateChannel(chat_id);
-      
-
-        yield return new WaitForSeconds(.1f);
-
-      
-        cat_behaviour.JoinChannel(chat_id);
-
-      
-
-       
-
-      
     }
 }
