@@ -65,6 +65,8 @@ namespace FiveMinuteChat.UI.ChatBubbles
         public void Init( string channelName, bool isSilenced )
         {
             ChannelName = channelName;
+            Debug.Log("Testing " + channelName);
+            if (ChannelName == "Global") transform.parent.gameObject.SetActive(false);
             Activate();
 
             if(!_inputField)

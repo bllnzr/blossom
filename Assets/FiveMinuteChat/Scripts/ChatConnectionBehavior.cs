@@ -154,10 +154,12 @@ namespace FiveMinuteChat
 
         private void OnChannelJoined(ChannelInfo channelInfo, bool canLeave, bool isSilenced )
         {
-            Debug.Log(channelInfo.Name);
-
+            Debug.Log("Joined channel" + channelInfo.Name);
+            var thisinst = GetComponentInParent<chat_inst_handler>();
+            Debug.Log(thisinst.chat_id);
+            if (channelInfo.Name == thisinst.chat_id) thisinst.created = true;
             ChannelJoined?.Invoke(channelInfo, canLeave, isSilenced);
-            
+      
             foreach( var member in channelInfo.Members )
             {
                 if( !_knownUsers.ContainsKey( member.DisplayId ) )

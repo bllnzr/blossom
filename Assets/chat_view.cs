@@ -25,6 +25,7 @@ public class chat_view : MonoBehaviour, IRecyclableScrollRectDataSource
     {
         print("activating chat");
         chat_window.SetActive(true);
+        print("activating chat");
         chat_vie.setup_profile(tex , nam , channel);
         _recyclableScrollRect.gameObject.SetActive(false);
 
@@ -37,7 +38,7 @@ public class chat_view : MonoBehaviour, IRecyclableScrollRectDataSource
     {
         _recyclableScrollRect.gameObject.SetActive(false);
         firebase = GetComponentInParent<Firebase_Provider>();
-        
+        chat_window.SetActive(true);
         pop();
     }
 
