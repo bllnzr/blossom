@@ -135,7 +135,7 @@ namespace FiveMinuteChat.UI.ChatBubbles
             _headerRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Horizontal, totalHeaderWidth );
             _headerRect.SetInsetAndSizeFromParentEdge(RectTransform.Edge.Top, 0, _headerRect.rect.height );
 
-            var maxWidth = _selfRect.rect.width - 150;
+            var maxWidth = _selfRect.rect.width - 100;
             var preferredContentValues =_contentText.GetPreferredValues( _contentText.text, maxWidth, 0 );
 
             if( preferredContentValues.x >= maxWidth )
@@ -144,8 +144,8 @@ namespace FiveMinuteChat.UI.ChatBubbles
                 _contentText.ForceMeshUpdate();
 
                 var renderedValues = _contentText.GetRenderedValues();
-                _outerContainerRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, renderedValues.y + 300 - preferredContentValues.y);
-                _selfRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, renderedValues.y + 300 - preferredContentValues.y);
+                _outerContainerRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, renderedValues.y + 150 - preferredContentValues.y);
+                _selfRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, renderedValues.y + 150 - preferredContentValues.y);
             }
             else
             {
@@ -161,7 +161,7 @@ namespace FiveMinuteChat.UI.ChatBubbles
 
                 var renderedValues = _contentText.GetRenderedValues();
                 _outerContainerRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, renderedValues.y + 180 );
-                _selfRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, renderedValues.y + 180 );
+                _selfRect.SetSizeWithCurrentAnchors(RectTransform.Axis.Vertical, renderedValues.y + 60 );
             }
 
             yield return null;

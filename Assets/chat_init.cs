@@ -11,7 +11,7 @@ public class chat_init : MonoBehaviour
         gameObject.SetActive(false);
         gameObject.SetActive(true);
         gameObject.SetActive(false);
-        GetComponentInParent<common_assests>().inable_bottombar(false);
+        GetComponentInParent<common_assests>().inable_bottombar(true);
         rec = GetComponent<RectTransform>();
     }
 
