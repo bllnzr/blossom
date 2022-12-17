@@ -27,7 +27,7 @@ public class Blossom_main : MonoBehaviour
         Application.targetFrameRate = 60;
                     WindowController
                           .Instance
-                          .ShowScreen(typeof(chat_controller), true);
+                          .ShowScreen(typeof(findyourcircle_controller), true);
                 
        
     }
