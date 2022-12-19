@@ -180,7 +180,7 @@ public class findyourcircle_view : MonoBehaviour, IRecyclableScrollRectDataSourc
                   Debug.Log("Distance loc data " + distance);
 
                   
-                  if (distance <= filter.inst_.distance && prof.Key != firebase.auth.CurrentUser.UserId) 
+                  if (distance <= filter.inst_.maxDistance && prof.Key != firebase.auth.CurrentUser.UserId) 
                   {
                       locationdata.Add(prof.Key);
                       _dist_List.Add(distance);

@@ -62,7 +62,8 @@ public class profilecell : MonoBehaviour , ICell
                 Debug.Log(cell_data["place"].ToString());
                 Debug.Log(filter.inst_.nationality);
                 Debug.Log(cal_age.ToString());
-                Debug.Log(filter.inst_.age);
+                Debug.Log(filter.inst_.minAge);
+                Debug.Log(filter.inst_.maxAge);
                 Debug.Log(aut);
                 Debug.Log(filter.inst_.senstivity);
 
@@ -70,10 +71,12 @@ public class profilecell : MonoBehaviour , ICell
 
                 if (cell_data["Type"].ToString() == filter.inst_.type
                    && cell_data["gender"].ToString() == filter.inst_.gender()
-                   && cal_age <= filter.inst_.age
+                   && cal_age <= filter.inst_.minAge
+                   && cal_age <= filter.inst_.maxAge
                    && cell_data["place"].ToString() == filter.inst_.nationality
                    && aut == filter.inst_.senstivity
-                   && dist <=  filter.inst_.distance) hider.SetActive(false);
+                   && dist >=  filter.inst_.minDistance
+                   && dist <=  filter.inst_.maxDistance) hider.SetActive(false);
                 else hider.SetActive(true);
 
                 

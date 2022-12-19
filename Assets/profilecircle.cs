@@ -71,10 +71,12 @@ public class profilecircle : MonoBehaviour
 
                 if (cell_data["Type"].ToString() == filter.inst_.type
                    && cell_data["gender"].ToString() == filter.inst_.gender()
-                   && age_ <= filter.inst_.age
+                   && age_ <= filter.inst_.minAge
+                   && age_ <= filter.inst_.maxAge
                    && cell_data["place"].ToString() == filter.inst_.nationality
                    && aut == filter.inst_.senstivity
-                   && dist <= filter.inst_.distance) hider.SetActive(false);
+                   && dist >= filter.inst_.minDistance
+                   && dist <= filter.inst_.maxDistance) hider.SetActive(false);
                 else hider.SetActive(true);
 
 

@@ -5,8 +5,10 @@ using UnityEngine.UI;
 
 public class profiles_filter : MonoBehaviour
 {
-    public Text distance_disp;
-    public Text age_disp;
+    public Text minDistance_disp;
+    public Text maxDistance_disp;
+    public Text minAge_disp;
+    public Text maxAge_disp;
 
     public Dropdown type;
     public Dropdown parent;
@@ -17,8 +19,10 @@ public class profiles_filter : MonoBehaviour
     {
         public string type;
         public string parent;
-        public float distance;
-        public float age;
+        public float minDistance;
+        public float maxDistance;
+        public float minAge;
+        public float maxAge;
         public string senstivity;
         public string nationality;
 
@@ -27,8 +31,10 @@ public class profiles_filter : MonoBehaviour
         {
             type = "neurodiverse parent";
             parent = "dad";
-            distance = 10f;
-            age = 18;
+            minDistance = 5f;
+            maxDistance = 15f;
+            minAge = 3f;
+            maxAge = 80f;
             senstivity = "Autism";
             nationality = "INDIA";
 
@@ -48,17 +54,21 @@ public class profiles_filter : MonoBehaviour
     {
         inst_.nationality = place;
     }
-    public void setdistance(float distance)
+    public void setdistance(float minDistance, float maxDistance)
     {
-        inst_.distance = distance;
-        distance_disp.text = inst_.distance.ToString("0.00");
+        inst_.minDistance = minDistance;
+        inst_.maxDistance = maxDistance;
+        minDistance_disp.text = inst_.minDistance.ToString("0.00");
+        maxDistance_disp.text = inst_.maxDistance.ToString("0.00");
         
     }
 
-    public void setage(float age)
+    public void setage(float minAge, float maxAge)
     {
-        inst_.age = age;
-        age_disp.text = inst_.age.ToString("0");
+        inst_.minAge = minAge;
+        inst_.maxAge = maxAge;
+        minAge_disp.text = inst_.minAge.ToString("0");
+        maxAge_disp.text = inst_.maxAge.ToString("0");
 
     }
     void Start()
