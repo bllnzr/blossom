@@ -56,13 +56,23 @@ public class chat_view : MonoBehaviour, IRecyclableScrollRectDataSource
         StartCoroutine(wait2init());
         firebase.get_friends((suc) =>
         {
+            string dummyid = "def";
             foreach( var el in suc)
             {
                 Debug.Log(el.Key);
                 _idList.Add(el.Key);
                 _idName.Add(el.Value.ToString());
+                dummyid = el.Key;
             }
-           
+            
+#if UNITY_EDITOR // for debugging
+            for (int i = 0; i < 10; i++)
+            {
+                _idList.Add(dummyid.ToString());
+                _idName.Add(i.ToString());
+            }
+#endif            
+
             _recyclableScrollRect.DataSource = this;
 
            
