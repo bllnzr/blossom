@@ -31,9 +31,9 @@ public class profiles_filter : MonoBehaviour
         {
             type = "neurodiverse parent";
             parent = "dad";
-            minDistance = 5f;
-            maxDistance = 15f;
-            minAge = 3f;
+            minDistance = 0f;
+            maxDistance = 20f;
+            minAge = 0f;
             maxAge = 80f;
             senstivity = "Autism";
             nationality = "INDIA";

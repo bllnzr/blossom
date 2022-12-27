@@ -54,20 +54,27 @@ public class profilecircle : MonoBehaviour
                 if (cell_data.ContainsKey("nurodiversity")) aut = cell_data["nurodiversity"].ToString();
                 else aut = cell_data["child_nurodiversity"].ToString();
 
-             /*   Debug.Log("--------------------FILTER DATA-----------------------------");
-                Debug.Log(cell_data["Type"].ToString());
-                Debug.Log(filter.inst_.type);
+               Debug.Log("--------------------FILTER DATA-----------------------------");
+                Debug.Log("Type " + cell_data["Type"].ToString());
+                Debug.Log("Type filter " + filter.inst_.type);
                 Debug.Log(cell_data["gender"].ToString());
                 Debug.Log(filter.inst_.gender());
                 Debug.Log(cell_data["place"].ToString());
                 Debug.Log(filter.inst_.nationality);
-                Debug.Log(age_.ToString());
-                Debug.Log(filter.inst_.age);
+                Debug.Log("age " + age_.ToString());
+                Debug.Log("age min " + filter.inst_.minAge);
+              
+                Debug.Log("age max " + filter.inst_.maxAge);
+
+                Debug.Log("distance " + "");
+                Debug.Log("dist min " + filter.minDistance_disp.ToString());
+
+                Debug.Log("age max " + filter.maxDistance_disp.ToString());
                 Debug.Log(aut);
                 Debug.Log(filter.inst_.senstivity);
 
                 Debug.Log("--------------------FILTER DATA-----------------------------");
-             */
+             
 
                 if (cell_data["Type"].ToString() == filter.inst_.type
                    && cell_data["gender"].ToString() == filter.inst_.gender()

@@ -34,8 +34,8 @@ public class findyourcircle_view : MonoBehaviour, IRecyclableScrollRectDataSourc
         loding.SetActive(true);
 
 #if UNITY_EDITOR
-        //   test();
-        addcircle(0, 0, "JfMyWkTmDWYNa9WakdCkDDI5jS23", 0);
+           test();
+        
 #endif
     }
 
@@ -44,6 +44,8 @@ public class findyourcircle_view : MonoBehaviour, IRecyclableScrollRectDataSourc
         _idList.Add("JfMyWkTmDWYNa9WakdCkDDI5jS23");
 
         _recyclableScrollRect.DataSource = this;
+
+        addcircle(1, 1, "JfMyWkTmDWYNa9WakdCkDDI5jS23", 1);
     }
 
     public void addcircle(float lat , float lon , string id , float dist)
