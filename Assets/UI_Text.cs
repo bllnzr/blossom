@@ -18,6 +18,7 @@ public class UI_Text : MonoBehaviour
         update();
         if (GetComponentInParent<profilesetupview>() != null) keep_checking = true;
         StartCoroutine(WaitAndUpdate(Random.Range(.1f, .5f)));
+       
     }
 
     private IEnumerator WaitAndUpdate(float waitTime)

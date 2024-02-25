@@ -9,7 +9,7 @@ using System.Collections.Generic;
 public class profilecell : MonoBehaviour , ICell
 {
     public Text namelabel;
-    public Text relation;
+   
     public Text distance;
     public RawImage profileimage;
     //Model
@@ -22,9 +22,9 @@ public class profilecell : MonoBehaviour , ICell
 
     Dictionary<string, object> cell_data = new Dictionary<string, object>();
 
-    profiles_filter filter;
+   
 
-    public GameObject hider;
+   
     float dist;
     private void Start()
     {
@@ -37,79 +37,29 @@ public class profilecell : MonoBehaviour , ICell
     string nam = "Loading..";
     int cal_age = 0;
 
-   IEnumerator waitfordata()
-    {
-        
-        Debug.Log(filter.type);
-        while (true)
-        {
-            namelabel.text = nam;
-            distance.text = cal_age.ToString() + " yrs";
-            Debug.Log("Name " + nam);
-
-            if (cell_data.ContainsKey("Type"))
-            {
-               
-                string aut = "";
-                if (cell_data.ContainsKey("nurodiversity")) aut = cell_data["nurodiversity"].ToString();
-                else aut = cell_data["child_nurodiversity"].ToString();
-
-                Debug.Log("--------------------FILTER DATA-----------------------------");
-                Debug.Log(cell_data["Type"].ToString());
-                Debug.Log(filter.inst_.type);
-                Debug.Log(cell_data["gender"].ToString());
-                Debug.Log(filter.inst_.gender());
-                Debug.Log(cell_data["place"].ToString());
-                Debug.Log(filter.inst_.nationality);
-                Debug.Log(cal_age.ToString());
-                Debug.Log(filter.inst_.minAge);
-                Debug.Log(filter.inst_.maxAge);
-                Debug.Log(aut);
-                Debug.Log(filter.inst_.senstivity);
-
-                Debug.Log("--------------------FILTER DATA-----------------------------");
-
-                if (cell_data["Type"].ToString() == filter.inst_.type
-                   && cell_data["gender"].ToString() == filter.inst_.gender()
-                   && cal_age <= filter.inst_.minAge
-                   && cal_age <= filter.inst_.maxAge
-                   && cell_data["place"].ToString() == filter.inst_.nationality
-                   && aut == filter.inst_.senstivity
-                   && dist >=  filter.inst_.minDistance
-                   && dist <=  filter.inst_.maxDistance) hider.SetActive(false);
-                else hider.SetActive(true);
-
-                
-            }
-            yield return new WaitForSeconds(1f);
-        }
-
-       
-    }
+   
     
     
-    public void ConfigureCell(string id, int cellIndex, Firebase_Provider provider ,profiles_filter filter_ , float distance)
+    public void ConfigureCell(string id, int cellIndex, Firebase_Provider provider ,Dictionary<string,object> data, float distan)
     {
         _cellIndex = cellIndex;
 
         firebase = provider;
         desig_id = id;
 
-        filter = filter_;
+       
 
-        dist = distance;
+        dist = distan;
 
-        StartCoroutine(waitfordata());
+       // StartCoroutine(waitfordata());
 
          
 
 
 
-    firebase.getotheruserdata(id,
-
-            (data) =>
-            {
+   
                 nam = data["name"].ToString();
+       
                 Debug.Log("Name " + nam);
                 
                 if (data.ContainsKey("child_name"))
@@ -126,42 +76,33 @@ public class profilecell : MonoBehaviour , ICell
 
                     var birthday = System.DateTime.Parse(data["child_birthday"].ToString());
                      cal_age = System.DateTime.Now.Year - birthday.Year;
-                    
+          
 
-                }
+        }
                 else
                 {
                   
-                    var birthday = System.DateTime.Parse(data["birthday"].ToString());
+                    var birthday = System.DateTime.Parse(data["brthday"].ToString());
                      cal_age = System.DateTime.Now.Year - birthday.Year;
                    
                 }
 
-                // interests.text = data["intrests"].ToString();
+        // interests.text = data["intrests"].ToString();
+
+        namelabel.text = nam;
+        distance.text = dist.ToString() + "m";
 
 
 
 
 
-
-
-                cell_data = data;
+        cell_data = data;
 
 
 
 
 
-            }
-            ,
-            (error) =>
-            {
-                Debug.Log("error  getting user data with uid " + id + " " + error);
-            }
-
-            
-
-
-            );
+           
 
        
 

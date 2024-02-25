@@ -15,6 +15,9 @@ public class profiles_filter : MonoBehaviour
     public Dropdown sensitivity;
 
     public bool filter = false;
+
+    public List<profilecell> list_blocks;
+    public List<profilecircle> circle_list;
     public class filters
     {
         public string type;
@@ -74,7 +77,9 @@ public class profiles_filter : MonoBehaviour
     void Start()
     {
         init_sensitivity_dropdown();
+        senstivity_dropdownval(0);
         init_type_dropdown();
+        type_dropdownval(0);
     }
 
     // Update is called once per frame
@@ -138,13 +143,7 @@ public class profiles_filter : MonoBehaviour
 
     }
 
-    public void type_dropdownval(int val)
-    {
-
-        inst_.type = type.options.GetByIndexModulo(val).text;
-
-    }
-
+   
 
 
     public void init_type_dropdown()
@@ -161,25 +160,18 @@ public class profiles_filter : MonoBehaviour
 
 
     }
-
-    public void parent_dropdownval(int val)
+    public void type_dropdownval(int val)
     {
 
-        inst_.parent = sensitivity.options.GetByIndexModulo(val).text;
+        inst_.type = type.options.GetByIndexModulo(val).text;
 
     }
-    public void init_parent_dropdown()
+
+    public void parent_dropdownval(bool dad)
     {
 
-        parent.ClearOptions();
-        List<string> types = new List<string>()
- {
-
-"mom" , "dad" 
-};
-        parent.AddOptions(types);
-
-
-
+    if(dad)    inst_.parent = "dad";
+    else inst_.parent = "mom";
     }
+  
 }

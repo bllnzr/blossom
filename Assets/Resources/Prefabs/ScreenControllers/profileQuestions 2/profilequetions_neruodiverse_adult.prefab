@@ -337,7 +337,7 @@ GameObject:
   - component: {fileID: 6713718837630673426}
   - component: {fileID: 979611173559183544}
   m_Layer: 5
-  m_Name: Title (1)
+  m_Name: sub
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -361,7 +361,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -347}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3038845121800308146
 CanvasRenderer:
@@ -393,9 +393,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: f08c7aa5ecbc7eb45bb8bff356789e81, type: 3}
-    m_FontSize: 30
+    m_FontSize: 25
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -456,7 +456,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -239}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8127860249797068330
 CanvasRenderer:
@@ -488,9 +488,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: bef6e04cb3089a1439901ea700bd8fe8, type: 3}
-    m_FontSize: 30
+    m_FontSize: 35
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -630,7 +630,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -679}
-  m_SizeDelta: {x: 401, y: 401}
+  m_SizeDelta: {x: 450, y: 450}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3194114022944182600
 CanvasRenderer:
@@ -653,14 +653,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.22745098}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 39461e5ea8d5caf439d517e46538a98b, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 561ce86b582533b488c759d594d01c8d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -1107,7 +1107,7 @@ GameObject:
   - component: {fileID: 8805342907446331829}
   - component: {fileID: 2508138302232757123}
   m_Layer: 5
-  m_Name: Title (1)
+  m_Name: sub
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1131,7 +1131,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -347}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2348401884082606982
 CanvasRenderer:
@@ -1163,9 +1163,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: f08c7aa5ecbc7eb45bb8bff356789e81, type: 3}
-    m_FontSize: 30
+    m_FontSize: 25
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -2958,7 +2958,7 @@ GameObject:
   - component: {fileID: 7450890040904651768}
   - component: {fileID: 6556195757729758705}
   m_Layer: 5
-  m_Name: Title (1)
+  m_Name: sub
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2982,7 +2982,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -347}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3300714403410704367
 CanvasRenderer:
@@ -3014,9 +3014,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: f08c7aa5ecbc7eb45bb8bff356789e81, type: 3}
-    m_FontSize: 30
+    m_FontSize: 25
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -4039,7 +4039,7 @@ GameObject:
   - component: {fileID: 5189696260000304589}
   - component: {fileID: 7967560048688525699}
   m_Layer: 5
-  m_Name: Title (1)
+  m_Name: sub
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -4063,7 +4063,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -347}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7269916983825966402
 CanvasRenderer:
@@ -4095,9 +4095,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: f08c7aa5ecbc7eb45bb8bff356789e81, type: 3}
-    m_FontSize: 30
+    m_FontSize: 25
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -4873,7 +4873,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -239}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &288203968254036378
 CanvasRenderer:
@@ -4905,9 +4905,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: bef6e04cb3089a1439901ea700bd8fe8, type: 3}
-    m_FontSize: 30
+    m_FontSize: 35
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -5426,7 +5426,7 @@ GameObject:
   - component: {fileID: 8521192579316212925}
   - component: {fileID: 2830019376125319845}
   m_Layer: 5
-  m_Name: Title (1)
+  m_Name: sub
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -5450,7 +5450,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -347}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &5373826270430099892
 CanvasRenderer:
@@ -5482,9 +5482,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: f08c7aa5ecbc7eb45bb8bff356789e81, type: 3}
-    m_FontSize: 30
+    m_FontSize: 25
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -6852,7 +6852,7 @@ GameObject:
   - component: {fileID: 6729921426065168903}
   - component: {fileID: 6848438449730809585}
   m_Layer: 5
-  m_Name: Title (1)
+  m_Name: sub
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -6876,7 +6876,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -347}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3627217736197015620
 CanvasRenderer:
@@ -6908,9 +6908,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: f08c7aa5ecbc7eb45bb8bff356789e81, type: 3}
-    m_FontSize: 30
+    m_FontSize: 25
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -8671,7 +8671,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -239}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2703319733333837383
 CanvasRenderer:
@@ -8703,9 +8703,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: bef6e04cb3089a1439901ea700bd8fe8, type: 3}
-    m_FontSize: 30
+    m_FontSize: 35
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -9951,7 +9951,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -239}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1807635064817097985
 CanvasRenderer:
@@ -9983,9 +9983,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: bef6e04cb3089a1439901ea700bd8fe8, type: 3}
-    m_FontSize: 30
+    m_FontSize: 35
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -13644,7 +13644,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -239}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7206960940608699265
 CanvasRenderer:
@@ -13676,9 +13676,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: bef6e04cb3089a1439901ea700bd8fe8, type: 3}
-    m_FontSize: 30
+    m_FontSize: 35
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -13890,7 +13890,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -239}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3865469303077632600
 CanvasRenderer:
@@ -13922,9 +13922,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: bef6e04cb3089a1439901ea700bd8fe8, type: 3}
-    m_FontSize: 30
+    m_FontSize: 35
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -15555,7 +15555,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -239}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &7664272160550904863
 CanvasRenderer:
@@ -15587,9 +15587,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: bef6e04cb3089a1439901ea700bd8fe8, type: 3}
-    m_FontSize: 30
+    m_FontSize: 35
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -15739,7 +15739,7 @@ GameObject:
   - component: {fileID: 3654028924073465578}
   - component: {fileID: 9055829661623327709}
   m_Layer: 5
-  m_Name: Title (1)
+  m_Name: sub
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15763,7 +15763,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -347}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &3747958896695414414
 CanvasRenderer:
@@ -15795,9 +15795,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: f08c7aa5ecbc7eb45bb8bff356789e81, type: 3}
-    m_FontSize: 30
+    m_FontSize: 25
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -15947,7 +15947,7 @@ GameObject:
   - component: {fileID: 3025682322973010415}
   - component: {fileID: 4592783888926666525}
   m_Layer: 5
-  m_Name: Title (1)
+  m_Name: sub
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -15971,7 +15971,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -347}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1130964446245048909
 CanvasRenderer:
@@ -16003,9 +16003,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: f08c7aa5ecbc7eb45bb8bff356789e81, type: 3}
-    m_FontSize: 30
+    m_FontSize: 25
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -16552,7 +16552,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -239}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2974265344595854765
 CanvasRenderer:
@@ -16584,9 +16584,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: bef6e04cb3089a1439901ea700bd8fe8, type: 3}
-    m_FontSize: 30
+    m_FontSize: 35
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -16809,7 +16809,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -239}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8797092727446086060
 CanvasRenderer:
@@ -16841,9 +16841,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: bef6e04cb3089a1439901ea700bd8fe8, type: 3}
-    m_FontSize: 30
+    m_FontSize: 35
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -17110,7 +17110,7 @@ GameObject:
   - component: {fileID: 8421207073363280435}
   - component: {fileID: 1643801430734669908}
   m_Layer: 5
-  m_Name: Title (1)
+  m_Name: sub
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17134,7 +17134,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -347}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4553773060413550347
 CanvasRenderer:
@@ -17166,9 +17166,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: f08c7aa5ecbc7eb45bb8bff356789e81, type: 3}
-    m_FontSize: 30
+    m_FontSize: 25
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -17649,7 +17649,7 @@ GameObject:
   - component: {fileID: 9030695224634128743}
   - component: {fileID: 7523637696458792839}
   m_Layer: 5
-  m_Name: Title (1)
+  m_Name: sub
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -17673,7 +17673,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -347}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4867296634668261780
 CanvasRenderer:
@@ -17705,9 +17705,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: f08c7aa5ecbc7eb45bb8bff356789e81, type: 3}
-    m_FontSize: 30
+    m_FontSize: 25
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -18074,7 +18074,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 2.4}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 380, y: 380}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8279684108071859270
@@ -19808,7 +19808,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -239}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &1162868688915807212
 CanvasRenderer:
@@ -19840,9 +19840,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: bef6e04cb3089a1439901ea700bd8fe8, type: 3}
-    m_FontSize: 30
+    m_FontSize: 35
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -20460,7 +20460,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: 2.4}
+  m_AnchoredPosition: {x: 0, y: 0}
   m_SizeDelta: {x: 380, y: 380}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2723246958786978348
@@ -20835,7 +20835,7 @@ GameObject:
   - component: {fileID: 136759299344661419}
   - component: {fileID: 1785383400861354823}
   m_Layer: 5
-  m_Name: Title (1)
+  m_Name: sub
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -20859,7 +20859,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -347}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &8425027561107801823
 CanvasRenderer:
@@ -20891,9 +20891,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: f08c7aa5ecbc7eb45bb8bff356789e81, type: 3}
-    m_FontSize: 30
+    m_FontSize: 25
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -21001,7 +21001,7 @@ GameObject:
   - component: {fileID: 6184819415877523911}
   - component: {fileID: 7324657111366678198}
   m_Layer: 5
-  m_Name: Title (1)
+  m_Name: sub
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -21025,7 +21025,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -347}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &977966595780068738
 CanvasRenderer:
@@ -21057,9 +21057,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: f08c7aa5ecbc7eb45bb8bff356789e81, type: 3}
-    m_FontSize: 30
+    m_FontSize: 25
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -21498,7 +21498,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -600}
-  m_SizeDelta: {x: 401, y: 401}
+  m_SizeDelta: {x: 450, y: 450}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &269554284571677953
 CanvasRenderer:
@@ -21521,14 +21521,14 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   m_Material: {fileID: 0}
-  m_Color: {r: 0, g: 0, b: 0, a: 0.22745098}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_RaycastTarget: 1
   m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
   m_Maskable: 1
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 21300000, guid: 39461e5ea8d5caf439d517e46538a98b, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 561ce86b582533b488c759d594d01c8d, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -22109,7 +22109,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -239}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &4951011100977634099
 CanvasRenderer:
@@ -22141,9 +22141,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: bef6e04cb3089a1439901ea700bd8fe8, type: 3}
-    m_FontSize: 30
+    m_FontSize: 35
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3
@@ -23016,7 +23016,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 1}
   m_AnchorMax: {x: 0.5, y: 1}
   m_AnchoredPosition: {x: 0, y: -239}
-  m_SizeDelta: {x: 700, y: 129.4}
+  m_SizeDelta: {x: 550, y: 129.4}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!222 &2922669783556425673
 CanvasRenderer:
@@ -23048,9 +23048,9 @@ MonoBehaviour:
       m_Calls: []
   m_FontData:
     m_Font: {fileID: 12800000, guid: bef6e04cb3089a1439901ea700bd8fe8, type: 3}
-    m_FontSize: 30
+    m_FontSize: 35
     m_FontStyle: 0
-    m_BestFit: 1
+    m_BestFit: 0
     m_MinSize: 1
     m_MaxSize: 178
     m_Alignment: 3

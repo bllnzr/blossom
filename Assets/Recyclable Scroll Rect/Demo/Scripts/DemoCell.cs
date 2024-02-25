@@ -32,7 +32,7 @@ public class DemoCell : MonoBehaviour, ICell
         if (selected)
         {
             
-            cols.normalColor = Color.blue;
+            cols.normalColor = new Color(144, 139, 170, 1);
            
         }
         else cols.normalColor = Color.white;

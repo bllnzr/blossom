@@ -39,7 +39,7 @@ public class UIData : MonoBehaviour
 
 
     public string Back_Grad_Start { get; set; } = "#FFFFFF";
-    public string Back_Grad_End { get; set; } = "#908BAA";
+    public string Back_Grad_End { get; set; } = "#FFFFFF";
     public string Text_Color { get; set; } = "#000000";
     public string Button_Color { get; set; } = "#C7BDF5";
     public string Button_Text_Color { get; set; } = "#000000";

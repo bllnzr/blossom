@@ -1,0 +1,16636 @@
+﻿#include "pch-cpp.hpp"
+
+#ifndef _MSC_VER
+# include <alloca.h>
+#else
+# include <malloc.h>
+#endif
+
+
+#include <limits>
+#include <stdint.h>
+
+
+struct VirtualActionInvoker0
+{
+	typedef void (*Action)(void*, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename T1>
+struct VirtualActionInvoker1
+{
+	typedef void (*Action)(void*, T1, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename T1, typename T2, typename T3>
+struct VirtualActionInvoker3
+{
+	typedef void (*Action)(void*, T1, T2, T3, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1, T2 p2, T3 p3)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, p1, p2, p3, invokeData.method);
+	}
+};
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename R, typename T1>
+struct VirtualFuncInvoker1
+{
+	typedef R (*Func)(void*, T1, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, p1, invokeData.method);
+	}
+};
+template <typename R, typename T1, typename T2>
+struct VirtualFuncInvoker2
+{
+	typedef R (*Func)(void*, T1, T2, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1, T2 p2)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, p1, p2, invokeData.method);
+	}
+};
+template <typename R, typename T1, typename T2, typename T3>
+struct VirtualFuncInvoker3
+{
+	typedef R (*Func)(void*, T1, T2, T3, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj, T1 p1, T2 p2, T3 p3)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, p1, p2, p3, invokeData.method);
+	}
+};
+struct InterfaceActionInvoker0
+{
+	typedef void (*Action)(void*, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeClass* declaringInterface, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_interface_invoke_data(slot, obj, declaringInterface);
+		((Action)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+
+// System.Action`1<Shared.Model.ChannelInfo>
+struct Action_1_tC5BDFB33E45C55C5BF271D7B2B7FA2ED6B37BC95;
+// System.Action`1<System.Object>
+struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87;
+// System.Action`1<System.String>
+struct Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A;
+// System.Threading.AsyncLocal`1<System.Globalization.CultureInfo>
+struct AsyncLocal_1_t1D3339EA4C8650D2DEDDF9553E5C932B3DC2CCFD;
+// System.Collections.Concurrent.ConcurrentQueue`1<Telepathy.Message>
+struct ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD;
+// System.Collections.Generic.Dictionary`2<System.Int32,System.Globalization.CultureInfo>
+struct Dictionary_2_t9FA6D82CAFC18769F7515BB51D1C56DAE09381C3;
+// System.Collections.Generic.Dictionary`2<System.Int32,System.Text.Encoding>
+struct Dictionary_2_t87EDE08B2E48F793A22DE50D6B3CC2E7EBB2DB54;
+// System.Collections.Generic.Dictionary`2<System.Object,System.Object>
+struct Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA;
+// System.Collections.Generic.Dictionary`2<System.String,System.Reflection.ConstructorInfo>
+struct Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1;
+// System.Collections.Generic.Dictionary`2<System.String,System.Globalization.CultureInfo>
+struct Dictionary_2_tE1603CE612C16451D1E56FF4D4859D4FE4087C28;
+// System.Collections.Generic.Dictionary`2<System.Text.RegularExpressions.Regex/CachedCodeEntryKey,System.Text.RegularExpressions.Regex/CachedCodeEntry>
+struct Dictionary_2_t5B5B38BB06341F50E1C75FB53208A2A66CAE57F7;
+// System.EventHandler`1<System.Net.Sockets.SocketAsyncEventArgs>
+struct EventHandler_1_t5D3FC4609BD8133ED1226D6D49A1D8076B16A9ED;
+// System.Collections.Generic.IEnumerable`1<System.Byte>
+struct IEnumerable_1_tEE97FB3EBFE8765D0E2FC164B95E82BA5D0EAE86;
+// System.Collections.Generic.IEqualityComparer`1<System.String>
+struct IEqualityComparer_1_tAE94C8F24AD5B94D4EE85CA9FC59E3409D41CAF7;
+// System.Collections.Generic.Dictionary`2/KeyCollection<System.String,System.Reflection.ConstructorInfo>
+struct KeyCollection_tA974ED4199BA5DA6227C989DDC7777DCA0A9B732;
+// System.Collections.Generic.List`1<Shared.Model.ChannelInfo>
+struct List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E;
+// System.Collections.Generic.List`1<Shared.Model.Messages.Client.MetadataEntry>
+struct List_1_t886246011BAE7A0AB856D01F666CFC15205246CC;
+// System.Collections.Generic.List`1<System.Object>
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D;
+// System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerChatMessage>
+struct List_1_t8DA942F65C62914CA1740B0902D12FF382E68503;
+// System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerWhisperMessage>
+struct List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932;
+// System.Collections.Generic.List`1<Shared.Model.UserInfo>
+struct List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F;
+// System.Collections.Generic.Queue`1<System.Byte[]>
+struct Queue_1_t3E42C0E20A2424A3D5D25D8E7EC0B2095C9D921E;
+// System.Collections.Generic.Queue`1<System.Int64>
+struct Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F;
+// Telepathy.SafeQueue`1<System.Byte[]>
+struct SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9;
+// Telepathy.SafeQueue`1<System.Object>
+struct SafeQueue_1_t8A36573CD863F88A35065E552D893354EF2AC994;
+// System.Collections.Concurrent.ConcurrentQueue`1/Segment<Telepathy.Message>
+struct Segment_t884E7609987A6B7D86BCBC81E6ACC570D893E615;
+// System.Net.Sockets.Socket/TaskSocketAsyncEventArgs`1<System.Net.Sockets.Socket>
+struct TaskSocketAsyncEventArgs_1_tEB937620E5B15D91E5BFEFFA707CF800930F8401;
+// System.Threading.Tasks.Task`1<System.Int32>
+struct Task_1_t4C228DE57804012969575431CFF12D57C875552D;
+// System.Collections.Generic.Dictionary`2/ValueCollection<System.String,System.Reflection.ConstructorInfo>
+struct ValueCollection_t6EC931BAF507A156A7B1ACA55A94E6FF7093249F;
+// System.WeakReference`1<System.Text.RegularExpressions.RegexReplacement>
+struct WeakReference_1_tDC6E83496181D1BAFA3B89CBC00BCD0B64450257;
+// System.Collections.Generic.Dictionary`2/Entry<System.String,System.Reflection.ConstructorInfo>[]
+struct EntryU5BU5D_t6A94331CBCD040C50926FDBBA7A7160B8EAE54C8;
+// System.Byte[][]
+struct ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA;
+// System.Byte[]
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+// Shared.Model.ChannelInfo[]
+struct ChannelInfoU5BU5D_t59EF1C0DD309B449FA5887232399DCC02C107385;
+// System.Char[]
+struct CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB;
+// System.Delegate[]
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+// System.Int32[]
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+// System.Int64[]
+struct Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D;
+// System.IntPtr[]
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+// System.Security.Cryptography.KeySizes[]
+struct KeySizesU5BU5D_tDD87467B9CB683380B5DC92193576A3136DFAE03;
+// Shared.Model.Messages.Client.MetadataEntry[]
+struct MetadataEntryU5BU5D_t9995462CB171C606CB658E608AE1D4E1C6299478;
+// System.Object[]
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+// Shared.Model.Messages.Server.ServerChatMessage[]
+struct ServerChatMessageU5BU5D_tEDAFB05F18B19A84F815E834B7E07853D811BF99;
+// Shared.Model.Messages.Server.ServerWhisperMessage[]
+struct ServerWhisperMessageU5BU5D_t34ADA0DD81A77A2EECE70465FEA939E30C5CD0A6;
+// System.Diagnostics.StackTrace[]
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+// System.String[]
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+// System.Type[]
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+// Shared.Model.UserInfo[]
+struct UserInfoU5BU5D_tD274845D4881897EB5443758D83E85A648033C04;
+// System.Security.Cryptography.Aes
+struct Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047;
+// System.ArgumentException
+struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263;
+// System.AsyncCallback
+struct AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C;
+// System.IO.BinaryReader
+struct BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158;
+// System.IO.BinaryWriter
+struct BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E;
+// System.Reflection.Binder
+struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
+// System.Globalization.Calendar
+struct Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B;
+// Shared.Model.ChannelInfo
+struct ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D;
+// Telepathy.Client
+struct Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5;
+// Shared.Model.Messages.Client.ClientChannelHistoryRequest
+struct ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92;
+// Shared.Model.Messages.Client.ClientChannelInfoRequest
+struct ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21;
+// Shared.Model.Messages.Client.ClientChatMessage
+struct ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48;
+// Shared.Model.Messages.Client.ClientCredentialsResponse
+struct ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F;
+// Shared.Model.Messages.Client.ClientDeleteChannelRequest
+struct ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE;
+// Shared.Model.Messages.Client.ClientEncryptedSymmetricKey
+struct ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D;
+// Shared.Model.Messages.Client.ClientGenerateChannelRequest
+struct ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A;
+// Shared.Model.Messages.Client.ClientGenerateNamedChannelRequest
+struct ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B;
+// Shared.Model.Messages.Client.ClientJoinChannelRequest
+struct ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447;
+// Shared.Model.Messages.Client.ClientLeaveChannelRequest
+struct ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880;
+// Shared.Model.Messages.Client.ClientMessageBase
+struct ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E;
+// Shared.Model.Messages.Client.ClientReportChatMessageRequest
+struct ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE;
+// Shared.Model.Messages.Client.ClientSetMetadataRequest
+struct ClientSetMetadataRequest_t1A1F337DD916FC73B25B69EAB9C9301E83C66E97;
+// Shared.Model.Messages.Client.ClientSetUsernameRequest
+struct ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD;
+// Shared.Model.Messages.Client.ClientUserInfoRequest
+struct ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098;
+// Shared.Model.Messages.Client.ClientUserInfoResponse
+struct ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7;
+// Shared.Model.Messages.Client.ClientWhisperHistoryRequest
+struct ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0;
+// Shared.Model.Messages.Client.ClientWhisperMessage
+struct ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A;
+// Shared.Model.Messages.Client.ClientWhisperMessageReceivedRequest
+struct ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740;
+// System.Globalization.CodePageDataItem
+struct CodePageDataItem_t52460FA30AE37F4F26ACB81055E58002262F19F2;
+// Telepathy.Common
+struct Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656;
+// System.Globalization.CompareInfo
+struct CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57;
+// System.ConsoleCancelEventHandler
+struct ConsoleCancelEventHandler_t7E25E018B7944F60BD34AE7F32E119F34DCEA053;
+// System.Reflection.ConstructorInfo
+struct ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB;
+// System.Security.Cryptography.CryptoStream
+struct CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65;
+// System.Globalization.CultureData
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D;
+// System.Globalization.CultureInfo
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0;
+// System.Globalization.DateTimeFormatInfo
+struct DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A;
+// System.Text.Decoder
+struct Decoder_tE16E789E38B25DD304004FC630EA8B21000ECBBC;
+// System.Text.DecoderFallback
+struct DecoderFallback_t7324102215E4ED41EC065C02EB501CB0BC23CD90;
+// System.DelegateData
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+// System.Text.Encoder
+struct Encoder_tAF9067231A76315584BDF4CD27990E2F485A78FA;
+// System.Text.EncoderFallback
+struct EncoderFallback_tD2C40CE114AA9D8E1F7196608B2D088548015293;
+// System.Text.Encoding
+struct Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095;
+// System.Net.EndPoint
+struct EndPoint_t6233F4E2EB9F0F2D36E187F12BE050E6D8B73564;
+// System.Enum
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2;
+// System.Threading.EventWaitHandle
+struct EventWaitHandle_t18F2EB0161747B0646A9A406015A61A214A1EB7E;
+// System.Exception
+struct Exception_t;
+// System.Text.RegularExpressions.ExclusiveReference
+struct ExclusiveReference_t411F04D4CC440EB7399290027E1BBABEF4C28837;
+// System.Threading.ExecutionContext
+struct ExecutionContext_t9D6EDFD92F0B2D391751963E2D77A8B03CB81710;
+// System.Collections.Hashtable
+struct Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D;
+// Shared.Model.Messages.Client.HeartbeatMessage
+struct HeartbeatMessage_t6CDAAED185E34AF577ADA19A51FC797B0B7948F5;
+// System.Security.Cryptography.ICryptoTransform
+struct ICryptoTransform_tE6DA9E01069FDC62AB562B589C8E43EEC53B2377;
+// System.Collections.IDictionary
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+// System.IFormatProvider
+struct IFormatProvider_tC202922D43BFF3525109ABF3FB79625F5646AB52;
+// System.IOAsyncCallback
+struct IOAsyncCallback_tDBBA8BBDA6B203613680E77BD4AD6320A1268388;
+// System.Security.Principal.IPrincipal
+struct IPrincipal_tE7AF5096287F6C3472585E124CB38FF2A51EAB5F;
+// System.Threading.InternalThread
+struct InternalThread_tF40B7BFCBD60C82BD8475A22FF5186CA10293687;
+// Mono.Security.Cryptography.KeyPairPersistence
+struct KeyPairPersistence_t78D61FCDE172753BFE756B555CBD85127832CDF6;
+// System.LocalDataStoreHolder
+struct LocalDataStoreHolder_t789DD474AE5141213C2105CE57830ECFC2D3C03F;
+// System.LocalDataStoreMgr
+struct LocalDataStoreMgr_t205F1783D5CC2B148E829B5882E5406FF9A3AC1E;
+// System.Threading.ManualResetEvent
+struct ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158;
+// System.Reflection.MemberFilter
+struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
+// System.IO.MemoryStream
+struct MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2;
+// Shared.Model.Messages.MessageBase
+struct MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E;
+// Shared.Model.Messages.MessageContainer
+struct MessageContainer_tD59BFAA33C30A20B40E7D81DD7524CED54448CD5;
+// Shared.Model.Messages.Client.MetadataEntry
+struct MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B;
+// System.Reflection.MethodInfo
+struct MethodInfo_t;
+// System.MulticastDelegate
+struct MulticastDelegate_t;
+// System.Net.Sockets.NetworkStream
+struct NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0;
+// System.Globalization.NumberFormatInfo
+struct NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472;
+// System.Security.Cryptography.RSA
+struct RSA_tDDE9BD4C9806074FA9B1C6A5C93523A97116F21A;
+// System.Security.Cryptography.RSACryptoServiceProvider
+struct RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C;
+// System.Security.Cryptography.RSAEncryptionPadding
+struct RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09;
+// Mono.Security.Cryptography.RSAManaged
+struct RSAManaged_t897B29EF76C459408E11A42680C942716D809001;
+// System.Text.RegularExpressions.Regex
+struct Regex_tE773142C2BE45C5D362B0F815AFF831707A51772;
+// System.Text.RegularExpressions.RegexCode
+struct RegexCode_tA23175D9DA02AD6A79B073E10EC5D225372ED6C7;
+// System.Text.RegularExpressions.RegexRunnerFactory
+struct RegexRunnerFactory_t72373B672C7D8785F63516DDD88834F286AF41E7;
+// System.Runtime.Serialization.SafeSerializationManager
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+// System.Net.Sockets.SafeSocketHandle
+struct SafeSocketHandle_t5A597D30D951E736B750ED09D5B3AB72F98407EE;
+// Microsoft.Win32.SafeHandles.SafeWaitHandle
+struct SafeWaitHandle_t58F5662CD56F6462A687198A64987F8980804449;
+// System.Threading.SemaphoreSlim
+struct SemaphoreSlim_t0D5CB5685D9BFA5BF95CEC6E7395490F933E8DB2;
+// Shared.Model.Messages.Server.ServerAck
+struct ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD;
+// Shared.Model.Messages.Server.ServerChannelHistoryResponse
+struct ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84;
+// Shared.Model.Messages.Server.ServerChannelInfoResponse
+struct ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299;
+// Shared.Model.Messages.Server.ServerChatMessage
+struct ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228;
+// Shared.Model.Messages.Server.ServerCredentialsRequest
+struct ServerCredentialsRequest_tFB5578B02C10DA03E1D10B9D955C591EC6598F3C;
+// Shared.Model.Messages.Server.ServerDeleteChannelResponse
+struct ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A;
+// Shared.Model.Messages.Server.ServerGenerateChannelResponse
+struct ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7;
+// Shared.Model.Messages.Server.ServerGenerateNamedChannelResponse
+struct ServerGenerateNamedChannelResponse_t46B420630CEA5BC8E35250AA492099B501556230;
+// Shared.Model.Messages.Server.ServerGoodbye
+struct ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC;
+// Shared.Model.Messages.Server.ServerHello
+struct ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF;
+// Shared.Model.Messages.Server.ServerJoinChannelResponse
+struct ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438;
+// Shared.Model.Messages.Server.ServerLeaveChannelResponse
+struct ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4;
+// Shared.Model.Messages.Server.ServerSetUsernameResponse
+struct ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6;
+// Shared.Model.Messages.Server.ServerUserBanInfoMessage
+struct ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B;
+// Shared.Model.Messages.Server.ServerUserInfoRequest
+struct ServerUserInfoRequest_tA808F4A2FA6DBB590A2F477A585119343F64A239;
+// Shared.Model.Messages.Server.ServerUserInfoResponse
+struct ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793;
+// Shared.Model.Messages.Server.ServerUserKickInfoMessage
+struct ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6;
+// Shared.Model.Messages.Server.ServerUserSilenceInfoMessage
+struct ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B;
+// Shared.Model.Messages.Server.ServerWelcome
+struct ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284;
+// Shared.Model.Messages.Server.ServerWhisperHistoryResponse
+struct ServerWhisperHistoryResponse_t3C204ED03487299061687C278E0908A6DC50461B;
+// Shared.Model.Messages.Server.ServerWhisperMessage
+struct ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70;
+// System.Net.Sockets.Socket
+struct Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E;
+// System.IO.Stream
+struct Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE;
+// System.IO.StreamReader
+struct StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B;
+// System.String
+struct String_t;
+// System.Threading.Tasks.Task
+struct Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572;
+// System.Net.Sockets.TcpClient
+struct TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58;
+// System.Globalization.TextInfo
+struct TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4;
+// System.IO.TextReader
+struct TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7;
+// System.IO.TextWriter
+struct TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3;
+// System.Threading.Thread
+struct Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F;
+// System.Threading.ThreadStart
+struct ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2;
+// System.Type
+struct Type_t;
+// System.TypeLoadException
+struct TypeLoadException_t6333E3083F7BFF1A582969E6F67ACBA8B0035C32;
+// Shared.Model.UserInfo
+struct UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9;
+// System.Version
+struct Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7;
+// System.Void
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+// Telepathy.Client/<>c__DisplayClass11_0
+struct U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07;
+// System.Text.RegularExpressions.Regex/CachedCodeEntry
+struct CachedCodeEntry_tE201C3AD65C234AD9ED7A78C95025824A7A9FF39;
+// Telepathy.Server/ClientToken
+struct ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124;
+// Shared.Model.Messages.Server.ServerWelcome/<>c__DisplayClass9_0
+struct U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0;
+// System.Net.Sockets.Socket/CachedEventArgs
+struct CachedEventArgs_tF0692E89962FD1A045B17BC985F838C11FB6822C;
+// System.Net.Sockets.Socket/Int32TaskSocketAsyncEventArgs
+struct Int32TaskSocketAsyncEventArgs_t36C5FC82499ED9DAFE7F05C38EF92D77A0B248E9;
+// System.IO.Stream/ReadWriteTask
+struct ReadWriteTask_t0821BF49EE38596C7734E86E1A6A39D769BE2C05;
+
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_tC5BDFB33E45C55C5BF271D7B2B7FA2ED6B37BC95_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Console_t5EDF9498D011BD48287171978EDBBA6964829C3E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Exception_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Guid_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IOException_t5D599190B003D41D45D4839A9B6B9AB53A755910_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t886246011BAE7A0AB856D01F666CFC15205246CC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* List_1_t8DA942F65C62914CA1740B0902D12FF382E68503_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Server_tEB0BE1DFF84EB106C104778F73BE45839476CFF9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SocketException_t6D10102A62EA871BD31748E026A372DB6804083B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* String_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ThreadAbortException_tCA1833E5D49782387EDF3BDCBDB90597B273F3C4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ThreadInterruptedException_t5F777BF218B009092789F6DA0013E4DC3A0987CC_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TypeLoadException_t6333E3083F7BFF1A582969E6F67ACBA8B0035C32_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Type_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* UserType_tAD50326EB2C8FF84BCA2CBC50D655C15A1D60B37_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeField* U3CPrivateImplementationDetailsU3E_tC050EDA7D9852230EC378C9FE261F8A6FA9293FF____4B44E68B32ACDCDC885351C2F5EEB49B2E4BE73395D2255037C565AA38C3B267_0_FieldInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral0F1D9A53843B71F865FCDE03D34A6640FFA80BB9;
+IL2CPP_EXTERN_C String_t* _stringLiteral1938FDF81D9EFE09E9786A7A7DDFFBD755961098;
+IL2CPP_EXTERN_C String_t* _stringLiteral31B976D9EE49F9283B64341353242A9A99DFBEEE;
+IL2CPP_EXTERN_C String_t* _stringLiteral348729F3AF28B80CE2E8D70FBB0303B5902A0561;
+IL2CPP_EXTERN_C String_t* _stringLiteral380B755B17023C36F4FF9823E8E75595F0125871;
+IL2CPP_EXTERN_C String_t* _stringLiteral40FE124641630DD87D55A00B1E3EAF61E8E7780A;
+IL2CPP_EXTERN_C String_t* _stringLiteral485375F62E69EB4EDBF3A95E07DAE76847084EB7;
+IL2CPP_EXTERN_C String_t* _stringLiteral51535E9E0618B351605C1CDB183CE725D2F1B60E;
+IL2CPP_EXTERN_C String_t* _stringLiteral5E23870776CDEE1C98CDAE6E2AE6DC298C267D7F;
+IL2CPP_EXTERN_C String_t* _stringLiteral626A3E746B6E32152C851059C39BAEC2F818FB3A;
+IL2CPP_EXTERN_C String_t* _stringLiteral669E9BBF3EAA6140D2DBE7CB48975026F4D7CCBA;
+IL2CPP_EXTERN_C String_t* _stringLiteral6A03051D9DA95870835CC7F38352805228F97DC0;
+IL2CPP_EXTERN_C String_t* _stringLiteral71C468389AC476A29D58E2E33A7FC7A8AA10597B;
+IL2CPP_EXTERN_C String_t* _stringLiteral78BDF721B11718576BCF4DDEE144119DECDF4AE4;
+IL2CPP_EXTERN_C String_t* _stringLiteral7D4CC7CD86A3F697511510D1069336AC5D2F2713;
+IL2CPP_EXTERN_C String_t* _stringLiteral805EFC54C707C0C4AE09222D666C08687FA8C487;
+IL2CPP_EXTERN_C String_t* _stringLiteral813C2ECFD392D8A25AA9609C2EC1761E004EFE10;
+IL2CPP_EXTERN_C String_t* _stringLiteral8BE5984C4F5C66CC2AF6352782C6C5DEDEECDA20;
+IL2CPP_EXTERN_C String_t* _stringLiteral8CA3CC30341FE08793C351B1C0039EFB12120E14;
+IL2CPP_EXTERN_C String_t* _stringLiteral98EE6E14CEF56B68F3183A39F05EC0777156FAF0;
+IL2CPP_EXTERN_C String_t* _stringLiteral99C165894B2900048144F5DEF682937FE73CA541;
+IL2CPP_EXTERN_C String_t* _stringLiteral9D32A2DD2BE1AEE6B2F1704305DC46A3CC8C51F1;
+IL2CPP_EXTERN_C String_t* _stringLiteralA00A6ED1079D9BFA0747625B3DBAEAB49075A9D7;
+IL2CPP_EXTERN_C String_t* _stringLiteralA05F6C4849F9D0781007092B620C8D73B9A90E24;
+IL2CPP_EXTERN_C String_t* _stringLiteralA094D1FC9B83307C1079CEA3C810341FC29309A1;
+IL2CPP_EXTERN_C String_t* _stringLiteralCBF8BC4445DEB11C67334B09A3C41A9B4A645C23;
+IL2CPP_EXTERN_C String_t* _stringLiteralCECB3E29083BE4F13500D63653E2468B0237910E;
+IL2CPP_EXTERN_C String_t* _stringLiteralD84AC233A64B47BBBDD9545EFE09982A2A903670;
+IL2CPP_EXTERN_C String_t* _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+IL2CPP_EXTERN_C String_t* _stringLiteralDF97E5D6A373FCBAE1FFACDAFDAFB9398695DB05;
+IL2CPP_EXTERN_C String_t* _stringLiteralE402B2335B4D17F1749A438666E8C44EE623F22A;
+IL2CPP_EXTERN_C String_t* _stringLiteralE47FB850019FCD69B056465D387EEE141C257C88;
+IL2CPP_EXTERN_C String_t* _stringLiteralE6462FF1B90A3880BED32F6E7C07B340436127A1;
+IL2CPP_EXTERN_C String_t* _stringLiteralE712C6E26F2BF0DDD9DE2C001E3989F7FEAAF39F;
+IL2CPP_EXTERN_C String_t* _stringLiteralF2ED48CD8488ED3A461DA6ACAB12DDF5260E04C5;
+IL2CPP_EXTERN_C String_t* _stringLiteralF35FA5104B8A0FA5283F78907DF92F710BEC96EF;
+IL2CPP_EXTERN_C const RuntimeMethod* ClientChatMessage_SerializeInternal_mAA0FF890DBF0EDAAB22CD3ACBC1BF8CD4B6831F5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ClientGenerateNamedChannelRequest_Validate_mB49DE04964CC1A4D22B292044DEBD820D6E3C81F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ClientSetMetadataRequest_Validate_mF01912DE7801B5A17FE94DF86448A41F515F68B7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ClientSetUsernameRequest_Validate_m6D4D87663E4E289AD4A484C55B8D87751CA75377_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ClientUserInfoResponse_SerializeInternal_m066C8D568D83C20853F248613765A9A00FFBE437_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ClientWhisperMessage_SerializeInternal_mB88E4AF6F09CB64EBAFA9BC218BEE0D044BC7531_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Client_U3CReceiveThreadFunctionU3Eb__10_0_m8F28BC11E5685D592DE2D86A6776F6C752B00FC9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ConcurrentQueue_1_Enqueue_m66BA43007605739BA2BD65133B31092DB7387131_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ConcurrentQueue_1_TryDequeue_mD0907B2DD62F2BBD590F7DBD2EDA94B259084509_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ConcurrentQueue_1__ctor_m6502290AB657E2FE1FAF285295820126B4EA3F04_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ConcurrentQueue_1_get_Count_m6D942851ACD2D6ADB96FE332A03132E000958F19_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Console_WriteLine_m77CEDA0C084428F0D6220988DA66992EC1925AEA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_ContainsKey_m95A9788FAE23DF2F9045BA809CE298906CBE13EE_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m338CB467B0CC6B188669AABC73F73EFBF0856963_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_get_Item_m8178C7937BF2824B434F1E6FC42635E2235B17A5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_Concat_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mF0E5A9A7BD4087BAF001707373386007211C2810_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_Skip_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m86A20EE69036802B70ADE637FE24A9E189328FF8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_Dispose_m1960502A6656B75A8D154BC424746A16ADF8E0C1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_Dispose_m36977AB7C89D3B0937249FED019BB6F4DA835F71_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_Dispose_m39A8B8D55F3BB26C782FA3118CCF73D6E7031230_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_Dispose_m46EE93256127A8FB0CB4C5851A684CBDD05A79EC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_MoveNext_m0926F1FD27D840926344CBBAFBED8159E54F11D6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_MoveNext_m127966C567B8145B817E7D36094E113B9F5F7637_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_MoveNext_m27486D34B62FACB19A5B90701C0398D6B3DF3ADC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_MoveNext_mB36DB6AF0688A99DF0EB43402CECDA6E5935CC02_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_get_Current_m15E8F4594B9E2DCE2A918F7988FCCF8477306FB6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_get_Current_m8F3C45D4CD9B4A311A2CB4D86174F7B2C936F35C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_get_Current_m96D89338682F56F3F4BA6D003829A6A1ED64F6A8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_get_Current_mB9E27EE40DC0B9DC5176E20ABB5014024A9E1DDE_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m0AD86A16AC7D519DF5E3D3C62A2718C4ED9DEB59_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m30EE1211E8199C4A7E2CE1EAFE81904AD7595D22_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_m37537B10AEE3A9EEBCFE71087C6EB4E500009BA3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_mBC24219483DF86A377CF790F78E84AAA2E261AA8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Add_mC6165BFE826C01CE0C81F27778F0A5EF0E997B07_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Clear_m237847992112D21710630CAE004AD199AB3367B6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_Clear_mF3F5919D639A479175DA3BFB6AC1BBCB40429FAD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_ForEach_m8EF640F53D837C7DCFC9C1E792F9092DDF4A16F1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_GetEnumerator_m414B0F57641CABA64391C4A883E06816E0C7907E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_GetEnumerator_m72E6B8600A96D4BD59B1DFFEF1015CDB50147FFA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_GetEnumerator_mDAFF2225B68FADAB34E9E26941C3083672CDD180_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_GetEnumerator_mE88440C080D5F6F9B01DE98419A5AD04C7FEEF6A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m5B36B03F30EFA564BFD92FB07A1521186230C973_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_m9786BFFE0E22827FF4FF8973B28601227FDCD678_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mD9A26E298DB5671987176E589698800988875D17_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mE2E7CA6FB129A5C9C0E3E08DFC0CA5532DA7849E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1__ctor_mF09EE7C1CC88003AF06B111AC805344639702BB2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_m1E3AA04F915BC75287811CE259E4429F339AF184_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_m41A1A280A90CDD2FF5369CBCCDE128F0D949340E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_m498C123898D7438646804D87BBC592DAD19FE5D4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_m87F408587730963403A20A73728F26F318A9DAC6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* List_1_get_Count_mA7126769409984440ECAB7C29543DA5C1708484F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Queue_1_Dequeue_m5BD792C6489FA537738671E14D26357DE3A186C1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Queue_1_Enqueue_m3E56A641964731223283A496BA994132F8E7D2E7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Queue_1_Peek_mC9D7A3417E929FC0BBC0689B1F13382A1985EC12_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Queue_1_get_Count_m606FA806D37C8A32C6A8CF96B04D6A5EBD46A53F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SafeQueue_1_Clear_m43075C5C9EA6E118B6471816AD8C15942532FD80_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SafeQueue_1_Enqueue_m67AB1A16471FDDD54CF572FF5FB027EB598231DA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SafeQueue_1_TryDequeueAll_m91A4BAA141E9895572AF64220E50561F11C85CD8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SafeQueue_1__ctor_m02FAA565B98F0E44D3FA2AD6BBE71FA3B8B00CD9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Serializer_Deserialize_m7B83A46E4049DB165913DB4E92D494074CCCCE76_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ServerChatMessage_SerializeInternal_mC7CCC4E2D48AEC71F7975827A9F5F2DB244051B6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass11_0_U3CConnectU3Eb__0_m23286A5AAF69E19467A5B39077E35B8EE9DB25C5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CU3Ec__DisplayClass9_0_U3CSerializeInternalU3Eb__0_m5B1EDC4C29E89C146B78A86CA6BE77BC11D32AE5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientSetMetadataRequest_t1A1F337DD916FC73B25B69EAB9C9301E83C66E97_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* HeartbeatMessage_t6CDAAED185E34AF577ADA19A51FC797B0B7948F5_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerCredentialsRequest_tFB5578B02C10DA03E1D10B9D955C591EC6598F3C_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerGenerateNamedChannelResponse_t46B420630CEA5BC8E35250AA492099B501556230_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerUserInfoRequest_tA808F4A2FA6DBB590A2F477A585119343F64A239_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerWhisperHistoryResponse_t3C204ED03487299061687C278E0908A6DC50461B_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70_0_0_0_var;
+IL2CPP_EXTERN_C const RuntimeType* UserType_tAD50326EB2C8FF84BCA2CBC50D655C15A1D60B37_0_0_0_var;
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_com;
+struct CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_pinvoke;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com;
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+
+struct ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA;
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031;
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918;
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248;
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+
+// <Module>
+struct U3CModuleU3E_tE9D983D66CE5C716B42F255151DC1BB00DA88064 
+{
+};
+
+// System.Collections.Concurrent.ConcurrentQueue`1<Telepathy.Message>
+struct ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD  : public RuntimeObject
+{
+	// System.Object System.Collections.Concurrent.ConcurrentQueue`1::_crossSegmentLock
+	RuntimeObject* ____crossSegmentLock_2;
+	// System.Collections.Concurrent.ConcurrentQueue`1/Segment<T> modreq(System.Runtime.CompilerServices.IsVolatile) System.Collections.Concurrent.ConcurrentQueue`1::_tail
+	Segment_t884E7609987A6B7D86BCBC81E6ACC570D893E615* ____tail_3;
+	// System.Collections.Concurrent.ConcurrentQueue`1/Segment<T> modreq(System.Runtime.CompilerServices.IsVolatile) System.Collections.Concurrent.ConcurrentQueue`1::_head
+	Segment_t884E7609987A6B7D86BCBC81E6ACC570D893E615* ____head_4;
+};
+
+// System.Collections.Generic.Dictionary`2<System.String,System.Reflection.ConstructorInfo>
+struct Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1  : public RuntimeObject
+{
+	// System.Int32[] System.Collections.Generic.Dictionary`2::_buckets
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets_0;
+	// System.Collections.Generic.Dictionary`2/Entry<TKey,TValue>[] System.Collections.Generic.Dictionary`2::_entries
+	EntryU5BU5D_t6A94331CBCD040C50926FDBBA7A7160B8EAE54C8* ____entries_1;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_count
+	int32_t ____count_2;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeList
+	int32_t ____freeList_3;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeCount
+	int32_t ____freeCount_4;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_version
+	int32_t ____version_5;
+	// System.Collections.Generic.IEqualityComparer`1<TKey> System.Collections.Generic.Dictionary`2::_comparer
+	RuntimeObject* ____comparer_6;
+	// System.Collections.Generic.Dictionary`2/KeyCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_keys
+	KeyCollection_tA974ED4199BA5DA6227C989DDC7777DCA0A9B732* ____keys_7;
+	// System.Collections.Generic.Dictionary`2/ValueCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_values
+	ValueCollection_t6EC931BAF507A156A7B1ACA55A94E6FF7093249F* ____values_8;
+	// System.Object System.Collections.Generic.Dictionary`2::_syncRoot
+	RuntimeObject* ____syncRoot_9;
+};
+
+// System.Collections.Generic.List`1<Shared.Model.ChannelInfo>
+struct List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.List`1::_items
+	ChannelInfoU5BU5D_t59EF1C0DD309B449FA5887232399DCC02C107385* ____items_1;
+	// System.Int32 System.Collections.Generic.List`1::_size
+	int32_t ____size_2;
+	// System.Int32 System.Collections.Generic.List`1::_version
+	int32_t ____version_3;
+	// System.Object System.Collections.Generic.List`1::_syncRoot
+	RuntimeObject* ____syncRoot_4;
+};
+
+struct List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E_StaticFields
+{
+	// T[] System.Collections.Generic.List`1::s_emptyArray
+	ChannelInfoU5BU5D_t59EF1C0DD309B449FA5887232399DCC02C107385* ___s_emptyArray_5;
+};
+
+// System.Collections.Generic.List`1<Shared.Model.Messages.Client.MetadataEntry>
+struct List_1_t886246011BAE7A0AB856D01F666CFC15205246CC  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.List`1::_items
+	MetadataEntryU5BU5D_t9995462CB171C606CB658E608AE1D4E1C6299478* ____items_1;
+	// System.Int32 System.Collections.Generic.List`1::_size
+	int32_t ____size_2;
+	// System.Int32 System.Collections.Generic.List`1::_version
+	int32_t ____version_3;
+	// System.Object System.Collections.Generic.List`1::_syncRoot
+	RuntimeObject* ____syncRoot_4;
+};
+
+struct List_1_t886246011BAE7A0AB856D01F666CFC15205246CC_StaticFields
+{
+	// T[] System.Collections.Generic.List`1::s_emptyArray
+	MetadataEntryU5BU5D_t9995462CB171C606CB658E608AE1D4E1C6299478* ___s_emptyArray_5;
+};
+
+// System.Collections.Generic.List`1<System.Object>
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.List`1::_items
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ____items_1;
+	// System.Int32 System.Collections.Generic.List`1::_size
+	int32_t ____size_2;
+	// System.Int32 System.Collections.Generic.List`1::_version
+	int32_t ____version_3;
+	// System.Object System.Collections.Generic.List`1::_syncRoot
+	RuntimeObject* ____syncRoot_4;
+};
+
+struct List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D_StaticFields
+{
+	// T[] System.Collections.Generic.List`1::s_emptyArray
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___s_emptyArray_5;
+};
+
+// System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerChatMessage>
+struct List_1_t8DA942F65C62914CA1740B0902D12FF382E68503  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.List`1::_items
+	ServerChatMessageU5BU5D_tEDAFB05F18B19A84F815E834B7E07853D811BF99* ____items_1;
+	// System.Int32 System.Collections.Generic.List`1::_size
+	int32_t ____size_2;
+	// System.Int32 System.Collections.Generic.List`1::_version
+	int32_t ____version_3;
+	// System.Object System.Collections.Generic.List`1::_syncRoot
+	RuntimeObject* ____syncRoot_4;
+};
+
+struct List_1_t8DA942F65C62914CA1740B0902D12FF382E68503_StaticFields
+{
+	// T[] System.Collections.Generic.List`1::s_emptyArray
+	ServerChatMessageU5BU5D_tEDAFB05F18B19A84F815E834B7E07853D811BF99* ___s_emptyArray_5;
+};
+
+// System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerWhisperMessage>
+struct List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.List`1::_items
+	ServerWhisperMessageU5BU5D_t34ADA0DD81A77A2EECE70465FEA939E30C5CD0A6* ____items_1;
+	// System.Int32 System.Collections.Generic.List`1::_size
+	int32_t ____size_2;
+	// System.Int32 System.Collections.Generic.List`1::_version
+	int32_t ____version_3;
+	// System.Object System.Collections.Generic.List`1::_syncRoot
+	RuntimeObject* ____syncRoot_4;
+};
+
+struct List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932_StaticFields
+{
+	// T[] System.Collections.Generic.List`1::s_emptyArray
+	ServerWhisperMessageU5BU5D_t34ADA0DD81A77A2EECE70465FEA939E30C5CD0A6* ___s_emptyArray_5;
+};
+
+// System.Collections.Generic.List`1<Shared.Model.UserInfo>
+struct List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.List`1::_items
+	UserInfoU5BU5D_tD274845D4881897EB5443758D83E85A648033C04* ____items_1;
+	// System.Int32 System.Collections.Generic.List`1::_size
+	int32_t ____size_2;
+	// System.Int32 System.Collections.Generic.List`1::_version
+	int32_t ____version_3;
+	// System.Object System.Collections.Generic.List`1::_syncRoot
+	RuntimeObject* ____syncRoot_4;
+};
+
+struct List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F_StaticFields
+{
+	// T[] System.Collections.Generic.List`1::s_emptyArray
+	UserInfoU5BU5D_tD274845D4881897EB5443758D83E85A648033C04* ___s_emptyArray_5;
+};
+
+// System.Collections.Generic.Queue`1<System.Int64>
+struct Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F  : public RuntimeObject
+{
+	// T[] System.Collections.Generic.Queue`1::_array
+	Int64U5BU5D_tAEDFCBDB5414E2A140A6F34C0538BF97FCF67A1D* ____array_0;
+	// System.Int32 System.Collections.Generic.Queue`1::_head
+	int32_t ____head_1;
+	// System.Int32 System.Collections.Generic.Queue`1::_tail
+	int32_t ____tail_2;
+	// System.Int32 System.Collections.Generic.Queue`1::_size
+	int32_t ____size_3;
+	// System.Int32 System.Collections.Generic.Queue`1::_version
+	int32_t ____version_4;
+	// System.Object System.Collections.Generic.Queue`1::_syncRoot
+	RuntimeObject* ____syncRoot_5;
+};
+
+// Telepathy.SafeQueue`1<System.Byte[]>
+struct SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9  : public RuntimeObject
+{
+	// System.Collections.Generic.Queue`1<T> Telepathy.SafeQueue`1::queue
+	Queue_1_t3E42C0E20A2424A3D5D25D8E7EC0B2095C9D921E* ___queue_0;
+};
+
+// <PrivateImplementationDetails>
+struct U3CPrivateImplementationDetailsU3E_tC050EDA7D9852230EC378C9FE261F8A6FA9293FF  : public RuntimeObject
+{
+};
+
+struct U3CPrivateImplementationDetailsU3E_tC050EDA7D9852230EC378C9FE261F8A6FA9293FF_StaticFields
+{
+	// System.Int32 <PrivateImplementationDetails>::4B44E68B32ACDCDC885351C2F5EEB49B2E4BE73395D2255037C565AA38C3B267
+	int32_t ___4B44E68B32ACDCDC885351C2F5EEB49B2E4BE73395D2255037C565AA38C3B267_0;
+};
+struct Il2CppArrayBounds;
+
+// System.Security.Cryptography.AsymmetricAlgorithm
+struct AsymmetricAlgorithm_t5E7E9D26CE0EDCAABD84F616A44E476473BA2AF8  : public RuntimeObject
+{
+	// System.Int32 System.Security.Cryptography.AsymmetricAlgorithm::KeySizeValue
+	int32_t ___KeySizeValue_0;
+	// System.Security.Cryptography.KeySizes[] System.Security.Cryptography.AsymmetricAlgorithm::LegalKeySizesValue
+	KeySizesU5BU5D_tDD87467B9CB683380B5DC92193576A3136DFAE03* ___LegalKeySizesValue_1;
+};
+
+// System.IO.BinaryReader
+struct BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158  : public RuntimeObject
+{
+	// System.IO.Stream System.IO.BinaryReader::m_stream
+	Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* ___m_stream_0;
+	// System.Byte[] System.IO.BinaryReader::m_buffer
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___m_buffer_1;
+	// System.Text.Decoder System.IO.BinaryReader::m_decoder
+	Decoder_tE16E789E38B25DD304004FC630EA8B21000ECBBC* ___m_decoder_2;
+	// System.Byte[] System.IO.BinaryReader::m_charBytes
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___m_charBytes_3;
+	// System.Char[] System.IO.BinaryReader::m_singleChar
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___m_singleChar_4;
+	// System.Char[] System.IO.BinaryReader::m_charBuffer
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___m_charBuffer_5;
+	// System.Int32 System.IO.BinaryReader::m_maxCharsSize
+	int32_t ___m_maxCharsSize_6;
+	// System.Boolean System.IO.BinaryReader::m_2BytesPerChar
+	bool ___m_2BytesPerChar_7;
+	// System.Boolean System.IO.BinaryReader::m_isMemoryStream
+	bool ___m_isMemoryStream_8;
+	// System.Boolean System.IO.BinaryReader::m_leaveOpen
+	bool ___m_leaveOpen_9;
+};
+
+// Shared.Extensions.BinaryReaderExtensions
+struct BinaryReaderExtensions_tEB41F449DCC957DF6BA8EA27FBA3A526354ED9A5  : public RuntimeObject
+{
+};
+
+// System.IO.BinaryWriter
+struct BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E  : public RuntimeObject
+{
+	// System.IO.Stream System.IO.BinaryWriter::OutStream
+	Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* ___OutStream_1;
+	// System.Byte[] System.IO.BinaryWriter::_buffer
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ____buffer_2;
+	// System.Text.Encoding System.IO.BinaryWriter::_encoding
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ____encoding_3;
+	// System.Text.Encoder System.IO.BinaryWriter::_encoder
+	Encoder_tAF9067231A76315584BDF4CD27990E2F485A78FA* ____encoder_4;
+	// System.Boolean System.IO.BinaryWriter::_leaveOpen
+	bool ____leaveOpen_5;
+	// System.Byte[] System.IO.BinaryWriter::_largeByteBuffer
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ____largeByteBuffer_6;
+	// System.Int32 System.IO.BinaryWriter::_maxChars
+	int32_t ____maxChars_7;
+};
+
+struct BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E_StaticFields
+{
+	// System.IO.BinaryWriter System.IO.BinaryWriter::Null
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___Null_0;
+};
+
+// Shared.Extensions.BinaryWriterExtensions
+struct BinaryWriterExtensions_t3E19B0A3FB54A412C69508EC5058E561539C908F  : public RuntimeObject
+{
+};
+
+// Telepathy.Common
+struct Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656  : public RuntimeObject
+{
+	// System.Collections.Concurrent.ConcurrentQueue`1<Telepathy.Message> Telepathy.Common::receiveQueue
+	ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* ___receiveQueue_0;
+	// System.Boolean Telepathy.Common::NoDelay
+	bool ___NoDelay_2;
+	// System.Int32 Telepathy.Common::MaxMessageSize
+	int32_t ___MaxMessageSize_3;
+	// System.Int32 Telepathy.Common::SendTimeout
+	int32_t ___SendTimeout_4;
+};
+
+struct Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_StaticFields
+{
+	// System.Int32 Telepathy.Common::messageQueueSizeWarning
+	int32_t ___messageQueueSizeWarning_1;
+};
+
+struct Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields
+{
+	// System.Byte[] Telepathy.Common::header
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___header_5;
+	// System.Byte[] Telepathy.Common::payload
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___payload_6;
+};
+
+// System.Console
+struct Console_t5EDF9498D011BD48287171978EDBBA6964829C3E  : public RuntimeObject
+{
+};
+
+struct Console_t5EDF9498D011BD48287171978EDBBA6964829C3E_StaticFields
+{
+	// System.IO.TextWriter System.Console::stdout
+	TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3* ___stdout_0;
+	// System.IO.TextWriter System.Console::stderr
+	TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3* ___stderr_1;
+	// System.IO.TextReader System.Console::stdin
+	TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7* ___stdin_2;
+	// System.Text.Encoding System.Console::inputEncoding
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___inputEncoding_3;
+	// System.Text.Encoding System.Console::outputEncoding
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___outputEncoding_4;
+	// System.ConsoleCancelEventHandler System.Console::cancel_event
+	ConsoleCancelEventHandler_t7E25E018B7944F60BD34AE7F32E119F34DCEA053* ___cancel_event_5;
+};
+
+// System.Runtime.ConstrainedExecution.CriticalFinalizerObject
+struct CriticalFinalizerObject_t1DCAB623CAEA6529A96F5F3EDE3C7048A6E313C9  : public RuntimeObject
+{
+};
+
+// Shared.Helpers.Crypto
+struct Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE  : public RuntimeObject
+{
+};
+
+struct Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_StaticFields
+{
+	// System.Int32 Shared.Helpers.Crypto::PreferredAsymmetricKeySize
+	int32_t ___PreferredAsymmetricKeySize_0;
+	// System.Security.Cryptography.RSAEncryptionPadding Shared.Helpers.Crypto::AsymmetricPadding
+	RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09* ___AsymmetricPadding_1;
+};
+
+// System.Globalization.CultureInfo
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0  : public RuntimeObject
+{
+	// System.Boolean System.Globalization.CultureInfo::m_isReadOnly
+	bool ___m_isReadOnly_3;
+	// System.Int32 System.Globalization.CultureInfo::cultureID
+	int32_t ___cultureID_4;
+	// System.Int32 System.Globalization.CultureInfo::parent_lcid
+	int32_t ___parent_lcid_5;
+	// System.Int32 System.Globalization.CultureInfo::datetime_index
+	int32_t ___datetime_index_6;
+	// System.Int32 System.Globalization.CultureInfo::number_index
+	int32_t ___number_index_7;
+	// System.Int32 System.Globalization.CultureInfo::default_calendar_type
+	int32_t ___default_calendar_type_8;
+	// System.Boolean System.Globalization.CultureInfo::m_useUserOverride
+	bool ___m_useUserOverride_9;
+	// System.Globalization.NumberFormatInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::numInfo
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo_10;
+	// System.Globalization.DateTimeFormatInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::dateTimeInfo
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo_11;
+	// System.Globalization.TextInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::textInfo
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo_12;
+	// System.String System.Globalization.CultureInfo::m_name
+	String_t* ___m_name_13;
+	// System.String System.Globalization.CultureInfo::englishname
+	String_t* ___englishname_14;
+	// System.String System.Globalization.CultureInfo::nativename
+	String_t* ___nativename_15;
+	// System.String System.Globalization.CultureInfo::iso3lang
+	String_t* ___iso3lang_16;
+	// System.String System.Globalization.CultureInfo::iso2lang
+	String_t* ___iso2lang_17;
+	// System.String System.Globalization.CultureInfo::win3lang
+	String_t* ___win3lang_18;
+	// System.String System.Globalization.CultureInfo::territory
+	String_t* ___territory_19;
+	// System.String[] System.Globalization.CultureInfo::native_calendar_names
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___native_calendar_names_20;
+	// System.Globalization.CompareInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::compareInfo
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo_21;
+	// System.Void* System.Globalization.CultureInfo::textinfo_data
+	void* ___textinfo_data_22;
+	// System.Int32 System.Globalization.CultureInfo::m_dataItem
+	int32_t ___m_dataItem_23;
+	// System.Globalization.Calendar System.Globalization.CultureInfo::calendar
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar_24;
+	// System.Globalization.CultureInfo System.Globalization.CultureInfo::parent_culture
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___parent_culture_25;
+	// System.Boolean System.Globalization.CultureInfo::constructed
+	bool ___constructed_26;
+	// System.Byte[] System.Globalization.CultureInfo::cached_serialized_form
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___cached_serialized_form_27;
+	// System.Globalization.CultureData System.Globalization.CultureInfo::m_cultureData
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D* ___m_cultureData_28;
+	// System.Boolean System.Globalization.CultureInfo::m_isInherited
+	bool ___m_isInherited_29;
+};
+
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_StaticFields
+{
+	// System.Globalization.CultureInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::invariant_culture_info
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___invariant_culture_info_0;
+	// System.Object System.Globalization.CultureInfo::shared_table_lock
+	RuntimeObject* ___shared_table_lock_1;
+	// System.Globalization.CultureInfo System.Globalization.CultureInfo::default_current_culture
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___default_current_culture_2;
+	// System.Globalization.CultureInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::s_DefaultThreadCurrentUICulture
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_DefaultThreadCurrentUICulture_34;
+	// System.Globalization.CultureInfo modreq(System.Runtime.CompilerServices.IsVolatile) System.Globalization.CultureInfo::s_DefaultThreadCurrentCulture
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_DefaultThreadCurrentCulture_35;
+	// System.Collections.Generic.Dictionary`2<System.Int32,System.Globalization.CultureInfo> System.Globalization.CultureInfo::shared_by_number
+	Dictionary_2_t9FA6D82CAFC18769F7515BB51D1C56DAE09381C3* ___shared_by_number_36;
+	// System.Collections.Generic.Dictionary`2<System.String,System.Globalization.CultureInfo> System.Globalization.CultureInfo::shared_by_name
+	Dictionary_2_tE1603CE612C16451D1E56FF4D4859D4FE4087C28* ___shared_by_name_37;
+	// System.Globalization.CultureInfo System.Globalization.CultureInfo::s_UserPreferredCultureInfoInAppX
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___s_UserPreferredCultureInfoInAppX_38;
+	// System.Boolean System.Globalization.CultureInfo::IsTaiwanSku
+	bool ___IsTaiwanSku_39;
+};
+// Native definition for P/Invoke marshalling of System.Globalization.CultureInfo
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke
+{
+	int32_t ___m_isReadOnly_3;
+	int32_t ___cultureID_4;
+	int32_t ___parent_lcid_5;
+	int32_t ___datetime_index_6;
+	int32_t ___number_index_7;
+	int32_t ___default_calendar_type_8;
+	int32_t ___m_useUserOverride_9;
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo_10;
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo_11;
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo_12;
+	char* ___m_name_13;
+	char* ___englishname_14;
+	char* ___nativename_15;
+	char* ___iso3lang_16;
+	char* ___iso2lang_17;
+	char* ___win3lang_18;
+	char* ___territory_19;
+	char** ___native_calendar_names_20;
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo_21;
+	void* ___textinfo_data_22;
+	int32_t ___m_dataItem_23;
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar_24;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_pinvoke* ___parent_culture_25;
+	int32_t ___constructed_26;
+	Il2CppSafeArray/*NONE*/* ___cached_serialized_form_27;
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_pinvoke* ___m_cultureData_28;
+	int32_t ___m_isInherited_29;
+};
+// Native definition for COM marshalling of System.Globalization.CultureInfo
+struct CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com
+{
+	int32_t ___m_isReadOnly_3;
+	int32_t ___cultureID_4;
+	int32_t ___parent_lcid_5;
+	int32_t ___datetime_index_6;
+	int32_t ___number_index_7;
+	int32_t ___default_calendar_type_8;
+	int32_t ___m_useUserOverride_9;
+	NumberFormatInfo_t8E26808B202927FEBF9064FCFEEA4D6E076E6472* ___numInfo_10;
+	DateTimeFormatInfo_t0457520F9FA7B5C8EAAEB3AD50413B6AEEB7458A* ___dateTimeInfo_11;
+	TextInfo_tD3BAFCFD77418851E7D5CB8D2588F47019E414B4* ___textInfo_12;
+	Il2CppChar* ___m_name_13;
+	Il2CppChar* ___englishname_14;
+	Il2CppChar* ___nativename_15;
+	Il2CppChar* ___iso3lang_16;
+	Il2CppChar* ___iso2lang_17;
+	Il2CppChar* ___win3lang_18;
+	Il2CppChar* ___territory_19;
+	Il2CppChar** ___native_calendar_names_20;
+	CompareInfo_t1B1A6AC3486B570C76ABA52149C9BD4CD82F9E57* ___compareInfo_21;
+	void* ___textinfo_data_22;
+	int32_t ___m_dataItem_23;
+	Calendar_t0A117CC7532A54C17188C2EFEA1F79DB20DF3A3B* ___calendar_24;
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_marshaled_com* ___parent_culture_25;
+	int32_t ___constructed_26;
+	Il2CppSafeArray/*NONE*/* ___cached_serialized_form_27;
+	CultureData_tEEFDCF4ECA1BBF6C0C8C94EB3541657245598F9D_marshaled_com* ___m_cultureData_28;
+	int32_t ___m_isInherited_29;
+};
+
+// System.Text.Encoding
+struct Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095  : public RuntimeObject
+{
+	// System.Int32 System.Text.Encoding::m_codePage
+	int32_t ___m_codePage_55;
+	// System.Globalization.CodePageDataItem System.Text.Encoding::dataItem
+	CodePageDataItem_t52460FA30AE37F4F26ACB81055E58002262F19F2* ___dataItem_56;
+	// System.Boolean System.Text.Encoding::m_deserializedFromEverett
+	bool ___m_deserializedFromEverett_57;
+	// System.Boolean System.Text.Encoding::m_isReadOnly
+	bool ___m_isReadOnly_58;
+	// System.Text.EncoderFallback System.Text.Encoding::encoderFallback
+	EncoderFallback_tD2C40CE114AA9D8E1F7196608B2D088548015293* ___encoderFallback_59;
+	// System.Text.DecoderFallback System.Text.Encoding::decoderFallback
+	DecoderFallback_t7324102215E4ED41EC065C02EB501CB0BC23CD90* ___decoderFallback_60;
+};
+
+struct Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095_StaticFields
+{
+	// System.Text.Encoding modreq(System.Runtime.CompilerServices.IsVolatile) System.Text.Encoding::defaultEncoding
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___defaultEncoding_0;
+	// System.Text.Encoding modreq(System.Runtime.CompilerServices.IsVolatile) System.Text.Encoding::unicodeEncoding
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___unicodeEncoding_1;
+	// System.Text.Encoding modreq(System.Runtime.CompilerServices.IsVolatile) System.Text.Encoding::bigEndianUnicode
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___bigEndianUnicode_2;
+	// System.Text.Encoding modreq(System.Runtime.CompilerServices.IsVolatile) System.Text.Encoding::utf7Encoding
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___utf7Encoding_3;
+	// System.Text.Encoding modreq(System.Runtime.CompilerServices.IsVolatile) System.Text.Encoding::utf8Encoding
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___utf8Encoding_4;
+	// System.Text.Encoding modreq(System.Runtime.CompilerServices.IsVolatile) System.Text.Encoding::utf32Encoding
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___utf32Encoding_5;
+	// System.Text.Encoding modreq(System.Runtime.CompilerServices.IsVolatile) System.Text.Encoding::asciiEncoding
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___asciiEncoding_6;
+	// System.Text.Encoding modreq(System.Runtime.CompilerServices.IsVolatile) System.Text.Encoding::latin1Encoding
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___latin1Encoding_7;
+	// System.Collections.Generic.Dictionary`2<System.Int32,System.Text.Encoding> modreq(System.Runtime.CompilerServices.IsVolatile) System.Text.Encoding::encodings
+	Dictionary_2_t87EDE08B2E48F793A22DE50D6B3CC2E7EBB2DB54* ___encodings_8;
+	// System.Object System.Text.Encoding::s_InternalSyncObject
+	RuntimeObject* ___s_InternalSyncObject_61;
+};
+
+// Shared.Extensions.ExceptionExtensions
+struct ExceptionExtensions_t5862584966792B02AE9052F3485ACA88290A22A9  : public RuntimeObject
+{
+};
+
+// Telepathy.Logger
+struct Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF  : public RuntimeObject
+{
+};
+
+struct Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields
+{
+	// System.Action`1<System.String> Telepathy.Logger::LogDebug
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___LogDebug_0;
+	// System.Action`1<System.String> Telepathy.Logger::Log
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___Log_1;
+	// System.Action`1<System.String> Telepathy.Logger::LogWarning
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___LogWarning_2;
+	// System.Action`1<System.String> Telepathy.Logger::LogError
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* ___LogError_3;
+};
+
+// System.MarshalByRefObject
+struct MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE  : public RuntimeObject
+{
+	// System.Object System.MarshalByRefObject::_identity
+	RuntimeObject* ____identity_0;
+};
+// Native definition for P/Invoke marshalling of System.MarshalByRefObject
+struct MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE_marshaled_pinvoke
+{
+	Il2CppIUnknown* ____identity_0;
+};
+// Native definition for COM marshalling of System.MarshalByRefObject
+struct MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE_marshaled_com
+{
+	Il2CppIUnknown* ____identity_0;
+};
+
+// System.Reflection.MemberInfo
+struct MemberInfo_t  : public RuntimeObject
+{
+};
+
+// Shared.Model.Messages.MessageBase
+struct MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E  : public RuntimeObject
+{
+	// System.Version Shared.Model.Messages.MessageBase::<ApiVersion>k__BackingField
+	Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* ___U3CApiVersionU3Ek__BackingField_0;
+};
+
+// Shared.Model.Messages.MessageContainer
+struct MessageContainer_tD59BFAA33C30A20B40E7D81DD7524CED54448CD5  : public RuntimeObject
+{
+	// System.String Shared.Model.Messages.MessageContainer::<Payload>k__BackingField
+	String_t* ___U3CPayloadU3Ek__BackingField_0;
+};
+
+// Shared.Model.Messages.Client.MetadataEntry
+struct MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B  : public RuntimeObject
+{
+	// System.String Shared.Model.Messages.Client.MetadataEntry::<Key>k__BackingField
+	String_t* ___U3CKeyU3Ek__BackingField_0;
+	// System.String Shared.Model.Messages.Client.MetadataEntry::<Value>k__BackingField
+	String_t* ___U3CValueU3Ek__BackingField_1;
+};
+
+// Telepathy.NetworkStreamExtensions
+struct NetworkStreamExtensions_t4FB330A2F9272C081635031A1804EB8230DDB68C  : public RuntimeObject
+{
+};
+
+// Shared.Helpers.Serializer
+struct Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012  : public RuntimeObject
+{
+};
+
+struct Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_StaticFields
+{
+	// System.Collections.Generic.Dictionary`2<System.String,System.Reflection.ConstructorInfo> Shared.Helpers.Serializer::_messageConstructors
+	Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* ____messageConstructors_0;
+};
+
+// System.Net.Sockets.Socket
+struct Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E  : public RuntimeObject
+{
+	// System.Net.Sockets.Socket/CachedEventArgs System.Net.Sockets.Socket::_cachedTaskEventArgs
+	CachedEventArgs_tF0692E89962FD1A045B17BC985F838C11FB6822C* ____cachedTaskEventArgs_6;
+	// System.Boolean System.Net.Sockets.Socket::is_closed
+	bool ___is_closed_17;
+	// System.Boolean System.Net.Sockets.Socket::is_listening
+	bool ___is_listening_18;
+	// System.Boolean System.Net.Sockets.Socket::useOverlappedIO
+	bool ___useOverlappedIO_19;
+	// System.Int32 System.Net.Sockets.Socket::linger_timeout
+	int32_t ___linger_timeout_20;
+	// System.Net.Sockets.AddressFamily System.Net.Sockets.Socket::addressFamily
+	int32_t ___addressFamily_21;
+	// System.Net.Sockets.SocketType System.Net.Sockets.Socket::socketType
+	int32_t ___socketType_22;
+	// System.Net.Sockets.ProtocolType System.Net.Sockets.Socket::protocolType
+	int32_t ___protocolType_23;
+	// System.Net.Sockets.SafeSocketHandle System.Net.Sockets.Socket::m_Handle
+	SafeSocketHandle_t5A597D30D951E736B750ED09D5B3AB72F98407EE* ___m_Handle_24;
+	// System.Net.EndPoint System.Net.Sockets.Socket::seed_endpoint
+	EndPoint_t6233F4E2EB9F0F2D36E187F12BE050E6D8B73564* ___seed_endpoint_25;
+	// System.Threading.SemaphoreSlim System.Net.Sockets.Socket::ReadSem
+	SemaphoreSlim_t0D5CB5685D9BFA5BF95CEC6E7395490F933E8DB2* ___ReadSem_26;
+	// System.Threading.SemaphoreSlim System.Net.Sockets.Socket::WriteSem
+	SemaphoreSlim_t0D5CB5685D9BFA5BF95CEC6E7395490F933E8DB2* ___WriteSem_27;
+	// System.Boolean System.Net.Sockets.Socket::is_blocking
+	bool ___is_blocking_28;
+	// System.Boolean System.Net.Sockets.Socket::is_bound
+	bool ___is_bound_29;
+	// System.Boolean System.Net.Sockets.Socket::is_connected
+	bool ___is_connected_30;
+	// System.Int32 System.Net.Sockets.Socket::m_IntCleanedUp
+	int32_t ___m_IntCleanedUp_31;
+	// System.Boolean System.Net.Sockets.Socket::connect_in_progress
+	bool ___connect_in_progress_32;
+	// System.Int32 System.Net.Sockets.Socket::ID
+	int32_t ___ID_33;
+};
+
+struct Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E_StaticFields
+{
+	// System.EventHandler`1<System.Net.Sockets.SocketAsyncEventArgs> System.Net.Sockets.Socket::AcceptCompletedHandler
+	EventHandler_1_t5D3FC4609BD8133ED1226D6D49A1D8076B16A9ED* ___AcceptCompletedHandler_0;
+	// System.EventHandler`1<System.Net.Sockets.SocketAsyncEventArgs> System.Net.Sockets.Socket::ReceiveCompletedHandler
+	EventHandler_1_t5D3FC4609BD8133ED1226D6D49A1D8076B16A9ED* ___ReceiveCompletedHandler_1;
+	// System.EventHandler`1<System.Net.Sockets.SocketAsyncEventArgs> System.Net.Sockets.Socket::SendCompletedHandler
+	EventHandler_1_t5D3FC4609BD8133ED1226D6D49A1D8076B16A9ED* ___SendCompletedHandler_2;
+	// System.Net.Sockets.Socket/TaskSocketAsyncEventArgs`1<System.Net.Sockets.Socket> System.Net.Sockets.Socket::s_rentedSocketSentinel
+	TaskSocketAsyncEventArgs_1_tEB937620E5B15D91E5BFEFFA707CF800930F8401* ___s_rentedSocketSentinel_3;
+	// System.Net.Sockets.Socket/Int32TaskSocketAsyncEventArgs System.Net.Sockets.Socket::s_rentedInt32Sentinel
+	Int32TaskSocketAsyncEventArgs_t36C5FC82499ED9DAFE7F05C38EF92D77A0B248E9* ___s_rentedInt32Sentinel_4;
+	// System.Threading.Tasks.Task`1<System.Int32> System.Net.Sockets.Socket::s_zeroTask
+	Task_1_t4C228DE57804012969575431CFF12D57C875552D* ___s_zeroTask_5;
+	// System.Object System.Net.Sockets.Socket::s_InternalSyncObject
+	RuntimeObject* ___s_InternalSyncObject_7;
+	// System.Boolean modreq(System.Runtime.CompilerServices.IsVolatile) System.Net.Sockets.Socket::s_SupportsIPv4
+	bool ___s_SupportsIPv4_8;
+	// System.Boolean modreq(System.Runtime.CompilerServices.IsVolatile) System.Net.Sockets.Socket::s_SupportsIPv6
+	bool ___s_SupportsIPv6_9;
+	// System.Boolean modreq(System.Runtime.CompilerServices.IsVolatile) System.Net.Sockets.Socket::s_OSSupportsIPv6
+	bool ___s_OSSupportsIPv6_10;
+	// System.Boolean modreq(System.Runtime.CompilerServices.IsVolatile) System.Net.Sockets.Socket::s_Initialized
+	bool ___s_Initialized_11;
+	// System.Boolean modreq(System.Runtime.CompilerServices.IsVolatile) System.Net.Sockets.Socket::s_LoggingEnabled
+	bool ___s_LoggingEnabled_12;
+	// System.Boolean modreq(System.Runtime.CompilerServices.IsVolatile) System.Net.Sockets.Socket::s_PerfCountersEnabled
+	bool ___s_PerfCountersEnabled_13;
+	// System.AsyncCallback System.Net.Sockets.Socket::AcceptAsyncCallback
+	AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___AcceptAsyncCallback_34;
+	// System.IOAsyncCallback System.Net.Sockets.Socket::BeginAcceptCallback
+	IOAsyncCallback_tDBBA8BBDA6B203613680E77BD4AD6320A1268388* ___BeginAcceptCallback_35;
+	// System.IOAsyncCallback System.Net.Sockets.Socket::BeginAcceptReceiveCallback
+	IOAsyncCallback_tDBBA8BBDA6B203613680E77BD4AD6320A1268388* ___BeginAcceptReceiveCallback_36;
+	// System.AsyncCallback System.Net.Sockets.Socket::ConnectAsyncCallback
+	AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___ConnectAsyncCallback_37;
+	// System.IOAsyncCallback System.Net.Sockets.Socket::BeginConnectCallback
+	IOAsyncCallback_tDBBA8BBDA6B203613680E77BD4AD6320A1268388* ___BeginConnectCallback_38;
+	// System.AsyncCallback System.Net.Sockets.Socket::DisconnectAsyncCallback
+	AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___DisconnectAsyncCallback_39;
+	// System.IOAsyncCallback System.Net.Sockets.Socket::BeginDisconnectCallback
+	IOAsyncCallback_tDBBA8BBDA6B203613680E77BD4AD6320A1268388* ___BeginDisconnectCallback_40;
+	// System.AsyncCallback System.Net.Sockets.Socket::ReceiveAsyncCallback
+	AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___ReceiveAsyncCallback_41;
+	// System.IOAsyncCallback System.Net.Sockets.Socket::BeginReceiveCallback
+	IOAsyncCallback_tDBBA8BBDA6B203613680E77BD4AD6320A1268388* ___BeginReceiveCallback_42;
+	// System.IOAsyncCallback System.Net.Sockets.Socket::BeginReceiveGenericCallback
+	IOAsyncCallback_tDBBA8BBDA6B203613680E77BD4AD6320A1268388* ___BeginReceiveGenericCallback_43;
+	// System.AsyncCallback System.Net.Sockets.Socket::ReceiveFromAsyncCallback
+	AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___ReceiveFromAsyncCallback_44;
+	// System.IOAsyncCallback System.Net.Sockets.Socket::BeginReceiveFromCallback
+	IOAsyncCallback_tDBBA8BBDA6B203613680E77BD4AD6320A1268388* ___BeginReceiveFromCallback_45;
+	// System.AsyncCallback System.Net.Sockets.Socket::SendAsyncCallback
+	AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___SendAsyncCallback_46;
+	// System.IOAsyncCallback System.Net.Sockets.Socket::BeginSendGenericCallback
+	IOAsyncCallback_tDBBA8BBDA6B203613680E77BD4AD6320A1268388* ___BeginSendGenericCallback_47;
+	// System.AsyncCallback System.Net.Sockets.Socket::SendToAsyncCallback
+	AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C* ___SendToAsyncCallback_48;
+};
+
+// System.String
+struct String_t  : public RuntimeObject
+{
+	// System.Int32 System.String::_stringLength
+	int32_t ____stringLength_4;
+	// System.Char System.String::_firstChar
+	Il2CppChar ____firstChar_5;
+};
+
+struct String_t_StaticFields
+{
+	// System.String System.String::Empty
+	String_t* ___Empty_6;
+};
+
+// System.Security.Cryptography.SymmetricAlgorithm
+struct SymmetricAlgorithm_t8C631E4E7B9073CCBD856F8D559A62EB5616BBE8  : public RuntimeObject
+{
+	// System.Int32 System.Security.Cryptography.SymmetricAlgorithm::BlockSizeValue
+	int32_t ___BlockSizeValue_0;
+	// System.Int32 System.Security.Cryptography.SymmetricAlgorithm::FeedbackSizeValue
+	int32_t ___FeedbackSizeValue_1;
+	// System.Byte[] System.Security.Cryptography.SymmetricAlgorithm::IVValue
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___IVValue_2;
+	// System.Byte[] System.Security.Cryptography.SymmetricAlgorithm::KeyValue
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___KeyValue_3;
+	// System.Security.Cryptography.KeySizes[] System.Security.Cryptography.SymmetricAlgorithm::LegalBlockSizesValue
+	KeySizesU5BU5D_tDD87467B9CB683380B5DC92193576A3136DFAE03* ___LegalBlockSizesValue_4;
+	// System.Security.Cryptography.KeySizes[] System.Security.Cryptography.SymmetricAlgorithm::LegalKeySizesValue
+	KeySizesU5BU5D_tDD87467B9CB683380B5DC92193576A3136DFAE03* ___LegalKeySizesValue_5;
+	// System.Int32 System.Security.Cryptography.SymmetricAlgorithm::KeySizeValue
+	int32_t ___KeySizeValue_6;
+	// System.Security.Cryptography.CipherMode System.Security.Cryptography.SymmetricAlgorithm::ModeValue
+	int32_t ___ModeValue_7;
+	// System.Security.Cryptography.PaddingMode System.Security.Cryptography.SymmetricAlgorithm::PaddingValue
+	int32_t ___PaddingValue_8;
+};
+
+// System.Net.Sockets.TcpClient
+struct TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58  : public RuntimeObject
+{
+	// System.Net.Sockets.Socket System.Net.Sockets.TcpClient::m_ClientSocket
+	Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* ___m_ClientSocket_0;
+	// System.Boolean System.Net.Sockets.TcpClient::m_Active
+	bool ___m_Active_1;
+	// System.Net.Sockets.NetworkStream System.Net.Sockets.TcpClient::m_DataStream
+	NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* ___m_DataStream_2;
+	// System.Net.Sockets.AddressFamily System.Net.Sockets.TcpClient::m_Family
+	int32_t ___m_Family_3;
+	// System.Boolean System.Net.Sockets.TcpClient::m_CleanedUp
+	bool ___m_CleanedUp_4;
+};
+
+// Telepathy.Utils
+struct Utils_t94CE144E00D9D1FCD2CFA93EDCB33DFBFFF597EE  : public RuntimeObject
+{
+};
+
+// System.ValueType
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+// Native definition for P/Invoke marshalling of System.ValueType
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+// Native definition for COM marshalling of System.ValueType
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+
+// System.Version
+struct Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7  : public RuntimeObject
+{
+	// System.Int32 System.Version::_Major
+	int32_t ____Major_0;
+	// System.Int32 System.Version::_Minor
+	int32_t ____Minor_1;
+	// System.Int32 System.Version::_Build
+	int32_t ____Build_2;
+	// System.Int32 System.Version::_Revision
+	int32_t ____Revision_3;
+};
+
+// Telepathy.Client/<>c__DisplayClass11_0
+struct U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07  : public RuntimeObject
+{
+	// Telepathy.Client Telepathy.Client/<>c__DisplayClass11_0::<>4__this
+	Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5* ___U3CU3E4__this_0;
+	// System.String Telepathy.Client/<>c__DisplayClass11_0::ip
+	String_t* ___ip_1;
+	// System.Int32 Telepathy.Client/<>c__DisplayClass11_0::port
+	int32_t ___port_2;
+};
+
+// Shared.Helpers.Crypto/Client
+struct Client_t1B017194083DA599DFED57540963DFE1030A4001  : public RuntimeObject
+{
+};
+
+struct Client_t1B017194083DA599DFED57540963DFE1030A4001_StaticFields
+{
+	// System.Security.Cryptography.Aes Shared.Helpers.Crypto/Client::AesKey
+	Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* ___AesKey_0;
+};
+
+// Shared.Helpers.Crypto/Server
+struct Server_tEB0BE1DFF84EB106C104778F73BE45839476CFF9  : public RuntimeObject
+{
+};
+
+struct Server_tEB0BE1DFF84EB106C104778F73BE45839476CFF9_StaticFields
+{
+	// System.Security.Cryptography.RSA Shared.Helpers.Crypto/Server::RsaKey
+	RSA_tDDE9BD4C9806074FA9B1C6A5C93523A97116F21A* ___RsaKey_0;
+};
+
+// Telepathy.Server/ClientToken
+struct ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124  : public RuntimeObject
+{
+	// System.Byte[] Telepathy.Server/ClientToken::<Key>k__BackingField
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___U3CKeyU3Ek__BackingField_0;
+	// System.Byte[] Telepathy.Server/ClientToken::<Iv>k__BackingField
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___U3CIvU3Ek__BackingField_1;
+	// System.Boolean Telepathy.Server/ClientToken::<IsRateLimited>k__BackingField
+	bool ___U3CIsRateLimitedU3Ek__BackingField_2;
+	// System.Int32 Telepathy.Server/ClientToken::<RateLimitIntervalInMs>k__BackingField
+	int32_t ___U3CRateLimitIntervalInMsU3Ek__BackingField_3;
+	// System.Int32 Telepathy.Server/ClientToken::<LimitAtRate>k__BackingField
+	int32_t ___U3CLimitAtRateU3Ek__BackingField_4;
+	// System.Collections.Generic.Queue`1<System.Int64> Telepathy.Server/ClientToken::_messagsAtTimes
+	Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* ____messagsAtTimes_5;
+};
+
+// Shared.Model.Messages.Server.ServerWelcome/<>c__DisplayClass9_0
+struct U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0  : public RuntimeObject
+{
+	// System.IO.BinaryWriter Shared.Model.Messages.Server.ServerWelcome/<>c__DisplayClass9_0::writer
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer_0;
+};
+
+// System.Collections.Generic.List`1/Enumerator<Shared.Model.Messages.Client.MetadataEntry>
+struct Enumerator_tA2AD88F944E684DEE338468022D626FC5413F35B 
+{
+	// System.Collections.Generic.List`1<T> System.Collections.Generic.List`1/Enumerator::_list
+	List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* ____list_0;
+	// System.Int32 System.Collections.Generic.List`1/Enumerator::_index
+	int32_t ____index_1;
+	// System.Int32 System.Collections.Generic.List`1/Enumerator::_version
+	int32_t ____version_2;
+	// T System.Collections.Generic.List`1/Enumerator::_current
+	MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* ____current_3;
+};
+
+// System.Collections.Generic.List`1/Enumerator<System.Object>
+struct Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A 
+{
+	// System.Collections.Generic.List`1<T> System.Collections.Generic.List`1/Enumerator::_list
+	List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* ____list_0;
+	// System.Int32 System.Collections.Generic.List`1/Enumerator::_index
+	int32_t ____index_1;
+	// System.Int32 System.Collections.Generic.List`1/Enumerator::_version
+	int32_t ____version_2;
+	// T System.Collections.Generic.List`1/Enumerator::_current
+	RuntimeObject* ____current_3;
+};
+
+// System.Collections.Generic.List`1/Enumerator<Shared.Model.Messages.Server.ServerChatMessage>
+struct Enumerator_tA789125EFE25E20AA09CF5E871DFC101DE224DA8 
+{
+	// System.Collections.Generic.List`1<T> System.Collections.Generic.List`1/Enumerator::_list
+	List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* ____list_0;
+	// System.Int32 System.Collections.Generic.List`1/Enumerator::_index
+	int32_t ____index_1;
+	// System.Int32 System.Collections.Generic.List`1/Enumerator::_version
+	int32_t ____version_2;
+	// T System.Collections.Generic.List`1/Enumerator::_current
+	ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* ____current_3;
+};
+
+// System.Collections.Generic.List`1/Enumerator<Shared.Model.Messages.Server.ServerWhisperMessage>
+struct Enumerator_t02D474AE6B53F6572BC93EFC95B43CA65595DCAA 
+{
+	// System.Collections.Generic.List`1<T> System.Collections.Generic.List`1/Enumerator::_list
+	List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* ____list_0;
+	// System.Int32 System.Collections.Generic.List`1/Enumerator::_index
+	int32_t ____index_1;
+	// System.Int32 System.Collections.Generic.List`1/Enumerator::_version
+	int32_t ____version_2;
+	// T System.Collections.Generic.List`1/Enumerator::_current
+	ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* ____current_3;
+};
+
+// System.Collections.Generic.List`1/Enumerator<Shared.Model.UserInfo>
+struct Enumerator_tB934DF31FB6ABCD8A1F0E7FE5316252637013449 
+{
+	// System.Collections.Generic.List`1<T> System.Collections.Generic.List`1/Enumerator::_list
+	List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* ____list_0;
+	// System.Int32 System.Collections.Generic.List`1/Enumerator::_index
+	int32_t ____index_1;
+	// System.Int32 System.Collections.Generic.List`1/Enumerator::_version
+	int32_t ____version_2;
+	// T System.Collections.Generic.List`1/Enumerator::_current
+	UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ____current_3;
+};
+
+// System.Security.Cryptography.Aes
+struct Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047  : public SymmetricAlgorithm_t8C631E4E7B9073CCBD856F8D559A62EB5616BBE8
+{
+};
+
+struct Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047_StaticFields
+{
+	// System.Security.Cryptography.KeySizes[] System.Security.Cryptography.Aes::s_legalBlockSizes
+	KeySizesU5BU5D_tDD87467B9CB683380B5DC92193576A3136DFAE03* ___s_legalBlockSizes_9;
+	// System.Security.Cryptography.KeySizes[] System.Security.Cryptography.Aes::s_legalKeySizes
+	KeySizesU5BU5D_tDD87467B9CB683380B5DC92193576A3136DFAE03* ___s_legalKeySizes_10;
+};
+
+// System.Boolean
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	// System.Boolean System.Boolean::m_value
+	bool ___m_value_0;
+};
+
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	// System.String System.Boolean::TrueString
+	String_t* ___TrueString_5;
+	// System.String System.Boolean::FalseString
+	String_t* ___FalseString_6;
+};
+
+// System.Byte
+struct Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3 
+{
+	// System.Byte System.Byte::m_value
+	uint8_t ___m_value_0;
+};
+
+// Telepathy.Client
+struct Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5  : public Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656
+{
+	// System.Net.Sockets.TcpClient Telepathy.Client::client
+	TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* ___client_7;
+	// System.Threading.Thread Telepathy.Client::receiveThread
+	Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* ___receiveThread_8;
+	// System.Threading.Thread Telepathy.Client::sendThread
+	Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* ___sendThread_9;
+	// System.Boolean modreq(System.Runtime.CompilerServices.IsVolatile) Telepathy.Client::_Connecting
+	bool ____Connecting_10;
+	// Telepathy.SafeQueue`1<System.Byte[]> Telepathy.Client::sendQueue
+	SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9* ___sendQueue_11;
+	// System.Threading.ManualResetEvent Telepathy.Client::sendPending
+	ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158* ___sendPending_12;
+};
+
+// System.DateTime
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D 
+{
+	// System.UInt64 System.DateTime::_dateData
+	uint64_t ____dateData_46;
+};
+
+struct DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticFields
+{
+	// System.Int32[] System.DateTime::s_daysToMonth365
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth365_30;
+	// System.Int32[] System.DateTime::s_daysToMonth366
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___s_daysToMonth366_31;
+	// System.DateTime System.DateTime::MinValue
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MinValue_32;
+	// System.DateTime System.DateTime::MaxValue
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___MaxValue_33;
+	// System.DateTime System.DateTime::UnixEpoch
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___UnixEpoch_34;
+};
+
+// System.Double
+struct Double_tE150EF3D1D43DEE85D533810AB4C742307EEDE5F 
+{
+	// System.Double System.Double::m_value
+	double ___m_value_0;
+};
+
+// System.Enum
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2  : public ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F
+{
+};
+
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_StaticFields
+{
+	// System.Char[] System.Enum::enumSeperatorCharArray
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___enumSeperatorCharArray_0;
+};
+// Native definition for P/Invoke marshalling of System.Enum
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_pinvoke
+{
+};
+// Native definition for COM marshalling of System.Enum
+struct Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_marshaled_com
+{
+};
+
+// System.Guid
+struct Guid_t 
+{
+	// System.Int32 System.Guid::_a
+	int32_t ____a_1;
+	// System.Int16 System.Guid::_b
+	int16_t ____b_2;
+	// System.Int16 System.Guid::_c
+	int16_t ____c_3;
+	// System.Byte System.Guid::_d
+	uint8_t ____d_4;
+	// System.Byte System.Guid::_e
+	uint8_t ____e_5;
+	// System.Byte System.Guid::_f
+	uint8_t ____f_6;
+	// System.Byte System.Guid::_g
+	uint8_t ____g_7;
+	// System.Byte System.Guid::_h
+	uint8_t ____h_8;
+	// System.Byte System.Guid::_i
+	uint8_t ____i_9;
+	// System.Byte System.Guid::_j
+	uint8_t ____j_10;
+	// System.Byte System.Guid::_k
+	uint8_t ____k_11;
+};
+
+struct Guid_t_StaticFields
+{
+	// System.Guid System.Guid::Empty
+	Guid_t ___Empty_0;
+};
+
+// System.Security.Cryptography.HashAlgorithmName
+struct HashAlgorithmName_t7FCDC65C37365F7AFAAA96952D14F51676480A3F 
+{
+	// System.String System.Security.Cryptography.HashAlgorithmName::_name
+	String_t* ____name_0;
+};
+// Native definition for P/Invoke marshalling of System.Security.Cryptography.HashAlgorithmName
+struct HashAlgorithmName_t7FCDC65C37365F7AFAAA96952D14F51676480A3F_marshaled_pinvoke
+{
+	char* ____name_0;
+};
+// Native definition for COM marshalling of System.Security.Cryptography.HashAlgorithmName
+struct HashAlgorithmName_t7FCDC65C37365F7AFAAA96952D14F51676480A3F_marshaled_com
+{
+	Il2CppChar* ____name_0;
+};
+
+// System.Int32
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	// System.Int32 System.Int32::m_value
+	int32_t ___m_value_0;
+};
+
+// System.Int64
+struct Int64_t092CFB123BE63C28ACDAF65C68F21A526050DBA3 
+{
+	// System.Int64 System.Int64::m_value
+	int64_t ___m_value_0;
+};
+
+// System.IntPtr
+struct IntPtr_t 
+{
+	// System.Void* System.IntPtr::m_value
+	void* ___m_value_0;
+};
+
+struct IntPtr_t_StaticFields
+{
+	// System.IntPtr System.IntPtr::Zero
+	intptr_t ___Zero_1;
+};
+
+// Telepathy.Message
+struct Message_t6A09C57AB913AD238582883DE673133ED671DB2F 
+{
+	// System.Int32 Telepathy.Message::connectionId
+	int32_t ___connectionId_0;
+	// Telepathy.EventType Telepathy.Message::eventType
+	int32_t ___eventType_1;
+	// System.Byte[] Telepathy.Message::data
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data_2;
+};
+// Native definition for P/Invoke marshalling of Telepathy.Message
+struct Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshaled_pinvoke
+{
+	int32_t ___connectionId_0;
+	int32_t ___eventType_1;
+	Il2CppSafeArray/*NONE*/* ___data_2;
+};
+// Native definition for COM marshalling of Telepathy.Message
+struct Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshaled_com
+{
+	int32_t ___connectionId_0;
+	int32_t ___eventType_1;
+	Il2CppSafeArray/*NONE*/* ___data_2;
+};
+
+// System.Reflection.MethodBase
+struct MethodBase_t  : public MemberInfo_t
+{
+};
+
+// System.Security.Cryptography.RSA
+struct RSA_tDDE9BD4C9806074FA9B1C6A5C93523A97116F21A  : public AsymmetricAlgorithm_t5E7E9D26CE0EDCAABD84F616A44E476473BA2AF8
+{
+};
+
+// Telepathy.Server
+struct Server_tE7268474CF56522410ABD2B9B0FC5C4FFB485EB1  : public Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656
+{
+};
+
+// Shared.Model.Messages.Server.ServerChannelHistoryResponse
+struct ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.String Shared.Model.Messages.Server.ServerChannelHistoryResponse::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_1;
+	// System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerChatMessage> Shared.Model.Messages.Server.ServerChannelHistoryResponse::<ChatMessages>k__BackingField
+	List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* ___U3CChatMessagesU3Ek__BackingField_2;
+};
+
+// Shared.Model.Messages.Server.ServerChannelInfoResponse
+struct ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.String Shared.Model.Messages.Server.ServerChannelInfoResponse::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_1;
+	// System.Collections.Generic.List`1<Shared.Model.UserInfo> Shared.Model.Messages.Server.ServerChannelInfoResponse::<Users>k__BackingField
+	List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* ___U3CUsersU3Ek__BackingField_2;
+	// System.Int32 Shared.Model.Messages.Server.ServerChannelInfoResponse::<Page>k__BackingField
+	int32_t ___U3CPageU3Ek__BackingField_3;
+};
+
+// Shared.Model.Messages.Server.ServerCredentialsRequest
+struct ServerCredentialsRequest_tFB5578B02C10DA03E1D10B9D955C591EC6598F3C  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+};
+
+// Shared.Model.Messages.Server.ServerDeleteChannelResponse
+struct ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Boolean Shared.Model.Messages.Server.ServerDeleteChannelResponse::<Success>k__BackingField
+	bool ___U3CSuccessU3Ek__BackingField_1;
+	// System.String Shared.Model.Messages.Server.ServerDeleteChannelResponse::<Reason>k__BackingField
+	String_t* ___U3CReasonU3Ek__BackingField_2;
+};
+
+// Shared.Model.Messages.Server.ServerGenerateChannelResponse
+struct ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Boolean Shared.Model.Messages.Server.ServerGenerateChannelResponse::<Success>k__BackingField
+	bool ___U3CSuccessU3Ek__BackingField_1;
+	// System.String Shared.Model.Messages.Server.ServerGenerateChannelResponse::<Reason>k__BackingField
+	String_t* ___U3CReasonU3Ek__BackingField_2;
+	// Shared.Model.ChannelInfo Shared.Model.Messages.Server.ServerGenerateChannelResponse::<ChannelInfo>k__BackingField
+	ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ___U3CChannelInfoU3Ek__BackingField_3;
+};
+
+// Shared.Model.Messages.Server.ServerGoodbye
+struct ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Boolean Shared.Model.Messages.Server.ServerGoodbye::<AllowAutoReconnect>k__BackingField
+	bool ___U3CAllowAutoReconnectU3Ek__BackingField_1;
+	// System.String Shared.Model.Messages.Server.ServerGoodbye::<Reason>k__BackingField
+	String_t* ___U3CReasonU3Ek__BackingField_2;
+};
+
+// Shared.Model.Messages.Server.ServerHello
+struct ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.String Shared.Model.Messages.Server.ServerHello::<PublicKeyXml>k__BackingField
+	String_t* ___U3CPublicKeyXmlU3Ek__BackingField_1;
+};
+
+// Shared.Model.Messages.Server.ServerJoinChannelResponse
+struct ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Boolean Shared.Model.Messages.Server.ServerJoinChannelResponse::<Success>k__BackingField
+	bool ___U3CSuccessU3Ek__BackingField_1;
+	// System.String Shared.Model.Messages.Server.ServerJoinChannelResponse::<Reason>k__BackingField
+	String_t* ___U3CReasonU3Ek__BackingField_2;
+	// Shared.Model.ChannelInfo Shared.Model.Messages.Server.ServerJoinChannelResponse::<ChannelInfo>k__BackingField
+	ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ___U3CChannelInfoU3Ek__BackingField_3;
+	// System.Boolean Shared.Model.Messages.Server.ServerJoinChannelResponse::<IsSilenced>k__BackingField
+	bool ___U3CIsSilencedU3Ek__BackingField_4;
+};
+
+// Shared.Model.Messages.Server.ServerLeaveChannelResponse
+struct ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Boolean Shared.Model.Messages.Server.ServerLeaveChannelResponse::<Success>k__BackingField
+	bool ___U3CSuccessU3Ek__BackingField_1;
+	// System.String Shared.Model.Messages.Server.ServerLeaveChannelResponse::<Reason>k__BackingField
+	String_t* ___U3CReasonU3Ek__BackingField_2;
+	// System.String Shared.Model.Messages.Server.ServerLeaveChannelResponse::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_3;
+};
+
+// Shared.Model.Messages.Server.ServerSetUsernameResponse
+struct ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Boolean Shared.Model.Messages.Server.ServerSetUsernameResponse::<Success>k__BackingField
+	bool ___U3CSuccessU3Ek__BackingField_1;
+	// System.String Shared.Model.Messages.Server.ServerSetUsernameResponse::<Reason>k__BackingField
+	String_t* ___U3CReasonU3Ek__BackingField_2;
+	// System.String Shared.Model.Messages.Server.ServerSetUsernameResponse::<Username>k__BackingField
+	String_t* ___U3CUsernameU3Ek__BackingField_3;
+	// System.String Shared.Model.Messages.Server.ServerSetUsernameResponse::<DisplayId>k__BackingField
+	String_t* ___U3CDisplayIdU3Ek__BackingField_4;
+};
+
+// Shared.Model.Messages.Server.ServerUserBanInfoMessage
+struct ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.String Shared.Model.Messages.Server.ServerUserBanInfoMessage::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_1;
+	// System.Boolean Shared.Model.Messages.Server.ServerUserBanInfoMessage::<IsBanned>k__BackingField
+	bool ___U3CIsBannedU3Ek__BackingField_2;
+};
+
+// Shared.Model.Messages.Server.ServerUserInfoRequest
+struct ServerUserInfoRequest_tA808F4A2FA6DBB590A2F477A585119343F64A239  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+};
+
+// Shared.Model.Messages.Server.ServerUserInfoResponse
+struct ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Boolean Shared.Model.Messages.Server.ServerUserInfoResponse::<Success>k__BackingField
+	bool ___U3CSuccessU3Ek__BackingField_1;
+	// System.String Shared.Model.Messages.Server.ServerUserInfoResponse::<Reason>k__BackingField
+	String_t* ___U3CReasonU3Ek__BackingField_2;
+	// System.String Shared.Model.Messages.Server.ServerUserInfoResponse::<Username>k__BackingField
+	String_t* ___U3CUsernameU3Ek__BackingField_3;
+	// System.String Shared.Model.Messages.Server.ServerUserInfoResponse::<UserDisplayId>k__BackingField
+	String_t* ___U3CUserDisplayIdU3Ek__BackingField_4;
+};
+
+// Shared.Model.Messages.Server.ServerUserKickInfoMessage
+struct ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.String Shared.Model.Messages.Server.ServerUserKickInfoMessage::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_1;
+};
+
+// Shared.Model.Messages.Server.ServerUserSilenceInfoMessage
+struct ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.String Shared.Model.Messages.Server.ServerUserSilenceInfoMessage::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_1;
+	// System.Boolean Shared.Model.Messages.Server.ServerUserSilenceInfoMessage::<IsSilenced>k__BackingField
+	bool ___U3CIsSilencedU3Ek__BackingField_2;
+};
+
+// Shared.Model.Messages.Server.ServerWelcome
+struct ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Collections.Generic.List`1<Shared.Model.ChannelInfo> Shared.Model.Messages.Server.ServerWelcome::<AvailableChannels>k__BackingField
+	List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* ___U3CAvailableChannelsU3Ek__BackingField_1;
+	// System.String Shared.Model.Messages.Server.ServerWelcome::<DisplayId>k__BackingField
+	String_t* ___U3CDisplayIdU3Ek__BackingField_2;
+};
+
+// Shared.Model.Messages.Server.ServerWhisperHistoryResponse
+struct ServerWhisperHistoryResponse_t3C204ED03487299061687C278E0908A6DC50461B  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerWhisperMessage> Shared.Model.Messages.Server.ServerWhisperHistoryResponse::<WhisperMessages>k__BackingField
+	List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* ___U3CWhisperMessagesU3Ek__BackingField_1;
+};
+
+// System.IO.Stream
+struct Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE  : public MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE
+{
+	// System.IO.Stream/ReadWriteTask System.IO.Stream::_activeReadWriteTask
+	ReadWriteTask_t0821BF49EE38596C7734E86E1A6A39D769BE2C05* ____activeReadWriteTask_3;
+	// System.Threading.SemaphoreSlim System.IO.Stream::_asyncActiveSemaphore
+	SemaphoreSlim_t0D5CB5685D9BFA5BF95CEC6E7395490F933E8DB2* ____asyncActiveSemaphore_4;
+};
+
+struct Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE_StaticFields
+{
+	// System.IO.Stream System.IO.Stream::Null
+	Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* ___Null_1;
+};
+
+// System.IO.TextReader
+struct TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7  : public MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE
+{
+};
+
+struct TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7_StaticFields
+{
+	// System.IO.TextReader System.IO.TextReader::Null
+	TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7* ___Null_1;
+};
+
+// System.IO.TextWriter
+struct TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3  : public MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE
+{
+	// System.Char[] System.IO.TextWriter::CoreNewLine
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___CoreNewLine_3;
+	// System.String System.IO.TextWriter::CoreNewLineStr
+	String_t* ___CoreNewLineStr_4;
+	// System.IFormatProvider System.IO.TextWriter::_internalFormatProvider
+	RuntimeObject* ____internalFormatProvider_5;
+};
+
+struct TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3_StaticFields
+{
+	// System.IO.TextWriter System.IO.TextWriter::Null
+	TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3* ___Null_1;
+	// System.Char[] System.IO.TextWriter::s_coreNewLine
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ___s_coreNewLine_2;
+};
+
+// System.Threading.Thread
+struct Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F  : public CriticalFinalizerObject_t1DCAB623CAEA6529A96F5F3EDE3C7048A6E313C9
+{
+	// System.Threading.InternalThread System.Threading.Thread::internal_thread
+	InternalThread_tF40B7BFCBD60C82BD8475A22FF5186CA10293687* ___internal_thread_6;
+	// System.Object System.Threading.Thread::m_ThreadStartArg
+	RuntimeObject* ___m_ThreadStartArg_7;
+	// System.Object System.Threading.Thread::pending_exception
+	RuntimeObject* ___pending_exception_8;
+	// System.MulticastDelegate System.Threading.Thread::m_Delegate
+	MulticastDelegate_t* ___m_Delegate_10;
+	// System.Threading.ExecutionContext System.Threading.Thread::m_ExecutionContext
+	ExecutionContext_t9D6EDFD92F0B2D391751963E2D77A8B03CB81710* ___m_ExecutionContext_11;
+	// System.Boolean System.Threading.Thread::m_ExecutionContextBelongsToOuterScope
+	bool ___m_ExecutionContextBelongsToOuterScope_12;
+	// System.Security.Principal.IPrincipal System.Threading.Thread::principal
+	RuntimeObject* ___principal_13;
+	// System.Int32 System.Threading.Thread::principal_version
+	int32_t ___principal_version_14;
+};
+
+struct Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F_StaticFields
+{
+	// System.LocalDataStoreMgr System.Threading.Thread::s_LocalDataStoreMgr
+	LocalDataStoreMgr_t205F1783D5CC2B148E829B5882E5406FF9A3AC1E* ___s_LocalDataStoreMgr_0;
+	// System.Threading.AsyncLocal`1<System.Globalization.CultureInfo> System.Threading.Thread::s_asyncLocalCurrentCulture
+	AsyncLocal_1_t1D3339EA4C8650D2DEDDF9553E5C932B3DC2CCFD* ___s_asyncLocalCurrentCulture_4;
+	// System.Threading.AsyncLocal`1<System.Globalization.CultureInfo> System.Threading.Thread::s_asyncLocalCurrentUICulture
+	AsyncLocal_1_t1D3339EA4C8650D2DEDDF9553E5C932B3DC2CCFD* ___s_asyncLocalCurrentUICulture_5;
+};
+
+struct Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F_ThreadStaticFields
+{
+	// System.LocalDataStoreHolder System.Threading.Thread::s_LocalDataStore
+	LocalDataStoreHolder_t789DD474AE5141213C2105CE57830ECFC2D3C03F* ___s_LocalDataStore_1;
+	// System.Globalization.CultureInfo System.Threading.Thread::m_CurrentCulture
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___m_CurrentCulture_2;
+	// System.Globalization.CultureInfo System.Threading.Thread::m_CurrentUICulture
+	CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* ___m_CurrentUICulture_3;
+	// System.Threading.Thread System.Threading.Thread::current_thread
+	Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* ___current_thread_9;
+};
+
+// System.TimeSpan
+struct TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A 
+{
+	// System.Int64 System.TimeSpan::_ticks
+	int64_t ____ticks_22;
+};
+
+struct TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A_StaticFields
+{
+	// System.TimeSpan System.TimeSpan::Zero
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___Zero_19;
+	// System.TimeSpan System.TimeSpan::MaxValue
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___MaxValue_20;
+	// System.TimeSpan System.TimeSpan::MinValue
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___MinValue_21;
+};
+
+// System.Void
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+
+// Shared.Model.ChannelInfo
+struct ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Guid Shared.Model.ChannelInfo::<Id>k__BackingField
+	Guid_t ___U3CIdU3Ek__BackingField_1;
+	// System.String Shared.Model.ChannelInfo::<Name>k__BackingField
+	String_t* ___U3CNameU3Ek__BackingField_2;
+	// System.Boolean Shared.Model.ChannelInfo::<IsDefault>k__BackingField
+	bool ___U3CIsDefaultU3Ek__BackingField_3;
+	// System.Boolean Shared.Model.ChannelInfo::<IsMember>k__BackingField
+	bool ___U3CIsMemberU3Ek__BackingField_4;
+	// System.Boolean Shared.Model.ChannelInfo::<IsSilenced>k__BackingField
+	bool ___U3CIsSilencedU3Ek__BackingField_5;
+	// System.Collections.Generic.List`1<Shared.Model.UserInfo> Shared.Model.ChannelInfo::<Members>k__BackingField
+	List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* ___U3CMembersU3Ek__BackingField_6;
+};
+
+// Shared.Model.Messages.Client.ClientMessageBase
+struct ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Guid Shared.Model.Messages.Client.ClientMessageBase::<MessageId>k__BackingField
+	Guid_t ___U3CMessageIdU3Ek__BackingField_1;
+	// System.Boolean Shared.Model.Messages.Client.ClientMessageBase::<IsAckRequested>k__BackingField
+	bool ___U3CIsAckRequestedU3Ek__BackingField_2;
+};
+
+// System.Reflection.ConstructorInfo
+struct ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB  : public MethodBase_t
+{
+};
+
+struct ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB_StaticFields
+{
+	// System.String System.Reflection.ConstructorInfo::ConstructorName
+	String_t* ___ConstructorName_0;
+	// System.String System.Reflection.ConstructorInfo::TypeConstructorName
+	String_t* ___TypeConstructorName_1;
+};
+
+// System.Security.Cryptography.CryptoStream
+struct CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65  : public Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE
+{
+	// System.IO.Stream System.Security.Cryptography.CryptoStream::_stream
+	Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* ____stream_5;
+	// System.Security.Cryptography.ICryptoTransform System.Security.Cryptography.CryptoStream::_transform
+	RuntimeObject* ____transform_6;
+	// System.Security.Cryptography.CryptoStreamMode System.Security.Cryptography.CryptoStream::_transformMode
+	int32_t ____transformMode_7;
+	// System.Byte[] System.Security.Cryptography.CryptoStream::_inputBuffer
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ____inputBuffer_8;
+	// System.Int32 System.Security.Cryptography.CryptoStream::_inputBufferIndex
+	int32_t ____inputBufferIndex_9;
+	// System.Int32 System.Security.Cryptography.CryptoStream::_inputBlockSize
+	int32_t ____inputBlockSize_10;
+	// System.Byte[] System.Security.Cryptography.CryptoStream::_outputBuffer
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ____outputBuffer_11;
+	// System.Int32 System.Security.Cryptography.CryptoStream::_outputBufferIndex
+	int32_t ____outputBufferIndex_12;
+	// System.Int32 System.Security.Cryptography.CryptoStream::_outputBlockSize
+	int32_t ____outputBlockSize_13;
+	// System.Boolean System.Security.Cryptography.CryptoStream::_canRead
+	bool ____canRead_14;
+	// System.Boolean System.Security.Cryptography.CryptoStream::_canWrite
+	bool ____canWrite_15;
+	// System.Boolean System.Security.Cryptography.CryptoStream::_finalBlockTransformed
+	bool ____finalBlockTransformed_16;
+	// System.Threading.SemaphoreSlim System.Security.Cryptography.CryptoStream::_lazyAsyncActiveSemaphore
+	SemaphoreSlim_t0D5CB5685D9BFA5BF95CEC6E7395490F933E8DB2* ____lazyAsyncActiveSemaphore_17;
+	// System.Boolean System.Security.Cryptography.CryptoStream::_leaveOpen
+	bool ____leaveOpen_18;
+};
+
+// System.DateTimeOffset
+struct DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 
+{
+	// System.DateTime System.DateTimeOffset::_dateTime
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ____dateTime_3;
+	// System.Int16 System.DateTimeOffset::_offsetMinutes
+	int16_t ____offsetMinutes_4;
+};
+
+struct DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4_StaticFields
+{
+	// System.DateTimeOffset System.DateTimeOffset::MinValue
+	DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 ___MinValue_0;
+	// System.DateTimeOffset System.DateTimeOffset::MaxValue
+	DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 ___MaxValue_1;
+	// System.DateTimeOffset System.DateTimeOffset::UnixEpoch
+	DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 ___UnixEpoch_2;
+};
+
+// System.Delegate
+struct Delegate_t  : public RuntimeObject
+{
+	// System.IntPtr System.Delegate::method_ptr
+	Il2CppMethodPointer ___method_ptr_0;
+	// System.IntPtr System.Delegate::invoke_impl
+	intptr_t ___invoke_impl_1;
+	// System.Object System.Delegate::m_target
+	RuntimeObject* ___m_target_2;
+	// System.IntPtr System.Delegate::method
+	intptr_t ___method_3;
+	// System.IntPtr System.Delegate::delegate_trampoline
+	intptr_t ___delegate_trampoline_4;
+	// System.IntPtr System.Delegate::extra_arg
+	intptr_t ___extra_arg_5;
+	// System.IntPtr System.Delegate::method_code
+	intptr_t ___method_code_6;
+	// System.IntPtr System.Delegate::interp_method
+	intptr_t ___interp_method_7;
+	// System.IntPtr System.Delegate::interp_invoke_impl
+	intptr_t ___interp_invoke_impl_8;
+	// System.Reflection.MethodInfo System.Delegate::method_info
+	MethodInfo_t* ___method_info_9;
+	// System.Reflection.MethodInfo System.Delegate::original_method_info
+	MethodInfo_t* ___original_method_info_10;
+	// System.DelegateData System.Delegate::data
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data_11;
+	// System.Boolean System.Delegate::method_is_virtual
+	bool ___method_is_virtual_12;
+};
+// Native definition for P/Invoke marshalling of System.Delegate
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr_0;
+	intptr_t ___invoke_impl_1;
+	Il2CppIUnknown* ___m_target_2;
+	intptr_t ___method_3;
+	intptr_t ___delegate_trampoline_4;
+	intptr_t ___extra_arg_5;
+	intptr_t ___method_code_6;
+	intptr_t ___interp_method_7;
+	intptr_t ___interp_invoke_impl_8;
+	MethodInfo_t* ___method_info_9;
+	MethodInfo_t* ___original_method_info_10;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data_11;
+	int32_t ___method_is_virtual_12;
+};
+// Native definition for COM marshalling of System.Delegate
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr_0;
+	intptr_t ___invoke_impl_1;
+	Il2CppIUnknown* ___m_target_2;
+	intptr_t ___method_3;
+	intptr_t ___delegate_trampoline_4;
+	intptr_t ___extra_arg_5;
+	intptr_t ___method_code_6;
+	intptr_t ___interp_method_7;
+	intptr_t ___interp_invoke_impl_8;
+	MethodInfo_t* ___method_info_9;
+	MethodInfo_t* ___original_method_info_10;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data_11;
+	int32_t ___method_is_virtual_12;
+};
+
+// System.Exception
+struct Exception_t  : public RuntimeObject
+{
+	// System.String System.Exception::_className
+	String_t* ____className_1;
+	// System.String System.Exception::_message
+	String_t* ____message_2;
+	// System.Collections.IDictionary System.Exception::_data
+	RuntimeObject* ____data_3;
+	// System.Exception System.Exception::_innerException
+	Exception_t* ____innerException_4;
+	// System.String System.Exception::_helpURL
+	String_t* ____helpURL_5;
+	// System.Object System.Exception::_stackTrace
+	RuntimeObject* ____stackTrace_6;
+	// System.String System.Exception::_stackTraceString
+	String_t* ____stackTraceString_7;
+	// System.String System.Exception::_remoteStackTraceString
+	String_t* ____remoteStackTraceString_8;
+	// System.Int32 System.Exception::_remoteStackIndex
+	int32_t ____remoteStackIndex_9;
+	// System.Object System.Exception::_dynamicMethods
+	RuntimeObject* ____dynamicMethods_10;
+	// System.Int32 System.Exception::_HResult
+	int32_t ____HResult_11;
+	// System.String System.Exception::_source
+	String_t* ____source_12;
+	// System.Runtime.Serialization.SafeSerializationManager System.Exception::_safeSerializationManager
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager_13;
+	// System.Diagnostics.StackTrace[] System.Exception::captured_traces
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces_14;
+	// System.IntPtr[] System.Exception::native_trace_ips
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips_15;
+	// System.Int32 System.Exception::caught_in_unmanaged
+	int32_t ___caught_in_unmanaged_16;
+};
+
+struct Exception_t_StaticFields
+{
+	// System.Object System.Exception::s_EDILock
+	RuntimeObject* ___s_EDILock_0;
+};
+// Native definition for P/Invoke marshalling of System.Exception
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className_1;
+	char* ____message_2;
+	RuntimeObject* ____data_3;
+	Exception_t_marshaled_pinvoke* ____innerException_4;
+	char* ____helpURL_5;
+	Il2CppIUnknown* ____stackTrace_6;
+	char* ____stackTraceString_7;
+	char* ____remoteStackTraceString_8;
+	int32_t ____remoteStackIndex_9;
+	Il2CppIUnknown* ____dynamicMethods_10;
+	int32_t ____HResult_11;
+	char* ____source_12;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager_13;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces_14;
+	Il2CppSafeArray/*NONE*/* ___native_trace_ips_15;
+	int32_t ___caught_in_unmanaged_16;
+};
+// Native definition for COM marshalling of System.Exception
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className_1;
+	Il2CppChar* ____message_2;
+	RuntimeObject* ____data_3;
+	Exception_t_marshaled_com* ____innerException_4;
+	Il2CppChar* ____helpURL_5;
+	Il2CppIUnknown* ____stackTrace_6;
+	Il2CppChar* ____stackTraceString_7;
+	Il2CppChar* ____remoteStackTraceString_8;
+	int32_t ____remoteStackIndex_9;
+	Il2CppIUnknown* ____dynamicMethods_10;
+	int32_t ____HResult_11;
+	Il2CppChar* ____source_12;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager_13;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces_14;
+	Il2CppSafeArray/*NONE*/* ___native_trace_ips_15;
+	int32_t ___caught_in_unmanaged_16;
+};
+
+// System.IO.MemoryStream
+struct MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2  : public Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE
+{
+	// System.Byte[] System.IO.MemoryStream::_buffer
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ____buffer_5;
+	// System.Int32 System.IO.MemoryStream::_origin
+	int32_t ____origin_6;
+	// System.Int32 System.IO.MemoryStream::_position
+	int32_t ____position_7;
+	// System.Int32 System.IO.MemoryStream::_length
+	int32_t ____length_8;
+	// System.Int32 System.IO.MemoryStream::_capacity
+	int32_t ____capacity_9;
+	// System.Boolean System.IO.MemoryStream::_expandable
+	bool ____expandable_10;
+	// System.Boolean System.IO.MemoryStream::_writable
+	bool ____writable_11;
+	// System.Boolean System.IO.MemoryStream::_exposable
+	bool ____exposable_12;
+	// System.Boolean System.IO.MemoryStream::_isOpen
+	bool ____isOpen_13;
+	// System.Threading.Tasks.Task`1<System.Int32> System.IO.MemoryStream::_lastReadTask
+	Task_1_t4C228DE57804012969575431CFF12D57C875552D* ____lastReadTask_14;
+};
+
+// System.Net.Sockets.NetworkStream
+struct NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0  : public Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE
+{
+	// System.Net.Sockets.Socket System.Net.Sockets.NetworkStream::_streamSocket
+	Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* ____streamSocket_5;
+	// System.Boolean System.Net.Sockets.NetworkStream::_ownsSocket
+	bool ____ownsSocket_6;
+	// System.Boolean System.Net.Sockets.NetworkStream::_readable
+	bool ____readable_7;
+	// System.Boolean System.Net.Sockets.NetworkStream::_writeable
+	bool ____writeable_8;
+	// System.Int32 System.Net.Sockets.NetworkStream::_closeTimeout
+	int32_t ____closeTimeout_9;
+	// System.Boolean modreq(System.Runtime.CompilerServices.IsVolatile) System.Net.Sockets.NetworkStream::_cleanedUp
+	bool ____cleanedUp_10;
+	// System.Int32 System.Net.Sockets.NetworkStream::_currentReadTimeout
+	int32_t ____currentReadTimeout_11;
+	// System.Int32 System.Net.Sockets.NetworkStream::_currentWriteTimeout
+	int32_t ____currentWriteTimeout_12;
+};
+
+// System.Security.Cryptography.RSACryptoServiceProvider
+struct RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C  : public RSA_tDDE9BD4C9806074FA9B1C6A5C93523A97116F21A
+{
+	// Mono.Security.Cryptography.KeyPairPersistence System.Security.Cryptography.RSACryptoServiceProvider::store
+	KeyPairPersistence_t78D61FCDE172753BFE756B555CBD85127832CDF6* ___store_6;
+	// System.Boolean System.Security.Cryptography.RSACryptoServiceProvider::persistKey
+	bool ___persistKey_7;
+	// System.Boolean System.Security.Cryptography.RSACryptoServiceProvider::persisted
+	bool ___persisted_8;
+	// System.Boolean System.Security.Cryptography.RSACryptoServiceProvider::privateKeyExportable
+	bool ___privateKeyExportable_9;
+	// System.Boolean System.Security.Cryptography.RSACryptoServiceProvider::m_disposed
+	bool ___m_disposed_10;
+	// Mono.Security.Cryptography.RSAManaged System.Security.Cryptography.RSACryptoServiceProvider::rsa
+	RSAManaged_t897B29EF76C459408E11A42680C942716D809001* ___rsa_11;
+};
+
+struct RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C_StaticFields
+{
+	// System.Security.Cryptography.CspProviderFlags modreq(System.Runtime.CompilerServices.IsVolatile) System.Security.Cryptography.RSACryptoServiceProvider::s_UseMachineKeyStore
+	int32_t ___s_UseMachineKeyStore_2;
+};
+
+// System.Security.Cryptography.RSAEncryptionPadding
+struct RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09  : public RuntimeObject
+{
+	// System.Security.Cryptography.RSAEncryptionPaddingMode System.Security.Cryptography.RSAEncryptionPadding::_mode
+	int32_t ____mode_5;
+	// System.Security.Cryptography.HashAlgorithmName System.Security.Cryptography.RSAEncryptionPadding::_oaepHashAlgorithm
+	HashAlgorithmName_t7FCDC65C37365F7AFAAA96952D14F51676480A3F ____oaepHashAlgorithm_6;
+};
+
+struct RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09_StaticFields
+{
+	// System.Security.Cryptography.RSAEncryptionPadding System.Security.Cryptography.RSAEncryptionPadding::s_pkcs1
+	RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09* ___s_pkcs1_0;
+	// System.Security.Cryptography.RSAEncryptionPadding System.Security.Cryptography.RSAEncryptionPadding::s_oaepSHA1
+	RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09* ___s_oaepSHA1_1;
+	// System.Security.Cryptography.RSAEncryptionPadding System.Security.Cryptography.RSAEncryptionPadding::s_oaepSHA256
+	RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09* ___s_oaepSHA256_2;
+	// System.Security.Cryptography.RSAEncryptionPadding System.Security.Cryptography.RSAEncryptionPadding::s_oaepSHA384
+	RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09* ___s_oaepSHA384_3;
+	// System.Security.Cryptography.RSAEncryptionPadding System.Security.Cryptography.RSAEncryptionPadding::s_oaepSHA512
+	RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09* ___s_oaepSHA512_4;
+};
+
+// System.Text.RegularExpressions.Regex
+struct Regex_tE773142C2BE45C5D362B0F815AFF831707A51772  : public RuntimeObject
+{
+	// System.TimeSpan System.Text.RegularExpressions.Regex::internalMatchTimeout
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___internalMatchTimeout_10;
+	// System.String System.Text.RegularExpressions.Regex::pattern
+	String_t* ___pattern_12;
+	// System.Text.RegularExpressions.RegexOptions System.Text.RegularExpressions.Regex::roptions
+	int32_t ___roptions_13;
+	// System.Text.RegularExpressions.RegexRunnerFactory System.Text.RegularExpressions.Regex::factory
+	RegexRunnerFactory_t72373B672C7D8785F63516DDD88834F286AF41E7* ___factory_14;
+	// System.Collections.Hashtable System.Text.RegularExpressions.Regex::caps
+	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___caps_15;
+	// System.Collections.Hashtable System.Text.RegularExpressions.Regex::capnames
+	Hashtable_tEFC3B6496E6747787D8BB761B51F2AE3A8CFFE2D* ___capnames_16;
+	// System.String[] System.Text.RegularExpressions.Regex::capslist
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___capslist_17;
+	// System.Int32 System.Text.RegularExpressions.Regex::capsize
+	int32_t ___capsize_18;
+	// System.Text.RegularExpressions.ExclusiveReference System.Text.RegularExpressions.Regex::_runnerref
+	ExclusiveReference_t411F04D4CC440EB7399290027E1BBABEF4C28837* ____runnerref_19;
+	// System.WeakReference`1<System.Text.RegularExpressions.RegexReplacement> System.Text.RegularExpressions.Regex::_replref
+	WeakReference_1_tDC6E83496181D1BAFA3B89CBC00BCD0B64450257* ____replref_20;
+	// System.Text.RegularExpressions.RegexCode System.Text.RegularExpressions.Regex::_code
+	RegexCode_tA23175D9DA02AD6A79B073E10EC5D225372ED6C7* ____code_21;
+	// System.Boolean System.Text.RegularExpressions.Regex::_refsInitialized
+	bool ____refsInitialized_22;
+};
+
+struct Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_StaticFields
+{
+	// System.Int32 System.Text.RegularExpressions.Regex::s_cacheSize
+	int32_t ___s_cacheSize_1;
+	// System.Collections.Generic.Dictionary`2<System.Text.RegularExpressions.Regex/CachedCodeEntryKey,System.Text.RegularExpressions.Regex/CachedCodeEntry> System.Text.RegularExpressions.Regex::s_cache
+	Dictionary_2_t5B5B38BB06341F50E1C75FB53208A2A66CAE57F7* ___s_cache_2;
+	// System.Int32 System.Text.RegularExpressions.Regex::s_cacheCount
+	int32_t ___s_cacheCount_3;
+	// System.Text.RegularExpressions.Regex/CachedCodeEntry System.Text.RegularExpressions.Regex::s_cacheFirst
+	CachedCodeEntry_tE201C3AD65C234AD9ED7A78C95025824A7A9FF39* ___s_cacheFirst_4;
+	// System.Text.RegularExpressions.Regex/CachedCodeEntry System.Text.RegularExpressions.Regex::s_cacheLast
+	CachedCodeEntry_tE201C3AD65C234AD9ED7A78C95025824A7A9FF39* ___s_cacheLast_5;
+	// System.TimeSpan System.Text.RegularExpressions.Regex::s_maximumMatchTimeout
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___s_maximumMatchTimeout_6;
+	// System.TimeSpan System.Text.RegularExpressions.Regex::s_defaultMatchTimeout
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___s_defaultMatchTimeout_8;
+	// System.TimeSpan System.Text.RegularExpressions.Regex::InfiniteMatchTimeout
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A ___InfiniteMatchTimeout_9;
+};
+
+// System.RuntimeFieldHandle
+struct RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 
+{
+	// System.IntPtr System.RuntimeFieldHandle::value
+	intptr_t ___value_0;
+};
+
+// System.RuntimeTypeHandle
+struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
+{
+	// System.IntPtr System.RuntimeTypeHandle::value
+	intptr_t ___value_0;
+};
+
+// Shared.Model.Messages.Server.ServerAck
+struct ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Guid Shared.Model.Messages.Server.ServerAck::<MessageId>k__BackingField
+	Guid_t ___U3CMessageIdU3Ek__BackingField_1;
+};
+
+// Shared.Model.Messages.Server.ServerChatMessage
+struct ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Guid Shared.Model.Messages.Server.ServerChatMessage::<MessageId>k__BackingField
+	Guid_t ___U3CMessageIdU3Ek__BackingField_1;
+	// System.Guid Shared.Model.Messages.Server.ServerChatMessage::<ApplicationId>k__BackingField
+	Guid_t ___U3CApplicationIdU3Ek__BackingField_2;
+	// System.DateTime Shared.Model.Messages.Server.ServerChatMessage::<SentAt>k__BackingField
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___U3CSentAtU3Ek__BackingField_3;
+	// System.String Shared.Model.Messages.Server.ServerChatMessage::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_4;
+	// System.String Shared.Model.Messages.Server.ServerChatMessage::<Content>k__BackingField
+	String_t* ___U3CContentU3Ek__BackingField_5;
+	// Shared.Model.UserInfo Shared.Model.Messages.Server.ServerChatMessage::<FromUser>k__BackingField
+	UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ___U3CFromUserU3Ek__BackingField_6;
+};
+
+// Shared.Model.Messages.Server.ServerGenerateNamedChannelResponse
+struct ServerGenerateNamedChannelResponse_t46B420630CEA5BC8E35250AA492099B501556230  : public ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7
+{
+};
+
+// Shared.Model.Messages.Server.ServerWhisperMessage
+struct ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Guid Shared.Model.Messages.Server.ServerWhisperMessage::<MessageId>k__BackingField
+	Guid_t ___U3CMessageIdU3Ek__BackingField_1;
+	// System.DateTime Shared.Model.Messages.Server.ServerWhisperMessage::<SentAt>k__BackingField
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___U3CSentAtU3Ek__BackingField_2;
+	// Shared.Model.UserInfo Shared.Model.Messages.Server.ServerWhisperMessage::<ToUser>k__BackingField
+	UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ___U3CToUserU3Ek__BackingField_3;
+	// Shared.Model.UserInfo Shared.Model.Messages.Server.ServerWhisperMessage::<FromUser>k__BackingField
+	UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ___U3CFromUserU3Ek__BackingField_4;
+	// System.String Shared.Model.Messages.Server.ServerWhisperMessage::<Content>k__BackingField
+	String_t* ___U3CContentU3Ek__BackingField_5;
+	// System.Boolean Shared.Model.Messages.Server.ServerWhisperMessage::<IsNew>k__BackingField
+	bool ___U3CIsNewU3Ek__BackingField_6;
+};
+
+// System.IO.StreamReader
+struct StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B  : public TextReader_tB8D43017CB6BE1633E5A86D64E7757366507C1F7
+{
+	// System.IO.Stream System.IO.StreamReader::_stream
+	Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* ____stream_3;
+	// System.Text.Encoding System.IO.StreamReader::_encoding
+	Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ____encoding_4;
+	// System.Text.Decoder System.IO.StreamReader::_decoder
+	Decoder_tE16E789E38B25DD304004FC630EA8B21000ECBBC* ____decoder_5;
+	// System.Byte[] System.IO.StreamReader::_byteBuffer
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ____byteBuffer_6;
+	// System.Char[] System.IO.StreamReader::_charBuffer
+	CharU5BU5D_t799905CF001DD5F13F7DBB310181FC4D8B7D0AAB* ____charBuffer_7;
+	// System.Int32 System.IO.StreamReader::_charPos
+	int32_t ____charPos_8;
+	// System.Int32 System.IO.StreamReader::_charLen
+	int32_t ____charLen_9;
+	// System.Int32 System.IO.StreamReader::_byteLen
+	int32_t ____byteLen_10;
+	// System.Int32 System.IO.StreamReader::_bytePos
+	int32_t ____bytePos_11;
+	// System.Int32 System.IO.StreamReader::_maxCharsPerBuffer
+	int32_t ____maxCharsPerBuffer_12;
+	// System.Boolean System.IO.StreamReader::_detectEncoding
+	bool ____detectEncoding_13;
+	// System.Boolean System.IO.StreamReader::_checkPreamble
+	bool ____checkPreamble_14;
+	// System.Boolean System.IO.StreamReader::_isBlocked
+	bool ____isBlocked_15;
+	// System.Boolean System.IO.StreamReader::_closable
+	bool ____closable_16;
+	// System.Threading.Tasks.Task System.IO.StreamReader::_asyncReadTask
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ____asyncReadTask_17;
+};
+
+struct StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B_StaticFields
+{
+	// System.IO.StreamReader System.IO.StreamReader::Null
+	StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B* ___Null_2;
+};
+
+// Shared.Model.UserInfo
+struct UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9  : public MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E
+{
+	// System.Guid Shared.Model.UserInfo::<Id>k__BackingField
+	Guid_t ___U3CIdU3Ek__BackingField_1;
+	// System.String Shared.Model.UserInfo::<Name>k__BackingField
+	String_t* ___U3CNameU3Ek__BackingField_2;
+	// System.String Shared.Model.UserInfo::<DisplayId>k__BackingField
+	String_t* ___U3CDisplayIdU3Ek__BackingField_3;
+	// Shared.Model.Enums.UserType Shared.Model.UserInfo::<UserType>k__BackingField
+	int32_t ___U3CUserTypeU3Ek__BackingField_4;
+	// System.Collections.Generic.List`1<Shared.Model.Messages.Client.MetadataEntry> Shared.Model.UserInfo::<Metadata>k__BackingField
+	List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* ___U3CMetadataU3Ek__BackingField_5;
+};
+
+// System.Threading.WaitHandle
+struct WaitHandle_t08F8DB54593B241FE32E0DD0BD3D82785D3AE3D8  : public MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE
+{
+	// System.IntPtr System.Threading.WaitHandle::waitHandle
+	intptr_t ___waitHandle_3;
+	// Microsoft.Win32.SafeHandles.SafeWaitHandle modreq(System.Runtime.CompilerServices.IsVolatile) System.Threading.WaitHandle::safeWaitHandle
+	SafeWaitHandle_t58F5662CD56F6462A687198A64987F8980804449* ___safeWaitHandle_4;
+	// System.Boolean System.Threading.WaitHandle::hasThreadAffinity
+	bool ___hasThreadAffinity_5;
+};
+
+struct WaitHandle_t08F8DB54593B241FE32E0DD0BD3D82785D3AE3D8_StaticFields
+{
+	// System.IntPtr System.Threading.WaitHandle::InvalidHandle
+	intptr_t ___InvalidHandle_11;
+};
+// Native definition for P/Invoke marshalling of System.Threading.WaitHandle
+struct WaitHandle_t08F8DB54593B241FE32E0DD0BD3D82785D3AE3D8_marshaled_pinvoke : public MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE_marshaled_pinvoke
+{
+	intptr_t ___waitHandle_3;
+	void* ___safeWaitHandle_4;
+	int32_t ___hasThreadAffinity_5;
+};
+// Native definition for COM marshalling of System.Threading.WaitHandle
+struct WaitHandle_t08F8DB54593B241FE32E0DD0BD3D82785D3AE3D8_marshaled_com : public MarshalByRefObject_t8C2F4C5854177FD60439EB1FCCFC1B3CFAFE8DCE_marshaled_com
+{
+	intptr_t ___waitHandle_3;
+	void* ___safeWaitHandle_4;
+	int32_t ___hasThreadAffinity_5;
+};
+
+// Shared.Model.Messages.Client.ClientChannelHistoryRequest
+struct ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.String Shared.Model.Messages.Client.ClientChannelHistoryRequest::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_3;
+	// System.Int32 Shared.Model.Messages.Client.ClientChannelHistoryRequest::<MaxMessages>k__BackingField
+	int32_t ___U3CMaxMessagesU3Ek__BackingField_4;
+	// System.DateTime Shared.Model.Messages.Client.ClientChannelHistoryRequest::<MessagesOlderThan>k__BackingField
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___U3CMessagesOlderThanU3Ek__BackingField_5;
+};
+
+// Shared.Model.Messages.Client.ClientChannelInfoRequest
+struct ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.String Shared.Model.Messages.Client.ClientChannelInfoRequest::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_3;
+	// System.Int32 Shared.Model.Messages.Client.ClientChannelInfoRequest::<Page>k__BackingField
+	int32_t ___U3CPageU3Ek__BackingField_4;
+};
+
+// Shared.Model.Messages.Client.ClientChatMessage
+struct ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.Int32 Shared.Model.Messages.Client.ClientChatMessage::_messageMaxLength
+	int32_t ____messageMaxLength_3;
+	// System.String Shared.Model.Messages.Client.ClientChatMessage::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_4;
+	// System.String Shared.Model.Messages.Client.ClientChatMessage::<Content>k__BackingField
+	String_t* ___U3CContentU3Ek__BackingField_5;
+};
+
+// Shared.Model.Messages.Client.ClientCredentialsResponse
+struct ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.String Shared.Model.Messages.Client.ClientCredentialsResponse::<ApplicationId>k__BackingField
+	String_t* ___U3CApplicationIdU3Ek__BackingField_3;
+	// System.String Shared.Model.Messages.Client.ClientCredentialsResponse::<ApplicationSecret>k__BackingField
+	String_t* ___U3CApplicationSecretU3Ek__BackingField_4;
+};
+
+// Shared.Model.Messages.Client.ClientDeleteChannelRequest
+struct ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.String Shared.Model.Messages.Client.ClientDeleteChannelRequest::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_3;
+};
+
+// Shared.Model.Messages.Client.ClientEncryptedSymmetricKey
+struct ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.Byte[] Shared.Model.Messages.Client.ClientEncryptedSymmetricKey::<EncryptedSymmetricKey>k__BackingField
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___U3CEncryptedSymmetricKeyU3Ek__BackingField_3;
+	// System.Byte[] Shared.Model.Messages.Client.ClientEncryptedSymmetricKey::<EncryptedSymmetricIV>k__BackingField
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___U3CEncryptedSymmetricIVU3Ek__BackingField_4;
+};
+
+// Shared.Model.Messages.Client.ClientGenerateChannelRequest
+struct ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.DateTime Shared.Model.Messages.Client.ClientGenerateChannelRequest::<ChannelExpiration>k__BackingField
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___U3CChannelExpirationU3Ek__BackingField_3;
+};
+
+// Shared.Model.Messages.Client.ClientJoinChannelRequest
+struct ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.String Shared.Model.Messages.Client.ClientJoinChannelRequest::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_3;
+};
+
+// Shared.Model.Messages.Client.ClientLeaveChannelRequest
+struct ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.String Shared.Model.Messages.Client.ClientLeaveChannelRequest::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_3;
+};
+
+// Shared.Model.Messages.Client.ClientReportChatMessageRequest
+struct ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.Guid Shared.Model.Messages.Client.ClientReportChatMessageRequest::<ReportedMessageId>k__BackingField
+	Guid_t ___U3CReportedMessageIdU3Ek__BackingField_3;
+	// System.String Shared.Model.Messages.Client.ClientReportChatMessageRequest::<ReportDescription>k__BackingField
+	String_t* ___U3CReportDescriptionU3Ek__BackingField_4;
+};
+
+// Shared.Model.Messages.Client.ClientSetMetadataRequest
+struct ClientSetMetadataRequest_t1A1F337DD916FC73B25B69EAB9C9301E83C66E97  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.Collections.Generic.List`1<Shared.Model.Messages.Client.MetadataEntry> Shared.Model.Messages.Client.ClientSetMetadataRequest::<Metadata>k__BackingField
+	List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* ___U3CMetadataU3Ek__BackingField_3;
+};
+
+// Shared.Model.Messages.Client.ClientSetUsernameRequest
+struct ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.Text.RegularExpressions.Regex Shared.Model.Messages.Client.ClientSetUsernameRequest::_validUsernameRegex
+	Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* ____validUsernameRegex_3;
+	// System.String Shared.Model.Messages.Client.ClientSetUsernameRequest::<Username>k__BackingField
+	String_t* ___U3CUsernameU3Ek__BackingField_4;
+};
+
+// Shared.Model.Messages.Client.ClientUserInfoRequest
+struct ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.String Shared.Model.Messages.Client.ClientUserInfoRequest::<UserDisplayId>k__BackingField
+	String_t* ___U3CUserDisplayIdU3Ek__BackingField_3;
+};
+
+// Shared.Model.Messages.Client.ClientUserInfoResponse
+struct ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.String Shared.Model.Messages.Client.ClientUserInfoResponse::<UniqueUserId>k__BackingField
+	String_t* ___U3CUniqueUserIdU3Ek__BackingField_3;
+	// System.String Shared.Model.Messages.Client.ClientUserInfoResponse::<Username>k__BackingField
+	String_t* ___U3CUsernameU3Ek__BackingField_4;
+};
+
+// Shared.Model.Messages.Client.ClientWhisperHistoryRequest
+struct ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.String Shared.Model.Messages.Client.ClientWhisperHistoryRequest::<UniqueUserId>k__BackingField
+	String_t* ___U3CUniqueUserIdU3Ek__BackingField_3;
+	// System.Boolean Shared.Model.Messages.Client.ClientWhisperHistoryRequest::<NewMessagesOnly>k__BackingField
+	bool ___U3CNewMessagesOnlyU3Ek__BackingField_4;
+};
+
+// Shared.Model.Messages.Client.ClientWhisperMessage
+struct ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.Int32 Shared.Model.Messages.Client.ClientWhisperMessage::_messageMaxLength
+	int32_t ____messageMaxLength_3;
+	// System.String Shared.Model.Messages.Client.ClientWhisperMessage::<Recipient>k__BackingField
+	String_t* ___U3CRecipientU3Ek__BackingField_4;
+	// System.String Shared.Model.Messages.Client.ClientWhisperMessage::<Content>k__BackingField
+	String_t* ___U3CContentU3Ek__BackingField_5;
+};
+
+// Shared.Model.Messages.Client.ClientWhisperMessageReceivedRequest
+struct ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+	// System.Guid Shared.Model.Messages.Client.ClientWhisperMessageReceivedRequest::<ReceivedMessageId>k__BackingField
+	Guid_t ___U3CReceivedMessageIdU3Ek__BackingField_3;
+};
+
+// System.Threading.EventWaitHandle
+struct EventWaitHandle_t18F2EB0161747B0646A9A406015A61A214A1EB7E  : public WaitHandle_t08F8DB54593B241FE32E0DD0BD3D82785D3AE3D8
+{
+};
+
+// Shared.Model.Messages.Client.HeartbeatMessage
+struct HeartbeatMessage_t6CDAAED185E34AF577ADA19A51FC797B0B7948F5  : public ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E
+{
+};
+
+// System.MulticastDelegate
+struct MulticastDelegate_t  : public Delegate_t
+{
+	// System.Delegate[] System.MulticastDelegate::delegates
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates_13;
+};
+// Native definition for P/Invoke marshalling of System.MulticastDelegate
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates_13;
+};
+// Native definition for COM marshalling of System.MulticastDelegate
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates_13;
+};
+
+// System.SystemException
+struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
+{
+};
+
+// System.Type
+struct Type_t  : public MemberInfo_t
+{
+	// System.RuntimeTypeHandle System.Type::_impl
+	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl_8;
+};
+
+struct Type_t_StaticFields
+{
+	// System.Reflection.Binder modreq(System.Runtime.CompilerServices.IsVolatile) System.Type::s_defaultBinder
+	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder_0;
+	// System.Char System.Type::Delimiter
+	Il2CppChar ___Delimiter_1;
+	// System.Type[] System.Type::EmptyTypes
+	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___EmptyTypes_2;
+	// System.Object System.Type::Missing
+	RuntimeObject* ___Missing_3;
+	// System.Reflection.MemberFilter System.Type::FilterAttribute
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute_4;
+	// System.Reflection.MemberFilter System.Type::FilterName
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName_5;
+	// System.Reflection.MemberFilter System.Type::FilterNameIgnoreCase
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase_6;
+};
+
+// System.Action`1<Shared.Model.ChannelInfo>
+struct Action_1_tC5BDFB33E45C55C5BF271D7B2B7FA2ED6B37BC95  : public MulticastDelegate_t
+{
+};
+
+// System.Action`1<System.Object>
+struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87  : public MulticastDelegate_t
+{
+};
+
+// System.Action`1<System.String>
+struct Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A  : public MulticastDelegate_t
+{
+};
+
+// System.ArgumentException
+struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+	// System.String System.ArgumentException::_paramName
+	String_t* ____paramName_18;
+};
+
+// Shared.Model.Messages.Client.ClientGenerateNamedChannelRequest
+struct ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B  : public ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A
+{
+	// System.String Shared.Model.Messages.Client.ClientGenerateNamedChannelRequest::<ChannelName>k__BackingField
+	String_t* ___U3CChannelNameU3Ek__BackingField_4;
+};
+
+// System.Security.Cryptography.CryptographicException
+struct CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// System.Runtime.InteropServices.ExternalException
+struct ExternalException_t419875A3CD3C551692EDBBC99E4927E69F2E1F4C  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// System.IO.IOException
+struct IOException_t5D599190B003D41D45D4839A9B6B9AB53A755910  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// System.Threading.ManualResetEvent
+struct ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158  : public EventWaitHandle_t18F2EB0161747B0646A9A406015A61A214A1EB7E
+{
+};
+
+// System.Threading.ThreadAbortException
+struct ThreadAbortException_tCA1833E5D49782387EDF3BDCBDB90597B273F3C4  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// System.Threading.ThreadInterruptedException
+struct ThreadInterruptedException_t5F777BF218B009092789F6DA0013E4DC3A0987CC  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// System.Threading.ThreadStart
+struct ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2  : public MulticastDelegate_t
+{
+};
+
+// System.TypeLoadException
+struct TypeLoadException_t6333E3083F7BFF1A582969E6F67ACBA8B0035C32  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+	// System.String System.TypeLoadException::ClassName
+	String_t* ___ClassName_18;
+	// System.String System.TypeLoadException::AssemblyName
+	String_t* ___AssemblyName_19;
+	// System.String System.TypeLoadException::MessageArg
+	String_t* ___MessageArg_20;
+	// System.Int32 System.TypeLoadException::ResourceId
+	int32_t ___ResourceId_21;
+};
+
+// System.ArgumentOutOfRangeException
+struct ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F  : public ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263
+{
+	// System.Object System.ArgumentOutOfRangeException::_actualValue
+	RuntimeObject* ____actualValue_19;
+};
+
+// System.ComponentModel.Win32Exception
+struct Win32Exception_t15A75629914EB77C816D8219D93ED78E50C74BE9  : public ExternalException_t419875A3CD3C551692EDBBC99E4927E69F2E1F4C
+{
+	// System.Int32 System.ComponentModel.Win32Exception::nativeErrorCode
+	int32_t ___nativeErrorCode_18;
+};
+
+// System.Net.Sockets.SocketException
+struct SocketException_t6D10102A62EA871BD31748E026A372DB6804083B  : public Win32Exception_t15A75629914EB77C816D8219D93ED78E50C74BE9
+{
+	// System.Net.EndPoint System.Net.Sockets.SocketException::m_EndPoint
+	EndPoint_t6233F4E2EB9F0F2D36E187F12BE050E6D8B73564* ___m_EndPoint_19;
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// System.String[]
+struct StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248  : public RuntimeArray
+{
+	ALIGN_FIELD (8) String_t* m_Items[1];
+
+	inline String_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, String_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline String_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline String_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, String_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+// System.Byte[]
+struct ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031  : public RuntimeArray
+{
+	ALIGN_FIELD (8) uint8_t m_Items[1];
+
+	inline uint8_t GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, uint8_t value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+	}
+	inline uint8_t GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline uint8_t* GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, uint8_t value)
+	{
+		m_Items[index] = value;
+	}
+};
+// System.Byte[][]
+struct ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA  : public RuntimeArray
+{
+	ALIGN_FIELD (8) ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* m_Items[1];
+
+	inline ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+// System.Object[]
+struct ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918  : public RuntimeArray
+{
+	ALIGN_FIELD (8) RuntimeObject* m_Items[1];
+
+	inline RuntimeObject* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline RuntimeObject* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline RuntimeObject** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, RuntimeObject* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+// System.Type[]
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Type_t* m_Items[1];
+
+	inline Type_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Type_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Type_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Type_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Type_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Type_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+
+
+// System.Void System.Action`1<System.Object>::Invoke(T)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___obj0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Concurrent.ConcurrentQueue`1<Telepathy.Message>::Enqueue(T)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentQueue_1_Enqueue_m66BA43007605739BA2BD65133B31092DB7387131_gshared (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* __this, Message_t6A09C57AB913AD238582883DE673133ED671DB2F ___item0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Concurrent.ConcurrentQueue`1<Telepathy.Message>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ConcurrentQueue_1__ctor_m6502290AB657E2FE1FAF285295820126B4EA3F04_gshared (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* __this, const RuntimeMethod* method) ;
+// System.Void Telepathy.SafeQueue`1<System.Object>::Clear()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SafeQueue_1_Clear_mFE97D64258F9B2477AF0CF388272D262E6B852CD_gshared (SafeQueue_1_t8A36573CD863F88A35065E552D893354EF2AC994* __this, const RuntimeMethod* method) ;
+// System.Collections.Generic.IEnumerable`1<TSource> System.Linq.Enumerable::Concat<System.Byte>(System.Collections.Generic.IEnumerable`1<TSource>,System.Collections.Generic.IEnumerable`1<TSource>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Enumerable_Concat_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mF0E5A9A7BD4087BAF001707373386007211C2810_gshared (RuntimeObject* ___first0, RuntimeObject* ___second1, const RuntimeMethod* method) ;
+// TSource[] System.Linq.Enumerable::ToArray<System.Byte>(System.Collections.Generic.IEnumerable`1<TSource>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64_gshared (RuntimeObject* ___source0, const RuntimeMethod* method) ;
+// System.Void Telepathy.SafeQueue`1<System.Object>::Enqueue(T)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SafeQueue_1_Enqueue_m54C8E9CB21CD2D837226443E36DDA3DD79DA38B1_gshared (SafeQueue_1_t8A36573CD863F88A35065E552D893354EF2AC994* __this, RuntimeObject* ___item0, const RuntimeMethod* method) ;
+// System.Void Telepathy.SafeQueue`1<System.Object>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SafeQueue_1__ctor_m71E56E5DA7F0E71A007982732AD6BE884E8EFAA7_gshared (SafeQueue_1_t8A36573CD863F88A35065E552D893354EF2AC994* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Concurrent.ConcurrentQueue`1<Telepathy.Message>::TryDequeue(T&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ConcurrentQueue_1_TryDequeue_mD0907B2DD62F2BBD590F7DBD2EDA94B259084509_gshared (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* __this, Message_t6A09C57AB913AD238582883DE673133ED671DB2F* ___result0, const RuntimeMethod* method) ;
+// System.Collections.Generic.IEnumerable`1<TSource> System.Linq.Enumerable::Skip<System.Byte>(System.Collections.Generic.IEnumerable`1<TSource>,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Enumerable_Skip_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m86A20EE69036802B70ADE637FE24A9E189328FF8_gshared (RuntimeObject* ___source0, int32_t ___count1, const RuntimeMethod* method) ;
+// System.Int32 System.Collections.Concurrent.ConcurrentQueue`1<Telepathy.Message>::get_Count()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ConcurrentQueue_1_get_Count_m6D942851ACD2D6ADB96FE332A03132E000958F19_gshared (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* __this, const RuntimeMethod* method) ;
+// System.Boolean Telepathy.SafeQueue`1<System.Object>::TryDequeueAll(T[]&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SafeQueue_1_TryDequeueAll_mE76F56DAD49C0C82DBB1CC42CD78891E7A82D57E_gshared (SafeQueue_1_t8A36573CD863F88A35065E552D893354EF2AC994* __this, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918** ___result0, const RuntimeMethod* method) ;
+// System.Void System.Action`1<System.Object>::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Queue`1<System.Int64>::Enqueue(T)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Queue_1_Enqueue_m3E56A641964731223283A496BA994132F8E7D2E7_gshared (Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* __this, int64_t ___item0, const RuntimeMethod* method) ;
+// T System.Collections.Generic.Queue`1<System.Int64>::Dequeue()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Queue_1_Dequeue_m5BD792C6489FA537738671E14D26357DE3A186C1_gshared (Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* __this, const RuntimeMethod* method) ;
+// T System.Collections.Generic.Queue`1<System.Int64>::Peek()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t Queue_1_Peek_mC9D7A3417E929FC0BBC0689B1F13382A1985EC12_gshared (Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* __this, const RuntimeMethod* method) ;
+// System.Int32 System.Collections.Generic.Queue`1<System.Int64>::get_Count()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Queue_1_get_Count_m606FA806D37C8A32C6A8CF96B04D6A5EBD46A53F_gshared_inline (Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* __this, const RuntimeMethod* method) ;
+// System.Int32 System.Collections.Generic.List`1<System.Object>::get_Count()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+// System.Collections.Generic.List`1/Enumerator<T> System.Collections.Generic.List`1<System.Object>::GetEnumerator()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A List_1_GetEnumerator_mD8294A7FA2BEB1929487127D476F8EC1CDC23BFC_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1/Enumerator<System.Object>::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_mD9DC3E3C3697830A4823047AB29A77DBBB5ED419_gshared (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) ;
+// T System.Collections.Generic.List`1/Enumerator<System.Object>::get_Current()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.List`1/Enumerator<System.Object>::MoveNext()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_mE921CC8F29FBBDE7CC3209A0ED0D921D58D00BCB_gshared (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Object>::Clear()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Object>::Add(T)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___item0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Object>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<System.Object>::ForEach(System.Action`1<T>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void List_1_ForEach_m47052B1B7C82747D3D5D2CAD15A30DB9AB95FF68_gshared (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* ___action0, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.Dictionary`2<System.Object,System.Object>::ContainsKey(TKey)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_ContainsKey_m703047C213F7AB55C9DC346596287773A1F670CD_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___key0, const RuntimeMethod* method) ;
+// TValue System.Collections.Generic.Dictionary`2<System.Object,System.Object>::get_Item(TKey)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Dictionary_2_get_Item_m4AAAECBE902A211BF2126E6AFA280AEF73A3E0D6_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___key0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Object,System.Object>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Object,System.Object>::Add(TKey,TValue)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___key0, RuntimeObject* ___value1, const RuntimeMethod* method) ;
+
+// System.Net.Sockets.Socket System.Net.Sockets.TcpClient::get_Client()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* TcpClient_get_Client_m38B7DCD73EB42C6BBE6340B5E4C0A8432C1140C0_inline (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Net.Sockets.Socket::get_Connected()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Socket_get_Connected_m6E61ADEB0124FB8D46AC1EDFDC268D3C9F7869C5_inline (Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* __this, const RuntimeMethod* method) ;
+// System.Void System.Net.Sockets.TcpClient::Connect(System.String,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TcpClient_Connect_mED87D733E342BEAF8DCB947F612FD25C505753BB (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* __this, String_t* ___hostname0, int32_t ___port1, const RuntimeMethod* method) ;
+// System.Void System.Net.Sockets.TcpClient::set_NoDelay(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TcpClient_set_NoDelay_mEE5ACC3E8272661337761B25D06A90670012AC85 (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void System.Net.Sockets.TcpClient::set_SendTimeout(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TcpClient_set_SendTimeout_m0BF2D0CB3C24116A88097885CDB64971D5AF69CB (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Void System.Threading.ThreadStart::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ThreadStart__ctor_m35CE51F76358F20E4A0C8F2963C3AE14E5FF7E71 (ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void System.Threading.Thread::.ctor(System.Threading.ThreadStart)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Thread__ctor_m1FA23A179DF4F5B659689D6FA40DE903086212E2 (Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* __this, ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2* ___start0, const RuntimeMethod* method) ;
+// System.Void System.Threading.Thread::set_IsBackground(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Thread_set_IsBackground_m45F00BD4C46F9B8A7C46A20A170B22BABB8FBA30 (Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void System.Threading.Thread::Start()
+IL2CPP_EXTERN_C IL2CPP_NO_INLINE IL2CPP_METHOD_ATTR void Thread_Start_m2230799AA331CA9ACEF49D5500281D0C1A9F72FA (Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* __this, const RuntimeMethod* method) ;
+// System.Void Telepathy.Common::ReceiveLoop(System.Int32,System.Net.Sockets.TcpClient,System.Collections.Concurrent.ConcurrentQueue`1<Telepathy.Message>,System.Int32,Telepathy.Server/ClientToken)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Common_ReceiveLoop_m9C97E4DCF36486384E721FFD8BD40F2450519C89 (int32_t ___connectionId0, TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* ___client1, ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* ___receiveQueue2, int32_t ___maxMessageSize3, ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* ___clientToken4, const RuntimeMethod* method) ;
+// System.String System.Int32::ToString()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5 (int32_t* __this, const RuntimeMethod* method) ;
+// System.String System.String::Concat(System.String[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* ___values0, const RuntimeMethod* method) ;
+// System.Void System.Action`1<System.String>::Invoke(T)
+inline void Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* __this, String_t* ___obj0, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*, String_t*, const RuntimeMethod*))Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline)(__this, ___obj0, method);
+}
+// System.Void Telepathy.Message::.ctor(System.Int32,Telepathy.EventType,System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Message__ctor_mC0FEEDFF22A2C2BC5DD145A06A319D7BBC2D92B9 (Message_t6A09C57AB913AD238582883DE673133ED671DB2F* __this, int32_t ___connectionId0, int32_t ___eventType1, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data2, const RuntimeMethod* method) ;
+// System.Void System.Collections.Concurrent.ConcurrentQueue`1<Telepathy.Message>::Enqueue(T)
+inline void ConcurrentQueue_1_Enqueue_m66BA43007605739BA2BD65133B31092DB7387131 (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* __this, Message_t6A09C57AB913AD238582883DE673133ED671DB2F ___item0, const RuntimeMethod* method)
+{
+	((  void (*) (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD*, Message_t6A09C57AB913AD238582883DE673133ED671DB2F, const RuntimeMethod*))ConcurrentQueue_1_Enqueue_m66BA43007605739BA2BD65133B31092DB7387131_gshared)(__this, ___item0, method);
+}
+// System.String System.String::Concat(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m9E3155FB84015C823606188F53B47CB44C444991 (String_t* ___str00, String_t* ___str11, const RuntimeMethod* method) ;
+// System.Void System.Threading.Thread::Interrupt()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Thread_Interrupt_mDBD6FD816042E18A5B33E6EDCE1168B324DEAD7E (Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* __this, const RuntimeMethod* method) ;
+// System.Void System.Net.Sockets.TcpClient::Close()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TcpClient_Close_m03E0ED4E4BA87B3F1ED17585AB1327ED76F5FE89 (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* __this, const RuntimeMethod* method) ;
+// System.Void Telepathy.Client/<>c__DisplayClass11_0::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass11_0__ctor_m6B308AB661BD7C21C71FA72B291F2F0F704A0AD4 (U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07* __this, const RuntimeMethod* method) ;
+// System.Boolean Telepathy.Client::get_Connecting()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Client_get_Connecting_mE677A5080851810E0E67BA1B987CB63DB86994D9 (Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5* __this, const RuntimeMethod* method) ;
+// System.Boolean Telepathy.Client::get_Connected()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Client_get_Connected_mD458383D6BFB89A0E12103CE0249F1BC2B7C33FC (Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5* __this, const RuntimeMethod* method) ;
+// System.Void System.Net.Sockets.TcpClient::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TcpClient__ctor_m709FAC4D5B9DDB279F9B97D90D3164B92E1F2C87 (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* __this, const RuntimeMethod* method) ;
+// System.Void System.Net.Sockets.TcpClient::set_Client(System.Net.Sockets.Socket)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TcpClient_set_Client_m145E6A35F13B52AF10DE077FD19DE79A622E5F5C_inline (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* __this, Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* ___value0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Concurrent.ConcurrentQueue`1<Telepathy.Message>::.ctor()
+inline void ConcurrentQueue_1__ctor_m6502290AB657E2FE1FAF285295820126B4EA3F04 (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* __this, const RuntimeMethod* method)
+{
+	((  void (*) (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD*, const RuntimeMethod*))ConcurrentQueue_1__ctor_m6502290AB657E2FE1FAF285295820126B4EA3F04_gshared)(__this, method);
+}
+// System.Void Telepathy.SafeQueue`1<System.Byte[]>::Clear()
+inline void SafeQueue_1_Clear_m43075C5C9EA6E118B6471816AD8C15942532FD80 (SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9* __this, const RuntimeMethod* method)
+{
+	((  void (*) (SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9*, const RuntimeMethod*))SafeQueue_1_Clear_mFE97D64258F9B2477AF0CF388272D262E6B852CD_gshared)(__this, method);
+}
+// System.Void System.Runtime.CompilerServices.RuntimeHelpers::InitializeArray(System.Array,System.RuntimeFieldHandle)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B (RuntimeArray* ___array0, RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 ___fldHandle1, const RuntimeMethod* method) ;
+// System.Byte[] Shared.Helpers.Crypto/Client::EncryptSymmetric(System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Client_EncryptSymmetric_mA82DEEEB3588670042E1DE7AAFF34A643866A497 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data0, const RuntimeMethod* method) ;
+// System.Collections.Generic.IEnumerable`1<TSource> System.Linq.Enumerable::Concat<System.Byte>(System.Collections.Generic.IEnumerable`1<TSource>,System.Collections.Generic.IEnumerable`1<TSource>)
+inline RuntimeObject* Enumerable_Concat_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mF0E5A9A7BD4087BAF001707373386007211C2810 (RuntimeObject* ___first0, RuntimeObject* ___second1, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*))Enumerable_Concat_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mF0E5A9A7BD4087BAF001707373386007211C2810_gshared)(___first0, ___second1, method);
+}
+// TSource[] System.Linq.Enumerable::ToArray<System.Byte>(System.Collections.Generic.IEnumerable`1<TSource>)
+inline ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64 (RuntimeObject* ___source0, const RuntimeMethod* method)
+{
+	return ((  ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* (*) (RuntimeObject*, const RuntimeMethod*))Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64_gshared)(___source0, method);
+}
+// System.Void Telepathy.SafeQueue`1<System.Byte[]>::Enqueue(T)
+inline void SafeQueue_1_Enqueue_m67AB1A16471FDDD54CF572FF5FB027EB598231DA (SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___item0, const RuntimeMethod* method)
+{
+	((  void (*) (SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, const RuntimeMethod*))SafeQueue_1_Enqueue_m54C8E9CB21CD2D837226443E36DDA3DD79DA38B1_gshared)(__this, ___item0, method);
+}
+// System.Boolean System.Threading.EventWaitHandle::Set()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EventWaitHandle_Set_mDF98D67F214714A9590DF82A1C51D3D851281E4D (EventWaitHandle_t18F2EB0161747B0646A9A406015A61A214A1EB7E* __this, const RuntimeMethod* method) ;
+// System.String System.String::Concat(System.String,System.String,System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m093934F71A9B351911EE46311674ED463B180006 (String_t* ___str00, String_t* ___str11, String_t* ___str22, String_t* ___str33, const RuntimeMethod* method) ;
+// System.Void Telepathy.SafeQueue`1<System.Byte[]>::.ctor()
+inline void SafeQueue_1__ctor_m02FAA565B98F0E44D3FA2AD6BBE71FA3B8B00CD9 (SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9* __this, const RuntimeMethod* method)
+{
+	((  void (*) (SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9*, const RuntimeMethod*))SafeQueue_1__ctor_m71E56E5DA7F0E71A007982732AD6BE884E8EFAA7_gshared)(__this, method);
+}
+// System.Void System.Threading.ManualResetEvent::.ctor(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ManualResetEvent__ctor_m361CFCF6AC28BFFF5C8790DC2B5951791A1C4CEE (ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158* __this, bool ___initialState0, const RuntimeMethod* method) ;
+// System.Void Telepathy.Common::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Common__ctor_mD08A1359D57C6A69209B9CE993ECD114CC84A6E4 (Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656* __this, const RuntimeMethod* method) ;
+// System.Void Telepathy.Common::SendLoop(System.Int32,System.Net.Sockets.TcpClient,Telepathy.SafeQueue`1<System.Byte[]>,System.Threading.ManualResetEvent)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Common_SendLoop_mCE48E260EE9321ABF02D209ED3971E6C0E623843 (int32_t ___connectionId0, TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* ___client1, SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9* ___sendQueue2, ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158* ___sendPending3, const RuntimeMethod* method) ;
+// System.Void System.Object::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+// System.Void Telepathy.Client::ReceiveThreadFunction(System.String,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_ReceiveThreadFunction_mCED9D934CC20E89B26CD6B89869A73989321D62E (Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5* __this, String_t* ___ip0, int32_t ___port1, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Concurrent.ConcurrentQueue`1<Telepathy.Message>::TryDequeue(T&)
+inline bool ConcurrentQueue_1_TryDequeue_mD0907B2DD62F2BBD590F7DBD2EDA94B259084509 (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* __this, Message_t6A09C57AB913AD238582883DE673133ED671DB2F* ___result0, const RuntimeMethod* method)
+{
+	return ((  bool (*) (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD*, Message_t6A09C57AB913AD238582883DE673133ED671DB2F*, const RuntimeMethod*))ConcurrentQueue_1_TryDequeue_mD0907B2DD62F2BBD590F7DBD2EDA94B259084509_gshared)(__this, ___result0, method);
+}
+// System.Void Telepathy.Utils::IntToBytesBigEndianNonAlloc(System.Int32,System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utils_IntToBytesBigEndianNonAlloc_mFE6BD602E58EB8D02083DC51E4A5EEFE8B5228D0 (int32_t ___value0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___bytes1, const RuntimeMethod* method) ;
+// System.Void System.Array::Copy(System.Array,System.Int32,System.Array,System.Int32,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41 (RuntimeArray* ___sourceArray0, int32_t ___sourceIndex1, RuntimeArray* ___destinationArray2, int32_t ___destinationIndex3, int32_t ___length4, const RuntimeMethod* method) ;
+// System.Boolean Telepathy.NetworkStreamExtensions::ReadExactly(System.Net.Sockets.NetworkStream,System.Byte[],System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NetworkStreamExtensions_ReadExactly_m5D5BE9F15267E0A622D548E588C3B43DCB26CE36 (NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* ___stream0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___buffer1, int32_t ___amount2, const RuntimeMethod* method) ;
+// System.Int32 Telepathy.Utils::BytesToIntBigEndian(System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Utils_BytesToIntBigEndian_mBEC0C5D16BF381A2B40BB4C8B3ED112099EA7063 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___bytes0, const RuntimeMethod* method) ;
+// System.Text.Encoding System.Text.Encoding::get_UTF8()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9 (const RuntimeMethod* method) ;
+// System.String System.String::Format(System.String,System.Object,System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987 (String_t* ___format0, RuntimeObject* ___arg01, RuntimeObject* ___arg12, const RuntimeMethod* method) ;
+// System.Net.Sockets.NetworkStream System.Net.Sockets.TcpClient::GetStream()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* TcpClient_GetStream_mDD54336B17D1267BD593E0A1EB9EDF3E9506AEBA (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* __this, const RuntimeMethod* method) ;
+// System.DateTime System.DateTime::get_Now()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D DateTime_get_Now_m636CB9651A9099D20BA1CF813A0C69637317325C (const RuntimeMethod* method) ;
+// System.Boolean Telepathy.Common::ReadMessageBlocking(System.Net.Sockets.NetworkStream,System.Int32,System.Byte[]&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Common_ReadMessageBlocking_mFC476356AA09D6F2B8D2B637D051D020509B8D24 (NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* ___stream0, int32_t ___MaxMessageSize1, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** ___content2, const RuntimeMethod* method) ;
+// System.Boolean Telepathy.Server/ClientToken::get_HasSymmetricKeys()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ClientToken_get_HasSymmetricKeys_mBC416DCA68DD6258C4475210641854179F868BF9 (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) ;
+// System.Byte[] Telepathy.Server/ClientToken::get_Key()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ClientToken_get_Key_mE83074A8B5C1F86C3E67673571633B231E8352C5_inline (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) ;
+// System.Byte[] Telepathy.Server/ClientToken::get_Iv()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ClientToken_get_Iv_m70EE28B7575177F1FFAF2AB704BB5AA9996B6943_inline (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) ;
+// System.Collections.Generic.IEnumerable`1<TSource> System.Linq.Enumerable::Skip<System.Byte>(System.Collections.Generic.IEnumerable`1<TSource>,System.Int32)
+inline RuntimeObject* Enumerable_Skip_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m86A20EE69036802B70ADE637FE24A9E189328FF8 (RuntimeObject* ___source0, int32_t ___count1, const RuntimeMethod* method)
+{
+	return ((  RuntimeObject* (*) (RuntimeObject*, int32_t, const RuntimeMethod*))Enumerable_Skip_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m86A20EE69036802B70ADE637FE24A9E189328FF8_gshared)(___source0, ___count1, method);
+}
+// System.String Shared.Helpers.Crypto/Server::DecryptSymmetricLegacy(System.Byte[],System.Byte[],System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Server_DecryptSymmetricLegacy_mE669559FC987AC585C0591688D823A7ABCA1BCA5 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___key0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___iv1, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data2, const RuntimeMethod* method) ;
+// System.String Shared.Helpers.Crypto/Client::DecryptSymmetricLegacy(System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Client_DecryptSymmetricLegacy_m627A9FCFD56F7CDEFD5413EACBF0B0D45E5559FB (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data0, const RuntimeMethod* method) ;
+// System.Byte[] Shared.Helpers.Crypto/Server::DecryptSymmetric(System.Byte[],System.Byte[],System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Server_DecryptSymmetric_m6125160F01649BCAC4668D380AA9CE836A193F2A (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___key0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___iv1, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data2, const RuntimeMethod* method) ;
+// System.Byte[] Shared.Helpers.Crypto/Client::DecryptSymmetric(System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Client_DecryptSymmetric_mA3B6AB8E9ACD74C64F3797113585908D1DE5E66C (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data0, const RuntimeMethod* method) ;
+// System.Int32 System.Collections.Concurrent.ConcurrentQueue`1<Telepathy.Message>::get_Count()
+inline int32_t ConcurrentQueue_1_get_Count_m6D942851ACD2D6ADB96FE332A03132E000958F19 (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD*, const RuntimeMethod*))ConcurrentQueue_1_get_Count_m6D942851ACD2D6ADB96FE332A03132E000958F19_gshared)(__this, method);
+}
+// System.TimeSpan System.DateTime::op_Subtraction(System.DateTime,System.DateTime)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A DateTime_op_Subtraction_m64D26F5ABFAE6E166A7E567093D025F6C69F0123 (DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___d10, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___d21, const RuntimeMethod* method) ;
+// System.Double System.TimeSpan::get_TotalSeconds()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR double TimeSpan_get_TotalSeconds_mED686E7CECE6A76A7DC38518698B9199DB8CDEA8 (TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A* __this, const RuntimeMethod* method) ;
+// System.String System.String::Concat(System.String,System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___str00, String_t* ___str11, String_t* ___str22, const RuntimeMethod* method) ;
+// System.Void Telepathy.Server/ClientToken::TrackMessageReceived()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientToken_TrackMessageReceived_m47FE07DC46B688911A34D159640770B938D87260 (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) ;
+// System.Boolean Telepathy.Server/ClientToken::get_IsRateLimited()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ClientToken_get_IsRateLimited_mE70F319F4D2E3A7760C70DC53DABFFD1D18D3B73_inline (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) ;
+// System.Int32 Telepathy.Server/ClientToken::get_LimitAtRate()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ClientToken_get_LimitAtRate_m45CC3871011AE69A27C387995054E82F02A9EE6C_inline (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) ;
+// System.Int32 Telepathy.Server/ClientToken::get_RateLimitIntervalInMs()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ClientToken_get_RateLimitIntervalInMs_m5E2793AC5836CD942A4416892A55898A3595737B_inline (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) ;
+// System.Void System.Threading.Thread::Sleep(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Thread_Sleep_m71DE163765BF465EC4A0163F2ED4D43143094549 (int32_t ___millisecondsTimeout0, const RuntimeMethod* method) ;
+// System.Boolean System.Threading.EventWaitHandle::Reset()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool EventWaitHandle_Reset_m84719BED571BDAAEE27EE05F57295C7107A74DE6 (EventWaitHandle_t18F2EB0161747B0646A9A406015A61A214A1EB7E* __this, const RuntimeMethod* method) ;
+// System.Boolean Telepathy.SafeQueue`1<System.Byte[]>::TryDequeueAll(T[]&)
+inline bool SafeQueue_1_TryDequeueAll_m91A4BAA141E9895572AF64220E50561F11C85CD8 (SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9* __this, ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA** ___result0, const RuntimeMethod* method)
+{
+	return ((  bool (*) (SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9*, ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA**, const RuntimeMethod*))SafeQueue_1_TryDequeueAll_mE76F56DAD49C0C82DBB1CC42CD78891E7A82D57E_gshared)(__this, ___result0, method);
+}
+// System.Boolean Telepathy.Common::SendMessagesBlocking(System.Net.Sockets.NetworkStream,System.Byte[][])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Common_SendMessagesBlocking_mD9E40FB0B459071429827307DD5E72FA329218FC (NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* ___stream0, ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA* ___messages1, const RuntimeMethod* method) ;
+// System.Boolean System.Net.Sockets.TcpClient::get_Connected()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool TcpClient_get_Connected_mAE5B631778361C28C783E417C09F87BA102787B5 (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* __this, const RuntimeMethod* method) ;
+// System.Void System.Action`1<System.String>::.ctor(System.Object,System.IntPtr)
+inline void Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared)(__this, ___object0, ___method1, method);
+}
+// System.IO.TextWriter System.Console::get_Error()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3* Console_get_Error_m0132A8360914E80AD6EEF7A353BC1C75A29AE4BF_inline (const RuntimeMethod* method) ;
+// System.Int32 Telepathy.NetworkStreamExtensions::ReadSafely(System.Net.Sockets.NetworkStream,System.Byte[],System.Int32,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NetworkStreamExtensions_ReadSafely_mB25F4782D4152F13A308F7168EE88BBF4BE858FB (NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* ___stream0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___buffer1, int32_t ___offset2, int32_t ___size3, const RuntimeMethod* method) ;
+// System.DateTimeOffset System.DateTimeOffset::get_Now()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 DateTimeOffset_get_Now_mFBC17A86139F6EE7C5EBF397BBE5914DCD7B3428 (const RuntimeMethod* method) ;
+// System.Int64 System.DateTimeOffset::ToUnixTimeMilliseconds()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int64_t DateTimeOffset_ToUnixTimeMilliseconds_mDC0FF57434DBFAFC47B63F1119CAABE402F8CDEC (DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Queue`1<System.Int64>::Enqueue(T)
+inline void Queue_1_Enqueue_m3E56A641964731223283A496BA994132F8E7D2E7 (Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* __this, int64_t ___item0, const RuntimeMethod* method)
+{
+	((  void (*) (Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F*, int64_t, const RuntimeMethod*))Queue_1_Enqueue_m3E56A641964731223283A496BA994132F8E7D2E7_gshared)(__this, ___item0, method);
+}
+// T System.Collections.Generic.Queue`1<System.Int64>::Dequeue()
+inline int64_t Queue_1_Dequeue_m5BD792C6489FA537738671E14D26357DE3A186C1 (Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* __this, const RuntimeMethod* method)
+{
+	return ((  int64_t (*) (Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F*, const RuntimeMethod*))Queue_1_Dequeue_m5BD792C6489FA537738671E14D26357DE3A186C1_gshared)(__this, method);
+}
+// T System.Collections.Generic.Queue`1<System.Int64>::Peek()
+inline int64_t Queue_1_Peek_mC9D7A3417E929FC0BBC0689B1F13382A1985EC12 (Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* __this, const RuntimeMethod* method)
+{
+	return ((  int64_t (*) (Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F*, const RuntimeMethod*))Queue_1_Peek_mC9D7A3417E929FC0BBC0689B1F13382A1985EC12_gshared)(__this, method);
+}
+// System.Int32 System.Collections.Generic.Queue`1<System.Int64>::get_Count()
+inline int32_t Queue_1_get_Count_m606FA806D37C8A32C6A8CF96B04D6A5EBD46A53F_inline (Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F*, const RuntimeMethod*))Queue_1_get_Count_m606FA806D37C8A32C6A8CF96B04D6A5EBD46A53F_gshared_inline)(__this, method);
+}
+// System.Void Telepathy.Server/ClientToken::set_IsRateLimited(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientToken_set_IsRateLimited_mF31C358BCBDBA94883541C222A9334955877988B_inline (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Guid Shared.Model.ChannelInfo::get_Id()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ChannelInfo_get_Id_m0FB2DECEED3E1ECE1BAB2A5CF855CDA09F6509D1_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) ;
+// System.String System.Guid::ToString()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Guid_ToString_m2BFFD5FA726E03FA707AAFCCF065896C46D5290C (Guid_t* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Extensions.BinaryWriterExtensions::Write(System.IO.BinaryWriter,System.String,System.Text.Encoding)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E (BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___self0, String_t* ___data1, Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___encoding2, const RuntimeMethod* method) ;
+// System.String Shared.Model.ChannelInfo::get_Name()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ChannelInfo_get_Name_mF162BE6E5543CA8B5001E0BAAA336F4F24702E95_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.ChannelInfo::get_IsDefault()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ChannelInfo_get_IsDefault_mCF022591B257BCA7E88B8906CBAC075291EDDA1B_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.ChannelInfo::get_IsMember()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ChannelInfo_get_IsMember_m5D19FEE8B13087380998975D15FDF254EFCDAC86_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) ;
+// System.Collections.Generic.List`1<Shared.Model.UserInfo> Shared.Model.ChannelInfo::get_Members()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* ChannelInfo_get_Members_mD0740822A46FF829DFAFEB5C9D261DB1366FA652_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) ;
+// System.Int32 System.Collections.Generic.List`1<Shared.Model.UserInfo>::get_Count()
+inline int32_t List_1_get_Count_m87F408587730963403A20A73728F26F318A9DAC6_inline (List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F*, const RuntimeMethod*))List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline)(__this, method);
+}
+// System.Collections.Generic.List`1/Enumerator<T> System.Collections.Generic.List`1<Shared.Model.UserInfo>::GetEnumerator()
+inline Enumerator_tB934DF31FB6ABCD8A1F0E7FE5316252637013449 List_1_GetEnumerator_m72E6B8600A96D4BD59B1DFFEF1015CDB50147FFA (List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_tB934DF31FB6ABCD8A1F0E7FE5316252637013449 (*) (List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F*, const RuntimeMethod*))List_1_GetEnumerator_mD8294A7FA2BEB1929487127D476F8EC1CDC23BFC_gshared)(__this, method);
+}
+// System.Void System.Collections.Generic.List`1/Enumerator<Shared.Model.UserInfo>::Dispose()
+inline void Enumerator_Dispose_m39A8B8D55F3BB26C782FA3118CCF73D6E7031230 (Enumerator_tB934DF31FB6ABCD8A1F0E7FE5316252637013449* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_tB934DF31FB6ABCD8A1F0E7FE5316252637013449*, const RuntimeMethod*))Enumerator_Dispose_mD9DC3E3C3697830A4823047AB29A77DBBB5ED419_gshared)(__this, method);
+}
+// T System.Collections.Generic.List`1/Enumerator<Shared.Model.UserInfo>::get_Current()
+inline UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* Enumerator_get_Current_m15E8F4594B9E2DCE2A918F7988FCCF8477306FB6_inline (Enumerator_tB934DF31FB6ABCD8A1F0E7FE5316252637013449* __this, const RuntimeMethod* method)
+{
+	return ((  UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* (*) (Enumerator_tB934DF31FB6ABCD8A1F0E7FE5316252637013449*, const RuntimeMethod*))Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline)(__this, method);
+}
+// System.Void Shared.Model.Messages.MessageBase::Serialize(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase_Serialize_m25E4B61D72E266DF9F85BFBE203C1D33842D9D3A (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.List`1/Enumerator<Shared.Model.UserInfo>::MoveNext()
+inline bool Enumerator_MoveNext_m0926F1FD27D840926344CBBAFBED8159E54F11D6 (Enumerator_tB934DF31FB6ABCD8A1F0E7FE5316252637013449* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_tB934DF31FB6ABCD8A1F0E7FE5316252637013449*, const RuntimeMethod*))Enumerator_MoveNext_mE921CC8F29FBBDE7CC3209A0ED0D921D58D00BCB_gshared)(__this, method);
+}
+// System.Version Shared.Model.Messages.MessageBase::get_ApiVersion()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, const RuntimeMethod* method) ;
+// System.Int32 System.Version::get_Major()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline (Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* __this, const RuntimeMethod* method) ;
+// System.Int32 System.Version::get_Minor()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline (Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* __this, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.ChannelInfo::get_IsSilenced()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ChannelInfo_get_IsSilenced_m05466334FB3867945429F1B26F8349C05D2B3811_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) ;
+// System.String Shared.Extensions.BinaryReaderExtensions::ReadString(System.IO.BinaryReader,System.Text.Encoding)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0 (BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___self0, Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___encoding1, const RuntimeMethod* method) ;
+// System.Guid System.Guid::Parse(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t Guid_Parse_mC068B0047F86921D817F600C75C6EBFE15A461D0 (String_t* ___input0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.ChannelInfo::set_Id(System.Guid)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ChannelInfo_set_Id_m77556E976EE4A2EBFA3B7A703506C36B41AB9AAB_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, Guid_t ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.ChannelInfo::set_Name(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ChannelInfo_set_Name_m002EB4443BBB03ABA68A950FE566F58FAF879215_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.ChannelInfo::set_IsDefault(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ChannelInfo_set_IsDefault_mCB940B5A025AA671AC33C8AC23660AC41B5FEBDF_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.ChannelInfo::set_IsMember(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ChannelInfo_set_IsMember_mADE08C6F73F632D9E313C2F030990E7538D73EB6_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<Shared.Model.UserInfo>::Clear()
+inline void List_1_Clear_m237847992112D21710630CAE004AD199AB3367B6_inline (List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F*, const RuntimeMethod*))List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline)(__this, method);
+}
+// System.Void Shared.Model.UserInfo::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserInfo__ctor_m78DAB7BFA001CB3E262EFD24A96E69122F87AB66 (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.MessageBase::Deserialize(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase_Deserialize_mADBB2A7C037852480CF4823614C139E08714FA86 (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<Shared.Model.UserInfo>::Add(T)
+inline void List_1_Add_m30EE1211E8199C4A7E2CE1EAFE81904AD7595D22_inline (List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* __this, UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ___item0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F*, UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9*, const RuntimeMethod*))List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline)(__this, ___item0, method);
+}
+// System.Void Shared.Model.ChannelInfo::set_IsSilenced(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ChannelInfo_set_IsSilenced_m16B29B83C08D293CD614D33EA4C550399FD2D4A9_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<Shared.Model.UserInfo>::.ctor()
+inline void List_1__ctor_m5B36B03F30EFA564BFD92FB07A1521186230C973 (List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
+}
+// System.Void Shared.Model.Messages.MessageBase::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Extensions.BinaryWriterExtensions::Write(System.IO.BinaryWriter,System.Guid)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BinaryWriterExtensions_Write_mAE0A98D92B3FC7BF9E6CDD619EB84D85CABE6D59 (BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___self0, Guid_t ___id1, const RuntimeMethod* method) ;
+// System.String Shared.Model.UserInfo::get_Name()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* UserInfo_get_Name_m374BE2B99588DE9F7ACAB3D8AA9D03FF9EE908B7_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.UserInfo::get_DisplayId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* UserInfo_get_DisplayId_m6C78FCD0CB50F62C4AFB043A0C8FD419153F4DA6_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) ;
+// Shared.Model.Enums.UserType Shared.Model.UserInfo::get_UserType()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UserInfo_get_UserType_m5E8F70F2F02DC061FE01C8A7698A367D76B5510E_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) ;
+// System.String System.Enum::ToString()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741 (RuntimeObject* __this, const RuntimeMethod* method) ;
+// System.Collections.Generic.List`1<Shared.Model.Messages.Client.MetadataEntry> Shared.Model.UserInfo::get_Metadata()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* UserInfo_get_Metadata_m526374F2BCA2C8C1D00FE38183BEE0B47860126A_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) ;
+// System.Int32 System.Collections.Generic.List`1<Shared.Model.Messages.Client.MetadataEntry>::get_Count()
+inline int32_t List_1_get_Count_m1E3AA04F915BC75287811CE259E4429F339AF184_inline (List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t886246011BAE7A0AB856D01F666CFC15205246CC*, const RuntimeMethod*))List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline)(__this, method);
+}
+// System.Collections.Generic.List`1/Enumerator<T> System.Collections.Generic.List`1<Shared.Model.Messages.Client.MetadataEntry>::GetEnumerator()
+inline Enumerator_tA2AD88F944E684DEE338468022D626FC5413F35B List_1_GetEnumerator_mDAFF2225B68FADAB34E9E26941C3083672CDD180 (List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_tA2AD88F944E684DEE338468022D626FC5413F35B (*) (List_1_t886246011BAE7A0AB856D01F666CFC15205246CC*, const RuntimeMethod*))List_1_GetEnumerator_mD8294A7FA2BEB1929487127D476F8EC1CDC23BFC_gshared)(__this, method);
+}
+// System.Void System.Collections.Generic.List`1/Enumerator<Shared.Model.Messages.Client.MetadataEntry>::Dispose()
+inline void Enumerator_Dispose_m36977AB7C89D3B0937249FED019BB6F4DA835F71 (Enumerator_tA2AD88F944E684DEE338468022D626FC5413F35B* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_tA2AD88F944E684DEE338468022D626FC5413F35B*, const RuntimeMethod*))Enumerator_Dispose_mD9DC3E3C3697830A4823047AB29A77DBBB5ED419_gshared)(__this, method);
+}
+// T System.Collections.Generic.List`1/Enumerator<Shared.Model.Messages.Client.MetadataEntry>::get_Current()
+inline MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* Enumerator_get_Current_m8F3C45D4CD9B4A311A2CB4D86174F7B2C936F35C_inline (Enumerator_tA2AD88F944E684DEE338468022D626FC5413F35B* __this, const RuntimeMethod* method)
+{
+	return ((  MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* (*) (Enumerator_tA2AD88F944E684DEE338468022D626FC5413F35B*, const RuntimeMethod*))Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline)(__this, method);
+}
+// System.String Shared.Model.Messages.Client.MetadataEntry::get_Key()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* MetadataEntry_get_Key_mDB677ABE819EB16C8EE171E00E2F6FCA204AF498_inline (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.MetadataEntry::get_Value()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* MetadataEntry_get_Value_m3F469AFB521823882645D9D33DA396B413878133_inline (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.List`1/Enumerator<Shared.Model.Messages.Client.MetadataEntry>::MoveNext()
+inline bool Enumerator_MoveNext_m27486D34B62FACB19A5B90701C0398D6B3DF3ADC (Enumerator_tA2AD88F944E684DEE338468022D626FC5413F35B* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_tA2AD88F944E684DEE338468022D626FC5413F35B*, const RuntimeMethod*))Enumerator_MoveNext_mE921CC8F29FBBDE7CC3209A0ED0D921D58D00BCB_gshared)(__this, method);
+}
+// System.Guid Shared.Extensions.BinaryReaderExtensions::ReadGuid(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t BinaryReaderExtensions_ReadGuid_m279BF5C77D2FCFA274DBB840E76E205E38E80842 (BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___self0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.UserInfo::set_Id(System.Guid)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UserInfo_set_Id_m3DF75BBEE27E6D8782DE544C9F740F2A9727DBDB_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, Guid_t ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.UserInfo::set_Name(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UserInfo_set_Name_m3CFFB570B5D9593C43EBA51FC69F69174C44BE0D_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.UserInfo::set_DisplayId(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UserInfo_set_DisplayId_m09B9B558C57515A29655ED3BF11EC6A9CBE24949_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___handle0, const RuntimeMethod* method) ;
+// System.Object System.Enum::Parse(System.Type,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Enum_Parse_m2846B01D5DEA00E4674AED09DE0B2E59ECEED61F (Type_t* ___enumType0, String_t* ___value1, const RuntimeMethod* method) ;
+// System.Void Shared.Model.UserInfo::set_UserType(Shared.Model.Enums.UserType)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UserInfo_set_UserType_m70F2E6066670E2ADDEF5B69EE657C236052E76F1_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.MetadataEntry::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetadataEntry__ctor_m254F7596789A2F3C68A024269F09ADCB2D1F3BD7 (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.MetadataEntry::set_Key(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MetadataEntry_set_Key_m5D276C1CA6FC000A0CC807D8DCE92B40C5ED3027_inline (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.MetadataEntry::set_Value(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MetadataEntry_set_Value_m5D6CC9E8A98C4C93AC530ACDD2689F4C1AF95662_inline (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<Shared.Model.Messages.Client.MetadataEntry>::Add(T)
+inline void List_1_Add_mC6165BFE826C01CE0C81F27778F0A5EF0E997B07_inline (List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* __this, MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* ___item0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t886246011BAE7A0AB856D01F666CFC15205246CC*, MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B*, const RuntimeMethod*))List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline)(__this, ___item0, method);
+}
+// System.Void System.Collections.Generic.List`1<Shared.Model.Messages.Client.MetadataEntry>::.ctor()
+inline void List_1__ctor_mD9A26E298DB5671987176E589698800988875D17 (List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t886246011BAE7A0AB856D01F666CFC15205246CC*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
+}
+// System.Void System.Version::.ctor(System.Int32,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Version__ctor_m0871675040007535EA3D8083A4BEAE9DF8C92FF4 (Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* __this, int32_t ___major0, int32_t ___minor1, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.MessageBase::.ctor(System.Version)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase__ctor_mE97B1987263D35A4BA6400A0079418C6E6223B24 (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* ___apiVersion0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.MessageBase::set_ApiVersion(System.Version)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MessageBase_set_ApiVersion_m6ECF70F6C6A0D57DEE9DA68672E38F6B6AD994AE_inline (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Extensions.BinaryWriterExtensions::Write(System.IO.BinaryWriter,System.Version)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BinaryWriterExtensions_Write_m29D6D6C04D4F1B7E5A900DC1719F4CD165EDECCB (BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___self0, Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* ___version1, const RuntimeMethod* method) ;
+// System.Version Shared.Extensions.BinaryReaderExtensions::ReadVersion(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* BinaryReaderExtensions_ReadVersion_m046694328850802AC7BC6D058AEB6B7082E8B273 (BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___self0, const RuntimeMethod* method) ;
+// System.Byte[] Shared.Helpers.Serializer::Serialize(Shared.Model.Messages.MessageBase)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Serializer_Serialize_m892618DF7E61BAC4F4BF4C581FB4200824DBAB7F (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* ___message0, const RuntimeMethod* method) ;
+// System.String System.Convert::ToBase64String(System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Convert_ToBase64String_mD0680EF77270244071965AFA1207921C73EEA323 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___inArray0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.MessageContainer::set_Payload(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MessageContainer_set_Payload_mDC0B536CC444D7B1DE686D206B2A0CF253E55F8B_inline (MessageContainer_tD59BFAA33C30A20B40E7D81DD7524CED54448CD5* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Guid Shared.Model.Messages.Server.ServerAck::get_MessageId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ServerAck_get_MessageId_m47A008F55BC39E9D9BF39556B15F2D74C6BEFE17_inline (ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.MessageBase::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3 (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerAck::set_MessageId(System.Guid)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerAck_set_MessageId_mD7F00DA63B7CB824BEC9F3F1412CC6515C0FB195_inline (ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD* __this, Guid_t ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.MessageBase::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504 (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerChannelHistoryResponse::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerChannelHistoryResponse_get_ChannelName_mAE4EAD0A74A3229E74DE151E8E3DCE098B878AEB_inline (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84* __this, const RuntimeMethod* method) ;
+// System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerChatMessage> Shared.Model.Messages.Server.ServerChannelHistoryResponse::get_ChatMessages()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* ServerChannelHistoryResponse_get_ChatMessages_m0E07E4D17EBFFB0CBAAC8D6D3C3DFEC1993018AC_inline (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84* __this, const RuntimeMethod* method) ;
+// System.Int32 System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerChatMessage>::get_Count()
+inline int32_t List_1_get_Count_mA7126769409984440ECAB7C29543DA5C1708484F_inline (List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t8DA942F65C62914CA1740B0902D12FF382E68503*, const RuntimeMethod*))List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline)(__this, method);
+}
+// System.Collections.Generic.List`1/Enumerator<T> System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerChatMessage>::GetEnumerator()
+inline Enumerator_tA789125EFE25E20AA09CF5E871DFC101DE224DA8 List_1_GetEnumerator_m414B0F57641CABA64391C4A883E06816E0C7907E (List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_tA789125EFE25E20AA09CF5E871DFC101DE224DA8 (*) (List_1_t8DA942F65C62914CA1740B0902D12FF382E68503*, const RuntimeMethod*))List_1_GetEnumerator_mD8294A7FA2BEB1929487127D476F8EC1CDC23BFC_gshared)(__this, method);
+}
+// System.Void System.Collections.Generic.List`1/Enumerator<Shared.Model.Messages.Server.ServerChatMessage>::Dispose()
+inline void Enumerator_Dispose_m1960502A6656B75A8D154BC424746A16ADF8E0C1 (Enumerator_tA789125EFE25E20AA09CF5E871DFC101DE224DA8* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_tA789125EFE25E20AA09CF5E871DFC101DE224DA8*, const RuntimeMethod*))Enumerator_Dispose_mD9DC3E3C3697830A4823047AB29A77DBBB5ED419_gshared)(__this, method);
+}
+// T System.Collections.Generic.List`1/Enumerator<Shared.Model.Messages.Server.ServerChatMessage>::get_Current()
+inline ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* Enumerator_get_Current_m96D89338682F56F3F4BA6D003829A6A1ED64F6A8_inline (Enumerator_tA789125EFE25E20AA09CF5E871DFC101DE224DA8* __this, const RuntimeMethod* method)
+{
+	return ((  ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* (*) (Enumerator_tA789125EFE25E20AA09CF5E871DFC101DE224DA8*, const RuntimeMethod*))Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline)(__this, method);
+}
+// System.Boolean System.Collections.Generic.List`1/Enumerator<Shared.Model.Messages.Server.ServerChatMessage>::MoveNext()
+inline bool Enumerator_MoveNext_m127966C567B8145B817E7D36094E113B9F5F7637 (Enumerator_tA789125EFE25E20AA09CF5E871DFC101DE224DA8* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_tA789125EFE25E20AA09CF5E871DFC101DE224DA8*, const RuntimeMethod*))Enumerator_MoveNext_mE921CC8F29FBBDE7CC3209A0ED0D921D58D00BCB_gshared)(__this, method);
+}
+// System.Void Shared.Model.Messages.Server.ServerChannelHistoryResponse::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChannelHistoryResponse_set_ChannelName_m79260B46BBA8166BB7DE5F7FCF7C5A9DC43560A1_inline (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerChatMessage>::Clear()
+inline void List_1_Clear_mF3F5919D639A479175DA3BFB6AC1BBCB40429FAD_inline (List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t8DA942F65C62914CA1740B0902D12FF382E68503*, const RuntimeMethod*))List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline)(__this, method);
+}
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChatMessage__ctor_mE2BF8A17903E1862DFD52DCA628FAE1571B8FFAF (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerChatMessage>::Add(T)
+inline void List_1_Add_m37537B10AEE3A9EEBCFE71087C6EB4E500009BA3_inline (List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* __this, ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* ___item0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t8DA942F65C62914CA1740B0902D12FF382E68503*, ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228*, const RuntimeMethod*))List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline)(__this, ___item0, method);
+}
+// System.Void System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerChatMessage>::.ctor()
+inline void List_1__ctor_mF09EE7C1CC88003AF06B111AC805344639702BB2 (List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t8DA942F65C62914CA1740B0902D12FF382E68503*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
+}
+// System.String Shared.Model.Messages.Server.ServerChannelInfoResponse::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerChannelInfoResponse_get_ChannelName_m7A07C18D03406EA99E6E7592E47E0A748FD28B2C_inline (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, const RuntimeMethod* method) ;
+// System.Collections.Generic.List`1<Shared.Model.UserInfo> Shared.Model.Messages.Server.ServerChannelInfoResponse::get_Users()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* ServerChannelInfoResponse_get_Users_m113FE9E69865EF8D35F7367D30EB59A0EA0E4E04_inline (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, const RuntimeMethod* method) ;
+// System.Int32 Shared.Model.Messages.Server.ServerChannelInfoResponse::get_Page()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ServerChannelInfoResponse_get_Page_m3E80EAEECBE5AF427434032F45F6219A66E880FA_inline (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerChannelInfoResponse::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChannelInfoResponse_set_ChannelName_mF2C581C297BE55100691A98CB46F9A9B5EC02A33_inline (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerChannelInfoResponse::set_Page(System.Int32)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChannelInfoResponse_set_Page_m3F942C6E41A07B75FF56FF95F0DFB20722D58694_inline (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerChatMessage::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerChatMessage_get_ChannelName_m79C338376543C1D4CE5CD51F7A5C32798019CBDF_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) ;
+// System.Boolean System.String::IsNullOrEmpty(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478 (String_t* ___value0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerChatMessage::get_Content()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerChatMessage_get_Content_m8BF03BBB99F5D5AF9161225CF6B8142F29F03AAE_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) ;
+// System.Void System.ArgumentException::.ctor(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465 (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* __this, String_t* ___message0, const RuntimeMethod* method) ;
+// System.Guid Shared.Model.Messages.Server.ServerChatMessage::get_ApplicationId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ServerChatMessage_get_ApplicationId_mF587ED44919D6221BDCB0BCF662138979850FF29_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) ;
+// System.DateTime Shared.Model.Messages.Server.ServerChatMessage::get_SentAt()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ServerChatMessage_get_SentAt_mAE3209D0445FF8FD9C5F160008F89572AB8094B3_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) ;
+// System.Globalization.CultureInfo System.Globalization.CultureInfo::get_InvariantCulture()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6 (const RuntimeMethod* method) ;
+// System.String System.DateTime::ToString(System.String,System.IFormatProvider)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DateTime_ToString_m27637E1131A10BED8A95639D64339023D5EBBF00 (DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* __this, String_t* ___format0, RuntimeObject* ___provider1, const RuntimeMethod* method) ;
+// Shared.Model.UserInfo Shared.Model.Messages.Server.ServerChatMessage::get_FromUser()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ServerChatMessage_get_FromUser_m64903F0C4BFF74448522390E734BFE4962225752_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) ;
+// System.Guid Shared.Model.Messages.Server.ServerChatMessage::get_MessageId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ServerChatMessage_get_MessageId_m1A8EB7A56C2B32FA3BEB6CACBF563C715AE8600B_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::set_ApplicationId(System.Guid)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChatMessage_set_ApplicationId_mE5F761DCC8518CAFF43D43200F3C0E6F71B6B864_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, Guid_t ___value0, const RuntimeMethod* method) ;
+// System.DateTime System.DateTime::Parse(System.String,System.IFormatProvider,System.Globalization.DateTimeStyles)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D DateTime_Parse_m9FA53ACE6D7D7EDB34C808AA0856C9293D3C869C (String_t* ___s0, RuntimeObject* ___provider1, int32_t ___styles2, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::set_SentAt(System.DateTime)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChatMessage_set_SentAt_mB397231AFE720302020061ED2891C54910E2FC1F_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChatMessage_set_ChannelName_mD47BC7974FD8F3F512F8803725C6CF7C71630899_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::set_Content(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChatMessage_set_Content_m122D422C2ED4A19EB1B4583F4DE440616E75DDD0_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::set_FromUser(Shared.Model.UserInfo)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChatMessage_set_FromUser_mBC419C5C385C61F5F665869F9998DCBADA93097F_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::set_MessageId(System.Guid)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChatMessage_set_MessageId_m2C1B98E3C883AB7B481B5BF48535895E779B8338_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, Guid_t ___value0, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.Messages.Server.ServerDeleteChannelResponse::get_Success()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerDeleteChannelResponse_get_Success_mB45F92039D1FF8EEFED88DBA9747EDC56FB2C57C_inline (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerDeleteChannelResponse::get_Reason()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerDeleteChannelResponse_get_Reason_m4AEA2089A5D187A075ECA65BE83F0F71FFA73000_inline (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerDeleteChannelResponse::set_Success(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerDeleteChannelResponse_set_Success_m2E061B4330B0967475F450B8479F62695D6FB227_inline (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerDeleteChannelResponse::set_Reason(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerDeleteChannelResponse_set_Reason_mF1F4FD49D88BC650B8CB168F756012652EB4A8FA_inline (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.Messages.Server.ServerGenerateChannelResponse::get_Success()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerGenerateChannelResponse_get_Success_m33EF2CAC3D3A3F3FE2FA34F90FA8986701599F53_inline (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerGenerateChannelResponse::get_Reason()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerGenerateChannelResponse_get_Reason_m94D4CA761426F2FBCE3FB4D882F109628E11FF1B_inline (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, const RuntimeMethod* method) ;
+// Shared.Model.ChannelInfo Shared.Model.Messages.Server.ServerGenerateChannelResponse::get_ChannelInfo()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ServerGenerateChannelResponse_get_ChannelInfo_mB2E34FCA9842C377AB615CABD256AD35E1B205BA_inline (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerGenerateChannelResponse::set_Success(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerGenerateChannelResponse_set_Success_mB33158468D4222E17CEB9108EAED000CA5FBFB69_inline (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerGenerateChannelResponse::set_Reason(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerGenerateChannelResponse_set_Reason_m90158FDDA17EDE6B57110EC4723CFBA864BF332B_inline (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.ChannelInfo::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelInfo__ctor_mD12381B4306420C7014BB836CF0B2CDE4410327C (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerGenerateChannelResponse::set_ChannelInfo(Shared.Model.ChannelInfo)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerGenerateChannelResponse_set_ChannelInfo_m3A50CEFDC52B05540CAE630598BBF160788B972F_inline (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerGenerateChannelResponse::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerGenerateChannelResponse__ctor_m89EEDAF560359D6BB694A5ADCA14462346237E38 (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerGoodbye::set_AllowAutoReconnect(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerGoodbye_set_AllowAutoReconnect_mC69F32F1C87102C4700797783E4B7D05A659BB20_inline (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerGoodbye::set_Reason(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerGoodbye_set_Reason_m8AAE1B7D0129BB44982495F345342463229DC1DB_inline (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.Messages.Server.ServerGoodbye::get_AllowAutoReconnect()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerGoodbye_get_AllowAutoReconnect_m5C6E0944B9895728E19AA514BFE57D94C7F97475_inline (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerGoodbye::get_Reason()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerGoodbye_get_Reason_mAF7166FE635E202CC7E55E482743FAA3F4079D80_inline (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerHello::set_PublicKeyXml(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerHello_set_PublicKeyXml_m46890DA4916E8E84500D0677C61D8AAB819F8414_inline (ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerHello::get_PublicKeyXml()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerHello_get_PublicKeyXml_m277A37DC5A5CDB3A47016E727889257EC53B1DF1_inline (ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF* __this, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.Messages.Server.ServerJoinChannelResponse::get_Success()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerJoinChannelResponse_get_Success_m789FF56553A2E743D2AE35BB250E96CD2F6CB035_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerJoinChannelResponse::get_Reason()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerJoinChannelResponse_get_Reason_m8E867345F32506E0C6C9B5EF476C5045F91AEB44_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, const RuntimeMethod* method) ;
+// Shared.Model.ChannelInfo Shared.Model.Messages.Server.ServerJoinChannelResponse::get_ChannelInfo()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ServerJoinChannelResponse_get_ChannelInfo_m0F6BFE8C05B7550F3EB816A237F821D46C5F97D4_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.Messages.Server.ServerJoinChannelResponse::get_IsSilenced()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerJoinChannelResponse_get_IsSilenced_m6C908DF324277B6D8DF4F45C37078CBD32E208E4_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerJoinChannelResponse::set_Success(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_set_Success_m7EBFE99B02DEB46FE68BBBC63B28199A57B3E790_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerJoinChannelResponse::set_Reason(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_set_Reason_mA6AEBB31D4109462DFB0BE9E77A727041C9F656B_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerJoinChannelResponse::set_ChannelInfo(Shared.Model.ChannelInfo)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_set_ChannelInfo_m2B2351CE06BD315DBA2EA096348D793816C94BB5_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerJoinChannelResponse::set_IsSilenced(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_set_IsSilenced_mFD39F350E90716989DFC6D068B93CF7BB1F6F902_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.Messages.Server.ServerLeaveChannelResponse::get_Success()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerLeaveChannelResponse_get_Success_m780239A7B4861DA816714190322C251D813882A3_inline (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerLeaveChannelResponse::get_Reason()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerLeaveChannelResponse_get_Reason_m7AE5F48602EDD6A7EBB8EBCF18E25329563619DD_inline (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerLeaveChannelResponse::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerLeaveChannelResponse_get_ChannelName_m226DC5BB41157B4D805609ED2FF139BD66CBE8E9_inline (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerLeaveChannelResponse::set_Success(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerLeaveChannelResponse_set_Success_mAEDF6FED0B7DAB8217213461477A7341B472CE9A_inline (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerLeaveChannelResponse::set_Reason(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerLeaveChannelResponse_set_Reason_m88A8247449C974171B79B78A56804B44B523F63E_inline (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerLeaveChannelResponse::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerLeaveChannelResponse_set_ChannelName_m86075AE5B4623285F8CD49234812CDCCE7B1B9AE_inline (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.Messages.Server.ServerSetUsernameResponse::get_Success()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerSetUsernameResponse_get_Success_m990AE206B11CCB1DA172ACCFDB75D8297E390F0D_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerSetUsernameResponse::get_Reason()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerSetUsernameResponse_get_Reason_m8A824427CAD3C87C585F3276E6935BC74A6DEB1E_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerSetUsernameResponse::get_Username()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerSetUsernameResponse_get_Username_m909CCDBEDB05DCE93B73BA8BAB75921468C6C6F6_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerSetUsernameResponse::get_DisplayId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerSetUsernameResponse_get_DisplayId_m02DE178506215B960F88A29815D4D5E81C709F48_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerSetUsernameResponse::set_Success(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_set_Success_m711B4EB8B5C7366418608CF41144313407DB257B_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerSetUsernameResponse::set_Reason(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_set_Reason_mA065C9E13E090A964C2B2CF0C701F02A68227178_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerSetUsernameResponse::set_Username(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_set_Username_mF24E2AEA77A86FE08321D9198189B13EFDD0B649_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerSetUsernameResponse::set_DisplayId(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_set_DisplayId_m5DFBBFBC277EC99BFC83C6C0F9E3A6A7C3B73DA0_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerUserBanInfoMessage::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserBanInfoMessage_set_ChannelName_mE3170BC10267683E1E77DFAB1514154DBE6ACD1B_inline (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerUserBanInfoMessage::set_IsBanned(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserBanInfoMessage_set_IsBanned_mEA229DC3CFC4469939F4BDC95C247A0AA290E91B_inline (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerUserBanInfoMessage::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerUserBanInfoMessage_get_ChannelName_mD98E266378C60654774C9B3A7CE60CC342BFD0E5_inline (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.Messages.Server.ServerUserBanInfoMessage::get_IsBanned()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerUserBanInfoMessage_get_IsBanned_mA83E7B5B54C7E810C82E9F4F3F5179205CD5B22A_inline (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.Messages.Server.ServerUserInfoResponse::get_Success()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerUserInfoResponse_get_Success_mA988E53F3BEA08D6231129E3842CBE5D9D1B8BBC_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerUserInfoResponse::get_Reason()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerUserInfoResponse_get_Reason_m0F0F91173A4E5D7B8A512337D18C807FAE3FC40D_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerUserInfoResponse::get_Username()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerUserInfoResponse_get_Username_m2EE9766FD6F75B310CC2FB4014F7536FC4DE40C6_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerUserInfoResponse::get_UserDisplayId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerUserInfoResponse_get_UserDisplayId_m278BD56CED99473F211F7345A46EE818D693A77C_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerUserInfoResponse::set_Success(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserInfoResponse_set_Success_m1828707DA81789660D68ED0CD5DB6D9600E6E383_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerUserInfoResponse::set_Reason(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserInfoResponse_set_Reason_m954B5B1DF401FEAF4A5164A969C7459C406E151D_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerUserInfoResponse::set_Username(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserInfoResponse_set_Username_mE72A0B4C9F3AD19F577CE051D4E7DA666C6ADE9A_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerUserInfoResponse::set_UserDisplayId(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserInfoResponse_set_UserDisplayId_m0A31AD3F31C9FC080D6637F996B0FFF7570EE265_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerUserKickInfoMessage::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserKickInfoMessage_set_ChannelName_m79D86B8C66E9D6A20A71B60FA26512D7D70FE901_inline (ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerUserKickInfoMessage::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerUserKickInfoMessage_get_ChannelName_mF4E0EE967B59EF216DBCB15B25EA82C0F96A20B0_inline (ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerUserSilenceInfoMessage::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserSilenceInfoMessage_set_ChannelName_m8F87A9F2B85A8999BE3B042767591C0D63087296_inline (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerUserSilenceInfoMessage::set_IsSilenced(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserSilenceInfoMessage_set_IsSilenced_m6373F7486F8CEF54226143771DA2FCE2AFADDA2D_inline (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerUserSilenceInfoMessage::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerUserSilenceInfoMessage_get_ChannelName_mAA462B418DF77626DF2AEA23A5691983DC72B2F6_inline (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.Messages.Server.ServerUserSilenceInfoMessage::get_IsSilenced()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerUserSilenceInfoMessage_get_IsSilenced_m939E77E3EF8063D4C7B2A24AF1B1DCACCB1B41EC_inline (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, const RuntimeMethod* method) ;
+// System.Collections.Generic.List`1<Shared.Model.ChannelInfo> Shared.Model.Messages.Server.ServerWelcome::get_AvailableChannels()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* ServerWelcome_get_AvailableChannels_m6901781F101D534F2DF9B8A896184F0D6D1E5F71_inline (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<Shared.Model.ChannelInfo>::Add(T)
+inline void List_1_Add_mBC24219483DF86A377CF790F78E84AAA2E261AA8_inline (List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* __this, ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ___item0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E*, ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D*, const RuntimeMethod*))List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline)(__this, ___item0, method);
+}
+// System.Void Shared.Model.Messages.Server.ServerWelcome::set_DisplayId(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWelcome_set_DisplayId_m29CB66A5DDD016DFED59DBFC49F2175BC639BAB7_inline (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerWelcome/<>c__DisplayClass9_0::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass9_0__ctor_m8F807E4DDD0C803F47FF59EC97EECFC4A1452CC4 (U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0* __this, const RuntimeMethod* method) ;
+// System.Int32 System.Collections.Generic.List`1<Shared.Model.ChannelInfo>::get_Count()
+inline int32_t List_1_get_Count_m41A1A280A90CDD2FF5369CBCCDE128F0D949340E_inline (List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E*, const RuntimeMethod*))List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline)(__this, method);
+}
+// System.Void System.Action`1<Shared.Model.ChannelInfo>::.ctor(System.Object,System.IntPtr)
+inline void Action_1__ctor_m54C7EAAF84A79EA398A7C1741A21D138B4B282B6 (Action_1_tC5BDFB33E45C55C5BF271D7B2B7FA2ED6B37BC95* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_tC5BDFB33E45C55C5BF271D7B2B7FA2ED6B37BC95*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared)(__this, ___object0, ___method1, method);
+}
+// System.Void System.Collections.Generic.List`1<Shared.Model.ChannelInfo>::ForEach(System.Action`1<T>)
+inline void List_1_ForEach_m8EF640F53D837C7DCFC9C1E792F9092DDF4A16F1 (List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* __this, Action_1_tC5BDFB33E45C55C5BF271D7B2B7FA2ED6B37BC95* ___action0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E*, Action_1_tC5BDFB33E45C55C5BF271D7B2B7FA2ED6B37BC95*, const RuntimeMethod*))List_1_ForEach_m47052B1B7C82747D3D5D2CAD15A30DB9AB95FF68_gshared)(__this, ___action0, method);
+}
+// System.String Shared.Model.Messages.Server.ServerWelcome::get_DisplayId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerWelcome_get_DisplayId_m77CD5819BC8B8B38C9220E49A53C9D878E12ED78_inline (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<Shared.Model.ChannelInfo>::.ctor()
+inline void List_1__ctor_m9786BFFE0E22827FF4FF8973B28601227FDCD678 (List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
+}
+// System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerWhisperMessage> Shared.Model.Messages.Server.ServerWhisperHistoryResponse::get_WhisperMessages()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* ServerWhisperHistoryResponse_get_WhisperMessages_mBAACD5CA750A49981447CF02CABEC6FC89B5BADF_inline (ServerWhisperHistoryResponse_t3C204ED03487299061687C278E0908A6DC50461B* __this, const RuntimeMethod* method) ;
+// System.Int32 System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerWhisperMessage>::get_Count()
+inline int32_t List_1_get_Count_m498C123898D7438646804D87BBC592DAD19FE5D4_inline (List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* __this, const RuntimeMethod* method)
+{
+	return ((  int32_t (*) (List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932*, const RuntimeMethod*))List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline)(__this, method);
+}
+// System.Collections.Generic.List`1/Enumerator<T> System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerWhisperMessage>::GetEnumerator()
+inline Enumerator_t02D474AE6B53F6572BC93EFC95B43CA65595DCAA List_1_GetEnumerator_mE88440C080D5F6F9B01DE98419A5AD04C7FEEF6A (List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_t02D474AE6B53F6572BC93EFC95B43CA65595DCAA (*) (List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932*, const RuntimeMethod*))List_1_GetEnumerator_mD8294A7FA2BEB1929487127D476F8EC1CDC23BFC_gshared)(__this, method);
+}
+// System.Void System.Collections.Generic.List`1/Enumerator<Shared.Model.Messages.Server.ServerWhisperMessage>::Dispose()
+inline void Enumerator_Dispose_m46EE93256127A8FB0CB4C5851A684CBDD05A79EC (Enumerator_t02D474AE6B53F6572BC93EFC95B43CA65595DCAA* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_t02D474AE6B53F6572BC93EFC95B43CA65595DCAA*, const RuntimeMethod*))Enumerator_Dispose_mD9DC3E3C3697830A4823047AB29A77DBBB5ED419_gshared)(__this, method);
+}
+// T System.Collections.Generic.List`1/Enumerator<Shared.Model.Messages.Server.ServerWhisperMessage>::get_Current()
+inline ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* Enumerator_get_Current_mB9E27EE40DC0B9DC5176E20ABB5014024A9E1DDE_inline (Enumerator_t02D474AE6B53F6572BC93EFC95B43CA65595DCAA* __this, const RuntimeMethod* method)
+{
+	return ((  ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* (*) (Enumerator_t02D474AE6B53F6572BC93EFC95B43CA65595DCAA*, const RuntimeMethod*))Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline)(__this, method);
+}
+// System.Boolean System.Collections.Generic.List`1/Enumerator<Shared.Model.Messages.Server.ServerWhisperMessage>::MoveNext()
+inline bool Enumerator_MoveNext_mB36DB6AF0688A99DF0EB43402CECDA6E5935CC02 (Enumerator_t02D474AE6B53F6572BC93EFC95B43CA65595DCAA* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_t02D474AE6B53F6572BC93EFC95B43CA65595DCAA*, const RuntimeMethod*))Enumerator_MoveNext_mE921CC8F29FBBDE7CC3209A0ED0D921D58D00BCB_gshared)(__this, method);
+}
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWhisperMessage__ctor_m628B53F13229878C0519DA3FBA72A8F26CA1E4A9 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerWhisperMessage>::Add(T)
+inline void List_1_Add_m0AD86A16AC7D519DF5E3D3C62A2718C4ED9DEB59_inline (List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* __this, ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* ___item0, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932*, ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70*, const RuntimeMethod*))List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline)(__this, ___item0, method);
+}
+// System.Void System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerWhisperMessage>::.ctor()
+inline void List_1__ctor_mE2E7CA6FB129A5C9C0E3E08DFC0CA5532DA7849E (List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* __this, const RuntimeMethod* method)
+{
+	((  void (*) (List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932*, const RuntimeMethod*))List_1__ctor_m7F078BB342729BDF11327FD89D7872265328F690_gshared)(__this, method);
+}
+// System.DateTime Shared.Model.Messages.Server.ServerWhisperMessage::get_SentAt()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ServerWhisperMessage_get_SentAt_mF8601069880AE277FDC82732C2CA0B792D74F932_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) ;
+// Shared.Model.UserInfo Shared.Model.Messages.Server.ServerWhisperMessage::get_ToUser()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ServerWhisperMessage_get_ToUser_m3D09C8545AC44482A936E2F61CCB269620E3F068_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) ;
+// Shared.Model.UserInfo Shared.Model.Messages.Server.ServerWhisperMessage::get_FromUser()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ServerWhisperMessage_get_FromUser_mD2CC73EE0208C7090E4E5B5BE9FCFD0437F4AD9F_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Server.ServerWhisperMessage::get_Content()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerWhisperMessage_get_Content_m3010A8746113A5689C8E64B2070BBBCA9C8CBA27_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) ;
+// System.Guid Shared.Model.Messages.Server.ServerWhisperMessage::get_MessageId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ServerWhisperMessage_get_MessageId_m89910D1E0FB50185C3DFA9157E0B9070BBA20C7A_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.Messages.Server.ServerWhisperMessage::get_IsNew()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerWhisperMessage_get_IsNew_m1132622812EC6B4F9A087AF6D27FD99F50006C20_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::set_SentAt(System.DateTime)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_SentAt_m6DF19D4A9F94387F83093C58A314C1FC794F6B07_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::set_ToUser(Shared.Model.UserInfo)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_ToUser_m28F459FBD437A2C83D96AB3EA343F5862C8DE370_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::set_FromUser(Shared.Model.UserInfo)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_FromUser_mA8AD58B9C3368073682AC48EBF7536B1C5774E14_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::set_Content(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_Content_m7A6013B445D1D50DB1D15D627A57DCEA9779A252_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::set_MessageId(System.Guid)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_MessageId_m895CE70D6D57BD435D188E6E4C905C26D653C441_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, Guid_t ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::set_IsNew(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_IsNew_mF58BE8EF5671B0E883BCC5C8FC721780BE8D35C8_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientChannelHistoryRequest::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChannelHistoryRequest_set_ChannelName_mA8C959C849305D58D638E210B07B22AF9993A6E8_inline (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientChannelHistoryRequest::set_MaxMessages(System.Int32)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChannelHistoryRequest_set_MaxMessages_mC06F6A063026DD195E45126E1214176E02230BA8_inline (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.DateTime Shared.Extensions.BinaryReaderExtensions::ReadDateTime(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D BinaryReaderExtensions_ReadDateTime_m0ECD65434537D0DB30BDA081A5954EFD18982311 (BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___self0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientChannelHistoryRequest::set_MessagesOlderThan(System.DateTime)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChannelHistoryRequest_set_MessagesOlderThan_m44A3F6DDA3827F84C66CC03E1A214E63494B6892_inline (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientMessageBase::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612 (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientChannelHistoryRequest::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientChannelHistoryRequest_get_ChannelName_m01CCE27F6A63842B4A2E5F9AB59821FCF534A33C_inline (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, const RuntimeMethod* method) ;
+// System.Int32 Shared.Model.Messages.Client.ClientChannelHistoryRequest::get_MaxMessages()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ClientChannelHistoryRequest_get_MaxMessages_mB4988E0170F17347C5819CD923842F9EA34071B6_inline (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, const RuntimeMethod* method) ;
+// System.DateTime Shared.Model.Messages.Client.ClientChannelHistoryRequest::get_MessagesOlderThan()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ClientChannelHistoryRequest_get_MessagesOlderThan_mD0F87D3BD22BFEF78F666FDABBA8B588C995DC4F_inline (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Extensions.BinaryWriterExtensions::Write(System.IO.BinaryWriter,System.DateTime)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BinaryWriterExtensions_Write_m2B7C6587C410CFB5CD5C16C4F0BDD1695F553E48 (BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___self0, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___time1, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientMessageBase::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientMessageBase::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74 (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientChannelInfoRequest::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientChannelInfoRequest_get_ChannelName_m501FB80A40AE993A6FE1846B59A38BB9D9E2F2D9_inline (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, const RuntimeMethod* method) ;
+// System.Int32 Shared.Model.Messages.Client.ClientChannelInfoRequest::get_Page()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ClientChannelInfoRequest_get_Page_m9C13B9C8D27F3615A44DC8183ECBCB7CBB613C15_inline (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientChannelInfoRequest::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChannelInfoRequest_set_ChannelName_m1F165E6582F4620F743C5DB3C5A8D5D589816FCB_inline (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientChannelInfoRequest::set_Page(System.Int32)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChannelInfoRequest_set_Page_mC7CAB8007E8882726542F296E67E253F3CF62F5B_inline (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, int32_t ___value0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientChatMessage::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientChatMessage_get_ChannelName_mD717ED332150A5188A69ECD7959D52DBBEEFB69A_inline (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientChatMessage::get_Content()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientChatMessage_get_Content_m28CF2DDA46D4100FA3BB86C0300A67E98DD5E7DB_inline (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, const RuntimeMethod* method) ;
+// System.Int32 System.String::get_Length()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientChatMessage::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChatMessage_set_ChannelName_m1953BCC0B9CCB8B53C8AF5997854A2AB5360740D_inline (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientChatMessage::set_Content(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChatMessage_set_Content_m06B51D4ACEC7CE083039D937A42BBCAD2DCB5E11_inline (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientCredentialsResponse::set_ApplicationId(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientCredentialsResponse_set_ApplicationId_m03ECE4AC32D27C79D0B6D2F1FBA4516E427FDC79_inline (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientCredentialsResponse::set_ApplicationSecret(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientCredentialsResponse_set_ApplicationSecret_m24A3B673122A6C619AC2EBA9450B8DCC62EC86DE_inline (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientCredentialsResponse::get_ApplicationId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientCredentialsResponse_get_ApplicationId_m78B315FC00CA3EED59535BEF1ED054E28CF76CA3_inline (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientCredentialsResponse::get_ApplicationSecret()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientCredentialsResponse_get_ApplicationSecret_mA7651FA5E5396EBD751DC01B32EBFD582609B337_inline (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientDeleteChannelRequest::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientDeleteChannelRequest_get_ChannelName_mDFF3A94F4E710B7C1CF672343D8CD6FB59590672_inline (ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientDeleteChannelRequest::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientDeleteChannelRequest_set_ChannelName_m51171CE8391A4A52BA2961D90033D425F1347D2E_inline (ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientEncryptedSymmetricKey::set_EncryptedSymmetricKey(System.Byte[])
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientEncryptedSymmetricKey_set_EncryptedSymmetricKey_mE6E006FA5D721FE4379BDFEA89305C2B6A4EA101_inline (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientEncryptedSymmetricKey::set_EncryptedSymmetricIV(System.Byte[])
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientEncryptedSymmetricKey_set_EncryptedSymmetricIV_m069B3C9B58143B6B3A67B921FA208B6A473BAC7B_inline (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___value0, const RuntimeMethod* method) ;
+// System.Byte[] Shared.Model.Messages.Client.ClientEncryptedSymmetricKey::get_EncryptedSymmetricKey()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ClientEncryptedSymmetricKey_get_EncryptedSymmetricKey_mD4B3917695097E3DE008218432016D51169074D9_inline (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, const RuntimeMethod* method) ;
+// System.Byte[] Shared.Model.Messages.Client.ClientEncryptedSymmetricKey::get_EncryptedSymmetricIV()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ClientEncryptedSymmetricKey_get_EncryptedSymmetricIV_m4E89819C4FFC8700D77DBDD83829212698CCEE31_inline (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, const RuntimeMethod* method) ;
+// System.DateTime Shared.Model.Messages.Client.ClientGenerateChannelRequest::get_ChannelExpiration()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ClientGenerateChannelRequest_get_ChannelExpiration_m04A5F4D5F82E3694729F555A5EC2F203E8724610_inline (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientGenerateChannelRequest::set_ChannelExpiration(System.DateTime)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientGenerateChannelRequest_set_ChannelExpiration_m07023AFFC28986D6C55073301BDF16DF199290EF_inline (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___value0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientGenerateNamedChannelRequest::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientGenerateNamedChannelRequest_get_ChannelName_mAC3C9EB8BA98B5D33EC44018D90C1E86FEF05B0C_inline (ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientGenerateChannelRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientGenerateChannelRequest_SerializeInternal_m9DD769ABEAD35836EBD84D986F4F928B056ECE14 (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientGenerateNamedChannelRequest::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientGenerateNamedChannelRequest_set_ChannelName_m94D60A9457E340C099D6F35C4DBD5ACDACE55C21_inline (ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientGenerateChannelRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientGenerateChannelRequest_DeserializeInternal_m0E67BE68482CD9C807AEE9BF194CA35111E99334 (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientGenerateChannelRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientGenerateChannelRequest__ctor_m4C48457ECCAAB0D6AE1012BACD956508658E7D24 (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientJoinChannelRequest::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientJoinChannelRequest_get_ChannelName_m0D940E6EFDD5F4CCB3E5484C96A4DB1DDADDC857_inline (ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientJoinChannelRequest::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientJoinChannelRequest_set_ChannelName_mEFF4D865F84CABFEB38FC2F7A23721A84FA43C1F_inline (ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientLeaveChannelRequest::get_ChannelName()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientLeaveChannelRequest_get_ChannelName_m29A0265F528B0B86DC971370FBB7BD52CB417663_inline (ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientLeaveChannelRequest::set_ChannelName(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientLeaveChannelRequest_set_ChannelName_mD1B8BAF5032CD98DB02F454D05C34FAFFF86938F_inline (ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Guid Shared.Model.Messages.Client.ClientMessageBase::get_MessageId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ClientMessageBase_get_MessageId_mF1DE89A69738618D0730BF350C854159A9AFABB3_inline (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.Messages.Client.ClientMessageBase::get_IsAckRequested()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ClientMessageBase_get_IsAckRequested_mAB8499264F97EB309BC66D8C12373C97DF6DC1A4_inline (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientMessageBase::set_MessageId(System.Guid)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientMessageBase_set_MessageId_mCC64922B903E9F18D38649B0D7B9F384D97DDA97_inline (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, Guid_t ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientMessageBase::set_IsAckRequested(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientMessageBase_set_IsAckRequested_m86508E23708FFF9A63DB5041DCC937C88EFDCDDA_inline (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.Guid System.Guid::NewGuid()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t Guid_NewGuid_m1F4894E8DC089811D6252148AD5858E58D43A7BD (const RuntimeMethod* method) ;
+// System.Guid Shared.Model.Messages.Client.ClientReportChatMessageRequest::get_ReportedMessageId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ClientReportChatMessageRequest_get_ReportedMessageId_mA0117496FA24766BB754C985D67F37566E9A52EE_inline (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientReportChatMessageRequest::get_ReportDescription()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientReportChatMessageRequest_get_ReportDescription_m0E46E05859F06F698355B93EAAC422873AF9C2A9_inline (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientReportChatMessageRequest::set_ReportedMessageId(System.Guid)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientReportChatMessageRequest_set_ReportedMessageId_m849B9480D6F349DA49D8EF56010360F10D49DAC9_inline (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, Guid_t ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientReportChatMessageRequest::set_ReportDescription(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientReportChatMessageRequest_set_ReportDescription_m08EAFD4AC9DD73B0100EE0D8A352E65EFAA7CA40_inline (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Collections.Generic.List`1<Shared.Model.Messages.Client.MetadataEntry> Shared.Model.Messages.Client.ClientSetMetadataRequest::get_Metadata()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* ClientSetMetadataRequest_get_Metadata_mDD15C1FB5D5FB7EB7F899990DD0E7820F6606BD6_inline (ClientSetMetadataRequest_t1A1F337DD916FC73B25B69EAB9C9301E83C66E97* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.MessageBase::Validate()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase_Validate_m28575016AD32EE4EB34793A219CB3E8CDF6273F9 (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientSetUsernameRequest::get_Username()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientSetUsernameRequest_get_Username_mC3980409F8BCDB0C35F1AD2BAF100C1919F8B834_inline (ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientSetUsernameRequest::set_Username(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientSetUsernameRequest_set_Username_m07B07AC3A811EFC4D92A7663C4767A933521585C_inline (ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Boolean System.Text.RegularExpressions.Regex::IsMatch(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Regex_IsMatch_m7E96E666FBE7259D7638A3A6A21BE824D2406F49 (Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* __this, String_t* ___input0, const RuntimeMethod* method) ;
+// System.Void System.Text.RegularExpressions.Regex::.ctor(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Regex__ctor_m082970AA73B8236360F0CA651FA24A8D1EBF89CD (Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* __this, String_t* ___pattern0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientUserInfoRequest::get_UserDisplayId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientUserInfoRequest_get_UserDisplayId_m43FE87F7BBF2C6AD5B32717F869D7994899D04DC_inline (ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientUserInfoRequest::set_UserDisplayId(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientUserInfoRequest_set_UserDisplayId_m1E27BE3D35F8FE3351F334BBBCFF3E652D249391_inline (ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientUserInfoResponse::set_UniqueUserId(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientUserInfoResponse_set_UniqueUserId_m5FEB9BB868024AA02C278B6829827B8AE40D5AA0_inline (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientUserInfoResponse::set_Username(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientUserInfoResponse_set_Username_m987291549B67C0C623D3B0E1C487B4808BD10660_inline (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientUserInfoResponse::get_UniqueUserId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientUserInfoResponse_get_UniqueUserId_mE1A9BECAB6685ED1AC26ED48286D936DD81F4C9C_inline (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, const RuntimeMethod* method) ;
+// System.Boolean System.String::IsNullOrWhiteSpace(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool String_IsNullOrWhiteSpace_m42E1F3B2C358068D645E46F01CF1834DC77A5A10 (String_t* ___value0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientUserInfoResponse::get_Username()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientUserInfoResponse_get_Username_m8D6E7802903CE60B7FB015508CC6ECE69D4F657A_inline (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientWhisperHistoryRequest::set_UniqueUserId(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientWhisperHistoryRequest_set_UniqueUserId_m2E53ED33F67DDE64335C67F0611B1B3AFB6FA2C1_inline (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientWhisperHistoryRequest::set_NewMessagesOnly(System.Boolean)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientWhisperHistoryRequest_set_NewMessagesOnly_mB61EDD521CC236C5D0B64FD7988E20DF9E2511F3_inline (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, bool ___value0, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientWhisperHistoryRequest::get_UniqueUserId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientWhisperHistoryRequest_get_UniqueUserId_m08EE94AFE5E4668DFF0BA0D2E89BECFFB7D038E5_inline (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, const RuntimeMethod* method) ;
+// System.Boolean Shared.Model.Messages.Client.ClientWhisperHistoryRequest::get_NewMessagesOnly()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ClientWhisperHistoryRequest_get_NewMessagesOnly_m15A1B0900F0B6943A362D2A906ADB631D23FF9B3_inline (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientWhisperMessage::get_Recipient()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientWhisperMessage_get_Recipient_mCEC5E91B831855739400F1CA301F6908A212970E_inline (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, const RuntimeMethod* method) ;
+// System.String Shared.Model.Messages.Client.ClientWhisperMessage::get_Content()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientWhisperMessage_get_Content_mEE0A6D9E91CA1BD0B06CCCC259589690DBAAB9A8_inline (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientWhisperMessage::set_Recipient(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientWhisperMessage_set_Recipient_m0AE04D55D676A89FF70A2AC4DB31B997AB1D39CE_inline (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientWhisperMessage::set_Content(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientWhisperMessage_set_Content_mFFBF48E8F98FB5B59F850DF117ED90C6120A2CDF_inline (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, String_t* ___value0, const RuntimeMethod* method) ;
+// System.Guid Shared.Model.Messages.Client.ClientWhisperMessageReceivedRequest::get_ReceivedMessageId()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ClientWhisperMessageReceivedRequest_get_ReceivedMessageId_m2A754B7FE40404C014B40D1F7F713FCF74D07B17_inline (ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740* __this, const RuntimeMethod* method) ;
+// System.Void Shared.Model.Messages.Client.ClientWhisperMessageReceivedRequest::set_ReceivedMessageId(System.Guid)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientWhisperMessageReceivedRequest_set_ReceivedMessageId_m6E6027DEC3E619357AE1F02B33551883DFDEE0E0_inline (ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740* __this, Guid_t ___value0, const RuntimeMethod* method) ;
+// System.Void System.IO.MemoryStream::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryStream__ctor_m8F3BAE0B48E65BAA13C52FB020E502B3EA22CA6B (MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* __this, const RuntimeMethod* method) ;
+// System.Void System.Security.Cryptography.CryptoStream::.ctor(System.IO.Stream,System.Security.Cryptography.ICryptoTransform,System.Security.Cryptography.CryptoStreamMode)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CryptoStream__ctor_mFCB7E1F2B96287E968978AC12DC1B1F4E44851B6 (CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* __this, Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* ___stream0, RuntimeObject* ___transform1, int32_t ___mode2, const RuntimeMethod* method) ;
+// System.Void System.IO.BinaryWriter::.ctor(System.IO.Stream)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BinaryWriter__ctor_mF2F1235E378C3EC493A8C816597BCEB4205A9CA0 (BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* __this, Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* ___output0, const RuntimeMethod* method) ;
+// System.Void System.IO.MemoryStream::.ctor(System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MemoryStream__ctor_m662CA0D5A0004A2E3B475FE8DCD687B654870AA2 (MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___buffer0, const RuntimeMethod* method) ;
+// System.Void System.IO.BinaryReader::.ctor(System.IO.Stream)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BinaryReader__ctor_m898732FE0DBEDD480B24F6DE45A9AC696E44CC0F (BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* __this, Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* ___input0, const RuntimeMethod* method) ;
+// System.Void System.IO.StreamReader::.ctor(System.IO.Stream)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StreamReader__ctor_mAFA827D6D825FEC2C29C73B65C2DD1AB9076DEC7 (StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B* __this, Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* ___stream0, const RuntimeMethod* method) ;
+// System.Security.Cryptography.RSAEncryptionPadding System.Security.Cryptography.RSAEncryptionPadding::get_OaepSHA1()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09* RSAEncryptionPadding_get_OaepSHA1_m511192522D0CC70E9E06473CCB1040AE5DEBB44F_inline (const RuntimeMethod* method) ;
+// System.Security.Cryptography.Aes System.Security.Cryptography.Aes::Create()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* Aes_Create_m8E61A098683C7BBB8ADF0D030CA032317AE6F890 (const RuntimeMethod* method) ;
+// System.Byte[] Shared.Helpers.Crypto::DecryptSymmetricBase(System.Security.Cryptography.Aes,System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Crypto_DecryptSymmetricBase_m74EC353E167405F37C54A46B4F3E2A2E7B9B2610 (Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* ___aesKey0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data1, const RuntimeMethod* method) ;
+// System.String Shared.Helpers.Crypto::DecryptSymmetricBaseLegacy(System.Security.Cryptography.Aes,System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Crypto_DecryptSymmetricBaseLegacy_mEC81579D015B83C2CD686346BA8E56EF9C00C28A (Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* ___aesKey0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data1, const RuntimeMethod* method) ;
+// System.Void System.Security.Cryptography.RSACryptoServiceProvider::.ctor(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void RSACryptoServiceProvider__ctor_m74A4B904FEAADB8D68D54E0DD680AE532042FFE9 (RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C* __this, int32_t ___dwKeySize0, const RuntimeMethod* method) ;
+// System.Byte[] Shared.Helpers.Crypto::EncryptSymmetricBase(System.Security.Cryptography.Aes,System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Crypto_EncryptSymmetricBase_m5D0E69CF21320D893BFEFABE80FFB4D96347255D (Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* ___aesKey0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data1, const RuntimeMethod* method) ;
+// System.Void System.IO.BinaryWriter::.ctor(System.IO.Stream,System.Text.Encoding)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BinaryWriter__ctor_m2B32D5012023033323CE412C1093D5AA484EC052 (BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* __this, Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* ___output0, Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___encoding1, const RuntimeMethod* method) ;
+// System.Type System.Object::GetType()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3 (RuntimeObject* __this, const RuntimeMethod* method) ;
+// System.Void System.IO.BinaryReader::.ctor(System.IO.Stream,System.Text.Encoding)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BinaryReader__ctor_mD85F293A64917055AA78D504B87E5F7B81E4FD46 (BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* __this, Stream_tF844051B786E8F7F4244DBD218D74E8617B9A2DE* ___input0, Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___encoding1, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.Dictionary`2<System.String,System.Reflection.ConstructorInfo>::ContainsKey(TKey)
+inline bool Dictionary_2_ContainsKey_m95A9788FAE23DF2F9045BA809CE298906CBE13EE (Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* __this, String_t* ___key0, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1*, String_t*, const RuntimeMethod*))Dictionary_2_ContainsKey_m703047C213F7AB55C9DC346596287773A1F670CD_gshared)(__this, ___key0, method);
+}
+// System.Void System.TypeLoadException::.ctor(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TypeLoadException__ctor_m8C6FC5CF78B256F19356A241115BF03E64B7C00A (TypeLoadException_t6333E3083F7BFF1A582969E6F67ACBA8B0035C32* __this, String_t* ___message0, const RuntimeMethod* method) ;
+// TValue System.Collections.Generic.Dictionary`2<System.String,System.Reflection.ConstructorInfo>::get_Item(TKey)
+inline ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* Dictionary_2_get_Item_m8178C7937BF2824B434F1E6FC42635E2235B17A5 (Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* __this, String_t* ___key0, const RuntimeMethod* method)
+{
+	return ((  ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* (*) (Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1*, String_t*, const RuntimeMethod*))Dictionary_2_get_Item_m4AAAECBE902A211BF2126E6AFA280AEF73A3E0D6_gshared)(__this, ___key0, method);
+}
+// System.Object System.Reflection.ConstructorInfo::Invoke(System.Object[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* ConstructorInfo_Invoke_m15FDF2B682BD01CC934BE4D314EF2193103CECFE (ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* __this, ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* ___parameters0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.String,System.Reflection.ConstructorInfo>::.ctor()
+inline void Dictionary_2__ctor_m338CB467B0CC6B188669AABC73F73EFBF0856963 (Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1*, const RuntimeMethod*))Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared)(__this, method);
+}
+// System.Reflection.ConstructorInfo System.Type::GetConstructor(System.Type[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554 (Type_t* __this, TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___types0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.String,System.Reflection.ConstructorInfo>::Add(TKey,TValue)
+inline void Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759 (Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* __this, String_t* ___key0, ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* ___value1, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1*, String_t*, ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB*, const RuntimeMethod*))Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1_gshared)(__this, ___key0, ___value1, method);
+}
+// System.Void System.Version::.ctor(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Version__ctor_m52D06833AE6481C0A9B72085BDC4D09A723CEF7F (Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* __this, String_t* ___version0, const RuntimeMethod* method) ;
+// System.DateTime System.DateTime::ParseExact(System.String,System.String,System.IFormatProvider)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D DateTime_ParseExact_mF80363C5D1BCDC159D3BB564B6F84B8496421914 (String_t* ___s0, String_t* ___format1, RuntimeObject* ___provider2, const RuntimeMethod* method) ;
+// System.DateTime System.DateTime::ToUniversalTime()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D DateTime_ToUniversalTime_m52CA1EAD0BE0A357BCACC38747ECA4A8810155A9 (DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* __this, const RuntimeMethod* method) ;
+// System.String System.DateTime::ToString(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* DateTime_ToString_m6963A84785C320DA776C9FCFFEDAF26C8F1A8D78 (DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D* __this, String_t* ___format0, const RuntimeMethod* method) ;
+// System.Exception System.Exception::get_InnerException()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Exception_t* Exception_get_InnerException_m0C1BDB339C786BA4DA7D2C1AD214571CFBBB1410_inline (Exception_t* __this, const RuntimeMethod* method) ;
+// System.String Shared.Extensions.ExceptionExtensions::InnerMostMessage(System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ExceptionExtensions_InnerMostMessage_m4262AB7F59384373E0DE68ACEB5EA0BD142ACCEC (Exception_t* ___e0, const RuntimeMethod* method) ;
+// System.Void System.Array::Clear(System.Array,System.Int32,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB (RuntimeArray* ___array0, int32_t ___index1, int32_t ___length2, const RuntimeMethod* method) ;
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Boolean Telepathy.Client::get_Connected()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Client_get_Connected_mD458383D6BFB89A0E12103CE0249F1BC2B7C33FC (Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5* __this, const RuntimeMethod* method) 
+{
+	{
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_0 = __this->___client_7;
+		if (!L_0)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_1 = __this->___client_7;
+		NullCheck(L_1);
+		Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* L_2;
+		L_2 = TcpClient_get_Client_m38B7DCD73EB42C6BBE6340B5E4C0A8432C1140C0_inline(L_1, NULL);
+		if (!L_2)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_3 = __this->___client_7;
+		NullCheck(L_3);
+		Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* L_4;
+		L_4 = TcpClient_get_Client_m38B7DCD73EB42C6BBE6340B5E4C0A8432C1140C0_inline(L_3, NULL);
+		NullCheck(L_4);
+		bool L_5;
+		L_5 = Socket_get_Connected_m6E61ADEB0124FB8D46AC1EDFDC268D3C9F7869C5_inline(L_4, NULL);
+		return L_5;
+	}
+
+IL_0026:
+	{
+		return (bool)0;
+	}
+}
+// System.Boolean Telepathy.Client::get_Connecting()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Client_get_Connecting_mE677A5080851810E0E67BA1B987CB63DB86994D9 (Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->____Connecting_10;
+		il2cpp_codegen_memory_barrier();
+		return L_0;
+	}
+}
+// System.Void Telepathy.Client::ReceiveThreadFunction(System.String,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_ReceiveThreadFunction_mCED9D934CC20E89B26CD6B89869A73989321D62E (Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5* __this, String_t* ___ip0, int32_t ___port1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Client_U3CReceiveThreadFunctionU3Eb__10_0_m8F28BC11E5685D592DE2D86A6776F6C752B00FC9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	SocketException_t6D10102A62EA871BD31748E026A372DB6804083B* V_0 = NULL;
+	Exception_t* V_1 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	SocketException_t6D10102A62EA871BD31748E026A372DB6804083B* G_B3_0 = NULL;
+	int32_t G_B3_1 = 0;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B3_2 = NULL;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B3_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B3_4 = NULL;
+	SocketException_t6D10102A62EA871BD31748E026A372DB6804083B* G_B2_0 = NULL;
+	int32_t G_B2_1 = 0;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B2_2 = NULL;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B2_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B2_4 = NULL;
+	String_t* G_B4_0 = NULL;
+	int32_t G_B4_1 = 0;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B4_2 = NULL;
+	StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* G_B4_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B4_4 = NULL;
+	Exception_t* G_B9_0 = NULL;
+	String_t* G_B9_1 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B9_2 = NULL;
+	Exception_t* G_B8_0 = NULL;
+	String_t* G_B8_1 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B8_2 = NULL;
+	String_t* G_B10_0 = NULL;
+	String_t* G_B10_1 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B10_2 = NULL;
+	Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* G_B13_0 = NULL;
+	Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* G_B12_0 = NULL;
+	TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* G_B16_0 = NULL;
+	TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* G_B15_0 = NULL;
+	try
+	{// begin try (depth: 1)
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_0 = __this->___client_7;
+		String_t* L_1 = ___ip0;
+		int32_t L_2 = ___port1;
+		NullCheck(L_0);
+		TcpClient_Connect_mED87D733E342BEAF8DCB947F612FD25C505753BB(L_0, L_1, L_2, NULL);
+		il2cpp_codegen_memory_barrier();
+		__this->____Connecting_10 = (bool)0;
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_3 = __this->___client_7;
+		bool L_4 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656*)__this)->___NoDelay_2;
+		NullCheck(L_3);
+		TcpClient_set_NoDelay_mEE5ACC3E8272661337761B25D06A90670012AC85(L_3, L_4, NULL);
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_5 = __this->___client_7;
+		int32_t L_6 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656*)__this)->___SendTimeout_4;
+		NullCheck(L_5);
+		TcpClient_set_SendTimeout_m0BF2D0CB3C24116A88097885CDB64971D5AF69CB(L_5, L_6, NULL);
+		ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2* L_7 = (ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2*)il2cpp_codegen_object_new(ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2_il2cpp_TypeInfo_var);
+		NullCheck(L_7);
+		ThreadStart__ctor_m35CE51F76358F20E4A0C8F2963C3AE14E5FF7E71(L_7, __this, (intptr_t)((void*)Client_U3CReceiveThreadFunctionU3Eb__10_0_m8F28BC11E5685D592DE2D86A6776F6C752B00FC9_RuntimeMethod_var), NULL);
+		Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* L_8 = (Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F*)il2cpp_codegen_object_new(Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F_il2cpp_TypeInfo_var);
+		NullCheck(L_8);
+		Thread__ctor_m1FA23A179DF4F5B659689D6FA40DE903086212E2(L_8, L_7, NULL);
+		__this->___sendThread_9 = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___sendThread_9), (void*)L_8);
+		Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* L_9 = __this->___sendThread_9;
+		NullCheck(L_9);
+		Thread_set_IsBackground_m45F00BD4C46F9B8A7C46A20A170B22BABB8FBA30(L_9, (bool)1, NULL);
+		Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* L_10 = __this->___sendThread_9;
+		NullCheck(L_10);
+		Thread_Start_m2230799AA331CA9ACEF49D5500281D0C1A9F72FA(L_10, NULL);
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_11 = __this->___client_7;
+		ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* L_12 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656*)__this)->___receiveQueue_0;
+		int32_t L_13 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656*)__this)->___MaxMessageSize_3;
+		il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		Common_ReceiveLoop_m9C97E4DCF36486384E721FFD8BD40F2450519C89(0, L_11, L_12, L_13, (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124*)NULL, NULL);
+		goto IL_010f;
+	}// end try (depth: 1)
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SocketException_t6D10102A62EA871BD31748E026A372DB6804083B_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_0084;
+		}
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ThreadInterruptedException_t5F777BF218B009092789F6DA0013E4DC3A0987CC_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_00e5;
+		}
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ThreadAbortException_tCA1833E5D49782387EDF3BDCBDB90597B273F3C4_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_00e8;
+		}
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_00eb;
+		}
+		throw e;
+	}
+
+CATCH_0084:
+	{// begin catch(System.Net.Sockets.SocketException)
+		{
+			V_0 = ((SocketException_t6D10102A62EA871BD31748E026A372DB6804083B*)IL2CPP_GET_ACTIVE_EXCEPTION(SocketException_t6D10102A62EA871BD31748E026A372DB6804083B*));
+			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var)));
+			Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_14 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))))->___Log_1;
+			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_15 = (StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)(StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248*)SZArrayNew(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248_il2cpp_TypeInfo_var)), (uint32_t)6);
+			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_16 = L_15;
+			NullCheck(L_16);
+			ArrayElementTypeCheck (L_16, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral98EE6E14CEF56B68F3183A39F05EC0777156FAF0)));
+			(L_16)->SetAt(static_cast<il2cpp_array_size_t>(0), (String_t*)((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral98EE6E14CEF56B68F3183A39F05EC0777156FAF0)));
+			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_17 = L_16;
+			String_t* L_18 = ___ip0;
+			NullCheck(L_17);
+			ArrayElementTypeCheck (L_17, L_18);
+			(L_17)->SetAt(static_cast<il2cpp_array_size_t>(1), (String_t*)L_18);
+			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_19 = L_17;
+			NullCheck(L_19);
+			ArrayElementTypeCheck (L_19, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral31B976D9EE49F9283B64341353242A9A99DFBEEE)));
+			(L_19)->SetAt(static_cast<il2cpp_array_size_t>(2), (String_t*)((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral31B976D9EE49F9283B64341353242A9A99DFBEEE)));
+			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_20 = L_19;
+			String_t* L_21;
+			L_21 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&___port1), NULL);
+			NullCheck(L_20);
+			ArrayElementTypeCheck (L_20, L_21);
+			(L_20)->SetAt(static_cast<il2cpp_array_size_t>(3), (String_t*)L_21);
+			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_22 = L_20;
+			NullCheck(L_22);
+			ArrayElementTypeCheck (L_22, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCBF8BC4445DEB11C67334B09A3C41A9B4A645C23)));
+			(L_22)->SetAt(static_cast<il2cpp_array_size_t>(4), (String_t*)((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCBF8BC4445DEB11C67334B09A3C41A9B4A645C23)));
+			StringU5BU5D_t7674CD946EC0CE7B3AE0BE70E6EE85F2ECD9F248* L_23 = L_22;
+			SocketException_t6D10102A62EA871BD31748E026A372DB6804083B* L_24 = V_0;
+			SocketException_t6D10102A62EA871BD31748E026A372DB6804083B* L_25 = L_24;
+			G_B2_0 = L_25;
+			G_B2_1 = 5;
+			G_B2_2 = L_23;
+			G_B2_3 = L_23;
+			G_B2_4 = L_14;
+			if (L_25)
+			{
+				G_B3_0 = L_25;
+				G_B3_1 = 5;
+				G_B3_2 = L_23;
+				G_B3_3 = L_23;
+				G_B3_4 = L_14;
+				goto IL_00c0;
+			}
+		}
+		{
+			G_B4_0 = ((String_t*)(NULL));
+			G_B4_1 = G_B2_1;
+			G_B4_2 = G_B2_2;
+			G_B4_3 = G_B2_3;
+			G_B4_4 = G_B2_4;
+			goto IL_00c5;
+		}
+
+IL_00c0:
+		{
+			NullCheck(G_B3_0);
+			String_t* L_26;
+			L_26 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, G_B3_0);
+			G_B4_0 = L_26;
+			G_B4_1 = G_B3_1;
+			G_B4_2 = G_B3_2;
+			G_B4_3 = G_B3_3;
+			G_B4_4 = G_B3_4;
+		}
+
+IL_00c5:
+		{
+			NullCheck(G_B4_2);
+			ArrayElementTypeCheck (G_B4_2, G_B4_0);
+			(G_B4_2)->SetAt(static_cast<il2cpp_array_size_t>(G_B4_1), (String_t*)G_B4_0);
+			String_t* L_27;
+			L_27 = String_Concat_m647EBF831F54B6DF7D5AFA5FD012CF4EE7571B6A(G_B4_3, NULL);
+			NullCheck(G_B4_4);
+			Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(G_B4_4, L_27, NULL);
+			ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* L_28 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656*)__this)->___receiveQueue_0;
+			Message_t6A09C57AB913AD238582883DE673133ED671DB2F L_29;
+			memset((&L_29), 0, sizeof(L_29));
+			Message__ctor_mC0FEEDFF22A2C2BC5DD145A06A319D7BBC2D92B9((&L_29), 0, 2, (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL, /*hidden argument*/NULL);
+			NullCheck(L_28);
+			ConcurrentQueue_1_Enqueue_m66BA43007605739BA2BD65133B31092DB7387131(L_28, L_29, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ConcurrentQueue_1_Enqueue_m66BA43007605739BA2BD65133B31092DB7387131_RuntimeMethod_var)));
+			IL2CPP_POP_ACTIVE_EXCEPTION();
+			goto IL_010f;
+		}
+	}// end catch (depth: 1)
+
+CATCH_00e5:
+	{// begin catch(System.Threading.ThreadInterruptedException)
+		IL2CPP_POP_ACTIVE_EXCEPTION();
+		goto IL_010f;
+	}// end catch (depth: 1)
+
+CATCH_00e8:
+	{// begin catch(System.Threading.ThreadAbortException)
+		IL2CPP_POP_ACTIVE_EXCEPTION();
+		goto IL_010f;
+	}// end catch (depth: 1)
+
+CATCH_00eb:
+	{// begin catch(System.Exception)
+		{
+			V_1 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));
+			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var)));
+			Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_30 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))))->___LogError_3;
+			Exception_t* L_31 = V_1;
+			Exception_t* L_32 = L_31;
+			G_B8_0 = L_32;
+			G_B8_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral626A3E746B6E32152C851059C39BAEC2F818FB3A));
+			G_B8_2 = L_30;
+			if (L_32)
+			{
+				G_B9_0 = L_32;
+				G_B9_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral626A3E746B6E32152C851059C39BAEC2F818FB3A));
+				G_B9_2 = L_30;
+				goto IL_00fe;
+			}
+		}
+		{
+			G_B10_0 = ((String_t*)(NULL));
+			G_B10_1 = G_B8_1;
+			G_B10_2 = G_B8_2;
+			goto IL_0103;
+		}
+
+IL_00fe:
+		{
+			NullCheck(G_B9_0);
+			String_t* L_33;
+			L_33 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, G_B9_0);
+			G_B10_0 = L_33;
+			G_B10_1 = G_B9_1;
+			G_B10_2 = G_B9_2;
+		}
+
+IL_0103:
+		{
+			String_t* L_34;
+			L_34 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(G_B10_1, G_B10_0, NULL);
+			NullCheck(G_B10_2);
+			Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(G_B10_2, L_34, NULL);
+			IL2CPP_POP_ACTIVE_EXCEPTION();
+			goto IL_010f;
+		}
+	}// end catch (depth: 1)
+
+IL_010f:
+	{
+		Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* L_35 = __this->___sendThread_9;
+		Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* L_36 = L_35;
+		G_B12_0 = L_36;
+		if (L_36)
+		{
+			G_B13_0 = L_36;
+			goto IL_011b;
+		}
+	}
+	{
+		goto IL_0120;
+	}
+
+IL_011b:
+	{
+		NullCheck(G_B13_0);
+		Thread_Interrupt_mDBD6FD816042E18A5B33E6EDCE1168B324DEAD7E(G_B13_0, NULL);
+	}
+
+IL_0120:
+	{
+		il2cpp_codegen_memory_barrier();
+		__this->____Connecting_10 = (bool)0;
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_37 = __this->___client_7;
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_38 = L_37;
+		G_B15_0 = L_38;
+		if (L_38)
+		{
+			G_B16_0 = L_38;
+			goto IL_0134;
+		}
+	}
+	{
+		return;
+	}
+
+IL_0134:
+	{
+		NullCheck(G_B16_0);
+		TcpClient_Close_m03E0ED4E4BA87B3F1ED17585AB1327ED76F5FE89(G_B16_0, NULL);
+		return;
+	}
+}
+// System.Void Telepathy.Client::Connect(System.String,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_Connect_m9D6597CE47B159CDA2B29CEAD47E3BF104DD089A (Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5* __this, String_t* ___ip0, int32_t ___port1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConcurrentQueue_1__ctor_m6502290AB657E2FE1FAF285295820126B4EA3F04_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SafeQueue_1_Clear_m43075C5C9EA6E118B6471816AD8C15942532FD80_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass11_0_U3CConnectU3Eb__0_m23286A5AAF69E19467A5B39077E35B8EE9DB25C5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral51535E9E0618B351605C1CDB183CE725D2F1B60E);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07* V_0 = NULL;
+	{
+		U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07* L_0 = (U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		U3CU3Ec__DisplayClass11_0__ctor_m6B308AB661BD7C21C71FA72B291F2F0F704A0AD4(L_0, NULL);
+		V_0 = L_0;
+		U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07* L_1 = V_0;
+		NullCheck(L_1);
+		L_1->___U3CU3E4__this_0 = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U3CU3E4__this_0), (void*)__this);
+		U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07* L_2 = V_0;
+		String_t* L_3 = ___ip0;
+		NullCheck(L_2);
+		L_2->___ip_1 = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&L_2->___ip_1), (void*)L_3);
+		U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07* L_4 = V_0;
+		int32_t L_5 = ___port1;
+		NullCheck(L_4);
+		L_4->___port_2 = L_5;
+		bool L_6;
+		L_6 = Client_get_Connecting_mE677A5080851810E0E67BA1B987CB63DB86994D9(__this, NULL);
+		if (L_6)
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		bool L_7;
+		L_7 = Client_get_Connected_mD458383D6BFB89A0E12103CE0249F1BC2B7C33FC(__this, NULL);
+		if (!L_7)
+		{
+			goto IL_003b;
+		}
+	}
+
+IL_002b:
+	{
+		il2cpp_codegen_runtime_class_init_inline(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var);
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_8 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___LogWarning_2;
+		NullCheck(L_8);
+		Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(L_8, _stringLiteral51535E9E0618B351605C1CDB183CE725D2F1B60E, NULL);
+		return;
+	}
+
+IL_003b:
+	{
+		il2cpp_codegen_memory_barrier();
+		__this->____Connecting_10 = (bool)1;
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_9 = (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58*)il2cpp_codegen_object_new(TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58_il2cpp_TypeInfo_var);
+		NullCheck(L_9);
+		TcpClient__ctor_m709FAC4D5B9DDB279F9B97D90D3164B92E1F2C87(L_9, NULL);
+		__this->___client_7 = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___client_7), (void*)L_9);
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_10 = __this->___client_7;
+		NullCheck(L_10);
+		TcpClient_set_Client_m145E6A35F13B52AF10DE077FD19DE79A622E5F5C_inline(L_10, (Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E*)NULL, NULL);
+		ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* L_11 = (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD*)il2cpp_codegen_object_new(ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD_il2cpp_TypeInfo_var);
+		NullCheck(L_11);
+		ConcurrentQueue_1__ctor_m6502290AB657E2FE1FAF285295820126B4EA3F04(L_11, ConcurrentQueue_1__ctor_m6502290AB657E2FE1FAF285295820126B4EA3F04_RuntimeMethod_var);
+		((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656*)__this)->___receiveQueue_0 = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656*)__this)->___receiveQueue_0), (void*)L_11);
+		SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9* L_12 = __this->___sendQueue_11;
+		NullCheck(L_12);
+		SafeQueue_1_Clear_m43075C5C9EA6E118B6471816AD8C15942532FD80(L_12, SafeQueue_1_Clear_m43075C5C9EA6E118B6471816AD8C15942532FD80_RuntimeMethod_var);
+		U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07* L_13 = V_0;
+		ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2* L_14 = (ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2*)il2cpp_codegen_object_new(ThreadStart_t7662D98F1793EDE90192D7304D1C3C44119328A2_il2cpp_TypeInfo_var);
+		NullCheck(L_14);
+		ThreadStart__ctor_m35CE51F76358F20E4A0C8F2963C3AE14E5FF7E71(L_14, L_13, (intptr_t)((void*)U3CU3Ec__DisplayClass11_0_U3CConnectU3Eb__0_m23286A5AAF69E19467A5B39077E35B8EE9DB25C5_RuntimeMethod_var), NULL);
+		Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* L_15 = (Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F*)il2cpp_codegen_object_new(Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F_il2cpp_TypeInfo_var);
+		NullCheck(L_15);
+		Thread__ctor_m1FA23A179DF4F5B659689D6FA40DE903086212E2(L_15, L_14, NULL);
+		__this->___receiveThread_8 = L_15;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___receiveThread_8), (void*)L_15);
+		Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* L_16 = __this->___receiveThread_8;
+		NullCheck(L_16);
+		Thread_set_IsBackground_m45F00BD4C46F9B8A7C46A20A170B22BABB8FBA30(L_16, (bool)1, NULL);
+		Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* L_17 = __this->___receiveThread_8;
+		NullCheck(L_17);
+		Thread_Start_m2230799AA331CA9ACEF49D5500281D0C1A9F72FA(L_17, NULL);
+		return;
+	}
+}
+// System.Void Telepathy.Client::Disconnect()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_Disconnect_mE45E0F544980F9CDA65BC8B89F8D82DBCBD174F1 (Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SafeQueue_1_Clear_m43075C5C9EA6E118B6471816AD8C15942532FD80_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* G_B4_0 = NULL;
+	Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* G_B3_0 = NULL;
+	{
+		bool L_0;
+		L_0 = Client_get_Connecting_mE677A5080851810E0E67BA1B987CB63DB86994D9(__this, NULL);
+		if (L_0)
+		{
+			goto IL_0010;
+		}
+	}
+	{
+		bool L_1;
+		L_1 = Client_get_Connected_mD458383D6BFB89A0E12103CE0249F1BC2B7C33FC(__this, NULL);
+		if (!L_1)
+		{
+			goto IL_0047;
+		}
+	}
+
+IL_0010:
+	{
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_2 = __this->___client_7;
+		NullCheck(L_2);
+		TcpClient_Close_m03E0ED4E4BA87B3F1ED17585AB1327ED76F5FE89(L_2, NULL);
+		Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* L_3 = __this->___receiveThread_8;
+		Thread_t0A773B9DE873D2DCAA7D229EAB36757B500E207F* L_4 = L_3;
+		G_B3_0 = L_4;
+		if (L_4)
+		{
+			G_B4_0 = L_4;
+			goto IL_0027;
+		}
+	}
+	{
+		goto IL_002c;
+	}
+
+IL_0027:
+	{
+		NullCheck(G_B4_0);
+		Thread_Interrupt_mDBD6FD816042E18A5B33E6EDCE1168B324DEAD7E(G_B4_0, NULL);
+	}
+
+IL_002c:
+	{
+		il2cpp_codegen_memory_barrier();
+		__this->____Connecting_10 = (bool)0;
+		SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9* L_5 = __this->___sendQueue_11;
+		NullCheck(L_5);
+		SafeQueue_1_Clear_m43075C5C9EA6E118B6471816AD8C15942532FD80(L_5, SafeQueue_1_Clear_m43075C5C9EA6E118B6471816AD8C15942532FD80_RuntimeMethod_var);
+		__this->___client_7 = (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___client_7), (void*)(TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58*)NULL);
+	}
+
+IL_0047:
+	{
+		return;
+	}
+}
+// System.Boolean Telepathy.Client::Send(System.Byte[],System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Client_Send_mD279AEF96DF1740E020C4726928BE88E3DCE70EF (Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data0, bool ___shouldEncrypt1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_Concat_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mF0E5A9A7BD4087BAF001707373386007211C2810_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SafeQueue_1_Enqueue_m67AB1A16471FDDD54CF572FF5FB027EB598231DA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CPrivateImplementationDetailsU3E_tC050EDA7D9852230EC378C9FE261F8A6FA9293FF____4B44E68B32ACDCDC885351C2F5EEB49B2E4BE73395D2255037C565AA38C3B267_0_FieldInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral669E9BBF3EAA6140D2DBE7CB48975026F4D7CCBA);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA00A6ED1079D9BFA0747625B3DBAEAB49075A9D7);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralF2ED48CD8488ED3A461DA6ACAB12DDF5260E04C5);
+		s_Il2CppMethodInitialized = true;
+	}
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		bool L_0;
+		L_0 = Client_get_Connected_mD458383D6BFB89A0E12103CE0249F1BC2B7C33FC(__this, NULL);
+		if (!L_0)
+		{
+			goto IL_0087;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___data0;
+		NullCheck(L_1);
+		int32_t L_2 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656*)__this)->___MaxMessageSize_3;
+		if ((((int32_t)((int32_t)(((RuntimeArray*)L_1)->max_length))) > ((int32_t)L_2)))
+		{
+			goto IL_0056;
+		}
+	}
+	{
+		bool L_3 = ___shouldEncrypt1;
+		if (L_3)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___data0;
+		V_0 = L_4;
+		goto IL_003c;
+	}
+
+IL_001a:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)4);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = L_5;
+		RuntimeFieldHandle_t6E4C45B6D2EA12FC99185805A7E77527899B25C5 L_7 = { reinterpret_cast<intptr_t> (U3CPrivateImplementationDetailsU3E_tC050EDA7D9852230EC378C9FE261F8A6FA9293FF____4B44E68B32ACDCDC885351C2F5EEB49B2E4BE73395D2255037C565AA38C3B267_0_FieldInfo_var) };
+		RuntimeHelpers_InitializeArray_m751372AA3F24FBF6DA9B9D687CBFA2DE436CAB9B((RuntimeArray*)L_6, L_7, NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ___data0;
+		il2cpp_codegen_runtime_class_init_inline(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9;
+		L_9 = Client_EncryptSymmetric_mA82DEEEB3588670042E1DE7AAFF34A643866A497(L_8, NULL);
+		RuntimeObject* L_10;
+		L_10 = Enumerable_Concat_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mF0E5A9A7BD4087BAF001707373386007211C2810((RuntimeObject*)L_6, (RuntimeObject*)L_9, Enumerable_Concat_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mF0E5A9A7BD4087BAF001707373386007211C2810_RuntimeMethod_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_11;
+		L_11 = Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64(L_10, Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64_RuntimeMethod_var);
+		V_0 = L_11;
+	}
+
+IL_003c:
+	{
+		SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9* L_12 = __this->___sendQueue_11;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = V_0;
+		NullCheck(L_12);
+		SafeQueue_1_Enqueue_m67AB1A16471FDDD54CF572FF5FB027EB598231DA(L_12, L_13, SafeQueue_1_Enqueue_m67AB1A16471FDDD54CF572FF5FB027EB598231DA_RuntimeMethod_var);
+		ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158* L_14 = __this->___sendPending_12;
+		NullCheck(L_14);
+		bool L_15;
+		L_15 = EventWaitHandle_Set_mDF98D67F214714A9590DF82A1C51D3D851281E4D(L_14, NULL);
+		return (bool)1;
+	}
+
+IL_0056:
+	{
+		il2cpp_codegen_runtime_class_init_inline(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var);
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_16 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___LogError_3;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = ___data0;
+		NullCheck(L_17);
+		V_1 = ((int32_t)(((RuntimeArray*)L_17)->max_length));
+		String_t* L_18;
+		L_18 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_1), NULL);
+		int32_t* L_19 = (&((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656*)__this)->___MaxMessageSize_3);
+		String_t* L_20;
+		L_20 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5(L_19, NULL);
+		String_t* L_21;
+		L_21 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(_stringLiteralF2ED48CD8488ED3A461DA6ACAB12DDF5260E04C5, L_18, _stringLiteralA00A6ED1079D9BFA0747625B3DBAEAB49075A9D7, L_20, NULL);
+		NullCheck(L_16);
+		Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(L_16, L_21, NULL);
+		return (bool)0;
+	}
+
+IL_0087:
+	{
+		il2cpp_codegen_runtime_class_init_inline(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var);
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_22 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___LogWarning_2;
+		NullCheck(L_22);
+		Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(L_22, _stringLiteral669E9BBF3EAA6140D2DBE7CB48975026F4D7CCBA, NULL);
+		return (bool)0;
+	}
+}
+// System.Void Telepathy.Client::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client__ctor_m993BDAE03A5CD329186B9A268FAE5897129948E9 (Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SafeQueue_1__ctor_m02FAA565B98F0E44D3FA2AD6BBE71FA3B8B00CD9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9* L_0 = (SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9*)il2cpp_codegen_object_new(SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		SafeQueue_1__ctor_m02FAA565B98F0E44D3FA2AD6BBE71FA3B8B00CD9(L_0, SafeQueue_1__ctor_m02FAA565B98F0E44D3FA2AD6BBE71FA3B8B00CD9_RuntimeMethod_var);
+		__this->___sendQueue_11 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___sendQueue_11), (void*)L_0);
+		ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158* L_1 = (ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158*)il2cpp_codegen_object_new(ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		ManualResetEvent__ctor_m361CFCF6AC28BFFF5C8790DC2B5951791A1C4CEE(L_1, (bool)0, NULL);
+		__this->___sendPending_12 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___sendPending_12), (void*)L_1);
+		il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		Common__ctor_mD08A1359D57C6A69209B9CE993ECD114CC84A6E4(__this, NULL);
+		return;
+	}
+}
+// System.Void Telepathy.Client::<ReceiveThreadFunction>b__10_0()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client_U3CReceiveThreadFunctionU3Eb__10_0_m8F28BC11E5685D592DE2D86A6776F6C752B00FC9 (Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_0 = __this->___client_7;
+		SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9* L_1 = __this->___sendQueue_11;
+		ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158* L_2 = __this->___sendPending_12;
+		il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		Common_SendLoop_mCE48E260EE9321ABF02D209ED3971E6C0E623843(0, L_0, L_1, L_2, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Telepathy.Client/<>c__DisplayClass11_0::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass11_0__ctor_m6B308AB661BD7C21C71FA72B291F2F0F704A0AD4 (U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Telepathy.Client/<>c__DisplayClass11_0::<Connect>b__0()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass11_0_U3CConnectU3Eb__0_m23286A5AAF69E19467A5B39077E35B8EE9DB25C5 (U3CU3Ec__DisplayClass11_0_t54B04B2D1FE0FD29159770238671F26DAF042F07* __this, const RuntimeMethod* method) 
+{
+	{
+		Client_t10129C882C6AD4BC40C47AA3C6F13C98346758D5* L_0 = __this->___U3CU3E4__this_0;
+		String_t* L_1 = __this->___ip_1;
+		int32_t L_2 = __this->___port_2;
+		NullCheck(L_0);
+		Client_ReceiveThreadFunction_mCED9D934CC20E89B26CD6B89869A73989321D62E(L_0, L_1, L_2, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Boolean Telepathy.Common::GetNextMessage(Telepathy.Message&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Common_GetNextMessage_mE22F9ECEE290DAD1EAC41C9EDC141650CE20A3D8 (Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656* __this, Message_t6A09C57AB913AD238582883DE673133ED671DB2F* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConcurrentQueue_1_TryDequeue_mD0907B2DD62F2BBD590F7DBD2EDA94B259084509_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* L_0 = __this->___receiveQueue_0;
+		Message_t6A09C57AB913AD238582883DE673133ED671DB2F* L_1 = ___message0;
+		NullCheck(L_0);
+		bool L_2;
+		L_2 = ConcurrentQueue_1_TryDequeue_mD0907B2DD62F2BBD590F7DBD2EDA94B259084509(L_0, L_1, ConcurrentQueue_1_TryDequeue_mD0907B2DD62F2BBD590F7DBD2EDA94B259084509_RuntimeMethod_var);
+		return L_2;
+	}
+}
+// System.Boolean Telepathy.Common::SendMessagesBlocking(System.Net.Sockets.NetworkStream,System.Byte[][])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Common_SendMessagesBlocking_mD9E40FB0B459071429827307DD5E72FA329218FC (NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* ___stream0, ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA* ___messages1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	int32_t V_3 = 0;
+	bool V_4 = false;
+	Exception_t* V_5 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	Exception_t* G_B14_0 = NULL;
+	String_t* G_B14_1 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B14_2 = NULL;
+	Exception_t* G_B13_0 = NULL;
+	String_t* G_B13_1 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B13_2 = NULL;
+	String_t* G_B15_0 = NULL;
+	String_t* G_B15_1 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B15_2 = NULL;
+	try
+	{// begin try (depth: 1)
+		{
+			V_0 = 0;
+			V_2 = 0;
+			goto IL_0014_1;
+		}
+
+IL_0006_1:
+		{
+			int32_t L_0 = V_0;
+			ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA* L_1 = ___messages1;
+			int32_t L_2 = V_2;
+			NullCheck(L_1);
+			int32_t L_3 = L_2;
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
+			NullCheck(L_4);
+			V_0 = ((int32_t)il2cpp_codegen_add(L_0, ((int32_t)il2cpp_codegen_add(4, ((int32_t)(((RuntimeArray*)L_4)->max_length))))));
+			int32_t L_5 = V_2;
+			V_2 = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		}
+
+IL_0014_1:
+		{
+			int32_t L_6 = V_2;
+			ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA* L_7 = ___messages1;
+			NullCheck(L_7);
+			if ((((int32_t)L_6) < ((int32_t)((int32_t)(((RuntimeArray*)L_7)->max_length)))))
+			{
+				goto IL_0006_1;
+			}
+		}
+		{
+			il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_8 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___payload_6;
+			if (!L_8)
+			{
+				goto IL_002b_1;
+			}
+		}
+		{
+			il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___payload_6;
+			NullCheck(L_9);
+			int32_t L_10 = V_0;
+			if ((((int32_t)((int32_t)(((RuntimeArray*)L_9)->max_length))) >= ((int32_t)L_10)))
+			{
+				goto IL_0036_1;
+			}
+		}
+
+IL_002b_1:
+		{
+			int32_t L_11 = V_0;
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_12 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_11);
+			il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+			((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___payload_6 = L_12;
+			Il2CppCodeGenWriteBarrier((void**)(&((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___payload_6), (void*)L_12);
+		}
+
+IL_0036_1:
+		{
+			V_1 = 0;
+			V_3 = 0;
+			goto IL_00a5_1;
+		}
+
+IL_003c_1:
+		{
+			il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___header_5;
+			if (L_13)
+			{
+				goto IL_004e_1;
+			}
+		}
+		{
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)4);
+			il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+			((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___header_5 = L_14;
+			Il2CppCodeGenWriteBarrier((void**)(&((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___header_5), (void*)L_14);
+		}
+
+IL_004e_1:
+		{
+			ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA* L_15 = ___messages1;
+			int32_t L_16 = V_3;
+			NullCheck(L_15);
+			int32_t L_17 = L_16;
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18 = (L_15)->GetAt(static_cast<il2cpp_array_size_t>(L_17));
+			NullCheck(L_18);
+			il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___header_5;
+			Utils_IntToBytesBigEndianNonAlloc_mFE6BD602E58EB8D02083DC51E4A5EEFE8B5228D0(((int32_t)(((RuntimeArray*)L_18)->max_length)), L_19, NULL);
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___header_5;
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___payload_6;
+			int32_t L_22 = V_1;
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_23 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___header_5;
+			NullCheck(L_23);
+			Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_20, 0, (RuntimeArray*)L_21, L_22, ((int32_t)(((RuntimeArray*)L_23)->max_length)), NULL);
+			ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA* L_24 = ___messages1;
+			int32_t L_25 = V_3;
+			NullCheck(L_24);
+			int32_t L_26 = L_25;
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_27 = (L_24)->GetAt(static_cast<il2cpp_array_size_t>(L_26));
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___payload_6;
+			int32_t L_29 = V_1;
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_30 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___header_5;
+			NullCheck(L_30);
+			ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA* L_31 = ___messages1;
+			int32_t L_32 = V_3;
+			NullCheck(L_31);
+			int32_t L_33 = L_32;
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = (L_31)->GetAt(static_cast<il2cpp_array_size_t>(L_33));
+			NullCheck(L_34);
+			Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_27, 0, (RuntimeArray*)L_28, ((int32_t)il2cpp_codegen_add(L_29, ((int32_t)(((RuntimeArray*)L_30)->max_length)))), ((int32_t)(((RuntimeArray*)L_34)->max_length)), NULL);
+			int32_t L_35 = V_1;
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_36 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___header_5;
+			NullCheck(L_36);
+			ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA* L_37 = ___messages1;
+			int32_t L_38 = V_3;
+			NullCheck(L_37);
+			int32_t L_39 = L_38;
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_40 = (L_37)->GetAt(static_cast<il2cpp_array_size_t>(L_39));
+			NullCheck(L_40);
+			V_1 = ((int32_t)il2cpp_codegen_add(L_35, ((int32_t)il2cpp_codegen_add(((int32_t)(((RuntimeArray*)L_36)->max_length)), ((int32_t)(((RuntimeArray*)L_40)->max_length))))));
+			int32_t L_41 = V_3;
+			V_3 = ((int32_t)il2cpp_codegen_add(L_41, 1));
+		}
+
+IL_00a5_1:
+		{
+			int32_t L_42 = V_3;
+			ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA* L_43 = ___messages1;
+			NullCheck(L_43);
+			if ((((int32_t)L_42) < ((int32_t)((int32_t)(((RuntimeArray*)L_43)->max_length)))))
+			{
+				goto IL_003c_1;
+			}
+		}
+		{
+			NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* L_44 = ___stream0;
+			il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+			ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_45 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___payload_6;
+			int32_t L_46 = V_0;
+			NullCheck(L_44);
+			VirtualActionInvoker3< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(36 /* System.Void System.IO.Stream::Write(System.Byte[],System.Int32,System.Int32) */, L_44, L_45, 0, L_46);
+			V_4 = (bool)1;
+			goto IL_00e6;
+		}
+	}// end try (depth: 1)
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_00bd;
+		}
+		throw e;
+	}
+
+CATCH_00bd:
+	{// begin catch(System.Exception)
+		{
+			V_5 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));
+			il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var)));
+			Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_47 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))))->___Log_1;
+			Exception_t* L_48 = V_5;
+			Exception_t* L_49 = L_48;
+			G_B13_0 = L_49;
+			G_B13_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8CA3CC30341FE08793C351B1C0039EFB12120E14));
+			G_B13_2 = L_47;
+			if (L_49)
+			{
+				G_B14_0 = L_49;
+				G_B14_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8CA3CC30341FE08793C351B1C0039EFB12120E14));
+				G_B14_2 = L_47;
+				goto IL_00d2;
+			}
+		}
+		{
+			G_B15_0 = ((String_t*)(NULL));
+			G_B15_1 = G_B13_1;
+			G_B15_2 = G_B13_2;
+			goto IL_00d7;
+		}
+
+IL_00d2:
+		{
+			NullCheck(G_B14_0);
+			String_t* L_50;
+			L_50 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, G_B14_0);
+			G_B15_0 = L_50;
+			G_B15_1 = G_B14_1;
+			G_B15_2 = G_B14_2;
+		}
+
+IL_00d7:
+		{
+			String_t* L_51;
+			L_51 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(G_B15_1, G_B15_0, NULL);
+			NullCheck(G_B15_2);
+			Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(G_B15_2, L_51, NULL);
+			V_4 = (bool)0;
+			IL2CPP_POP_ACTIVE_EXCEPTION();
+			goto IL_00e6;
+		}
+	}// end catch (depth: 1)
+
+IL_00e6:
+	{
+		bool L_52 = V_4;
+		return L_52;
+	}
+}
+// System.Boolean Telepathy.Common::ReadMessageBlocking(System.Net.Sockets.NetworkStream,System.Int32,System.Byte[]&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Common_ReadMessageBlocking_mFC476356AA09D6F2B8D2B637D051D020509B8D24 (NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* ___stream0, int32_t ___MaxMessageSize1, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** ___content2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral7D4CC7CD86A3F697511510D1069336AC5D2F2713);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_1 = NULL;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_0 = ___content2;
+		*((RuntimeObject**)L_0) = (RuntimeObject*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_0, (void*)(RuntimeObject*)NULL);
+		il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___header_5;
+		if (L_1)
+		{
+			goto IL_0015;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)4);
+		il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___header_5 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___header_5), (void*)L_2);
+	}
+
+IL_0015:
+	{
+		NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* L_3 = ___stream0;
+		il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___header_5;
+		bool L_5;
+		L_5 = NetworkStreamExtensions_ReadExactly_m5D5BE9F15267E0A622D548E588C3B43DCB26CE36(L_3, L_4, 4, NULL);
+		if (L_5)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0025:
+	{
+		il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___header_5;
+		int32_t L_7;
+		L_7 = Utils_BytesToIntBigEndian_mBEC0C5D16BF381A2B40BB4C8B3ED112099EA7063(L_6, NULL);
+		V_0 = L_7;
+		int32_t L_8 = V_0;
+		if ((((int32_t)L_8) <= ((int32_t)0)))
+		{
+			goto IL_004a;
+		}
+	}
+	{
+		int32_t L_9 = V_0;
+		int32_t L_10 = ___MaxMessageSize1;
+		if ((((int32_t)L_9) > ((int32_t)L_10)))
+		{
+			goto IL_004a;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_11 = ___content2;
+		int32_t L_12 = V_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_13 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)L_12);
+		*((RuntimeObject**)L_11) = (RuntimeObject*)L_13;
+		Il2CppCodeGenWriteBarrier((void**)(RuntimeObject**)L_11, (void*)(RuntimeObject*)L_13);
+		NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* L_14 = ___stream0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031** L_15 = ___content2;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = *((ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031**)L_15);
+		int32_t L_17 = V_0;
+		bool L_18;
+		L_18 = NetworkStreamExtensions_ReadExactly_m5D5BE9F15267E0A622D548E588C3B43DCB26CE36(L_14, L_16, L_17, NULL);
+		return L_18;
+	}
+
+IL_004a:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)((int32_t)1024));
+		V_1 = L_19;
+		NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* L_20 = ___stream0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = V_1;
+		NullCheck(L_20);
+		int32_t L_22;
+		L_22 = VirtualFuncInvoker3< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(33 /* System.Int32 System.IO.Stream::Read(System.Byte[],System.Int32,System.Int32) */, L_20, L_21, 0, ((int32_t)1024));
+		il2cpp_codegen_runtime_class_init_inline(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var);
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_23 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___LogWarning_2;
+		int32_t L_24 = V_0;
+		int32_t L_25 = L_24;
+		RuntimeObject* L_26 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_25);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_27;
+		L_27 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_28 = V_1;
+		NullCheck(L_27);
+		String_t* L_29;
+		L_29 = VirtualFuncInvoker1< String_t*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(36 /* System.String System.Text.Encoding::GetString(System.Byte[]) */, L_27, L_28);
+		String_t* L_30;
+		L_30 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral7D4CC7CD86A3F697511510D1069336AC5D2F2713, L_26, L_29, NULL);
+		NullCheck(L_23);
+		Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(L_23, L_30, NULL);
+		return (bool)0;
+	}
+}
+// System.Void Telepathy.Common::ReceiveLoop(System.Int32,System.Net.Sockets.TcpClient,System.Collections.Concurrent.ConcurrentQueue`1<Telepathy.Message>,System.Int32,Telepathy.Server/ClientToken)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Common_ReceiveLoop_m9C97E4DCF36486384E721FFD8BD40F2450519C89 (int32_t ___connectionId0, TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* ___client1, ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* ___receiveQueue2, int32_t ___maxMessageSize3, ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* ___clientToken4, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConcurrentQueue_1_Enqueue_m66BA43007605739BA2BD65133B31092DB7387131_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConcurrentQueue_1_get_Count_m6D942851ACD2D6ADB96FE332A03132E000958F19_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_Skip_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m86A20EE69036802B70ADE637FE24A9E189328FF8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Server_tEB0BE1DFF84EB106C104778F73BE45839476CFF9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral380B755B17023C36F4FF9823E8E75595F0125871);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral71C468389AC476A29D58E2E33A7FC7A8AA10597B);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralA094D1FC9B83307C1079CEA3C810341FC29309A1);
+		s_Il2CppMethodInitialized = true;
+	}
+	NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* V_0 = NULL;
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_2 = NULL;
+	CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F* V_3 = NULL;
+	ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* V_4 = NULL;
+	TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A V_5;
+	memset((&V_5), 0, sizeof(V_5));
+	int32_t V_6 = 0;
+	CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F* V_7 = NULL;
+	Exception_t* V_8 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 2> __active_exceptions;
+	CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F* G_B26_0 = NULL;
+	String_t* G_B26_1 = NULL;
+	String_t* G_B26_2 = NULL;
+	String_t* G_B26_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B26_4 = NULL;
+	CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F* G_B25_0 = NULL;
+	String_t* G_B25_1 = NULL;
+	String_t* G_B25_2 = NULL;
+	String_t* G_B25_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B25_4 = NULL;
+	String_t* G_B27_0 = NULL;
+	String_t* G_B27_1 = NULL;
+	String_t* G_B27_2 = NULL;
+	String_t* G_B27_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B27_4 = NULL;
+	ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* G_B30_0 = NULL;
+	String_t* G_B30_1 = NULL;
+	String_t* G_B30_2 = NULL;
+	String_t* G_B30_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B30_4 = NULL;
+	ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* G_B29_0 = NULL;
+	String_t* G_B29_1 = NULL;
+	String_t* G_B29_2 = NULL;
+	String_t* G_B29_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B29_4 = NULL;
+	String_t* G_B31_0 = NULL;
+	String_t* G_B31_1 = NULL;
+	String_t* G_B31_2 = NULL;
+	String_t* G_B31_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B31_4 = NULL;
+	CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F* G_B43_0 = NULL;
+	String_t* G_B43_1 = NULL;
+	String_t* G_B43_2 = NULL;
+	String_t* G_B43_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B43_4 = NULL;
+	CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F* G_B42_0 = NULL;
+	String_t* G_B42_1 = NULL;
+	String_t* G_B42_2 = NULL;
+	String_t* G_B42_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B42_4 = NULL;
+	String_t* G_B44_0 = NULL;
+	String_t* G_B44_1 = NULL;
+	String_t* G_B44_2 = NULL;
+	String_t* G_B44_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B44_4 = NULL;
+	Exception_t* G_B47_0 = NULL;
+	String_t* G_B47_1 = NULL;
+	String_t* G_B47_2 = NULL;
+	String_t* G_B47_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B47_4 = NULL;
+	Exception_t* G_B46_0 = NULL;
+	String_t* G_B46_1 = NULL;
+	String_t* G_B46_2 = NULL;
+	String_t* G_B46_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B46_4 = NULL;
+	String_t* G_B48_0 = NULL;
+	String_t* G_B48_1 = NULL;
+	String_t* G_B48_2 = NULL;
+	String_t* G_B48_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B48_4 = NULL;
+	{
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_0 = ___client1;
+		NullCheck(L_0);
+		NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* L_1;
+		L_1 = TcpClient_GetStream_mDD54336B17D1267BD593E0A1EB9EDF3E9506AEBA(L_0, NULL);
+		V_0 = L_1;
+		il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_2;
+		L_2 = DateTime_get_Now_m636CB9651A9099D20BA1CF813A0C69637317325C(NULL);
+		V_1 = L_2;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0280:
+			{// begin finally (depth: 1)
+				NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* L_3 = V_0;
+				NullCheck(L_3);
+				VirtualActionInvoker0::Invoke(19 /* System.Void System.IO.Stream::Close() */, L_3);
+				TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_4 = ___client1;
+				NullCheck(L_4);
+				TcpClient_Close_m03E0ED4E4BA87B3F1ED17585AB1327ED76F5FE89(L_4, NULL);
+				ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* L_5 = ___receiveQueue2;
+				int32_t L_6 = ___connectionId0;
+				Message_t6A09C57AB913AD238582883DE673133ED671DB2F L_7;
+				memset((&L_7), 0, sizeof(L_7));
+				Message__ctor_mC0FEEDFF22A2C2BC5DD145A06A319D7BBC2D92B9((&L_7), L_6, 2, (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL, /*hidden argument*/NULL);
+				NullCheck(L_5);
+				ConcurrentQueue_1_Enqueue_m66BA43007605739BA2BD65133B31092DB7387131(L_5, L_7, ConcurrentQueue_1_Enqueue_m66BA43007605739BA2BD65133B31092DB7387131_RuntimeMethod_var);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			try
+			{// begin try (depth: 2)
+				{
+					ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* L_8 = ___receiveQueue2;
+					int32_t L_9 = ___connectionId0;
+					Message_t6A09C57AB913AD238582883DE673133ED671DB2F L_10;
+					memset((&L_10), 0, sizeof(L_10));
+					Message__ctor_mC0FEEDFF22A2C2BC5DD145A06A319D7BBC2D92B9((&L_10), L_9, 0, (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)NULL, /*hidden argument*/NULL);
+					NullCheck(L_8);
+					ConcurrentQueue_1_Enqueue_m66BA43007605739BA2BD65133B31092DB7387131(L_8, L_10, ConcurrentQueue_1_Enqueue_m66BA43007605739BA2BD65133B31092DB7387131_RuntimeMethod_var);
+				}
+
+IL_001b_2:
+				{
+					NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* L_11 = V_0;
+					int32_t L_12 = ___maxMessageSize3;
+					il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+					bool L_13;
+					L_13 = Common_ReadMessageBlocking_mFC476356AA09D6F2B8D2B637D051D020509B8D24(L_11, L_12, (&V_2), NULL);
+					if (!L_13)
+					{
+						goto IL_021a_2;
+					}
+				}
+				{
+				}
+				try
+				{// begin try (depth: 3)
+					{
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = V_2;
+						NullCheck(L_14);
+						int32_t L_15 = 0;
+						uint8_t L_16 = (L_14)->GetAt(static_cast<il2cpp_array_size_t>(L_15));
+						if ((!(((uint32_t)L_16) == ((uint32_t)1))))
+						{
+							goto IL_0099_3;
+						}
+					}
+					{
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = V_2;
+						NullCheck(L_17);
+						int32_t L_18 = 1;
+						uint8_t L_19 = (L_17)->GetAt(static_cast<il2cpp_array_size_t>(L_18));
+						if ((!(((uint32_t)L_19) == ((uint32_t)1))))
+						{
+							goto IL_0099_3;
+						}
+					}
+					{
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20 = V_2;
+						NullCheck(L_20);
+						int32_t L_21 = 2;
+						uint8_t L_22 = (L_20)->GetAt(static_cast<il2cpp_array_size_t>(L_21));
+						if ((!(((uint32_t)L_22) == ((uint32_t)1))))
+						{
+							goto IL_0099_3;
+						}
+					}
+					{
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_23 = V_2;
+						NullCheck(L_23);
+						int32_t L_24 = 3;
+						uint8_t L_25 = (L_23)->GetAt(static_cast<il2cpp_array_size_t>(L_24));
+						if ((!(((uint32_t)L_25) == ((uint32_t)1))))
+						{
+							goto IL_0099_3;
+						}
+					}
+					{
+						ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_26 = ___clientToken4;
+						if (!L_26)
+						{
+							goto IL_007b_3;
+						}
+					}
+					{
+						ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_27 = ___clientToken4;
+						NullCheck(L_27);
+						bool L_28;
+						L_28 = ClientToken_get_HasSymmetricKeys_mBC416DCA68DD6258C4475210641854179F868BF9(L_27, NULL);
+						if (!L_28)
+						{
+							goto IL_007b_3;
+						}
+					}
+					{
+						Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_29;
+						L_29 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+						ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_30 = ___clientToken4;
+						NullCheck(L_30);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_31;
+						L_31 = ClientToken_get_Key_mE83074A8B5C1F86C3E67673571633B231E8352C5_inline(L_30, NULL);
+						ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_32 = ___clientToken4;
+						NullCheck(L_32);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_33;
+						L_33 = ClientToken_get_Iv_m70EE28B7575177F1FFAF2AB704BB5AA9996B6943_inline(L_32, NULL);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_34 = V_2;
+						RuntimeObject* L_35;
+						L_35 = Enumerable_Skip_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m86A20EE69036802B70ADE637FE24A9E189328FF8((RuntimeObject*)L_34, 4, Enumerable_Skip_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m86A20EE69036802B70ADE637FE24A9E189328FF8_RuntimeMethod_var);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_36;
+						L_36 = Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64(L_35, Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64_RuntimeMethod_var);
+						il2cpp_codegen_runtime_class_init_inline(Server_tEB0BE1DFF84EB106C104778F73BE45839476CFF9_il2cpp_TypeInfo_var);
+						String_t* L_37;
+						L_37 = Server_DecryptSymmetricLegacy_mE669559FC987AC585C0591688D823A7ABCA1BCA5(L_31, L_33, L_36, NULL);
+						NullCheck(L_29);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_38;
+						L_38 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, String_t* >::Invoke(19 /* System.Byte[] System.Text.Encoding::GetBytes(System.String) */, L_29, L_37);
+						V_2 = L_38;
+						goto IL_00f2_3;
+					}
+
+IL_007b_3:
+					{
+						Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_39;
+						L_39 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_40 = V_2;
+						RuntimeObject* L_41;
+						L_41 = Enumerable_Skip_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m86A20EE69036802B70ADE637FE24A9E189328FF8((RuntimeObject*)L_40, 4, Enumerable_Skip_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m86A20EE69036802B70ADE637FE24A9E189328FF8_RuntimeMethod_var);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_42;
+						L_42 = Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64(L_41, Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64_RuntimeMethod_var);
+						il2cpp_codegen_runtime_class_init_inline(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+						String_t* L_43;
+						L_43 = Client_DecryptSymmetricLegacy_m627A9FCFD56F7CDEFD5413EACBF0B0D45E5559FB(L_42, NULL);
+						NullCheck(L_39);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_44;
+						L_44 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, String_t* >::Invoke(19 /* System.Byte[] System.Text.Encoding::GetBytes(System.String) */, L_39, L_43);
+						V_2 = L_44;
+						goto IL_00f2_3;
+					}
+
+IL_0099_3:
+					{
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_45 = V_2;
+						NullCheck(L_45);
+						int32_t L_46 = 0;
+						uint8_t L_47 = (L_45)->GetAt(static_cast<il2cpp_array_size_t>(L_46));
+						if ((!(((uint32_t)L_47) == ((uint32_t)1))))
+						{
+							goto IL_00f2_3;
+						}
+					}
+					{
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_48 = V_2;
+						NullCheck(L_48);
+						int32_t L_49 = 1;
+						uint8_t L_50 = (L_48)->GetAt(static_cast<il2cpp_array_size_t>(L_49));
+						if ((!(((uint32_t)L_50) == ((uint32_t)1))))
+						{
+							goto IL_00f2_3;
+						}
+					}
+					{
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_51 = V_2;
+						NullCheck(L_51);
+						int32_t L_52 = 2;
+						uint8_t L_53 = (L_51)->GetAt(static_cast<il2cpp_array_size_t>(L_52));
+						if ((!(((uint32_t)L_53) == ((uint32_t)1))))
+						{
+							goto IL_00f2_3;
+						}
+					}
+					{
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_54 = V_2;
+						NullCheck(L_54);
+						int32_t L_55 = 3;
+						uint8_t L_56 = (L_54)->GetAt(static_cast<il2cpp_array_size_t>(L_55));
+						if ((!(((uint32_t)L_56) == ((uint32_t)2))))
+						{
+							goto IL_00f2_3;
+						}
+					}
+					{
+						ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_57 = ___clientToken4;
+						if (!L_57)
+						{
+							goto IL_00e0_3;
+						}
+					}
+					{
+						ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_58 = ___clientToken4;
+						NullCheck(L_58);
+						bool L_59;
+						L_59 = ClientToken_get_HasSymmetricKeys_mBC416DCA68DD6258C4475210641854179F868BF9(L_58, NULL);
+						if (!L_59)
+						{
+							goto IL_00e0_3;
+						}
+					}
+					{
+						ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_60 = ___clientToken4;
+						NullCheck(L_60);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_61;
+						L_61 = ClientToken_get_Key_mE83074A8B5C1F86C3E67673571633B231E8352C5_inline(L_60, NULL);
+						ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_62 = ___clientToken4;
+						NullCheck(L_62);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_63;
+						L_63 = ClientToken_get_Iv_m70EE28B7575177F1FFAF2AB704BB5AA9996B6943_inline(L_62, NULL);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_64 = V_2;
+						RuntimeObject* L_65;
+						L_65 = Enumerable_Skip_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m86A20EE69036802B70ADE637FE24A9E189328FF8((RuntimeObject*)L_64, 4, Enumerable_Skip_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m86A20EE69036802B70ADE637FE24A9E189328FF8_RuntimeMethod_var);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_66;
+						L_66 = Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64(L_65, Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64_RuntimeMethod_var);
+						il2cpp_codegen_runtime_class_init_inline(Server_tEB0BE1DFF84EB106C104778F73BE45839476CFF9_il2cpp_TypeInfo_var);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_67;
+						L_67 = Server_DecryptSymmetric_m6125160F01649BCAC4668D380AA9CE836A193F2A(L_61, L_63, L_66, NULL);
+						V_2 = L_67;
+						goto IL_00f2_3;
+					}
+
+IL_00e0_3:
+					{
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_68 = V_2;
+						RuntimeObject* L_69;
+						L_69 = Enumerable_Skip_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m86A20EE69036802B70ADE637FE24A9E189328FF8((RuntimeObject*)L_68, 4, Enumerable_Skip_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m86A20EE69036802B70ADE637FE24A9E189328FF8_RuntimeMethod_var);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_70;
+						L_70 = Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64(L_69, Enumerable_ToArray_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m35CA46C8E5B25D5422C711165A9A50E21E8A6F64_RuntimeMethod_var);
+						il2cpp_codegen_runtime_class_init_inline(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_71;
+						L_71 = Client_DecryptSymmetric_mA3B6AB8E9ACD74C64F3797113585908D1DE5E66C(L_70, NULL);
+						V_2 = L_71;
+					}
+
+IL_00f2_3:
+					{
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_72 = V_2;
+						if (!L_72)
+						{
+							goto IL_0107_3;
+						}
+					}
+					{
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_73 = V_2;
+						NullCheck(L_73);
+						if (!(((RuntimeArray*)L_73)->max_length))
+						{
+							goto IL_0107_3;
+						}
+					}
+					{
+						ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* L_74 = ___receiveQueue2;
+						int32_t L_75 = ___connectionId0;
+						ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_76 = V_2;
+						Message_t6A09C57AB913AD238582883DE673133ED671DB2F L_77;
+						memset((&L_77), 0, sizeof(L_77));
+						Message__ctor_mC0FEEDFF22A2C2BC5DD145A06A319D7BBC2D92B9((&L_77), L_75, 1, L_76, /*hidden argument*/NULL);
+						NullCheck(L_74);
+						ConcurrentQueue_1_Enqueue_m66BA43007605739BA2BD65133B31092DB7387131(L_74, L_77, ConcurrentQueue_1_Enqueue_m66BA43007605739BA2BD65133B31092DB7387131_RuntimeMethod_var);
+					}
+
+IL_0107_3:
+					{
+						goto IL_016b_2;
+					}
+				}// end try (depth: 3)
+				catch(Il2CppExceptionWrapper& e)
+				{
+					if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+					{
+						IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+						goto CATCH_0109_2;
+					}
+					if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+					{
+						IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+						goto CATCH_0139_2;
+					}
+					throw e;
+				}
+
+CATCH_0109_2:
+				{// begin catch(System.Security.Cryptography.CryptographicException)
+					{
+						V_3 = ((CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F*)IL2CPP_GET_ACTIVE_EXCEPTION(CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F*));
+						il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var)));
+						Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_78 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))))->___Log_1;
+						String_t* L_79;
+						L_79 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&___connectionId0), NULL);
+						CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F* L_80 = V_3;
+						CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F* L_81 = L_80;
+						G_B25_0 = L_81;
+						G_B25_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCBF8BC4445DEB11C67334B09A3C41A9B4A645C23));
+						G_B25_2 = L_79;
+						G_B25_3 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCECB3E29083BE4F13500D63653E2468B0237910E));
+						G_B25_4 = L_78;
+						if (L_81)
+						{
+							G_B26_0 = L_81;
+							G_B26_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCBF8BC4445DEB11C67334B09A3C41A9B4A645C23));
+							G_B26_2 = L_79;
+							G_B26_3 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCECB3E29083BE4F13500D63653E2468B0237910E));
+							G_B26_4 = L_78;
+							goto IL_0128_2;
+						}
+					}
+					{
+						G_B27_0 = ((String_t*)(NULL));
+						G_B27_1 = G_B25_1;
+						G_B27_2 = G_B25_2;
+						G_B27_3 = G_B25_3;
+						G_B27_4 = G_B25_4;
+						goto IL_012d_2;
+					}
+
+IL_0128_2:
+					{
+						NullCheck(G_B26_0);
+						String_t* L_82;
+						L_82 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, G_B26_0);
+						G_B27_0 = L_82;
+						G_B27_1 = G_B26_1;
+						G_B27_2 = G_B26_2;
+						G_B27_3 = G_B26_3;
+						G_B27_4 = G_B26_4;
+					}
+
+IL_012d_2:
+					{
+						String_t* L_83;
+						L_83 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(G_B27_3, G_B27_2, G_B27_1, G_B27_0, NULL);
+						NullCheck(G_B27_4);
+						Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(G_B27_4, L_83, NULL);
+						IL2CPP_POP_ACTIVE_EXCEPTION();
+						goto IL_016b_2;
+					}
+				}// end catch (depth: 3)
+
+CATCH_0139_2:
+				{// begin catch(System.ArgumentOutOfRangeException)
+					{
+						V_4 = ((ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)IL2CPP_GET_ACTIVE_EXCEPTION(ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*));
+						il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var)));
+						Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_84 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))))->___Log_1;
+						String_t* L_85;
+						L_85 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&___connectionId0), NULL);
+						ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_86 = V_4;
+						ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_87 = L_86;
+						G_B29_0 = L_87;
+						G_B29_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCBF8BC4445DEB11C67334B09A3C41A9B4A645C23));
+						G_B29_2 = L_85;
+						G_B29_3 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral5E23870776CDEE1C98CDAE6E2AE6DC298C267D7F));
+						G_B29_4 = L_84;
+						if (L_87)
+						{
+							G_B30_0 = L_87;
+							G_B30_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCBF8BC4445DEB11C67334B09A3C41A9B4A645C23));
+							G_B30_2 = L_85;
+							G_B30_3 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral5E23870776CDEE1C98CDAE6E2AE6DC298C267D7F));
+							G_B30_4 = L_84;
+							goto IL_015a_2;
+						}
+					}
+					{
+						G_B31_0 = ((String_t*)(NULL));
+						G_B31_1 = G_B29_1;
+						G_B31_2 = G_B29_2;
+						G_B31_3 = G_B29_3;
+						G_B31_4 = G_B29_4;
+						goto IL_015f_2;
+					}
+
+IL_015a_2:
+					{
+						NullCheck(G_B30_0);
+						String_t* L_88;
+						L_88 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, G_B30_0);
+						G_B31_0 = L_88;
+						G_B31_1 = G_B30_1;
+						G_B31_2 = G_B30_2;
+						G_B31_3 = G_B30_3;
+						G_B31_4 = G_B30_4;
+					}
+
+IL_015f_2:
+					{
+						String_t* L_89;
+						L_89 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(G_B31_3, G_B31_2, G_B31_1, G_B31_0, NULL);
+						NullCheck(G_B31_4);
+						Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(G_B31_4, L_89, NULL);
+						IL2CPP_POP_ACTIVE_EXCEPTION();
+						goto IL_016b_2;
+					}
+				}// end catch (depth: 3)
+
+IL_016b_2:
+				{
+					ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* L_90 = ___receiveQueue2;
+					NullCheck(L_90);
+					int32_t L_91;
+					L_91 = ConcurrentQueue_1_get_Count_m6D942851ACD2D6ADB96FE332A03132E000958F19(L_90, ConcurrentQueue_1_get_Count_m6D942851ACD2D6ADB96FE332A03132E000958F19_RuntimeMethod_var);
+					il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+					int32_t L_92 = ((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_StaticFields*)il2cpp_codegen_static_fields_for(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___messageQueueSizeWarning_1;
+					if ((((int32_t)L_91) <= ((int32_t)L_92)))
+					{
+						goto IL_01c5_2;
+					}
+				}
+				{
+					il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+					DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_93;
+					L_93 = DateTime_get_Now_m636CB9651A9099D20BA1CF813A0C69637317325C(NULL);
+					DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_94 = V_1;
+					TimeSpan_t8195C5B013A2C532FEBDF0B64B6911982E750F5A L_95;
+					L_95 = DateTime_op_Subtraction_m64D26F5ABFAE6E166A7E567093D025F6C69F0123(L_93, L_94, NULL);
+					V_5 = L_95;
+					double L_96;
+					L_96 = TimeSpan_get_TotalSeconds_mED686E7CECE6A76A7DC38518698B9199DB8CDEA8((&V_5), NULL);
+					if ((!(((double)L_96) > ((double)(10.0)))))
+					{
+						goto IL_01c5_2;
+					}
+				}
+				{
+					il2cpp_codegen_runtime_class_init_inline(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var);
+					Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_97 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___LogWarning_2;
+					ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* L_98 = ___receiveQueue2;
+					NullCheck(L_98);
+					int32_t L_99;
+					L_99 = ConcurrentQueue_1_get_Count_m6D942851ACD2D6ADB96FE332A03132E000958F19(L_98, ConcurrentQueue_1_get_Count_m6D942851ACD2D6ADB96FE332A03132E000958F19_RuntimeMethod_var);
+					V_6 = L_99;
+					String_t* L_100;
+					L_100 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&V_6), NULL);
+					String_t* L_101;
+					L_101 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(_stringLiteral380B755B17023C36F4FF9823E8E75595F0125871, L_100, _stringLiteralA094D1FC9B83307C1079CEA3C810341FC29309A1, NULL);
+					NullCheck(L_97);
+					Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(L_97, L_101, NULL);
+					il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+					DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_102;
+					L_102 = DateTime_get_Now_m636CB9651A9099D20BA1CF813A0C69637317325C(NULL);
+					V_1 = L_102;
+				}
+
+IL_01c5_2:
+				{
+					ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_103 = ___clientToken4;
+					if (!L_103)
+					{
+						goto IL_01d0_2;
+					}
+				}
+				{
+					ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_104 = ___clientToken4;
+					NullCheck(L_104);
+					ClientToken_TrackMessageReceived_m47FE07DC46B688911A34D159640770B938D87260(L_104, NULL);
+				}
+
+IL_01d0_2:
+				{
+					ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_105 = ___clientToken4;
+					if (!L_105)
+					{
+						goto IL_001b_2;
+					}
+				}
+				{
+					ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_106 = ___clientToken4;
+					NullCheck(L_106);
+					bool L_107;
+					L_107 = ClientToken_get_IsRateLimited_mE70F319F4D2E3A7760C70DC53DABFFD1D18D3B73_inline(L_106, NULL);
+					if (!L_107)
+					{
+						goto IL_001b_2;
+					}
+				}
+				{
+					il2cpp_codegen_runtime_class_init_inline(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var);
+					Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_108 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___Log_1;
+					int32_t L_109 = ___connectionId0;
+					int32_t L_110 = L_109;
+					RuntimeObject* L_111 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_110);
+					ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_112 = ___clientToken4;
+					NullCheck(L_112);
+					int32_t L_113;
+					L_113 = ClientToken_get_LimitAtRate_m45CC3871011AE69A27C387995054E82F02A9EE6C_inline(L_112, NULL);
+					int32_t L_114 = L_113;
+					RuntimeObject* L_115 = Box(Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_il2cpp_TypeInfo_var, &L_114);
+					String_t* L_116;
+					L_116 = String_Format_mFB7DA489BD99F4670881FF50EC017BFB0A5C0987(_stringLiteral71C468389AC476A29D58E2E33A7FC7A8AA10597B, L_111, L_115, NULL);
+					NullCheck(L_108);
+					Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(L_108, L_116, NULL);
+					ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* L_117 = ___clientToken4;
+					NullCheck(L_117);
+					int32_t L_118;
+					L_118 = ClientToken_get_RateLimitIntervalInMs_m5E2793AC5836CD942A4416892A55898A3595737B_inline(L_117, NULL);
+					Thread_Sleep_m71DE163765BF465EC4A0163F2ED4D43143094549(L_118, NULL);
+					goto IL_001b_2;
+				}
+
+IL_021a_2:
+				{
+					goto IL_029b;
+				}
+			}// end try (depth: 2)
+			catch(Il2CppExceptionWrapper& e)
+			{
+				if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+				{
+					IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+					goto CATCH_021c_1;
+				}
+				if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+				{
+					IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+					goto CATCH_024e_1;
+				}
+				throw e;
+			}
+
+CATCH_021c_1:
+			{// begin catch(System.Security.Cryptography.CryptographicException)
+				{
+					V_7 = ((CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F*)IL2CPP_GET_ACTIVE_EXCEPTION(CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F*));
+					il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var)));
+					Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_119 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))))->___Log_1;
+					String_t* L_120;
+					L_120 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&___connectionId0), NULL);
+					CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F* L_121 = V_7;
+					CryptographicException_tF1AE59E97557B5241330D5998C4D95B6D9D6669F* L_122 = L_121;
+					G_B42_0 = L_122;
+					G_B42_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCBF8BC4445DEB11C67334B09A3C41A9B4A645C23));
+					G_B42_2 = L_120;
+					G_B42_3 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralE712C6E26F2BF0DDD9DE2C001E3989F7FEAAF39F));
+					G_B42_4 = L_119;
+					if (L_122)
+					{
+						G_B43_0 = L_122;
+						G_B43_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCBF8BC4445DEB11C67334B09A3C41A9B4A645C23));
+						G_B43_2 = L_120;
+						G_B43_3 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralE712C6E26F2BF0DDD9DE2C001E3989F7FEAAF39F));
+						G_B43_4 = L_119;
+						goto IL_023d_1;
+					}
+				}
+				{
+					G_B44_0 = ((String_t*)(NULL));
+					G_B44_1 = G_B42_1;
+					G_B44_2 = G_B42_2;
+					G_B44_3 = G_B42_3;
+					G_B44_4 = G_B42_4;
+					goto IL_0242_1;
+				}
+
+IL_023d_1:
+				{
+					NullCheck(G_B43_0);
+					String_t* L_123;
+					L_123 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, G_B43_0);
+					G_B44_0 = L_123;
+					G_B44_1 = G_B43_1;
+					G_B44_2 = G_B43_2;
+					G_B44_3 = G_B43_3;
+					G_B44_4 = G_B43_4;
+				}
+
+IL_0242_1:
+				{
+					String_t* L_124;
+					L_124 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(G_B44_3, G_B44_2, G_B44_1, G_B44_0, NULL);
+					NullCheck(G_B44_4);
+					Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(G_B44_4, L_124, NULL);
+					IL2CPP_POP_ACTIVE_EXCEPTION();
+					goto IL_029b;
+				}
+			}// end catch (depth: 2)
+
+CATCH_024e_1:
+			{// begin catch(System.Exception)
+				{
+					V_8 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));
+					il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var)));
+					Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_125 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))))->___Log_1;
+					String_t* L_126;
+					L_126 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&___connectionId0), NULL);
+					Exception_t* L_127 = V_8;
+					Exception_t* L_128 = L_127;
+					G_B46_0 = L_128;
+					G_B46_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral78BDF721B11718576BCF4DDEE144119DECDF4AE4));
+					G_B46_2 = L_126;
+					G_B46_3 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral40FE124641630DD87D55A00B1E3EAF61E8E7780A));
+					G_B46_4 = L_125;
+					if (L_128)
+					{
+						G_B47_0 = L_128;
+						G_B47_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral78BDF721B11718576BCF4DDEE144119DECDF4AE4));
+						G_B47_2 = L_126;
+						G_B47_3 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral40FE124641630DD87D55A00B1E3EAF61E8E7780A));
+						G_B47_4 = L_125;
+						goto IL_026f_1;
+					}
+				}
+				{
+					G_B48_0 = ((String_t*)(NULL));
+					G_B48_1 = G_B46_1;
+					G_B48_2 = G_B46_2;
+					G_B48_3 = G_B46_3;
+					G_B48_4 = G_B46_4;
+					goto IL_0274_1;
+				}
+
+IL_026f_1:
+				{
+					NullCheck(G_B47_0);
+					String_t* L_129;
+					L_129 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, G_B47_0);
+					G_B48_0 = L_129;
+					G_B48_1 = G_B47_1;
+					G_B48_2 = G_B47_2;
+					G_B48_3 = G_B47_3;
+					G_B48_4 = G_B47_4;
+				}
+
+IL_0274_1:
+				{
+					String_t* L_130;
+					L_130 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(G_B48_3, G_B48_2, G_B48_1, G_B48_0, NULL);
+					NullCheck(G_B48_4);
+					Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(G_B48_4, L_130, NULL);
+					IL2CPP_POP_ACTIVE_EXCEPTION();
+					goto IL_029b;
+				}
+			}// end catch (depth: 2)
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_029b:
+	{
+		return;
+	}
+}
+// System.Void Telepathy.Common::SendLoop(System.Int32,System.Net.Sockets.TcpClient,Telepathy.SafeQueue`1<System.Byte[]>,System.Threading.ManualResetEvent)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Common_SendLoop_mCE48E260EE9321ABF02D209ED3971E6C0E623843 (int32_t ___connectionId0, TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* ___client1, SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9* ___sendQueue2, ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158* ___sendPending3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SafeQueue_1_TryDequeueAll_m91A4BAA141E9895572AF64220E50561F11C85CD8_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* V_0 = NULL;
+	ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA* V_1 = NULL;
+	Exception_t* V_2 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	Exception_t* G_B11_0 = NULL;
+	String_t* G_B11_1 = NULL;
+	String_t* G_B11_2 = NULL;
+	String_t* G_B11_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B11_4 = NULL;
+	Exception_t* G_B10_0 = NULL;
+	String_t* G_B10_1 = NULL;
+	String_t* G_B10_2 = NULL;
+	String_t* G_B10_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B10_4 = NULL;
+	String_t* G_B12_0 = NULL;
+	String_t* G_B12_1 = NULL;
+	String_t* G_B12_2 = NULL;
+	String_t* G_B12_3 = NULL;
+	Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* G_B12_4 = NULL;
+	{
+		TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_0 = ___client1;
+		NullCheck(L_0);
+		NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* L_1;
+		L_1 = TcpClient_GetStream_mDD54336B17D1267BD593E0A1EB9EDF3E9506AEBA(L_0, NULL);
+		V_0 = L_1;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_006a:
+			{// begin finally (depth: 1)
+				NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* L_2 = V_0;
+				NullCheck(L_2);
+				VirtualActionInvoker0::Invoke(19 /* System.Void System.IO.Stream::Close() */, L_2);
+				TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_3 = ___client1;
+				NullCheck(L_3);
+				TcpClient_Close_m03E0ED4E4BA87B3F1ED17585AB1327ED76F5FE89(L_3, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			try
+			{// begin try (depth: 2)
+				{
+					goto IL_002a_2;
+				}
+
+IL_0009_2:
+				{
+					ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158* L_4 = ___sendPending3;
+					NullCheck(L_4);
+					bool L_5;
+					L_5 = EventWaitHandle_Reset_m84719BED571BDAAEE27EE05F57295C7107A74DE6(L_4, NULL);
+					SafeQueue_1_t3C9863A7F3F4540C75477279620653CDB635B8F9* L_6 = ___sendQueue2;
+					NullCheck(L_6);
+					bool L_7;
+					L_7 = SafeQueue_1_TryDequeueAll_m91A4BAA141E9895572AF64220E50561F11C85CD8(L_6, (&V_1), SafeQueue_1_TryDequeueAll_m91A4BAA141E9895572AF64220E50561F11C85CD8_RuntimeMethod_var);
+					if (!L_7)
+					{
+						goto IL_0023_2;
+					}
+				}
+				{
+					NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* L_8 = V_0;
+					ByteU5BU5DU5BU5D_t19A0C6D66F22DF673E9CDB37DEF566FE0EC947FA* L_9 = V_1;
+					il2cpp_codegen_runtime_class_init_inline(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+					bool L_10;
+					L_10 = Common_SendMessagesBlocking_mD9E40FB0B459071429827307DD5E72FA329218FC(L_8, L_9, NULL);
+					if (!L_10)
+					{
+						goto IL_0032_2;
+					}
+				}
+
+IL_0023_2:
+				{
+					ManualResetEvent_t63959486AA41A113A4353D0BF4A68E77EBA0A158* L_11 = ___sendPending3;
+					NullCheck(L_11);
+					bool L_12;
+					L_12 = VirtualFuncInvoker0< bool >::Invoke(11 /* System.Boolean System.Threading.WaitHandle::WaitOne() */, L_11);
+				}
+
+IL_002a_2:
+				{
+					TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* L_13 = ___client1;
+					NullCheck(L_13);
+					bool L_14;
+					L_14 = TcpClient_get_Connected_mAE5B631778361C28C783E417C09F87BA102787B5(L_13, NULL);
+					if (L_14)
+					{
+						goto IL_0009_2;
+					}
+				}
+
+IL_0032_2:
+				{
+					goto IL_0077;
+				}
+			}// end try (depth: 2)
+			catch(Il2CppExceptionWrapper& e)
+			{
+				if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ThreadAbortException_tCA1833E5D49782387EDF3BDCBDB90597B273F3C4_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+				{
+					IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+					goto CATCH_0034_1;
+				}
+				if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ThreadInterruptedException_t5F777BF218B009092789F6DA0013E4DC3A0987CC_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+				{
+					IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+					goto CATCH_0037_1;
+				}
+				if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+				{
+					IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+					goto CATCH_003a_1;
+				}
+				throw e;
+			}
+
+CATCH_0034_1:
+			{// begin catch(System.Threading.ThreadAbortException)
+				IL2CPP_POP_ACTIVE_EXCEPTION();
+				goto IL_0077;
+			}// end catch (depth: 2)
+
+CATCH_0037_1:
+			{// begin catch(System.Threading.ThreadInterruptedException)
+				IL2CPP_POP_ACTIVE_EXCEPTION();
+				goto IL_0077;
+			}// end catch (depth: 2)
+
+CATCH_003a_1:
+			{// begin catch(System.Exception)
+				{
+					V_2 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));
+					il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var)));
+					Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_15 = ((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))))->___Log_1;
+					String_t* L_16;
+					L_16 = Int32_ToString_m030E01C24E294D6762FB0B6F37CB541581F55CA5((&___connectionId0), NULL);
+					Exception_t* L_17 = V_2;
+					Exception_t* L_18 = L_17;
+					G_B10_0 = L_18;
+					G_B10_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral78BDF721B11718576BCF4DDEE144119DECDF4AE4));
+					G_B10_2 = L_16;
+					G_B10_3 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral813C2ECFD392D8A25AA9609C2EC1761E004EFE10));
+					G_B10_4 = L_15;
+					if (L_18)
+					{
+						G_B11_0 = L_18;
+						G_B11_1 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral78BDF721B11718576BCF4DDEE144119DECDF4AE4));
+						G_B11_2 = L_16;
+						G_B11_3 = ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral813C2ECFD392D8A25AA9609C2EC1761E004EFE10));
+						G_B11_4 = L_15;
+						goto IL_0059_1;
+					}
+				}
+				{
+					G_B12_0 = ((String_t*)(NULL));
+					G_B12_1 = G_B10_1;
+					G_B12_2 = G_B10_2;
+					G_B12_3 = G_B10_3;
+					G_B12_4 = G_B10_4;
+					goto IL_005e_1;
+				}
+
+IL_0059_1:
+				{
+					NullCheck(G_B11_0);
+					String_t* L_19;
+					L_19 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, G_B11_0);
+					G_B12_0 = L_19;
+					G_B12_1 = G_B11_1;
+					G_B12_2 = G_B11_2;
+					G_B12_3 = G_B11_3;
+					G_B12_4 = G_B11_4;
+				}
+
+IL_005e_1:
+				{
+					String_t* L_20;
+					L_20 = String_Concat_m093934F71A9B351911EE46311674ED463B180006(G_B12_3, G_B12_2, G_B12_1, G_B12_0, NULL);
+					NullCheck(G_B12_4);
+					Action_1_Invoke_m690438AAE38F9762172E3AE0A33D0B42ACD35790_inline(G_B12_4, L_20, NULL);
+					IL2CPP_POP_ACTIVE_EXCEPTION();
+					goto IL_0077;
+				}
+			}// end catch (depth: 2)
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0077:
+	{
+		return;
+	}
+}
+// System.Void Telepathy.Common::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Common__ctor_mD08A1359D57C6A69209B9CE993ECD114CC84A6E4 (Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConcurrentQueue_1__ctor_m6502290AB657E2FE1FAF285295820126B4EA3F04_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD* L_0 = (ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD*)il2cpp_codegen_object_new(ConcurrentQueue_1_t6F612790282EAE7895172150107508EC7E9C39CD_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		ConcurrentQueue_1__ctor_m6502290AB657E2FE1FAF285295820126B4EA3F04(L_0, ConcurrentQueue_1__ctor_m6502290AB657E2FE1FAF285295820126B4EA3F04_RuntimeMethod_var);
+		__this->___receiveQueue_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___receiveQueue_0), (void*)L_0);
+		__this->___NoDelay_2 = (bool)1;
+		__this->___MaxMessageSize_3 = ((int32_t)1048576);
+		__this->___SendTimeout_4 = ((int32_t)5000);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Telepathy.Common::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Common__cctor_mB90E0BED18A0B531C1CF36DB09775CC6ADC3E517 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		((Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_StaticFields*)il2cpp_codegen_static_fields_for(Common_t3B561848DAE2C6E85C02C3A93932A5B59F4BC656_il2cpp_TypeInfo_var))->___messageQueueSizeWarning_1 = ((int32_t)100000);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Telepathy.Logger::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Logger__cctor_m42DC19587DA3BAA0E501DDE0489E3279A1554FEE (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Console_WriteLine_m77CEDA0C084428F0D6220988DA66992EC1925AEA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Console_t5EDF9498D011BD48287171978EDBBA6964829C3E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_0 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_0, NULL, (intptr_t)((void*)Console_WriteLine_m77CEDA0C084428F0D6220988DA66992EC1925AEA_RuntimeMethod_var), NULL);
+		((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___LogDebug_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___LogDebug_0), (void*)L_0);
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_1 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_1, NULL, (intptr_t)((void*)Console_WriteLine_m77CEDA0C084428F0D6220988DA66992EC1925AEA_RuntimeMethod_var), NULL);
+		((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___Log_1 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___Log_1), (void*)L_1);
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_2 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_2, NULL, (intptr_t)((void*)Console_WriteLine_m77CEDA0C084428F0D6220988DA66992EC1925AEA_RuntimeMethod_var), NULL);
+		((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___LogWarning_2 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___LogWarning_2), (void*)L_2);
+		il2cpp_codegen_runtime_class_init_inline(Console_t5EDF9498D011BD48287171978EDBBA6964829C3E_il2cpp_TypeInfo_var);
+		TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3* L_3;
+		L_3 = Console_get_Error_m0132A8360914E80AD6EEF7A353BC1C75A29AE4BF_inline(NULL);
+		TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3* L_4 = L_3;
+		Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A* L_5 = (Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A*)il2cpp_codegen_object_new(Action_1_t3CB5D1A819C3ED3F99E9E39F890F18633253949A_il2cpp_TypeInfo_var);
+		NullCheck(L_5);
+		Action_1__ctor_m9DC2953C55C4D7D4B7BEFE03D84DA1F9362D652C(L_5, L_4, (intptr_t)((void*)GetVirtualMethodInfo(L_4, 19)), NULL);
+		((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___LogError_3 = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&((Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_StaticFields*)il2cpp_codegen_static_fields_for(Logger_t972ECB50B0BE660E01960608DE8C61DE8E5A93FF_il2cpp_TypeInfo_var))->___LogError_3), (void*)L_5);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// Conversion methods for marshalling of: Telepathy.Message
+IL2CPP_EXTERN_C void Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshal_pinvoke(const Message_t6A09C57AB913AD238582883DE673133ED671DB2F& unmarshaled, Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshaled_pinvoke& marshaled)
+{
+	marshaled.___connectionId_0 = unmarshaled.___connectionId_0;
+	marshaled.___eventType_1 = unmarshaled.___eventType_1;
+	marshaled.___data_2 = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___data_2);
+}
+IL2CPP_EXTERN_C void Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshal_pinvoke_back(const Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshaled_pinvoke& marshaled, Message_t6A09C57AB913AD238582883DE673133ED671DB2F& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t unmarshaledconnectionId_temp_0 = 0;
+	unmarshaledconnectionId_temp_0 = marshaled.___connectionId_0;
+	unmarshaled.___connectionId_0 = unmarshaledconnectionId_temp_0;
+	int32_t unmarshaledeventType_temp_1 = 0;
+	unmarshaledeventType_temp_1 = marshaled.___eventType_1;
+	unmarshaled.___eventType_1 = unmarshaledeventType_temp_1;
+	unmarshaled.___data_2 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var, marshaled.___data_2);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___data_2), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var, marshaled.___data_2));
+}
+// Conversion method for clean up from marshalling of: Telepathy.Message
+IL2CPP_EXTERN_C void Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshal_pinvoke_cleanup(Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshaled_pinvoke& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___data_2);
+	marshaled.___data_2 = NULL;
+}
+// Conversion methods for marshalling of: Telepathy.Message
+IL2CPP_EXTERN_C void Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshal_com(const Message_t6A09C57AB913AD238582883DE673133ED671DB2F& unmarshaled, Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshaled_com& marshaled)
+{
+	marshaled.___connectionId_0 = unmarshaled.___connectionId_0;
+	marshaled.___eventType_1 = unmarshaled.___eventType_1;
+	marshaled.___data_2 = il2cpp_codegen_com_marshal_safe_array(IL2CPP_VT_I1, unmarshaled.___data_2);
+}
+IL2CPP_EXTERN_C void Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshal_com_back(const Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshaled_com& marshaled, Message_t6A09C57AB913AD238582883DE673133ED671DB2F& unmarshaled)
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t unmarshaledconnectionId_temp_0 = 0;
+	unmarshaledconnectionId_temp_0 = marshaled.___connectionId_0;
+	unmarshaled.___connectionId_0 = unmarshaledconnectionId_temp_0;
+	int32_t unmarshaledeventType_temp_1 = 0;
+	unmarshaledeventType_temp_1 = marshaled.___eventType_1;
+	unmarshaled.___eventType_1 = unmarshaledeventType_temp_1;
+	unmarshaled.___data_2 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var, marshaled.___data_2);
+	Il2CppCodeGenWriteBarrier((void**)(&unmarshaled.___data_2), (void*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)il2cpp_codegen_com_marshal_safe_array_result(IL2CPP_VT_I1, Byte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_il2cpp_TypeInfo_var, marshaled.___data_2));
+}
+// Conversion method for clean up from marshalling of: Telepathy.Message
+IL2CPP_EXTERN_C void Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshal_com_cleanup(Message_t6A09C57AB913AD238582883DE673133ED671DB2F_marshaled_com& marshaled)
+{
+	il2cpp_codegen_com_destroy_safe_array(marshaled.___data_2);
+	marshaled.___data_2 = NULL;
+}
+// System.Void Telepathy.Message::.ctor(System.Int32,Telepathy.EventType,System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Message__ctor_mC0FEEDFF22A2C2BC5DD145A06A319D7BBC2D92B9 (Message_t6A09C57AB913AD238582883DE673133ED671DB2F* __this, int32_t ___connectionId0, int32_t ___eventType1, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data2, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___connectionId0;
+		__this->___connectionId_0 = L_0;
+		int32_t L_1 = ___eventType1;
+		__this->___eventType_1 = L_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___data2;
+		__this->___data_2 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___data_2), (void*)L_2);
+		return;
+	}
+}
+IL2CPP_EXTERN_C  void Message__ctor_mC0FEEDFF22A2C2BC5DD145A06A319D7BBC2D92B9_AdjustorThunk (RuntimeObject* __this, int32_t ___connectionId0, int32_t ___eventType1, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data2, const RuntimeMethod* method)
+{
+	Message_t6A09C57AB913AD238582883DE673133ED671DB2F* _thisAdjusted;
+	int32_t _offset = 1;
+	_thisAdjusted = reinterpret_cast<Message_t6A09C57AB913AD238582883DE673133ED671DB2F*>(__this + _offset);
+	Message__ctor_mC0FEEDFF22A2C2BC5DD145A06A319D7BBC2D92B9(_thisAdjusted, ___connectionId0, ___eventType1, ___data2, method);
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Int32 Telepathy.NetworkStreamExtensions::ReadSafely(System.Net.Sockets.NetworkStream,System.Byte[],System.Int32,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t NetworkStreamExtensions_ReadSafely_mB25F4782D4152F13A308F7168EE88BBF4BE858FB (NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* ___stream0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___buffer1, int32_t ___offset2, int32_t ___size3, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	try
+	{// begin try (depth: 1)
+		NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* L_0 = ___stream0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___buffer1;
+		int32_t L_2 = ___offset2;
+		int32_t L_3 = ___size3;
+		NullCheck(L_0);
+		int32_t L_4;
+		L_4 = VirtualFuncInvoker3< int32_t, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t, int32_t >::Invoke(33 /* System.Int32 System.IO.Stream::Read(System.Byte[],System.Int32,System.Int32) */, L_0, L_1, L_2, L_3);
+		V_0 = L_4;
+		goto IL_0011;
+	}// end try (depth: 1)
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&IOException_t5D599190B003D41D45D4839A9B6B9AB53A755910_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_000c;
+		}
+		throw e;
+	}
+
+CATCH_000c:
+	{// begin catch(System.IO.IOException)
+		V_0 = 0;
+		IL2CPP_POP_ACTIVE_EXCEPTION();
+		goto IL_0011;
+	}// end catch (depth: 1)
+
+IL_0011:
+	{
+		int32_t L_5 = V_0;
+		return L_5;
+	}
+}
+// System.Boolean Telepathy.NetworkStreamExtensions::ReadExactly(System.Net.Sockets.NetworkStream,System.Byte[],System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool NetworkStreamExtensions_ReadExactly_m5D5BE9F15267E0A622D548E588C3B43DCB26CE36 (NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* ___stream0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___buffer1, int32_t ___amount2, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	int32_t V_2 = 0;
+	{
+		V_0 = 0;
+		goto IL_001b;
+	}
+
+IL_0004:
+	{
+		int32_t L_0 = ___amount2;
+		int32_t L_1 = V_0;
+		V_1 = ((int32_t)il2cpp_codegen_subtract(L_0, L_1));
+		NetworkStream_tF39C3684B6D572BF47F518AD1DB1F4B12CEE4AE0* L_2 = ___stream0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___buffer1;
+		int32_t L_4 = V_0;
+		int32_t L_5 = V_1;
+		int32_t L_6;
+		L_6 = NetworkStreamExtensions_ReadSafely_mB25F4782D4152F13A308F7168EE88BBF4BE858FB(L_2, L_3, L_4, L_5, NULL);
+		V_2 = L_6;
+		int32_t L_7 = V_2;
+		if (L_7)
+		{
+			goto IL_0017;
+		}
+	}
+	{
+		return (bool)0;
+	}
+
+IL_0017:
+	{
+		int32_t L_8 = V_0;
+		int32_t L_9 = V_2;
+		V_0 = ((int32_t)il2cpp_codegen_add(L_8, L_9));
+	}
+
+IL_001b:
+	{
+		int32_t L_10 = V_0;
+		int32_t L_11 = ___amount2;
+		if ((((int32_t)L_10) < ((int32_t)L_11)))
+		{
+			goto IL_0004;
+		}
+	}
+	{
+		return (bool)1;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Byte[] Telepathy.Server/ClientToken::get_Key()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ClientToken_get_Key_mE83074A8B5C1F86C3E67673571633B231E8352C5 (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___U3CKeyU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+// System.Byte[] Telepathy.Server/ClientToken::get_Iv()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ClientToken_get_Iv_m70EE28B7575177F1FFAF2AB704BB5AA9996B6943 (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___U3CIvU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Boolean Telepathy.Server/ClientToken::get_HasSymmetricKeys()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ClientToken_get_HasSymmetricKeys_mBC416DCA68DD6258C4475210641854179F868BF9 (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0;
+		L_0 = ClientToken_get_Key_mE83074A8B5C1F86C3E67673571633B231E8352C5_inline(__this, NULL);
+		if (!L_0)
+		{
+			goto IL_0012;
+		}
+	}
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
+		L_1 = ClientToken_get_Iv_m70EE28B7575177F1FFAF2AB704BB5AA9996B6943_inline(__this, NULL);
+		return (bool)((!(((RuntimeObject*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)L_1) <= ((RuntimeObject*)(RuntimeObject*)NULL)))? 1 : 0);
+	}
+
+IL_0012:
+	{
+		return (bool)0;
+	}
+}
+// System.Boolean Telepathy.Server/ClientToken::get_IsRateLimited()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ClientToken_get_IsRateLimited_mE70F319F4D2E3A7760C70DC53DABFFD1D18D3B73 (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsRateLimitedU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Telepathy.Server/ClientToken::set_IsRateLimited(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientToken_set_IsRateLimited_mF31C358BCBDBA94883541C222A9334955877988B (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsRateLimitedU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+// System.Int32 Telepathy.Server/ClientToken::get_RateLimitIntervalInMs()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ClientToken_get_RateLimitIntervalInMs_m5E2793AC5836CD942A4416892A55898A3595737B (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___U3CRateLimitIntervalInMsU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Int32 Telepathy.Server/ClientToken::get_LimitAtRate()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ClientToken_get_LimitAtRate_m45CC3871011AE69A27C387995054E82F02A9EE6C (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___U3CLimitAtRateU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Telepathy.Server/ClientToken::TrackMessageReceived()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientToken_TrackMessageReceived_m47FE07DC46B688911A34D159640770B938D87260 (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Dequeue_m5BD792C6489FA537738671E14D26357DE3A186C1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Enqueue_m3E56A641964731223283A496BA994132F8E7D2E7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_Peek_mC9D7A3417E929FC0BBC0689B1F13382A1985EC12_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Queue_1_get_Count_m606FA806D37C8A32C6A8CF96B04D6A5EBD46A53F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int64_t V_0 = 0;
+	DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		il2cpp_codegen_runtime_class_init_inline(DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4_il2cpp_TypeInfo_var);
+		DateTimeOffset_t4EE701FE2F386D6F932FAC9B11E4B74A5B30F0A4 L_0;
+		L_0 = DateTimeOffset_get_Now_mFBC17A86139F6EE7C5EBF397BBE5914DCD7B3428(NULL);
+		V_1 = L_0;
+		int64_t L_1;
+		L_1 = DateTimeOffset_ToUnixTimeMilliseconds_mDC0FF57434DBFAFC47B63F1119CAABE402F8CDEC((&V_1), NULL);
+		V_0 = L_1;
+		Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* L_2 = __this->____messagsAtTimes_5;
+		int64_t L_3 = V_0;
+		NullCheck(L_2);
+		Queue_1_Enqueue_m3E56A641964731223283A496BA994132F8E7D2E7(L_2, L_3, Queue_1_Enqueue_m3E56A641964731223283A496BA994132F8E7D2E7_RuntimeMethod_var);
+		goto IL_0028;
+	}
+
+IL_001c:
+	{
+		Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* L_4 = __this->____messagsAtTimes_5;
+		NullCheck(L_4);
+		int64_t L_5;
+		L_5 = Queue_1_Dequeue_m5BD792C6489FA537738671E14D26357DE3A186C1(L_4, Queue_1_Dequeue_m5BD792C6489FA537738671E14D26357DE3A186C1_RuntimeMethod_var);
+	}
+
+IL_0028:
+	{
+		Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* L_6 = __this->____messagsAtTimes_5;
+		NullCheck(L_6);
+		int64_t L_7;
+		L_7 = Queue_1_Peek_mC9D7A3417E929FC0BBC0689B1F13382A1985EC12(L_6, Queue_1_Peek_mC9D7A3417E929FC0BBC0689B1F13382A1985EC12_RuntimeMethod_var);
+		int64_t L_8 = V_0;
+		if ((((int64_t)L_7) < ((int64_t)((int64_t)il2cpp_codegen_subtract(L_8, ((int64_t)((int32_t)10000)))))))
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* L_9 = __this->____messagsAtTimes_5;
+		NullCheck(L_9);
+		int32_t L_10;
+		L_10 = Queue_1_get_Count_m606FA806D37C8A32C6A8CF96B04D6A5EBD46A53F_inline(L_9, Queue_1_get_Count_m606FA806D37C8A32C6A8CF96B04D6A5EBD46A53F_RuntimeMethod_var);
+		int32_t L_11;
+		L_11 = ClientToken_get_LimitAtRate_m45CC3871011AE69A27C387995054E82F02A9EE6C_inline(__this, NULL);
+		ClientToken_set_IsRateLimited_mF31C358BCBDBA94883541C222A9334955877988B_inline(__this, (bool)((((int32_t)L_10) > ((int32_t)L_11))? 1 : 0), NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Telepathy.Utils::IntToBytesBigEndianNonAlloc(System.Int32,System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Utils_IntToBytesBigEndianNonAlloc_mFE6BD602E58EB8D02083DC51E4A5EEFE8B5228D0 (int32_t ___value0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___bytes1, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___bytes1;
+		int32_t L_1 = ___value0;
+		NullCheck(L_0);
+		(L_0)->SetAt(static_cast<il2cpp_array_size_t>(0), (uint8_t)((int32_t)(uint8_t)((int32_t)(L_1>>((int32_t)24)))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___bytes1;
+		int32_t L_3 = ___value0;
+		NullCheck(L_2);
+		(L_2)->SetAt(static_cast<il2cpp_array_size_t>(1), (uint8_t)((int32_t)(uint8_t)((int32_t)(L_3>>((int32_t)16)))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___bytes1;
+		int32_t L_5 = ___value0;
+		NullCheck(L_4);
+		(L_4)->SetAt(static_cast<il2cpp_array_size_t>(2), (uint8_t)((int32_t)(uint8_t)((int32_t)(L_5>>8))));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ___bytes1;
+		int32_t L_7 = ___value0;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(3), (uint8_t)((int32_t)(uint8_t)L_7));
+		return;
+	}
+}
+// System.Int32 Telepathy.Utils::BytesToIntBigEndian(System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t Utils_BytesToIntBigEndian_mBEC0C5D16BF381A2B40BB4C8B3ED112099EA7063 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___bytes0, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___bytes0;
+		NullCheck(L_0);
+		int32_t L_1 = 0;
+		uint8_t L_2 = (L_0)->GetAt(static_cast<il2cpp_array_size_t>(L_1));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3 = ___bytes0;
+		NullCheck(L_3);
+		int32_t L_4 = 1;
+		uint8_t L_5 = (L_3)->GetAt(static_cast<il2cpp_array_size_t>(L_4));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = ___bytes0;
+		NullCheck(L_6);
+		int32_t L_7 = 2;
+		uint8_t L_8 = (L_6)->GetAt(static_cast<il2cpp_array_size_t>(L_7));
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_9 = ___bytes0;
+		NullCheck(L_9);
+		int32_t L_10 = 3;
+		uint8_t L_11 = (L_9)->GetAt(static_cast<il2cpp_array_size_t>(L_10));
+		return ((int32_t)(((int32_t)(((int32_t)(((int32_t)((int32_t)L_2<<((int32_t)24)))|((int32_t)((int32_t)L_5<<((int32_t)16)))))|((int32_t)((int32_t)L_8<<8))))|(int32_t)L_11));
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Guid Shared.Model.ChannelInfo::get_Id()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t ChannelInfo_get_Id_m0FB2DECEED3E1ECE1BAB2A5CF855CDA09F6509D1 (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.ChannelInfo::set_Id(System.Guid)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelInfo_set_Id_m77556E976EE4A2EBFA3B7A703506C36B41AB9AAB (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CIdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+// System.String Shared.Model.ChannelInfo::get_Name()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ChannelInfo_get_Name_mF162BE6E5543CA8B5001E0BAAA336F4F24702E95 (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CNameU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.ChannelInfo::set_Name(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelInfo_set_Name_m002EB4443BBB03ABA68A950FE566F58FAF879215 (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CNameU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+// System.Boolean Shared.Model.ChannelInfo::get_IsDefault()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ChannelInfo_get_IsDefault_mCF022591B257BCA7E88B8906CBAC075291EDDA1B (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsDefaultU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.ChannelInfo::set_IsDefault(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelInfo_set_IsDefault_mCB940B5A025AA671AC33C8AC23660AC41B5FEBDF (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsDefaultU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+// System.Boolean Shared.Model.ChannelInfo::get_IsMember()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ChannelInfo_get_IsMember_m5D19FEE8B13087380998975D15FDF254EFCDAC86 (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsMemberU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.ChannelInfo::set_IsMember(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelInfo_set_IsMember_mADE08C6F73F632D9E313C2F030990E7538D73EB6 (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsMemberU3Ek__BackingField_4 = L_0;
+		return;
+	}
+}
+// System.Boolean Shared.Model.ChannelInfo::get_IsSilenced()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ChannelInfo_get_IsSilenced_m05466334FB3867945429F1B26F8349C05D2B3811 (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsSilencedU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.ChannelInfo::set_IsSilenced(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelInfo_set_IsSilenced_m16B29B83C08D293CD614D33EA4C550399FD2D4A9 (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsSilencedU3Ek__BackingField_5 = L_0;
+		return;
+	}
+}
+// System.Collections.Generic.List`1<Shared.Model.UserInfo> Shared.Model.ChannelInfo::get_Members()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* ChannelInfo_get_Members_mD0740822A46FF829DFAFEB5C9D261DB1366FA652 (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_0 = __this->___U3CMembersU3Ek__BackingField_6;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.ChannelInfo::set_Members(System.Collections.Generic.List`1<Shared.Model.UserInfo>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelInfo_set_Members_mEBEA3501723E82B1EC700583E6109DABD66EF47F (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* ___value0, const RuntimeMethod* method) 
+{
+	{
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_0 = ___value0;
+		__this->___U3CMembersU3Ek__BackingField_6 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CMembersU3Ek__BackingField_6), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.ChannelInfo::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelInfo_SerializeInternal_m18294D9E63C730265BFC9B55F82EF8B83CA5F568 (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_Dispose_m39A8B8D55F3BB26C782FA3118CCF73D6E7031230_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_m0926F1FD27D840926344CBBAFBED8159E54F11D6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_get_Current_m15E8F4594B9E2DCE2A918F7988FCCF8477306FB6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_GetEnumerator_m72E6B8600A96D4BD59B1DFFEF1015CDB50147FFA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m87F408587730963403A20A73728F26F318A9DAC6_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Guid_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	Enumerator_tB934DF31FB6ABCD8A1F0E7FE5316252637013449 V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		Guid_t L_1;
+		L_1 = ChannelInfo_get_Id_m0FB2DECEED3E1ECE1BAB2A5CF855CDA09F6509D1_inline(__this, NULL);
+		V_0 = L_1;
+		String_t* L_2;
+		L_2 = Guid_ToString_m2BFFD5FA726E03FA707AAFCCF065896C46D5290C((&V_0), NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_3;
+		L_3 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_0, L_2, L_3, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_4 = ___writer0;
+		String_t* L_5;
+		L_5 = ChannelInfo_get_Name_mF162BE6E5543CA8B5001E0BAAA336F4F24702E95_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_6;
+		L_6 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_4, L_5, L_6, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_7 = ___writer0;
+		bool L_8;
+		L_8 = ChannelInfo_get_IsDefault_mCF022591B257BCA7E88B8906CBAC075291EDDA1B_inline(__this, NULL);
+		NullCheck(L_7);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_7, L_8);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_9 = ___writer0;
+		bool L_10;
+		L_10 = ChannelInfo_get_IsMember_m5D19FEE8B13087380998975D15FDF254EFCDAC86_inline(__this, NULL);
+		NullCheck(L_9);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_9, L_10);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_11 = ___writer0;
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_12;
+		L_12 = ChannelInfo_get_Members_mD0740822A46FF829DFAFEB5C9D261DB1366FA652_inline(__this, NULL);
+		NullCheck(L_12);
+		int32_t L_13;
+		L_13 = List_1_get_Count_m87F408587730963403A20A73728F26F318A9DAC6_inline(L_12, List_1_get_Count_m87F408587730963403A20A73728F26F318A9DAC6_RuntimeMethod_var);
+		NullCheck(L_11);
+		VirtualActionInvoker1< int32_t >::Invoke(16 /* System.Void System.IO.BinaryWriter::Write(System.Int32) */, L_11, L_13);
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_14;
+		L_14 = ChannelInfo_get_Members_mD0740822A46FF829DFAFEB5C9D261DB1366FA652_inline(__this, NULL);
+		NullCheck(L_14);
+		Enumerator_tB934DF31FB6ABCD8A1F0E7FE5316252637013449 L_15;
+		L_15 = List_1_GetEnumerator_m72E6B8600A96D4BD59B1DFFEF1015CDB50147FFA(L_14, List_1_GetEnumerator_m72E6B8600A96D4BD59B1DFFEF1015CDB50147FFA_RuntimeMethod_var);
+		V_1 = L_15;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_007f:
+			{// begin finally (depth: 1)
+				Enumerator_Dispose_m39A8B8D55F3BB26C782FA3118CCF73D6E7031230((&V_1), Enumerator_Dispose_m39A8B8D55F3BB26C782FA3118CCF73D6E7031230_RuntimeMethod_var);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_0074_1;
+			}
+
+IL_0067_1:
+			{
+				UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_16;
+				L_16 = Enumerator_get_Current_m15E8F4594B9E2DCE2A918F7988FCCF8477306FB6_inline((&V_1), Enumerator_get_Current_m15E8F4594B9E2DCE2A918F7988FCCF8477306FB6_RuntimeMethod_var);
+				BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_17 = ___writer0;
+				NullCheck(L_16);
+				MessageBase_Serialize_m25E4B61D72E266DF9F85BFBE203C1D33842D9D3A(L_16, L_17, NULL);
+			}
+
+IL_0074_1:
+			{
+				bool L_18;
+				L_18 = Enumerator_MoveNext_m0926F1FD27D840926344CBBAFBED8159E54F11D6((&V_1), Enumerator_MoveNext_m0926F1FD27D840926344CBBAFBED8159E54F11D6_RuntimeMethod_var);
+				if (L_18)
+				{
+					goto IL_0067_1;
+				}
+			}
+			{
+				goto IL_008d;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_008d:
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_19;
+		L_19 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_19);
+		int32_t L_20;
+		L_20 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_19, NULL);
+		if ((((int32_t)L_20) > ((int32_t)0)))
+		{
+			goto IL_00a9;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_21;
+		L_21 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_21);
+		int32_t L_22;
+		L_22 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_21, NULL);
+		if ((((int32_t)L_22) < ((int32_t)6)))
+		{
+			goto IL_00b5;
+		}
+	}
+
+IL_00a9:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_23 = ___writer0;
+		bool L_24;
+		L_24 = ChannelInfo_get_IsSilenced_m05466334FB3867945429F1B26F8349C05D2B3811_inline(__this, NULL);
+		NullCheck(L_23);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_23, L_24);
+	}
+
+IL_00b5:
+	{
+		return;
+	}
+}
+// System.Void Shared.Model.ChannelInfo::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelInfo_DeserializeInternal_m0908F9B131AB66793F094635E68E68C40E7D286A (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m30EE1211E8199C4A7E2CE1EAFE81904AD7595D22_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Clear_m237847992112D21710630CAE004AD199AB3367B6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* V_2 = NULL;
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		Guid_t L_3;
+		L_3 = Guid_Parse_mC068B0047F86921D817F600C75C6EBFE15A461D0(L_2, NULL);
+		ChannelInfo_set_Id_m77556E976EE4A2EBFA3B7A703506C36B41AB9AAB_inline(__this, L_3, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_4 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_5;
+		L_5 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_6;
+		L_6 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_4, L_5, NULL);
+		ChannelInfo_set_Name_m002EB4443BBB03ABA68A950FE566F58FAF879215_inline(__this, L_6, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_7 = ___reader0;
+		NullCheck(L_7);
+		bool L_8;
+		L_8 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_7);
+		ChannelInfo_set_IsDefault_mCB940B5A025AA671AC33C8AC23660AC41B5FEBDF_inline(__this, L_8, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_9 = ___reader0;
+		NullCheck(L_9);
+		bool L_10;
+		L_10 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_9);
+		ChannelInfo_set_IsMember_mADE08C6F73F632D9E313C2F030990E7538D73EB6_inline(__this, L_10, NULL);
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_11;
+		L_11 = ChannelInfo_get_Members_mD0740822A46FF829DFAFEB5C9D261DB1366FA652_inline(__this, NULL);
+		NullCheck(L_11);
+		List_1_Clear_m237847992112D21710630CAE004AD199AB3367B6_inline(L_11, List_1_Clear_m237847992112D21710630CAE004AD199AB3367B6_RuntimeMethod_var);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_12 = ___reader0;
+		NullCheck(L_12);
+		int32_t L_13;
+		L_13 = VirtualFuncInvoker0< int32_t >::Invoke(15 /* System.Int32 System.IO.BinaryReader::ReadInt32() */, L_12);
+		V_0 = L_13;
+		V_1 = 0;
+		goto IL_0072;
+	}
+
+IL_0055:
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_14 = (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9*)il2cpp_codegen_object_new(UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9_il2cpp_TypeInfo_var);
+		NullCheck(L_14);
+		UserInfo__ctor_m78DAB7BFA001CB3E262EFD24A96E69122F87AB66(L_14, NULL);
+		V_2 = L_14;
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_15 = V_2;
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_16 = ___reader0;
+		NullCheck(L_15);
+		MessageBase_Deserialize_mADBB2A7C037852480CF4823614C139E08714FA86(L_15, L_16, NULL);
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_17;
+		L_17 = ChannelInfo_get_Members_mD0740822A46FF829DFAFEB5C9D261DB1366FA652_inline(__this, NULL);
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_18 = V_2;
+		NullCheck(L_17);
+		List_1_Add_m30EE1211E8199C4A7E2CE1EAFE81904AD7595D22_inline(L_17, L_18, List_1_Add_m30EE1211E8199C4A7E2CE1EAFE81904AD7595D22_RuntimeMethod_var);
+		int32_t L_19 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_19, 1));
+	}
+
+IL_0072:
+	{
+		int32_t L_20 = V_1;
+		int32_t L_21 = V_0;
+		if ((((int32_t)L_20) < ((int32_t)L_21)))
+		{
+			goto IL_0055;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_22;
+		L_22 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_22);
+		int32_t L_23;
+		L_23 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_22, NULL);
+		if ((((int32_t)L_23) > ((int32_t)0)))
+		{
+			goto IL_0092;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_24;
+		L_24 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_24);
+		int32_t L_25;
+		L_25 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_24, NULL);
+		if ((((int32_t)L_25) < ((int32_t)6)))
+		{
+			goto IL_009e;
+		}
+	}
+
+IL_0092:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_26 = ___reader0;
+		NullCheck(L_26);
+		bool L_27;
+		L_27 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_26);
+		ChannelInfo_set_IsSilenced_m16B29B83C08D293CD614D33EA4C550399FD2D4A9_inline(__this, L_27, NULL);
+	}
+
+IL_009e:
+	{
+		return;
+	}
+}
+// System.Void Shared.Model.ChannelInfo::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ChannelInfo__ctor_mD12381B4306420C7014BB836CF0B2CDE4410327C (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m5B36B03F30EFA564BFD92FB07A1521186230C973_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_0 = (List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F*)il2cpp_codegen_object_new(List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		List_1__ctor_m5B36B03F30EFA564BFD92FB07A1521186230C973(L_0, List_1__ctor_m5B36B03F30EFA564BFD92FB07A1521186230C973_RuntimeMethod_var);
+		__this->___U3CMembersU3Ek__BackingField_6 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CMembersU3Ek__BackingField_6), (void*)L_0);
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Shared.Model.UserInfo::set_Id(System.Guid)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserInfo_set_Id_m3DF75BBEE27E6D8782DE544C9F740F2A9727DBDB (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CIdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+// System.String Shared.Model.UserInfo::get_Name()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UserInfo_get_Name_m374BE2B99588DE9F7ACAB3D8AA9D03FF9EE908B7 (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CNameU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.UserInfo::set_Name(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserInfo_set_Name_m3CFFB570B5D9593C43EBA51FC69F69174C44BE0D (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CNameU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+// System.String Shared.Model.UserInfo::get_DisplayId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* UserInfo_get_DisplayId_m6C78FCD0CB50F62C4AFB043A0C8FD419153F4DA6 (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CDisplayIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.UserInfo::set_DisplayId(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserInfo_set_DisplayId_m09B9B558C57515A29655ED3BF11EC6A9CBE24949 (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CDisplayIdU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDisplayIdU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// Shared.Model.Enums.UserType Shared.Model.UserInfo::get_UserType()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t UserInfo_get_UserType_m5E8F70F2F02DC061FE01C8A7698A367D76B5510E (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___U3CUserTypeU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.UserInfo::set_UserType(Shared.Model.Enums.UserType)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserInfo_set_UserType_m70F2E6066670E2ADDEF5B69EE657C236052E76F1 (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___value0;
+		__this->___U3CUserTypeU3Ek__BackingField_4 = L_0;
+		return;
+	}
+}
+// System.Collections.Generic.List`1<Shared.Model.Messages.Client.MetadataEntry> Shared.Model.UserInfo::get_Metadata()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* UserInfo_get_Metadata_m526374F2BCA2C8C1D00FE38183BEE0B47860126A (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_0 = __this->___U3CMetadataU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.UserInfo::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserInfo_SerializeInternal_m0C91B1784B64C67ED233E61D8E3EC3E622B4D133 (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_Dispose_m36977AB7C89D3B0937249FED019BB6F4DA835F71_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_m27486D34B62FACB19A5B90701C0398D6B3DF3ADC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_get_Current_m8F3C45D4CD9B4A311A2CB4D86174F7B2C936F35C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Guid_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_GetEnumerator_mDAFF2225B68FADAB34E9E26941C3083672CDD180_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m1E3AA04F915BC75287811CE259E4429F339AF184_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UserType_tAD50326EB2C8FF84BCA2CBC50D655C15A1D60B37_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral1938FDF81D9EFE09E9786A7A7DDFFBD755961098);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	Enumerator_tA2AD88F944E684DEE338468022D626FC5413F35B V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* V_2 = NULL;
+	String_t* G_B2_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B1_1 = NULL;
+	String_t* G_B4_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B4_1 = NULL;
+	String_t* G_B3_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B3_1 = NULL;
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		Guid_t L_1 = ((Guid_t_StaticFields*)il2cpp_codegen_static_fields_for(Guid_t_il2cpp_TypeInfo_var))->___Empty_0;
+		BinaryWriterExtensions_Write_mAE0A98D92B3FC7BF9E6CDD619EB84D85CABE6D59(L_0, L_1, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		String_t* L_3;
+		L_3 = UserInfo_get_Name_m374BE2B99588DE9F7ACAB3D8AA9D03FF9EE908B7_inline(__this, NULL);
+		String_t* L_4 = L_3;
+		G_B1_0 = L_4;
+		G_B1_1 = L_2;
+		if (L_4)
+		{
+			G_B2_0 = L_4;
+			G_B2_1 = L_2;
+			goto IL_001b;
+		}
+	}
+	{
+		G_B2_0 = _stringLiteral1938FDF81D9EFE09E9786A7A7DDFFBD755961098;
+		G_B2_1 = G_B1_1;
+	}
+
+IL_001b:
+	{
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_5;
+		L_5 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(G_B2_1, G_B2_0, L_5, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_6 = ___writer0;
+		String_t* L_7;
+		L_7 = UserInfo_get_DisplayId_m6C78FCD0CB50F62C4AFB043A0C8FD419153F4DA6_inline(__this, NULL);
+		String_t* L_8 = L_7;
+		G_B3_0 = L_8;
+		G_B3_1 = L_6;
+		if (L_8)
+		{
+			G_B4_0 = L_8;
+			G_B4_1 = L_6;
+			goto IL_0035;
+		}
+	}
+	{
+		G_B4_0 = _stringLiteral1938FDF81D9EFE09E9786A7A7DDFFBD755961098;
+		G_B4_1 = G_B3_1;
+	}
+
+IL_0035:
+	{
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_9;
+		L_9 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(G_B4_1, G_B4_0, L_9, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_10;
+		L_10 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_10);
+		int32_t L_11;
+		L_11 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_10, NULL);
+		if ((((int32_t)L_11) > ((int32_t)0)))
+		{
+			goto IL_005b;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_12;
+		L_12 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_12);
+		int32_t L_13;
+		L_13 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_12, NULL);
+		if ((((int32_t)L_13) < ((int32_t)6)))
+		{
+			goto IL_007a;
+		}
+	}
+
+IL_005b:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_14 = ___writer0;
+		int32_t L_15;
+		L_15 = UserInfo_get_UserType_m5E8F70F2F02DC061FE01C8A7698A367D76B5510E_inline(__this, NULL);
+		V_0 = L_15;
+		Il2CppFakeBox<int32_t> L_16(UserType_tAD50326EB2C8FF84BCA2CBC50D655C15A1D60B37_il2cpp_TypeInfo_var, (&V_0));
+		String_t* L_17;
+		L_17 = Enum_ToString_m946B0B83C4470457D0FF555D862022C72BB55741((Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2*)(&L_16), NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_18;
+		L_18 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_14, L_17, L_18, NULL);
+	}
+
+IL_007a:
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_19;
+		L_19 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_19);
+		int32_t L_20;
+		L_20 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_19, NULL);
+		if ((((int32_t)L_20) > ((int32_t)0)))
+		{
+			goto IL_0096;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_21;
+		L_21 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_21);
+		int32_t L_22;
+		L_22 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_21, NULL);
+		if ((((int32_t)L_22) < ((int32_t)8)))
+		{
+			goto IL_00f8;
+		}
+	}
+
+IL_0096:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_23 = ___writer0;
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_24;
+		L_24 = UserInfo_get_Metadata_m526374F2BCA2C8C1D00FE38183BEE0B47860126A_inline(__this, NULL);
+		NullCheck(L_24);
+		int32_t L_25;
+		L_25 = List_1_get_Count_m1E3AA04F915BC75287811CE259E4429F339AF184_inline(L_24, List_1_get_Count_m1E3AA04F915BC75287811CE259E4429F339AF184_RuntimeMethod_var);
+		NullCheck(L_23);
+		VirtualActionInvoker1< int32_t >::Invoke(16 /* System.Void System.IO.BinaryWriter::Write(System.Int32) */, L_23, L_25);
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_26;
+		L_26 = UserInfo_get_Metadata_m526374F2BCA2C8C1D00FE38183BEE0B47860126A_inline(__this, NULL);
+		NullCheck(L_26);
+		Enumerator_tA2AD88F944E684DEE338468022D626FC5413F35B L_27;
+		L_27 = List_1_GetEnumerator_mDAFF2225B68FADAB34E9E26941C3083672CDD180(L_26, List_1_GetEnumerator_mDAFF2225B68FADAB34E9E26941C3083672CDD180_RuntimeMethod_var);
+		V_1 = L_27;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_00ea:
+			{// begin finally (depth: 1)
+				Enumerator_Dispose_m36977AB7C89D3B0937249FED019BB6F4DA835F71((&V_1), Enumerator_Dispose_m36977AB7C89D3B0937249FED019BB6F4DA835F71_RuntimeMethod_var);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_00df_1;
+			}
+
+IL_00b5_1:
+			{
+				MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* L_28;
+				L_28 = Enumerator_get_Current_m8F3C45D4CD9B4A311A2CB4D86174F7B2C936F35C_inline((&V_1), Enumerator_get_Current_m8F3C45D4CD9B4A311A2CB4D86174F7B2C936F35C_RuntimeMethod_var);
+				V_2 = L_28;
+				BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_29 = ___writer0;
+				MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* L_30 = V_2;
+				NullCheck(L_30);
+				String_t* L_31;
+				L_31 = MetadataEntry_get_Key_mDB677ABE819EB16C8EE171E00E2F6FCA204AF498_inline(L_30, NULL);
+				Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_32;
+				L_32 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+				BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_29, L_31, L_32, NULL);
+				BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_33 = ___writer0;
+				MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* L_34 = V_2;
+				NullCheck(L_34);
+				String_t* L_35;
+				L_35 = MetadataEntry_get_Value_m3F469AFB521823882645D9D33DA396B413878133_inline(L_34, NULL);
+				Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_36;
+				L_36 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+				BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_33, L_35, L_36, NULL);
+			}
+
+IL_00df_1:
+			{
+				bool L_37;
+				L_37 = Enumerator_MoveNext_m27486D34B62FACB19A5B90701C0398D6B3DF3ADC((&V_1), Enumerator_MoveNext_m27486D34B62FACB19A5B90701C0398D6B3DF3ADC_RuntimeMethod_var);
+				if (L_37)
+				{
+					goto IL_00b5_1;
+				}
+			}
+			{
+				goto IL_00f8;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_00f8:
+	{
+		return;
+	}
+}
+// System.Void Shared.Model.UserInfo::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserInfo_DeserializeInternal_m990331D5DEFE66733BAEB7CD36E10415F93D5D3F (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mC6165BFE826C01CE0C81F27778F0A5EF0E997B07_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Type_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UserType_tAD50326EB2C8FF84BCA2CBC50D655C15A1D60B37_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UserType_tAD50326EB2C8FF84BCA2CBC50D655C15A1D60B37_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Guid_t L_1;
+		L_1 = BinaryReaderExtensions_ReadGuid_m279BF5C77D2FCFA274DBB840E76E205E38E80842(L_0, NULL);
+		UserInfo_set_Id_m3DF75BBEE27E6D8782DE544C9F740F2A9727DBDB_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_3;
+		L_3 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_4;
+		L_4 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_2, L_3, NULL);
+		UserInfo_set_Name_m3CFFB570B5D9593C43EBA51FC69F69174C44BE0D_inline(__this, L_4, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_5 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_6;
+		L_6 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_7;
+		L_7 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_5, L_6, NULL);
+		UserInfo_set_DisplayId_m09B9B558C57515A29655ED3BF11EC6A9CBE24949_inline(__this, L_7, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_8;
+		L_8 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_8);
+		int32_t L_9;
+		L_9 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_8, NULL);
+		if ((((int32_t)L_9) > ((int32_t)0)))
+		{
+			goto IL_004a;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_10;
+		L_10 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_10);
+		int32_t L_11;
+		L_11 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_10, NULL);
+		if ((((int32_t)L_11) < ((int32_t)6)))
+		{
+			goto IL_006f;
+		}
+	}
+
+IL_004a:
+	{
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_12 = { reinterpret_cast<intptr_t> (UserType_tAD50326EB2C8FF84BCA2CBC50D655C15A1D60B37_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(Type_t_il2cpp_TypeInfo_var);
+		Type_t* L_13;
+		L_13 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_12, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_14 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_15;
+		L_15 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_16;
+		L_16 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_14, L_15, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Enum_t2A1A94B24E3B776EEF4E5E485E290BB9D4D072E2_il2cpp_TypeInfo_var);
+		RuntimeObject* L_17;
+		L_17 = Enum_Parse_m2846B01D5DEA00E4674AED09DE0B2E59ECEED61F(L_13, L_16, NULL);
+		UserInfo_set_UserType_m70F2E6066670E2ADDEF5B69EE657C236052E76F1_inline(__this, ((*(int32_t*)((int32_t*)(int32_t*)UnBox(L_17, UserType_tAD50326EB2C8FF84BCA2CBC50D655C15A1D60B37_il2cpp_TypeInfo_var)))), NULL);
+	}
+
+IL_006f:
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_18;
+		L_18 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_18);
+		int32_t L_19;
+		L_19 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_18, NULL);
+		if ((((int32_t)L_19) > ((int32_t)0)))
+		{
+			goto IL_008b;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_20;
+		L_20 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_20);
+		int32_t L_21;
+		L_21 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_20, NULL);
+		if ((((int32_t)L_21) < ((int32_t)8)))
+		{
+			goto IL_00d0;
+		}
+	}
+
+IL_008b:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_22 = ___reader0;
+		NullCheck(L_22);
+		int32_t L_23;
+		L_23 = VirtualFuncInvoker0< int32_t >::Invoke(15 /* System.Int32 System.IO.BinaryReader::ReadInt32() */, L_22);
+		V_0 = L_23;
+		V_1 = 0;
+		goto IL_00cc;
+	}
+
+IL_0096:
+	{
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_24;
+		L_24 = UserInfo_get_Metadata_m526374F2BCA2C8C1D00FE38183BEE0B47860126A_inline(__this, NULL);
+		MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* L_25 = (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B*)il2cpp_codegen_object_new(MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B_il2cpp_TypeInfo_var);
+		NullCheck(L_25);
+		MetadataEntry__ctor_m254F7596789A2F3C68A024269F09ADCB2D1F3BD7(L_25, NULL);
+		MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* L_26 = L_25;
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_27 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_28;
+		L_28 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_29;
+		L_29 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_27, L_28, NULL);
+		NullCheck(L_26);
+		MetadataEntry_set_Key_m5D276C1CA6FC000A0CC807D8DCE92B40C5ED3027_inline(L_26, L_29, NULL);
+		MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* L_30 = L_26;
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_31 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_32;
+		L_32 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_33;
+		L_33 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_31, L_32, NULL);
+		NullCheck(L_30);
+		MetadataEntry_set_Value_m5D6CC9E8A98C4C93AC530ACDD2689F4C1AF95662_inline(L_30, L_33, NULL);
+		NullCheck(L_24);
+		List_1_Add_mC6165BFE826C01CE0C81F27778F0A5EF0E997B07_inline(L_24, L_30, List_1_Add_mC6165BFE826C01CE0C81F27778F0A5EF0E997B07_RuntimeMethod_var);
+		int32_t L_34 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_34, 1));
+	}
+
+IL_00cc:
+	{
+		int32_t L_35 = V_1;
+		int32_t L_36 = V_0;
+		if ((((int32_t)L_35) < ((int32_t)L_36)))
+		{
+			goto IL_0096;
+		}
+	}
+
+IL_00d0:
+	{
+		return;
+	}
+}
+// System.Void Shared.Model.UserInfo::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void UserInfo__ctor_m78DAB7BFA001CB3E262EFD24A96E69122F87AB66 (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mD9A26E298DB5671987176E589698800988875D17_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t886246011BAE7A0AB856D01F666CFC15205246CC_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_0 = (List_1_t886246011BAE7A0AB856D01F666CFC15205246CC*)il2cpp_codegen_object_new(List_1_t886246011BAE7A0AB856D01F666CFC15205246CC_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		List_1__ctor_mD9A26E298DB5671987176E589698800988875D17(L_0, List_1__ctor_mD9A26E298DB5671987176E589698800988875D17_RuntimeMethod_var);
+		__this->___U3CMetadataU3Ek__BackingField_5 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CMetadataU3Ek__BackingField_5), (void*)L_0);
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Version Shared.Model.Messages.MessageBase::get_ApiVersion()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1 (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, const RuntimeMethod* method) 
+{
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_0 = __this->___U3CApiVersionU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.MessageBase::set_ApiVersion(System.Version)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase_set_ApiVersion_m6ECF70F6C6A0D57DEE9DA68672E38F6B6AD994AE (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* ___value0, const RuntimeMethod* method) 
+{
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_0 = ___value0;
+		__this->___U3CApiVersionU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CApiVersionU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.MessageBase::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_0 = (Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7*)il2cpp_codegen_object_new(Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		Version__ctor_m0871675040007535EA3D8083A4BEAE9DF8C92FF4(L_0, 0, 8, NULL);
+		MessageBase__ctor_mE97B1987263D35A4BA6400A0079418C6E6223B24(__this, L_0, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.MessageBase::.ctor(System.Version)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase__ctor_mE97B1987263D35A4BA6400A0079418C6E6223B24 (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* ___apiVersion0, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_0 = ___apiVersion0;
+		MessageBase_set_ApiVersion_m6ECF70F6C6A0D57DEE9DA68672E38F6B6AD994AE_inline(__this, L_0, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.MessageBase::Serialize(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase_Serialize_m25E4B61D72E266DF9F85BFBE203C1D33842D9D3A (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		VirtualActionInvoker0::Invoke(6 /* System.Void Shared.Model.Messages.MessageBase::Validate() */, __this);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_1;
+		L_1 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		BinaryWriterExtensions_Write_m29D6D6C04D4F1B7E5A900DC1719F4CD165EDECCB(L_0, L_1, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		VirtualActionInvoker1< BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* >::Invoke(4 /* System.Void Shared.Model.Messages.MessageBase::SerializeInternal(System.IO.BinaryWriter) */, __this, L_2);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.MessageBase::Deserialize(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase_Deserialize_mADBB2A7C037852480CF4823614C139E08714FA86 (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_1;
+		L_1 = BinaryReaderExtensions_ReadVersion_m046694328850802AC7BC6D058AEB6B7082E8B273(L_0, NULL);
+		MessageBase_set_ApiVersion_m6ECF70F6C6A0D57DEE9DA68672E38F6B6AD994AE_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		VirtualActionInvoker1< BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* >::Invoke(5 /* System.Void Shared.Model.Messages.MessageBase::DeserializeInternal(System.IO.BinaryReader) */, __this, L_2);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.MessageBase::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3 (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.MessageBase::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504 (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.MessageBase::Validate()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageBase_Validate_m28575016AD32EE4EB34793A219CB3E8CDF6273F9 (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, const RuntimeMethod* method) 
+{
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.MessageContainer::get_Payload()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* MessageContainer_get_Payload_mE132606A6FEB9AF3C654E45FEFBA7A35FFDC2CCF (MessageContainer_tD59BFAA33C30A20B40E7D81DD7524CED54448CD5* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CPayloadU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.MessageContainer::set_Payload(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageContainer_set_Payload_mDC0B536CC444D7B1DE686D206B2A0CF253E55F8B (MessageContainer_tD59BFAA33C30A20B40E7D81DD7524CED54448CD5* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CPayloadU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CPayloadU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.MessageContainer::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageContainer__ctor_m6CE66C655D47223CE798CAA9EA641674C0C41F5F (MessageContainer_tD59BFAA33C30A20B40E7D81DD7524CED54448CD5* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.MessageContainer::.ctor(Shared.Model.Messages.MessageBase)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MessageContainer__ctor_mF588671430BCCC45F3E3D27D21CB01F4C62D176A (MessageContainer_tD59BFAA33C30A20B40E7D81DD7524CED54448CD5* __this, MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* L_0 = ___message0;
+		il2cpp_codegen_runtime_class_init_inline(Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
+		L_1 = Serializer_Serialize_m892618DF7E61BAC4F4BF4C581FB4200824DBAB7F(L_0, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Convert_t7097FF336D592F7C06D88A98349A44646F91EFFC_il2cpp_TypeInfo_var);
+		String_t* L_2;
+		L_2 = Convert_ToBase64String_mD0680EF77270244071965AFA1207921C73EEA323(L_1, NULL);
+		MessageContainer_set_Payload_mDC0B536CC444D7B1DE686D206B2A0CF253E55F8B_inline(__this, L_2, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Guid Shared.Model.Messages.Server.ServerAck::get_MessageId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t ServerAck_get_MessageId_m47A008F55BC39E9D9BF39556B15F2D74C6BEFE17 (ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CMessageIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerAck::set_MessageId(System.Guid)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerAck_set_MessageId_mD7F00DA63B7CB824BEC9F3F1412CC6515C0FB195 (ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CMessageIdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerAck::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerAck_SerializeInternal_mC474360E6B3A61A60F5C7D653DCAD344A2336CD8 (ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		Guid_t L_1;
+		L_1 = ServerAck_get_MessageId_m47A008F55BC39E9D9BF39556B15F2D74C6BEFE17_inline(__this, NULL);
+		BinaryWriterExtensions_Write_mAE0A98D92B3FC7BF9E6CDD619EB84D85CABE6D59(L_0, L_1, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerAck::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerAck_DeserializeInternal_m99416409378090CE517E44A64CBC40FDF5F78FC7 (ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Guid_t L_1;
+		L_1 = BinaryReaderExtensions_ReadGuid_m279BF5C77D2FCFA274DBB840E76E205E38E80842(L_0, NULL);
+		ServerAck_set_MessageId_mD7F00DA63B7CB824BEC9F3F1412CC6515C0FB195_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerAck::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerAck__ctor_m41E66C4CCEAB08B8D5CCCFFA346E318FB23F40D9 (ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Server.ServerChannelHistoryResponse::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerChannelHistoryResponse_get_ChannelName_mAE4EAD0A74A3229E74DE151E8E3DCE098B878AEB (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChannelHistoryResponse::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChannelHistoryResponse_set_ChannelName_m79260B46BBA8166BB7DE5F7FCF7C5A9DC43560A1 (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+// System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerChatMessage> Shared.Model.Messages.Server.ServerChannelHistoryResponse::get_ChatMessages()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* ServerChannelHistoryResponse_get_ChatMessages_m0E07E4D17EBFFB0CBAAC8D6D3C3DFEC1993018AC (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* L_0 = __this->___U3CChatMessagesU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChannelHistoryResponse::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChannelHistoryResponse_SerializeInternal_m027ECD94ED65DF59832E1D884B792AB48EEFF9BE (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_Dispose_m1960502A6656B75A8D154BC424746A16ADF8E0C1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_m127966C567B8145B817E7D36094E113B9F5F7637_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_get_Current_m96D89338682F56F3F4BA6D003829A6A1ED64F6A8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_GetEnumerator_m414B0F57641CABA64391C4A883E06816E0C7907E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_mA7126769409984440ECAB7C29543DA5C1708484F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Enumerator_tA789125EFE25E20AA09CF5E871DFC101DE224DA8 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ServerChannelHistoryResponse_get_ChannelName_mAE4EAD0A74A3229E74DE151E8E3DCE098B878AEB_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_2;
+		L_2 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_0, L_1, L_2, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_3 = ___writer0;
+		List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* L_4;
+		L_4 = ServerChannelHistoryResponse_get_ChatMessages_m0E07E4D17EBFFB0CBAAC8D6D3C3DFEC1993018AC_inline(__this, NULL);
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = List_1_get_Count_mA7126769409984440ECAB7C29543DA5C1708484F_inline(L_4, List_1_get_Count_mA7126769409984440ECAB7C29543DA5C1708484F_RuntimeMethod_var);
+		NullCheck(L_3);
+		VirtualActionInvoker1< int32_t >::Invoke(16 /* System.Void System.IO.BinaryWriter::Write(System.Int32) */, L_3, L_5);
+		List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* L_6;
+		L_6 = ServerChannelHistoryResponse_get_ChatMessages_m0E07E4D17EBFFB0CBAAC8D6D3C3DFEC1993018AC_inline(__this, NULL);
+		NullCheck(L_6);
+		Enumerator_tA789125EFE25E20AA09CF5E871DFC101DE224DA8 L_7;
+		L_7 = List_1_GetEnumerator_m414B0F57641CABA64391C4A883E06816E0C7907E(L_6, List_1_GetEnumerator_m414B0F57641CABA64391C4A883E06816E0C7907E_RuntimeMethod_var);
+		V_0 = L_7;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0048:
+			{// begin finally (depth: 1)
+				Enumerator_Dispose_m1960502A6656B75A8D154BC424746A16ADF8E0C1((&V_0), Enumerator_Dispose_m1960502A6656B75A8D154BC424746A16ADF8E0C1_RuntimeMethod_var);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_003d_1;
+			}
+
+IL_0030_1:
+			{
+				ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* L_8;
+				L_8 = Enumerator_get_Current_m96D89338682F56F3F4BA6D003829A6A1ED64F6A8_inline((&V_0), Enumerator_get_Current_m96D89338682F56F3F4BA6D003829A6A1ED64F6A8_RuntimeMethod_var);
+				BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_9 = ___writer0;
+				NullCheck(L_8);
+				MessageBase_Serialize_m25E4B61D72E266DF9F85BFBE203C1D33842D9D3A(L_8, L_9, NULL);
+			}
+
+IL_003d_1:
+			{
+				bool L_10;
+				L_10 = Enumerator_MoveNext_m127966C567B8145B817E7D36094E113B9F5F7637((&V_0), Enumerator_MoveNext_m127966C567B8145B817E7D36094E113B9F5F7637_RuntimeMethod_var);
+				if (L_10)
+				{
+					goto IL_0030_1;
+				}
+			}
+			{
+				goto IL_0056;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0056:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_11 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_11, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChannelHistoryResponse::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChannelHistoryResponse_DeserializeInternal_m2B5F5AA28756C12826B19DB6CBFD903BD227A2E4 (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m37537B10AEE3A9EEBCFE71087C6EB4E500009BA3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Clear_mF3F5919D639A479175DA3BFB6AC1BBCB40429FAD_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* V_2 = NULL;
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		ServerChannelHistoryResponse_set_ChannelName_m79260B46BBA8166BB7DE5F7FCF7C5A9DC43560A1_inline(__this, L_2, NULL);
+		List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* L_3;
+		L_3 = ServerChannelHistoryResponse_get_ChatMessages_m0E07E4D17EBFFB0CBAAC8D6D3C3DFEC1993018AC_inline(__this, NULL);
+		NullCheck(L_3);
+		List_1_Clear_mF3F5919D639A479175DA3BFB6AC1BBCB40429FAD_inline(L_3, List_1_Clear_mF3F5919D639A479175DA3BFB6AC1BBCB40429FAD_RuntimeMethod_var);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_4 = ___reader0;
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = VirtualFuncInvoker0< int32_t >::Invoke(15 /* System.Int32 System.IO.BinaryReader::ReadInt32() */, L_4);
+		V_0 = L_5;
+		V_1 = 0;
+		goto IL_0044;
+	}
+
+IL_0027:
+	{
+		ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* L_6 = (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228*)il2cpp_codegen_object_new(ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228_il2cpp_TypeInfo_var);
+		NullCheck(L_6);
+		ServerChatMessage__ctor_mE2BF8A17903E1862DFD52DCA628FAE1571B8FFAF(L_6, NULL);
+		V_2 = L_6;
+		ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* L_7 = V_2;
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_8 = ___reader0;
+		NullCheck(L_7);
+		MessageBase_Deserialize_mADBB2A7C037852480CF4823614C139E08714FA86(L_7, L_8, NULL);
+		List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* L_9;
+		L_9 = ServerChannelHistoryResponse_get_ChatMessages_m0E07E4D17EBFFB0CBAAC8D6D3C3DFEC1993018AC_inline(__this, NULL);
+		ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* L_10 = V_2;
+		NullCheck(L_9);
+		List_1_Add_m37537B10AEE3A9EEBCFE71087C6EB4E500009BA3_inline(L_9, L_10, List_1_Add_m37537B10AEE3A9EEBCFE71087C6EB4E500009BA3_RuntimeMethod_var);
+		int32_t L_11 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_11, 1));
+	}
+
+IL_0044:
+	{
+		int32_t L_12 = V_1;
+		int32_t L_13 = V_0;
+		if ((((int32_t)L_12) < ((int32_t)L_13)))
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_14 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_14, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChannelHistoryResponse::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChannelHistoryResponse__ctor_mBD48C7D1A1651F40DCC59274FBDB8785F05ACB91 (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mF09EE7C1CC88003AF06B111AC805344639702BB2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t8DA942F65C62914CA1740B0902D12FF382E68503_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* L_0 = (List_1_t8DA942F65C62914CA1740B0902D12FF382E68503*)il2cpp_codegen_object_new(List_1_t8DA942F65C62914CA1740B0902D12FF382E68503_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		List_1__ctor_mF09EE7C1CC88003AF06B111AC805344639702BB2(L_0, List_1__ctor_mF09EE7C1CC88003AF06B111AC805344639702BB2_RuntimeMethod_var);
+		__this->___U3CChatMessagesU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChatMessagesU3Ek__BackingField_2), (void*)L_0);
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Server.ServerChannelInfoResponse::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerChannelInfoResponse_get_ChannelName_m7A07C18D03406EA99E6E7592E47E0A748FD28B2C (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChannelInfoResponse::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChannelInfoResponse_set_ChannelName_mF2C581C297BE55100691A98CB46F9A9B5EC02A33 (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+// System.Collections.Generic.List`1<Shared.Model.UserInfo> Shared.Model.Messages.Server.ServerChannelInfoResponse::get_Users()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* ServerChannelInfoResponse_get_Users_m113FE9E69865EF8D35F7367D30EB59A0EA0E4E04 (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_0 = __this->___U3CUsersU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Int32 Shared.Model.Messages.Server.ServerChannelInfoResponse::get_Page()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ServerChannelInfoResponse_get_Page_m3E80EAEECBE5AF427434032F45F6219A66E880FA (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___U3CPageU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChannelInfoResponse::set_Page(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChannelInfoResponse_set_Page_m3F942C6E41A07B75FF56FF95F0DFB20722D58694 (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___value0;
+		__this->___U3CPageU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChannelInfoResponse::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChannelInfoResponse_SerializeInternal_m14E1E327D08746BB1E797158FF55C55DA1F89E82 (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_Dispose_m39A8B8D55F3BB26C782FA3118CCF73D6E7031230_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_m0926F1FD27D840926344CBBAFBED8159E54F11D6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_get_Current_m15E8F4594B9E2DCE2A918F7988FCCF8477306FB6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_GetEnumerator_m72E6B8600A96D4BD59B1DFFEF1015CDB50147FFA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m87F408587730963403A20A73728F26F318A9DAC6_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Enumerator_tB934DF31FB6ABCD8A1F0E7FE5316252637013449 V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ServerChannelInfoResponse_get_ChannelName_m7A07C18D03406EA99E6E7592E47E0A748FD28B2C_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_2;
+		L_2 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_0, L_1, L_2, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_3 = ___writer0;
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_4;
+		L_4 = ServerChannelInfoResponse_get_Users_m113FE9E69865EF8D35F7367D30EB59A0EA0E4E04_inline(__this, NULL);
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = List_1_get_Count_m87F408587730963403A20A73728F26F318A9DAC6_inline(L_4, List_1_get_Count_m87F408587730963403A20A73728F26F318A9DAC6_RuntimeMethod_var);
+		NullCheck(L_3);
+		VirtualActionInvoker1< int32_t >::Invoke(16 /* System.Void System.IO.BinaryWriter::Write(System.Int32) */, L_3, L_5);
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_6;
+		L_6 = ServerChannelInfoResponse_get_Users_m113FE9E69865EF8D35F7367D30EB59A0EA0E4E04_inline(__this, NULL);
+		NullCheck(L_6);
+		Enumerator_tB934DF31FB6ABCD8A1F0E7FE5316252637013449 L_7;
+		L_7 = List_1_GetEnumerator_m72E6B8600A96D4BD59B1DFFEF1015CDB50147FFA(L_6, List_1_GetEnumerator_m72E6B8600A96D4BD59B1DFFEF1015CDB50147FFA_RuntimeMethod_var);
+		V_0 = L_7;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0048:
+			{// begin finally (depth: 1)
+				Enumerator_Dispose_m39A8B8D55F3BB26C782FA3118CCF73D6E7031230((&V_0), Enumerator_Dispose_m39A8B8D55F3BB26C782FA3118CCF73D6E7031230_RuntimeMethod_var);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_003d_1;
+			}
+
+IL_0030_1:
+			{
+				UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_8;
+				L_8 = Enumerator_get_Current_m15E8F4594B9E2DCE2A918F7988FCCF8477306FB6_inline((&V_0), Enumerator_get_Current_m15E8F4594B9E2DCE2A918F7988FCCF8477306FB6_RuntimeMethod_var);
+				BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_9 = ___writer0;
+				NullCheck(L_8);
+				MessageBase_Serialize_m25E4B61D72E266DF9F85BFBE203C1D33842D9D3A(L_8, L_9, NULL);
+			}
+
+IL_003d_1:
+			{
+				bool L_10;
+				L_10 = Enumerator_MoveNext_m0926F1FD27D840926344CBBAFBED8159E54F11D6((&V_0), Enumerator_MoveNext_m0926F1FD27D840926344CBBAFBED8159E54F11D6_RuntimeMethod_var);
+				if (L_10)
+				{
+					goto IL_0030_1;
+				}
+			}
+			{
+				goto IL_0056;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0056:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_11 = ___writer0;
+		int32_t L_12;
+		L_12 = ServerChannelInfoResponse_get_Page_m3E80EAEECBE5AF427434032F45F6219A66E880FA_inline(__this, NULL);
+		NullCheck(L_11);
+		VirtualActionInvoker1< int32_t >::Invoke(16 /* System.Void System.IO.BinaryWriter::Write(System.Int32) */, L_11, L_12);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_13 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_13, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChannelInfoResponse::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChannelInfoResponse_DeserializeInternal_mDC19AA7F0A74FF271377FEC73974C552E151AE86 (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m30EE1211E8199C4A7E2CE1EAFE81904AD7595D22_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Clear_m237847992112D21710630CAE004AD199AB3367B6_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* V_2 = NULL;
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		ServerChannelInfoResponse_set_ChannelName_mF2C581C297BE55100691A98CB46F9A9B5EC02A33_inline(__this, L_2, NULL);
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_3;
+		L_3 = ServerChannelInfoResponse_get_Users_m113FE9E69865EF8D35F7367D30EB59A0EA0E4E04_inline(__this, NULL);
+		NullCheck(L_3);
+		List_1_Clear_m237847992112D21710630CAE004AD199AB3367B6_inline(L_3, List_1_Clear_m237847992112D21710630CAE004AD199AB3367B6_RuntimeMethod_var);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_4 = ___reader0;
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = VirtualFuncInvoker0< int32_t >::Invoke(15 /* System.Int32 System.IO.BinaryReader::ReadInt32() */, L_4);
+		V_0 = L_5;
+		V_1 = 0;
+		goto IL_0044;
+	}
+
+IL_0027:
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_6 = (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9*)il2cpp_codegen_object_new(UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9_il2cpp_TypeInfo_var);
+		NullCheck(L_6);
+		UserInfo__ctor_m78DAB7BFA001CB3E262EFD24A96E69122F87AB66(L_6, NULL);
+		V_2 = L_6;
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_7 = V_2;
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_8 = ___reader0;
+		NullCheck(L_7);
+		MessageBase_Deserialize_mADBB2A7C037852480CF4823614C139E08714FA86(L_7, L_8, NULL);
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_9;
+		L_9 = ServerChannelInfoResponse_get_Users_m113FE9E69865EF8D35F7367D30EB59A0EA0E4E04_inline(__this, NULL);
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_10 = V_2;
+		NullCheck(L_9);
+		List_1_Add_m30EE1211E8199C4A7E2CE1EAFE81904AD7595D22_inline(L_9, L_10, List_1_Add_m30EE1211E8199C4A7E2CE1EAFE81904AD7595D22_RuntimeMethod_var);
+		int32_t L_11 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_11, 1));
+	}
+
+IL_0044:
+	{
+		int32_t L_12 = V_1;
+		int32_t L_13 = V_0;
+		if ((((int32_t)L_12) < ((int32_t)L_13)))
+		{
+			goto IL_0027;
+		}
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_14 = ___reader0;
+		NullCheck(L_14);
+		int32_t L_15;
+		L_15 = VirtualFuncInvoker0< int32_t >::Invoke(15 /* System.Int32 System.IO.BinaryReader::ReadInt32() */, L_14);
+		ServerChannelInfoResponse_set_Page_m3F942C6E41A07B75FF56FF95F0DFB20722D58694_inline(__this, L_15, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_16 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_16, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChannelInfoResponse::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChannelInfoResponse__ctor_mD64B3154393E9D6B9B38D0B6EA2A6B839C01F166 (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m5B36B03F30EFA564BFD92FB07A1521186230C973_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_0 = (List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F*)il2cpp_codegen_object_new(List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		List_1__ctor_m5B36B03F30EFA564BFD92FB07A1521186230C973(L_0, List_1__ctor_m5B36B03F30EFA564BFD92FB07A1521186230C973_RuntimeMethod_var);
+		__this->___U3CUsersU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUsersU3Ek__BackingField_2), (void*)L_0);
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Guid Shared.Model.Messages.Server.ServerChatMessage::get_MessageId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t ServerChatMessage_get_MessageId_m1A8EB7A56C2B32FA3BEB6CACBF563C715AE8600B (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CMessageIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::set_MessageId(System.Guid)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChatMessage_set_MessageId_m2C1B98E3C883AB7B481B5BF48535895E779B8338 (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CMessageIdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+// System.Guid Shared.Model.Messages.Server.ServerChatMessage::get_ApplicationId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t ServerChatMessage_get_ApplicationId_mF587ED44919D6221BDCB0BCF662138979850FF29 (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CApplicationIdU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::set_ApplicationId(System.Guid)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChatMessage_set_ApplicationId_mE5F761DCC8518CAFF43D43200F3C0E6F71B6B864 (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CApplicationIdU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+// System.DateTime Shared.Model.Messages.Server.ServerChatMessage::get_SentAt()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ServerChatMessage_get_SentAt_mAE3209D0445FF8FD9C5F160008F89572AB8094B3 (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = __this->___U3CSentAtU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::set_SentAt(System.DateTime)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChatMessage_set_SentAt_mB397231AFE720302020061ED2891C54910E2FC1F (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___value0, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = ___value0;
+		__this->___U3CSentAtU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerChatMessage::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerChatMessage_get_ChannelName_m79C338376543C1D4CE5CD51F7A5C32798019CBDF (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChatMessage_set_ChannelName_mD47BC7974FD8F3F512F8803725C6CF7C71630899 (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerChatMessage::get_Content()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerChatMessage_get_Content_m8BF03BBB99F5D5AF9161225CF6B8142F29F03AAE (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CContentU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::set_Content(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChatMessage_set_Content_m122D422C2ED4A19EB1B4583F4DE440616E75DDD0 (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CContentU3Ek__BackingField_5 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CContentU3Ek__BackingField_5), (void*)L_0);
+		return;
+	}
+}
+// Shared.Model.UserInfo Shared.Model.Messages.Server.ServerChatMessage::get_FromUser()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ServerChatMessage_get_FromUser_m64903F0C4BFF74448522390E734BFE4962225752 (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) 
+{
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_0 = __this->___U3CFromUserU3Ek__BackingField_6;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::set_FromUser(Shared.Model.UserInfo)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChatMessage_set_FromUser_mBC419C5C385C61F5F665869F9998DCBADA93097F (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ___value0, const RuntimeMethod* method) 
+{
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_0 = ___value0;
+		__this->___U3CFromUserU3Ek__BackingField_6 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CFromUserU3Ek__BackingField_6), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChatMessage_SerializeInternal_mC7CCC4E2D48AEC71F7975827A9F5F2DB244051B6 (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral99C165894B2900048144F5DEF682937FE73CA541);
+		s_Il2CppMethodInitialized = true;
+	}
+	Guid_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		String_t* L_0;
+		L_0 = ServerChatMessage_get_ChannelName_m79C338376543C1D4CE5CD51F7A5C32798019CBDF_inline(__this, NULL);
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		String_t* L_2;
+		L_2 = ServerChatMessage_get_Content_m8BF03BBB99F5D5AF9161225CF6B8142F29F03AAE_inline(__this, NULL);
+		bool L_3;
+		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0025;
+		}
+	}
+
+IL_001a:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_4 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		NullCheck(L_4);
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral348729F3AF28B80CE2E8D70FBB0303B5902A0561)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ServerChatMessage_SerializeInternal_mC7CCC4E2D48AEC71F7975827A9F5F2DB244051B6_RuntimeMethod_var)));
+	}
+
+IL_0025:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_5 = ___writer0;
+		Guid_t L_6;
+		L_6 = ServerChatMessage_get_ApplicationId_mF587ED44919D6221BDCB0BCF662138979850FF29_inline(__this, NULL);
+		V_0 = L_6;
+		String_t* L_7;
+		L_7 = Guid_ToString_m2BFFD5FA726E03FA707AAFCCF065896C46D5290C((&V_0), NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_8;
+		L_8 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_5, L_7, L_8, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_9 = ___writer0;
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_10;
+		L_10 = ServerChatMessage_get_SentAt_mAE3209D0445FF8FD9C5F160008F89572AB8094B3_inline(__this, NULL);
+		V_1 = L_10;
+		il2cpp_codegen_runtime_class_init_inline(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_11;
+		L_11 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
+		String_t* L_12;
+		L_12 = DateTime_ToString_m27637E1131A10BED8A95639D64339023D5EBBF00((&V_1), _stringLiteral99C165894B2900048144F5DEF682937FE73CA541, L_11, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_13;
+		L_13 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_9, L_12, L_13, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_14 = ___writer0;
+		String_t* L_15;
+		L_15 = ServerChatMessage_get_ChannelName_m79C338376543C1D4CE5CD51F7A5C32798019CBDF_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_16;
+		L_16 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_14, L_15, L_16, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_17 = ___writer0;
+		String_t* L_18;
+		L_18 = ServerChatMessage_get_Content_m8BF03BBB99F5D5AF9161225CF6B8142F29F03AAE_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_19;
+		L_19 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_17, L_18, L_19, NULL);
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_20;
+		L_20 = ServerChatMessage_get_FromUser_m64903F0C4BFF74448522390E734BFE4962225752_inline(__this, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_21 = ___writer0;
+		NullCheck(L_20);
+		MessageBase_Serialize_m25E4B61D72E266DF9F85BFBE203C1D33842D9D3A(L_20, L_21, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_22;
+		L_22 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_22);
+		int32_t L_23;
+		L_23 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_22, NULL);
+		if ((((int32_t)L_23) < ((int32_t)3)))
+		{
+			goto IL_00af;
+		}
+	}
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_24 = ___writer0;
+		Guid_t L_25;
+		L_25 = ServerChatMessage_get_MessageId_m1A8EB7A56C2B32FA3BEB6CACBF563C715AE8600B_inline(__this, NULL);
+		BinaryWriterExtensions_Write_mAE0A98D92B3FC7BF9E6CDD619EB84D85CABE6D59(L_24, L_25, NULL);
+	}
+
+IL_00af:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_26 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_26, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChatMessage_DeserializeInternal_mE17A4888C597F76CCA24D6C336332CFD01C8A108 (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		Guid_t L_3;
+		L_3 = Guid_Parse_mC068B0047F86921D817F600C75C6EBFE15A461D0(L_2, NULL);
+		ServerChatMessage_set_ApplicationId_mE5F761DCC8518CAFF43D43200F3C0E6F71B6B864_inline(__this, L_3, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_4 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_5;
+		L_5 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_6;
+		L_6 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_4, L_5, NULL);
+		il2cpp_codegen_runtime_class_init_inline(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_7;
+		L_7 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
+		il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_8;
+		L_8 = DateTime_Parse_m9FA53ACE6D7D7EDB34C808AA0856C9293D3C869C(L_6, L_7, ((int32_t)128), NULL);
+		ServerChatMessage_set_SentAt_mB397231AFE720302020061ED2891C54910E2FC1F_inline(__this, L_8, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_9 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_10;
+		L_10 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_11;
+		L_11 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_9, L_10, NULL);
+		ServerChatMessage_set_ChannelName_mD47BC7974FD8F3F512F8803725C6CF7C71630899_inline(__this, L_11, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_12 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_13;
+		L_13 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_14;
+		L_14 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_12, L_13, NULL);
+		ServerChatMessage_set_Content_m122D422C2ED4A19EB1B4583F4DE440616E75DDD0_inline(__this, L_14, NULL);
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_15 = (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9*)il2cpp_codegen_object_new(UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9_il2cpp_TypeInfo_var);
+		NullCheck(L_15);
+		UserInfo__ctor_m78DAB7BFA001CB3E262EFD24A96E69122F87AB66(L_15, NULL);
+		ServerChatMessage_set_FromUser_mBC419C5C385C61F5F665869F9998DCBADA93097F_inline(__this, L_15, NULL);
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_16;
+		L_16 = ServerChatMessage_get_FromUser_m64903F0C4BFF74448522390E734BFE4962225752_inline(__this, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_17 = ___reader0;
+		NullCheck(L_16);
+		MessageBase_Deserialize_mADBB2A7C037852480CF4823614C139E08714FA86(L_16, L_17, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_18;
+		L_18 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_18);
+		int32_t L_19;
+		L_19 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_18, NULL);
+		if ((((int32_t)L_19) < ((int32_t)3)))
+		{
+			goto IL_0089;
+		}
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_20 = ___reader0;
+		Guid_t L_21;
+		L_21 = BinaryReaderExtensions_ReadGuid_m279BF5C77D2FCFA274DBB840E76E205E38E80842(L_20, NULL);
+		ServerChatMessage_set_MessageId_m2C1B98E3C883AB7B481B5BF48535895E779B8338_inline(__this, L_21, NULL);
+	}
+
+IL_0089:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_22 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_22, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerChatMessage::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerChatMessage__ctor_mE2BF8A17903E1862DFD52DCA628FAE1571B8FFAF (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Shared.Model.Messages.Server.ServerCredentialsRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerCredentialsRequest__ctor_m334DF3F644F94E0E5DDFC9F89992297F883666AD (ServerCredentialsRequest_tFB5578B02C10DA03E1D10B9D955C591EC6598F3C* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Boolean Shared.Model.Messages.Server.ServerDeleteChannelResponse::get_Success()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ServerDeleteChannelResponse_get_Success_mB45F92039D1FF8EEFED88DBA9747EDC56FB2C57C (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CSuccessU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerDeleteChannelResponse::set_Success(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerDeleteChannelResponse_set_Success_m2E061B4330B0967475F450B8479F62695D6FB227 (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CSuccessU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerDeleteChannelResponse::get_Reason()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerDeleteChannelResponse_get_Reason_m4AEA2089A5D187A075ECA65BE83F0F71FFA73000 (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerDeleteChannelResponse::set_Reason(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerDeleteChannelResponse_set_Reason_mF1F4FD49D88BC650B8CB168F756012652EB4A8FA (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerDeleteChannelResponse::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerDeleteChannelResponse_SerializeInternal_mF94B0AC3A14C747F91025FCC154BF6A28A3DA101 (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B1_1 = NULL;
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		bool L_1;
+		L_1 = ServerDeleteChannelResponse_get_Success_mB45F92039D1FF8EEFED88DBA9747EDC56FB2C57C_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		String_t* L_3;
+		L_3 = ServerDeleteChannelResponse_get_Reason_m4AEA2089A5D187A075ECA65BE83F0F71FFA73000_inline(__this, NULL);
+		String_t* L_4 = L_3;
+		G_B1_0 = L_4;
+		G_B1_1 = L_2;
+		if (L_4)
+		{
+			G_B2_0 = L_4;
+			G_B2_1 = L_2;
+			goto IL_001c;
+		}
+	}
+	{
+		G_B2_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B2_1 = G_B1_1;
+	}
+
+IL_001c:
+	{
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_5;
+		L_5 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(G_B2_1, G_B2_0, L_5, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_6 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_6, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerDeleteChannelResponse::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerDeleteChannelResponse_DeserializeInternal_m5113C595344A8C7B5F7F7D017AC72E6B424230B1 (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_0);
+		ServerDeleteChannelResponse_set_Success_m2E061B4330B0967475F450B8479F62695D6FB227_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_3;
+		L_3 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_4;
+		L_4 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_2, L_3, NULL);
+		ServerDeleteChannelResponse_set_Reason_mF1F4FD49D88BC650B8CB168F756012652EB4A8FA_inline(__this, L_4, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_5 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_5, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerDeleteChannelResponse::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerDeleteChannelResponse__ctor_mBF3B25AF5688AFE13AD5D1A6C3A765197957263E (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Boolean Shared.Model.Messages.Server.ServerGenerateChannelResponse::get_Success()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ServerGenerateChannelResponse_get_Success_m33EF2CAC3D3A3F3FE2FA34F90FA8986701599F53 (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CSuccessU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerGenerateChannelResponse::set_Success(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerGenerateChannelResponse_set_Success_mB33158468D4222E17CEB9108EAED000CA5FBFB69 (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CSuccessU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerGenerateChannelResponse::get_Reason()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerGenerateChannelResponse_get_Reason_m94D4CA761426F2FBCE3FB4D882F109628E11FF1B (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerGenerateChannelResponse::set_Reason(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerGenerateChannelResponse_set_Reason_m90158FDDA17EDE6B57110EC4723CFBA864BF332B (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+// Shared.Model.ChannelInfo Shared.Model.Messages.Server.ServerGenerateChannelResponse::get_ChannelInfo()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ServerGenerateChannelResponse_get_ChannelInfo_mB2E34FCA9842C377AB615CABD256AD35E1B205BA (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, const RuntimeMethod* method) 
+{
+	{
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_0 = __this->___U3CChannelInfoU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerGenerateChannelResponse::set_ChannelInfo(Shared.Model.ChannelInfo)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerGenerateChannelResponse_set_ChannelInfo_m3A50CEFDC52B05540CAE630598BBF160788B972F (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ___value0, const RuntimeMethod* method) 
+{
+	{
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_0 = ___value0;
+		__this->___U3CChannelInfoU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelInfoU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerGenerateChannelResponse::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerGenerateChannelResponse_SerializeInternal_m6C5FF903429171F0EE2E791A5E4E4C1270412557 (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B1_1 = NULL;
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		bool L_1;
+		L_1 = ServerGenerateChannelResponse_get_Success_m33EF2CAC3D3A3F3FE2FA34F90FA8986701599F53_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		String_t* L_3;
+		L_3 = ServerGenerateChannelResponse_get_Reason_m94D4CA761426F2FBCE3FB4D882F109628E11FF1B_inline(__this, NULL);
+		String_t* L_4 = L_3;
+		G_B1_0 = L_4;
+		G_B1_1 = L_2;
+		if (L_4)
+		{
+			G_B2_0 = L_4;
+			G_B2_1 = L_2;
+			goto IL_001c;
+		}
+	}
+	{
+		G_B2_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B2_1 = G_B1_1;
+	}
+
+IL_001c:
+	{
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_5;
+		L_5 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(G_B2_1, G_B2_0, L_5, NULL);
+		bool L_6;
+		L_6 = ServerGenerateChannelResponse_get_Success_m33EF2CAC3D3A3F3FE2FA34F90FA8986701599F53_inline(__this, NULL);
+		if (!L_6)
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_7;
+		L_7 = ServerGenerateChannelResponse_get_ChannelInfo_mB2E34FCA9842C377AB615CABD256AD35E1B205BA_inline(__this, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_8 = ___writer0;
+		NullCheck(L_7);
+		MessageBase_Serialize_m25E4B61D72E266DF9F85BFBE203C1D33842D9D3A(L_7, L_8, NULL);
+	}
+
+IL_003a:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_9 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_9, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerGenerateChannelResponse::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerGenerateChannelResponse_DeserializeInternal_m704E06311C7FF68F3FA721CABB7F2C61B62EB3E6 (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_0);
+		ServerGenerateChannelResponse_set_Success_mB33158468D4222E17CEB9108EAED000CA5FBFB69_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_3;
+		L_3 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_4;
+		L_4 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_2, L_3, NULL);
+		ServerGenerateChannelResponse_set_Reason_m90158FDDA17EDE6B57110EC4723CFBA864BF332B_inline(__this, L_4, NULL);
+		bool L_5;
+		L_5 = ServerGenerateChannelResponse_get_Success_m33EF2CAC3D3A3F3FE2FA34F90FA8986701599F53_inline(__this, NULL);
+		if (!L_5)
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_6 = (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D*)il2cpp_codegen_object_new(ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D_il2cpp_TypeInfo_var);
+		NullCheck(L_6);
+		ChannelInfo__ctor_mD12381B4306420C7014BB836CF0B2CDE4410327C(L_6, NULL);
+		ServerGenerateChannelResponse_set_ChannelInfo_m3A50CEFDC52B05540CAE630598BBF160788B972F_inline(__this, L_6, NULL);
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_7;
+		L_7 = ServerGenerateChannelResponse_get_ChannelInfo_mB2E34FCA9842C377AB615CABD256AD35E1B205BA_inline(__this, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_8 = ___reader0;
+		NullCheck(L_7);
+		MessageBase_Deserialize_mADBB2A7C037852480CF4823614C139E08714FA86(L_7, L_8, NULL);
+	}
+
+IL_003c:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_9 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_9, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerGenerateChannelResponse::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerGenerateChannelResponse__ctor_m89EEDAF560359D6BB694A5ADCA14462346237E38 (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Shared.Model.Messages.Server.ServerGenerateNamedChannelResponse::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerGenerateNamedChannelResponse__ctor_mA794F4E7C5BFC6B17177E6858614FEB628F58C82 (ServerGenerateNamedChannelResponse_t46B420630CEA5BC8E35250AA492099B501556230* __this, const RuntimeMethod* method) 
+{
+	{
+		ServerGenerateChannelResponse__ctor_m89EEDAF560359D6BB694A5ADCA14462346237E38(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Boolean Shared.Model.Messages.Server.ServerGoodbye::get_AllowAutoReconnect()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ServerGoodbye_get_AllowAutoReconnect_m5C6E0944B9895728E19AA514BFE57D94C7F97475 (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CAllowAutoReconnectU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerGoodbye::set_AllowAutoReconnect(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerGoodbye_set_AllowAutoReconnect_mC69F32F1C87102C4700797783E4B7D05A659BB20 (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CAllowAutoReconnectU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerGoodbye::get_Reason()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerGoodbye_get_Reason_mAF7166FE635E202CC7E55E482743FAA3F4079D80 (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerGoodbye::set_Reason(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerGoodbye_set_Reason_m8AAE1B7D0129BB44982495F345342463229DC1DB (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerGoodbye::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerGoodbye_DeserializeInternal_mCB114DD87780B0A32F48E53570F1E11F57C58C35 (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_0);
+		ServerGoodbye_set_AllowAutoReconnect_mC69F32F1C87102C4700797783E4B7D05A659BB20_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		NullCheck(L_2);
+		String_t* L_3;
+		L_3 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_2);
+		ServerGoodbye_set_Reason_m8AAE1B7D0129BB44982495F345342463229DC1DB_inline(__this, L_3, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_4 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_4, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerGoodbye::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerGoodbye_SerializeInternal_m76C6D7B0B446BB36A0D7D8A5E64FFBA042BE4B09 (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		bool L_1;
+		L_1 = ServerGoodbye_get_AllowAutoReconnect_m5C6E0944B9895728E19AA514BFE57D94C7F97475_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		String_t* L_3;
+		L_3 = ServerGoodbye_get_Reason_mAF7166FE635E202CC7E55E482743FAA3F4079D80_inline(__this, NULL);
+		NullCheck(L_2);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_2, L_3);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_4 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_4, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerGoodbye::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerGoodbye__ctor_m7C3E32D0C962CC86B9A87ACAF6409080AFB914AA (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Server.ServerHello::get_PublicKeyXml()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerHello_get_PublicKeyXml_m277A37DC5A5CDB3A47016E727889257EC53B1DF1 (ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CPublicKeyXmlU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerHello::set_PublicKeyXml(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerHello_set_PublicKeyXml_m46890DA4916E8E84500D0677C61D8AAB819F8414 (ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CPublicKeyXmlU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CPublicKeyXmlU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerHello::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerHello_DeserializeInternal_m632EE2DC1978BB8BF0947FA9185D81A1858110DE (ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_0);
+		ServerHello_set_PublicKeyXml_m46890DA4916E8E84500D0677C61D8AAB819F8414_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerHello::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerHello_SerializeInternal_m2C7482DF88B947FD2B0F528B029D3CD7D496D4EE (ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ServerHello_get_PublicKeyXml_m277A37DC5A5CDB3A47016E727889257EC53B1DF1_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerHello::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerHello__ctor_m26C1AAD9AB8476F3016A97FCCA99B732835CEED2 (ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Boolean Shared.Model.Messages.Server.ServerJoinChannelResponse::get_Success()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ServerJoinChannelResponse_get_Success_m789FF56553A2E743D2AE35BB250E96CD2F6CB035 (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CSuccessU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerJoinChannelResponse::set_Success(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_set_Success_m7EBFE99B02DEB46FE68BBBC63B28199A57B3E790 (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CSuccessU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerJoinChannelResponse::get_Reason()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerJoinChannelResponse_get_Reason_m8E867345F32506E0C6C9B5EF476C5045F91AEB44 (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerJoinChannelResponse::set_Reason(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_set_Reason_mA6AEBB31D4109462DFB0BE9E77A727041C9F656B (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+// Shared.Model.ChannelInfo Shared.Model.Messages.Server.ServerJoinChannelResponse::get_ChannelInfo()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ServerJoinChannelResponse_get_ChannelInfo_m0F6BFE8C05B7550F3EB816A237F821D46C5F97D4 (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, const RuntimeMethod* method) 
+{
+	{
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_0 = __this->___U3CChannelInfoU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerJoinChannelResponse::set_ChannelInfo(Shared.Model.ChannelInfo)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_set_ChannelInfo_m2B2351CE06BD315DBA2EA096348D793816C94BB5 (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ___value0, const RuntimeMethod* method) 
+{
+	{
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_0 = ___value0;
+		__this->___U3CChannelInfoU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelInfoU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.Boolean Shared.Model.Messages.Server.ServerJoinChannelResponse::get_IsSilenced()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ServerJoinChannelResponse_get_IsSilenced_m6C908DF324277B6D8DF4F45C37078CBD32E208E4 (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsSilencedU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerJoinChannelResponse::set_IsSilenced(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_set_IsSilenced_mFD39F350E90716989DFC6D068B93CF7BB1F6F902 (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsSilencedU3Ek__BackingField_4 = L_0;
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerJoinChannelResponse::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_SerializeInternal_mE1C3AC3D6B468ECDB80946F93E2EA4498763C441 (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B1_1 = NULL;
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		bool L_1;
+		L_1 = ServerJoinChannelResponse_get_Success_m789FF56553A2E743D2AE35BB250E96CD2F6CB035_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		String_t* L_3;
+		L_3 = ServerJoinChannelResponse_get_Reason_m8E867345F32506E0C6C9B5EF476C5045F91AEB44_inline(__this, NULL);
+		String_t* L_4 = L_3;
+		G_B1_0 = L_4;
+		G_B1_1 = L_2;
+		if (L_4)
+		{
+			G_B2_0 = L_4;
+			G_B2_1 = L_2;
+			goto IL_001c;
+		}
+	}
+	{
+		G_B2_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B2_1 = G_B1_1;
+	}
+
+IL_001c:
+	{
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_5;
+		L_5 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(G_B2_1, G_B2_0, L_5, NULL);
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_6;
+		L_6 = ServerJoinChannelResponse_get_ChannelInfo_m0F6BFE8C05B7550F3EB816A237F821D46C5F97D4_inline(__this, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_7 = ___writer0;
+		NullCheck(L_6);
+		MessageBase_Serialize_m25E4B61D72E266DF9F85BFBE203C1D33842D9D3A(L_6, L_7, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_8;
+		L_8 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_8);
+		int32_t L_9;
+		L_9 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_8, NULL);
+		if ((((int32_t)L_9) > ((int32_t)0)))
+		{
+			goto IL_004e;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_10;
+		L_10 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_10);
+		int32_t L_11;
+		L_11 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_10, NULL);
+		if ((((int32_t)L_11) < ((int32_t)6)))
+		{
+			goto IL_005a;
+		}
+	}
+
+IL_004e:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_12 = ___writer0;
+		bool L_13;
+		L_13 = ServerJoinChannelResponse_get_IsSilenced_m6C908DF324277B6D8DF4F45C37078CBD32E208E4_inline(__this, NULL);
+		NullCheck(L_12);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_12, L_13);
+	}
+
+IL_005a:
+	{
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerJoinChannelResponse::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_DeserializeInternal_m7437BEB95DF7A8795AA260AB9EF47520D2DA7BD2 (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_0);
+		ServerJoinChannelResponse_set_Success_m7EBFE99B02DEB46FE68BBBC63B28199A57B3E790_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_3;
+		L_3 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_4;
+		L_4 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_2, L_3, NULL);
+		ServerJoinChannelResponse_set_Reason_mA6AEBB31D4109462DFB0BE9E77A727041C9F656B_inline(__this, L_4, NULL);
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_5 = (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D*)il2cpp_codegen_object_new(ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D_il2cpp_TypeInfo_var);
+		NullCheck(L_5);
+		ChannelInfo__ctor_mD12381B4306420C7014BB836CF0B2CDE4410327C(L_5, NULL);
+		ServerJoinChannelResponse_set_ChannelInfo_m2B2351CE06BD315DBA2EA096348D793816C94BB5_inline(__this, L_5, NULL);
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_6;
+		L_6 = ServerJoinChannelResponse_get_ChannelInfo_m0F6BFE8C05B7550F3EB816A237F821D46C5F97D4_inline(__this, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_7 = ___reader0;
+		NullCheck(L_6);
+		MessageBase_Deserialize_mADBB2A7C037852480CF4823614C139E08714FA86(L_6, L_7, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_8;
+		L_8 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_8);
+		int32_t L_9;
+		L_9 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_8, NULL);
+		if ((((int32_t)L_9) > ((int32_t)0)))
+		{
+			goto IL_0050;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_10;
+		L_10 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_10);
+		int32_t L_11;
+		L_11 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_10, NULL);
+		if ((((int32_t)L_11) < ((int32_t)6)))
+		{
+			goto IL_005c;
+		}
+	}
+
+IL_0050:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_12 = ___reader0;
+		NullCheck(L_12);
+		bool L_13;
+		L_13 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_12);
+		ServerJoinChannelResponse_set_IsSilenced_mFD39F350E90716989DFC6D068B93CF7BB1F6F902_inline(__this, L_13, NULL);
+	}
+
+IL_005c:
+	{
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerJoinChannelResponse::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerJoinChannelResponse__ctor_m8C26B56F1AA0008EB1A40646B5DC8B1CCE03F14C (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Boolean Shared.Model.Messages.Server.ServerLeaveChannelResponse::get_Success()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ServerLeaveChannelResponse_get_Success_m780239A7B4861DA816714190322C251D813882A3 (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CSuccessU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerLeaveChannelResponse::set_Success(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerLeaveChannelResponse_set_Success_mAEDF6FED0B7DAB8217213461477A7341B472CE9A (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CSuccessU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerLeaveChannelResponse::get_Reason()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerLeaveChannelResponse_get_Reason_m7AE5F48602EDD6A7EBB8EBCF18E25329563619DD (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerLeaveChannelResponse::set_Reason(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerLeaveChannelResponse_set_Reason_m88A8247449C974171B79B78A56804B44B523F63E (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerLeaveChannelResponse::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerLeaveChannelResponse_get_ChannelName_m226DC5BB41157B4D805609ED2FF139BD66CBE8E9 (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerLeaveChannelResponse::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerLeaveChannelResponse_set_ChannelName_m86075AE5B4623285F8CD49234812CDCCE7B1B9AE (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerLeaveChannelResponse::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerLeaveChannelResponse_SerializeInternal_mC4E49CC464B02FD4246C9C07678775D5E75B7A44 (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B1_1 = NULL;
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		bool L_1;
+		L_1 = ServerLeaveChannelResponse_get_Success_m780239A7B4861DA816714190322C251D813882A3_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		String_t* L_3;
+		L_3 = ServerLeaveChannelResponse_get_Reason_m7AE5F48602EDD6A7EBB8EBCF18E25329563619DD_inline(__this, NULL);
+		String_t* L_4 = L_3;
+		G_B1_0 = L_4;
+		G_B1_1 = L_2;
+		if (L_4)
+		{
+			G_B2_0 = L_4;
+			G_B2_1 = L_2;
+			goto IL_001c;
+		}
+	}
+	{
+		G_B2_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B2_1 = G_B1_1;
+	}
+
+IL_001c:
+	{
+		NullCheck(G_B2_1);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, G_B2_1, G_B2_0);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_5 = ___writer0;
+		String_t* L_6;
+		L_6 = ServerLeaveChannelResponse_get_ChannelName_m226DC5BB41157B4D805609ED2FF139BD66CBE8E9_inline(__this, NULL);
+		NullCheck(L_5);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_5, L_6);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_7 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_7, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerLeaveChannelResponse::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerLeaveChannelResponse_DeserializeInternal_m1262F5118E74FFC368A24844EB7B8791D15B5C6A (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_0);
+		ServerLeaveChannelResponse_set_Success_mAEDF6FED0B7DAB8217213461477A7341B472CE9A_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		NullCheck(L_2);
+		String_t* L_3;
+		L_3 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_2);
+		ServerLeaveChannelResponse_set_Reason_m88A8247449C974171B79B78A56804B44B523F63E_inline(__this, L_3, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_4 = ___reader0;
+		NullCheck(L_4);
+		String_t* L_5;
+		L_5 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_4);
+		ServerLeaveChannelResponse_set_ChannelName_m86075AE5B4623285F8CD49234812CDCCE7B1B9AE_inline(__this, L_5, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_6 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_6, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerLeaveChannelResponse::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerLeaveChannelResponse__ctor_m745F45DFB7DF853B073D5C62AAFEAC5BA63A1DE1 (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Boolean Shared.Model.Messages.Server.ServerSetUsernameResponse::get_Success()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ServerSetUsernameResponse_get_Success_m990AE206B11CCB1DA172ACCFDB75D8297E390F0D (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CSuccessU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerSetUsernameResponse::set_Success(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_set_Success_m711B4EB8B5C7366418608CF41144313407DB257B (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CSuccessU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerSetUsernameResponse::get_Reason()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerSetUsernameResponse_get_Reason_m8A824427CAD3C87C585F3276E6935BC74A6DEB1E (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerSetUsernameResponse::set_Reason(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_set_Reason_mA065C9E13E090A964C2B2CF0C701F02A68227178 (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerSetUsernameResponse::get_Username()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerSetUsernameResponse_get_Username_m909CCDBEDB05DCE93B73BA8BAB75921468C6C6F6 (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUsernameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerSetUsernameResponse::set_Username(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_set_Username_mF24E2AEA77A86FE08321D9198189B13EFDD0B649 (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUsernameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUsernameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerSetUsernameResponse::get_DisplayId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerSetUsernameResponse_get_DisplayId_m02DE178506215B960F88A29815D4D5E81C709F48 (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CDisplayIdU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerSetUsernameResponse::set_DisplayId(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_set_DisplayId_m5DFBBFBC277EC99BFC83C6C0F9E3A6A7C3B73DA0 (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CDisplayIdU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDisplayIdU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerSetUsernameResponse::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_SerializeInternal_m97E131090FF2D3A6ECC0193EF9E9C51853311F67 (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B1_1 = NULL;
+	String_t* G_B6_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B6_1 = NULL;
+	String_t* G_B5_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B5_1 = NULL;
+	String_t* G_B8_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B8_1 = NULL;
+	String_t* G_B7_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B7_1 = NULL;
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		bool L_1;
+		L_1 = ServerSetUsernameResponse_get_Success_m990AE206B11CCB1DA172ACCFDB75D8297E390F0D_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		String_t* L_3;
+		L_3 = ServerSetUsernameResponse_get_Reason_m8A824427CAD3C87C585F3276E6935BC74A6DEB1E_inline(__this, NULL);
+		String_t* L_4 = L_3;
+		G_B1_0 = L_4;
+		G_B1_1 = L_2;
+		if (L_4)
+		{
+			G_B2_0 = L_4;
+			G_B2_1 = L_2;
+			goto IL_001c;
+		}
+	}
+	{
+		G_B2_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B2_1 = G_B1_1;
+	}
+
+IL_001c:
+	{
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_5;
+		L_5 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(G_B2_1, G_B2_0, L_5, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_6;
+		L_6 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_6, NULL);
+		if ((((int32_t)L_7) > ((int32_t)0)))
+		{
+			goto IL_0042;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_8;
+		L_8 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_8);
+		int32_t L_9;
+		L_9 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_8, NULL);
+		if ((((int32_t)L_9) < ((int32_t)6)))
+		{
+			goto IL_0076;
+		}
+	}
+
+IL_0042:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_10 = ___writer0;
+		String_t* L_11;
+		L_11 = ServerSetUsernameResponse_get_Username_m909CCDBEDB05DCE93B73BA8BAB75921468C6C6F6_inline(__this, NULL);
+		String_t* L_12 = L_11;
+		G_B5_0 = L_12;
+		G_B5_1 = L_10;
+		if (L_12)
+		{
+			G_B6_0 = L_12;
+			G_B6_1 = L_10;
+			goto IL_0052;
+		}
+	}
+	{
+		G_B6_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B6_1 = G_B5_1;
+	}
+
+IL_0052:
+	{
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_13;
+		L_13 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(G_B6_1, G_B6_0, L_13, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_14 = ___writer0;
+		String_t* L_15;
+		L_15 = ServerSetUsernameResponse_get_DisplayId_m02DE178506215B960F88A29815D4D5E81C709F48_inline(__this, NULL);
+		String_t* L_16 = L_15;
+		G_B7_0 = L_16;
+		G_B7_1 = L_14;
+		if (L_16)
+		{
+			G_B8_0 = L_16;
+			G_B8_1 = L_14;
+			goto IL_006c;
+		}
+	}
+	{
+		G_B8_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B8_1 = G_B7_1;
+	}
+
+IL_006c:
+	{
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_17;
+		L_17 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(G_B8_1, G_B8_0, L_17, NULL);
+	}
+
+IL_0076:
+	{
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerSetUsernameResponse::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_DeserializeInternal_mFB0897B93767DAA71FE1EAE1FC5E612EC6EB6BB0 (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_0);
+		ServerSetUsernameResponse_set_Success_m711B4EB8B5C7366418608CF41144313407DB257B_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_3;
+		L_3 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_4;
+		L_4 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_2, L_3, NULL);
+		ServerSetUsernameResponse_set_Reason_mA065C9E13E090A964C2B2CF0C701F02A68227178_inline(__this, L_4, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_5;
+		L_5 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_5, NULL);
+		if ((((int32_t)L_6) > ((int32_t)0)))
+		{
+			goto IL_0039;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_7;
+		L_7 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_7);
+		int32_t L_8;
+		L_8 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_7, NULL);
+		if ((((int32_t)L_8) < ((int32_t)6)))
+		{
+			goto IL_005b;
+		}
+	}
+
+IL_0039:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_9 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_10;
+		L_10 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_11;
+		L_11 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_9, L_10, NULL);
+		ServerSetUsernameResponse_set_Username_mF24E2AEA77A86FE08321D9198189B13EFDD0B649_inline(__this, L_11, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_12 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_13;
+		L_13 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_14;
+		L_14 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_12, L_13, NULL);
+		ServerSetUsernameResponse_set_DisplayId_m5DFBBFBC277EC99BFC83C6C0F9E3A6A7C3B73DA0_inline(__this, L_14, NULL);
+	}
+
+IL_005b:
+	{
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerSetUsernameResponse::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerSetUsernameResponse__ctor_m3D3F057DBB40801E86D00B4BE1D98BD6A5BCDCEA (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Server.ServerUserBanInfoMessage::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerUserBanInfoMessage_get_ChannelName_mD98E266378C60654774C9B3A7CE60CC342BFD0E5 (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserBanInfoMessage::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserBanInfoMessage_set_ChannelName_mE3170BC10267683E1E77DFAB1514154DBE6ACD1B (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+// System.Boolean Shared.Model.Messages.Server.ServerUserBanInfoMessage::get_IsBanned()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ServerUserBanInfoMessage_get_IsBanned_mA83E7B5B54C7E810C82E9F4F3F5179205CD5B22A (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsBannedU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserBanInfoMessage::set_IsBanned(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserBanInfoMessage_set_IsBanned_mEA229DC3CFC4469939F4BDC95C247A0AA290E91B (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsBannedU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserBanInfoMessage::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserBanInfoMessage_DeserializeInternal_mF39C194B994A64BED56DA2049D2DB1F35A66383C (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		ServerUserBanInfoMessage_set_ChannelName_mE3170BC10267683E1E77DFAB1514154DBE6ACD1B_inline(__this, L_2, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_3 = ___reader0;
+		NullCheck(L_3);
+		bool L_4;
+		L_4 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_3);
+		ServerUserBanInfoMessage_set_IsBanned_mEA229DC3CFC4469939F4BDC95C247A0AA290E91B_inline(__this, L_4, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_5 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_5, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserBanInfoMessage::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserBanInfoMessage_SerializeInternal_m48A12D32E7DE550E5E0BC2A98B4A943C40399944 (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&String_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B1_1 = NULL;
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ServerUserBanInfoMessage_get_ChannelName_mD98E266378C60654774C9B3A7CE60CC342BFD0E5_inline(__this, NULL);
+		String_t* L_2 = L_1;
+		G_B1_0 = L_2;
+		G_B1_1 = L_0;
+		if (L_2)
+		{
+			G_B2_0 = L_2;
+			G_B2_1 = L_0;
+			goto IL_0010;
+		}
+	}
+	{
+		String_t* L_3 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty_6;
+		G_B2_0 = L_3;
+		G_B2_1 = G_B1_1;
+	}
+
+IL_0010:
+	{
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_4;
+		L_4 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(G_B2_1, G_B2_0, L_4, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_5 = ___writer0;
+		bool L_6;
+		L_6 = ServerUserBanInfoMessage_get_IsBanned_mA83E7B5B54C7E810C82E9F4F3F5179205CD5B22A_inline(__this, NULL);
+		NullCheck(L_5);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_5, L_6);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_7 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_7, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserBanInfoMessage::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserBanInfoMessage__ctor_mF7ECEB6C58EC41F068658E37915302967B73F133 (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Shared.Model.Messages.Server.ServerUserInfoRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserInfoRequest__ctor_mF3B7FC613BD22E3B53F46D3EE8AAFB92F3062BBC (ServerUserInfoRequest_tA808F4A2FA6DBB590A2F477A585119343F64A239* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Boolean Shared.Model.Messages.Server.ServerUserInfoResponse::get_Success()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ServerUserInfoResponse_get_Success_mA988E53F3BEA08D6231129E3842CBE5D9D1B8BBC (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CSuccessU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserInfoResponse::set_Success(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserInfoResponse_set_Success_m1828707DA81789660D68ED0CD5DB6D9600E6E383 (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CSuccessU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerUserInfoResponse::get_Reason()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerUserInfoResponse_get_Reason_m0F0F91173A4E5D7B8A512337D18C807FAE3FC40D (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserInfoResponse::set_Reason(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserInfoResponse_set_Reason_m954B5B1DF401FEAF4A5164A969C7459C406E151D (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerUserInfoResponse::get_Username()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerUserInfoResponse_get_Username_m2EE9766FD6F75B310CC2FB4014F7536FC4DE40C6 (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUsernameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserInfoResponse::set_Username(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserInfoResponse_set_Username_mE72A0B4C9F3AD19F577CE051D4E7DA666C6ADE9A (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUsernameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUsernameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerUserInfoResponse::get_UserDisplayId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerUserInfoResponse_get_UserDisplayId_m278BD56CED99473F211F7345A46EE818D693A77C (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUserDisplayIdU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserInfoResponse::set_UserDisplayId(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserInfoResponse_set_UserDisplayId_m0A31AD3F31C9FC080D6637F996B0FFF7570EE265 (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUserDisplayIdU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserDisplayIdU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserInfoResponse::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserInfoResponse_SerializeInternal_m98370711A6F09469F8518F353D908BE4449350C5 (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B1_1 = NULL;
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		bool L_1;
+		L_1 = ServerUserInfoResponse_get_Success_mA988E53F3BEA08D6231129E3842CBE5D9D1B8BBC_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		String_t* L_3;
+		L_3 = ServerUserInfoResponse_get_Reason_m0F0F91173A4E5D7B8A512337D18C807FAE3FC40D_inline(__this, NULL);
+		String_t* L_4 = L_3;
+		G_B1_0 = L_4;
+		G_B1_1 = L_2;
+		if (L_4)
+		{
+			G_B2_0 = L_4;
+			G_B2_1 = L_2;
+			goto IL_001c;
+		}
+	}
+	{
+		G_B2_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B2_1 = G_B1_1;
+	}
+
+IL_001c:
+	{
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_5;
+		L_5 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(G_B2_1, G_B2_0, L_5, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_6 = ___writer0;
+		String_t* L_7;
+		L_7 = ServerUserInfoResponse_get_Username_m2EE9766FD6F75B310CC2FB4014F7536FC4DE40C6_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_8;
+		L_8 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_6, L_7, L_8, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_9 = ___writer0;
+		String_t* L_10;
+		L_10 = ServerUserInfoResponse_get_UserDisplayId_m278BD56CED99473F211F7345A46EE818D693A77C_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_11;
+		L_11 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_9, L_10, L_11, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_12 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_12, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserInfoResponse::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserInfoResponse_DeserializeInternal_m12DE079A2F6254EA727AC2000842BE0DD5C83FFD (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_0);
+		ServerUserInfoResponse_set_Success_m1828707DA81789660D68ED0CD5DB6D9600E6E383_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_3;
+		L_3 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_4;
+		L_4 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_2, L_3, NULL);
+		ServerUserInfoResponse_set_Reason_m954B5B1DF401FEAF4A5164A969C7459C406E151D_inline(__this, L_4, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_5 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_6;
+		L_6 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_7;
+		L_7 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_5, L_6, NULL);
+		ServerUserInfoResponse_set_Username_mE72A0B4C9F3AD19F577CE051D4E7DA666C6ADE9A_inline(__this, L_7, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_8 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_9;
+		L_9 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_10;
+		L_10 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_8, L_9, NULL);
+		ServerUserInfoResponse_set_UserDisplayId_m0A31AD3F31C9FC080D6637F996B0FFF7570EE265_inline(__this, L_10, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_11 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_11, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserInfoResponse::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserInfoResponse__ctor_m4AC53823B735B1E2DAA21591BE3E4BAA60B468B8 (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, const RuntimeMethod* method) 
+{
+	{
+		__this->___U3CSuccessU3Ek__BackingField_1 = (bool)1;
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Server.ServerUserKickInfoMessage::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerUserKickInfoMessage_get_ChannelName_mF4E0EE967B59EF216DBCB15B25EA82C0F96A20B0 (ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserKickInfoMessage::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserKickInfoMessage_set_ChannelName_m79D86B8C66E9D6A20A71B60FA26512D7D70FE901 (ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserKickInfoMessage::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserKickInfoMessage_DeserializeInternal_m858DD652BC978AC8353BEAFCEA48CC5E19CFC8A1 (ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		ServerUserKickInfoMessage_set_ChannelName_m79D86B8C66E9D6A20A71B60FA26512D7D70FE901_inline(__this, L_2, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_3 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_3, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserKickInfoMessage::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserKickInfoMessage_SerializeInternal_m077FD8E62F864E369F73E3EBE9813B1B061D04A1 (ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&String_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B1_1 = NULL;
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ServerUserKickInfoMessage_get_ChannelName_mF4E0EE967B59EF216DBCB15B25EA82C0F96A20B0_inline(__this, NULL);
+		String_t* L_2 = L_1;
+		G_B1_0 = L_2;
+		G_B1_1 = L_0;
+		if (L_2)
+		{
+			G_B2_0 = L_2;
+			G_B2_1 = L_0;
+			goto IL_0010;
+		}
+	}
+	{
+		String_t* L_3 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty_6;
+		G_B2_0 = L_3;
+		G_B2_1 = G_B1_1;
+	}
+
+IL_0010:
+	{
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_4;
+		L_4 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(G_B2_1, G_B2_0, L_4, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_5 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_5, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserKickInfoMessage::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserKickInfoMessage__ctor_mB74B171B3E5A22BD9F3F5C2D526909C31A833ABB (ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Server.ServerUserSilenceInfoMessage::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerUserSilenceInfoMessage_get_ChannelName_mAA462B418DF77626DF2AEA23A5691983DC72B2F6 (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserSilenceInfoMessage::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserSilenceInfoMessage_set_ChannelName_m8F87A9F2B85A8999BE3B042767591C0D63087296 (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+// System.Boolean Shared.Model.Messages.Server.ServerUserSilenceInfoMessage::get_IsSilenced()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ServerUserSilenceInfoMessage_get_IsSilenced_m939E77E3EF8063D4C7B2A24AF1B1DCACCB1B41EC (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsSilencedU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserSilenceInfoMessage::set_IsSilenced(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserSilenceInfoMessage_set_IsSilenced_m6373F7486F8CEF54226143771DA2FCE2AFADDA2D (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsSilencedU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserSilenceInfoMessage::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserSilenceInfoMessage_DeserializeInternal_mC61CDACAB825AA4E8B62CF0A4B6F5F1499B93932 (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		ServerUserSilenceInfoMessage_set_ChannelName_m8F87A9F2B85A8999BE3B042767591C0D63087296_inline(__this, L_2, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_3 = ___reader0;
+		NullCheck(L_3);
+		bool L_4;
+		L_4 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_3);
+		ServerUserSilenceInfoMessage_set_IsSilenced_m6373F7486F8CEF54226143771DA2FCE2AFADDA2D_inline(__this, L_4, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_5 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_5, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserSilenceInfoMessage::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserSilenceInfoMessage_SerializeInternal_m0129AEAB058DD96A92D64EF5E66BDFCBE24DABCB (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ServerUserSilenceInfoMessage_get_ChannelName_mAA462B418DF77626DF2AEA23A5691983DC72B2F6_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_2;
+		L_2 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_0, L_1, L_2, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_3 = ___writer0;
+		bool L_4;
+		L_4 = ServerUserSilenceInfoMessage_get_IsSilenced_m939E77E3EF8063D4C7B2A24AF1B1DCACCB1B41EC_inline(__this, NULL);
+		NullCheck(L_3);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_3, L_4);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_5 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_5, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerUserSilenceInfoMessage::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerUserSilenceInfoMessage__ctor_mEA5408C835FCA348684AA922929937C2D743640C (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Collections.Generic.List`1<Shared.Model.ChannelInfo> Shared.Model.Messages.Server.ServerWelcome::get_AvailableChannels()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* ServerWelcome_get_AvailableChannels_m6901781F101D534F2DF9B8A896184F0D6D1E5F71 (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* L_0 = __this->___U3CAvailableChannelsU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerWelcome::get_DisplayId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerWelcome_get_DisplayId_m77CD5819BC8B8B38C9220E49A53C9D878E12ED78 (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CDisplayIdU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWelcome::set_DisplayId(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWelcome_set_DisplayId_m29CB66A5DDD016DFED59DBFC49F2175BC639BAB7 (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CDisplayIdU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDisplayIdU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWelcome::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWelcome_DeserializeInternal_m991F03DFE4D4C679F31B02BA739395D57D130375 (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mBC24219483DF86A377CF790F78E84AAA2E261AA8_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* V_2 = NULL;
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(15 /* System.Int32 System.IO.BinaryReader::ReadInt32() */, L_0);
+		V_0 = L_1;
+		V_1 = 0;
+		goto IL_0028;
+	}
+
+IL_000b:
+	{
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_2 = (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D*)il2cpp_codegen_object_new(ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		ChannelInfo__ctor_mD12381B4306420C7014BB836CF0B2CDE4410327C(L_2, NULL);
+		V_2 = L_2;
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_3 = V_2;
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_4 = ___reader0;
+		NullCheck(L_3);
+		MessageBase_Deserialize_mADBB2A7C037852480CF4823614C139E08714FA86(L_3, L_4, NULL);
+		List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* L_5;
+		L_5 = ServerWelcome_get_AvailableChannels_m6901781F101D534F2DF9B8A896184F0D6D1E5F71_inline(__this, NULL);
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_6 = V_2;
+		NullCheck(L_5);
+		List_1_Add_mBC24219483DF86A377CF790F78E84AAA2E261AA8_inline(L_5, L_6, List_1_Add_mBC24219483DF86A377CF790F78E84AAA2E261AA8_RuntimeMethod_var);
+		int32_t L_7 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+	}
+
+IL_0028:
+	{
+		int32_t L_8 = V_1;
+		int32_t L_9 = V_0;
+		if ((((int32_t)L_8) < ((int32_t)L_9)))
+		{
+			goto IL_000b;
+		}
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_10 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_11;
+		L_11 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_12;
+		L_12 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_10, L_11, NULL);
+		ServerWelcome_set_DisplayId_m29CB66A5DDD016DFED59DBFC49F2175BC639BAB7_inline(__this, L_12, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_13 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_13, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWelcome::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWelcome_SerializeInternal_m572D58B5B5E7B75BB75999301C4F39F835A77C89 (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_tC5BDFB33E45C55C5BF271D7B2B7FA2ED6B37BC95_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_ForEach_m8EF640F53D837C7DCFC9C1E792F9092DDF4A16F1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m41A1A280A90CDD2FF5369CBCCDE128F0D949340E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass9_0_U3CSerializeInternalU3Eb__0_m5B1EDC4C29E89C146B78A86CA6BE77BC11D32AE5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0* V_0 = NULL;
+	{
+		U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0* L_0 = (U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0*)il2cpp_codegen_object_new(U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		U3CU3Ec__DisplayClass9_0__ctor_m8F807E4DDD0C803F47FF59EC97EECFC4A1452CC4(L_0, NULL);
+		V_0 = L_0;
+		U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0* L_1 = V_0;
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		NullCheck(L_1);
+		L_1->___writer_0 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___writer_0), (void*)L_2);
+		U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0* L_3 = V_0;
+		NullCheck(L_3);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_4 = L_3->___writer_0;
+		List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* L_5;
+		L_5 = ServerWelcome_get_AvailableChannels_m6901781F101D534F2DF9B8A896184F0D6D1E5F71_inline(__this, NULL);
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = List_1_get_Count_m41A1A280A90CDD2FF5369CBCCDE128F0D949340E_inline(L_5, List_1_get_Count_m41A1A280A90CDD2FF5369CBCCDE128F0D949340E_RuntimeMethod_var);
+		NullCheck(L_4);
+		VirtualActionInvoker1< int32_t >::Invoke(16 /* System.Void System.IO.BinaryWriter::Write(System.Int32) */, L_4, L_6);
+		List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* L_7;
+		L_7 = ServerWelcome_get_AvailableChannels_m6901781F101D534F2DF9B8A896184F0D6D1E5F71_inline(__this, NULL);
+		U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0* L_8 = V_0;
+		Action_1_tC5BDFB33E45C55C5BF271D7B2B7FA2ED6B37BC95* L_9 = (Action_1_tC5BDFB33E45C55C5BF271D7B2B7FA2ED6B37BC95*)il2cpp_codegen_object_new(Action_1_tC5BDFB33E45C55C5BF271D7B2B7FA2ED6B37BC95_il2cpp_TypeInfo_var);
+		NullCheck(L_9);
+		Action_1__ctor_m54C7EAAF84A79EA398A7C1741A21D138B4B282B6(L_9, L_8, (intptr_t)((void*)U3CU3Ec__DisplayClass9_0_U3CSerializeInternalU3Eb__0_m5B1EDC4C29E89C146B78A86CA6BE77BC11D32AE5_RuntimeMethod_var), NULL);
+		NullCheck(L_7);
+		List_1_ForEach_m8EF640F53D837C7DCFC9C1E792F9092DDF4A16F1(L_7, L_9, List_1_ForEach_m8EF640F53D837C7DCFC9C1E792F9092DDF4A16F1_RuntimeMethod_var);
+		U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0* L_10 = V_0;
+		NullCheck(L_10);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_11 = L_10->___writer_0;
+		String_t* L_12;
+		L_12 = ServerWelcome_get_DisplayId_m77CD5819BC8B8B38C9220E49A53C9D878E12ED78_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_13;
+		L_13 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_11, L_12, L_13, NULL);
+		U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0* L_14 = V_0;
+		NullCheck(L_14);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_15 = L_14->___writer_0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_15, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWelcome::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWelcome__ctor_m95CF062C0907A3A3FCC7A28DBA2F5FC6A445164E (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_m9786BFFE0E22827FF4FF8973B28601227FDCD678_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* L_0 = (List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E*)il2cpp_codegen_object_new(List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		List_1__ctor_m9786BFFE0E22827FF4FF8973B28601227FDCD678(L_0, List_1__ctor_m9786BFFE0E22827FF4FF8973B28601227FDCD678_RuntimeMethod_var);
+		__this->___U3CAvailableChannelsU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CAvailableChannelsU3Ek__BackingField_1), (void*)L_0);
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Shared.Model.Messages.Server.ServerWelcome/<>c__DisplayClass9_0::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass9_0__ctor_m8F807E4DDD0C803F47FF59EC97EECFC4A1452CC4 (U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWelcome/<>c__DisplayClass9_0::<SerializeInternal>b__0(Shared.Model.ChannelInfo)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CU3Ec__DisplayClass9_0_U3CSerializeInternalU3Eb__0_m5B1EDC4C29E89C146B78A86CA6BE77BC11D32AE5 (U3CU3Ec__DisplayClass9_0_tA408D013F053D03980143CD4B2BC89374EE0D2D0* __this, ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ___channel0, const RuntimeMethod* method) 
+{
+	{
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_0 = ___channel0;
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_1 = __this->___writer_0;
+		NullCheck(L_0);
+		MessageBase_Serialize_m25E4B61D72E266DF9F85BFBE203C1D33842D9D3A(L_0, L_1, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Collections.Generic.List`1<Shared.Model.Messages.Server.ServerWhisperMessage> Shared.Model.Messages.Server.ServerWhisperHistoryResponse::get_WhisperMessages()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* ServerWhisperHistoryResponse_get_WhisperMessages_mBAACD5CA750A49981447CF02CABEC6FC89B5BADF (ServerWhisperHistoryResponse_t3C204ED03487299061687C278E0908A6DC50461B* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* L_0 = __this->___U3CWhisperMessagesU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWhisperHistoryResponse::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWhisperHistoryResponse_SerializeInternal_m4BFF98B937D9B189CA1780D34C8C7E86A12E8396 (ServerWhisperHistoryResponse_t3C204ED03487299061687C278E0908A6DC50461B* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_Dispose_m46EE93256127A8FB0CB4C5851A684CBDD05A79EC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_mB36DB6AF0688A99DF0EB43402CECDA6E5935CC02_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_get_Current_mB9E27EE40DC0B9DC5176E20ABB5014024A9E1DDE_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_GetEnumerator_mE88440C080D5F6F9B01DE98419A5AD04C7FEEF6A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m498C123898D7438646804D87BBC592DAD19FE5D4_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Enumerator_t02D474AE6B53F6572BC93EFC95B43CA65595DCAA V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* L_1;
+		L_1 = ServerWhisperHistoryResponse_get_WhisperMessages_mBAACD5CA750A49981447CF02CABEC6FC89B5BADF_inline(__this, NULL);
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = List_1_get_Count_m498C123898D7438646804D87BBC592DAD19FE5D4_inline(L_1, List_1_get_Count_m498C123898D7438646804D87BBC592DAD19FE5D4_RuntimeMethod_var);
+		NullCheck(L_0);
+		VirtualActionInvoker1< int32_t >::Invoke(16 /* System.Void System.IO.BinaryWriter::Write(System.Int32) */, L_0, L_2);
+		List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* L_3;
+		L_3 = ServerWhisperHistoryResponse_get_WhisperMessages_mBAACD5CA750A49981447CF02CABEC6FC89B5BADF_inline(__this, NULL);
+		NullCheck(L_3);
+		Enumerator_t02D474AE6B53F6572BC93EFC95B43CA65595DCAA L_4;
+		L_4 = List_1_GetEnumerator_mE88440C080D5F6F9B01DE98419A5AD04C7FEEF6A(L_3, List_1_GetEnumerator_mE88440C080D5F6F9B01DE98419A5AD04C7FEEF6A_RuntimeMethod_var);
+		V_0 = L_4;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0037:
+			{// begin finally (depth: 1)
+				Enumerator_Dispose_m46EE93256127A8FB0CB4C5851A684CBDD05A79EC((&V_0), Enumerator_Dispose_m46EE93256127A8FB0CB4C5851A684CBDD05A79EC_RuntimeMethod_var);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_002c_1;
+			}
+
+IL_001f_1:
+			{
+				ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* L_5;
+				L_5 = Enumerator_get_Current_mB9E27EE40DC0B9DC5176E20ABB5014024A9E1DDE_inline((&V_0), Enumerator_get_Current_mB9E27EE40DC0B9DC5176E20ABB5014024A9E1DDE_RuntimeMethod_var);
+				BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_6 = ___writer0;
+				NullCheck(L_5);
+				MessageBase_Serialize_m25E4B61D72E266DF9F85BFBE203C1D33842D9D3A(L_5, L_6, NULL);
+			}
+
+IL_002c_1:
+			{
+				bool L_7;
+				L_7 = Enumerator_MoveNext_mB36DB6AF0688A99DF0EB43402CECDA6E5935CC02((&V_0), Enumerator_MoveNext_mB36DB6AF0688A99DF0EB43402CECDA6E5935CC02_RuntimeMethod_var);
+				if (L_7)
+				{
+					goto IL_001f_1;
+				}
+			}
+			{
+				goto IL_0045;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0045:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_8 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_8, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWhisperHistoryResponse::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWhisperHistoryResponse_DeserializeInternal_m81C31BDBDA414E555CA4440F2F7CEF8D0D489880 (ServerWhisperHistoryResponse_t3C204ED03487299061687C278E0908A6DC50461B* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_m0AD86A16AC7D519DF5E3D3C62A2718C4ED9DEB59_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* V_2 = NULL;
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(15 /* System.Int32 System.IO.BinaryReader::ReadInt32() */, L_0);
+		V_0 = L_1;
+		V_1 = 0;
+		goto IL_0028;
+	}
+
+IL_000b:
+	{
+		ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* L_2 = (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70*)il2cpp_codegen_object_new(ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		ServerWhisperMessage__ctor_m628B53F13229878C0519DA3FBA72A8F26CA1E4A9(L_2, NULL);
+		V_2 = L_2;
+		ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* L_3 = V_2;
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_4 = ___reader0;
+		NullCheck(L_3);
+		MessageBase_Deserialize_mADBB2A7C037852480CF4823614C139E08714FA86(L_3, L_4, NULL);
+		List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* L_5;
+		L_5 = ServerWhisperHistoryResponse_get_WhisperMessages_mBAACD5CA750A49981447CF02CABEC6FC89B5BADF_inline(__this, NULL);
+		ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* L_6 = V_2;
+		NullCheck(L_5);
+		List_1_Add_m0AD86A16AC7D519DF5E3D3C62A2718C4ED9DEB59_inline(L_5, L_6, List_1_Add_m0AD86A16AC7D519DF5E3D3C62A2718C4ED9DEB59_RuntimeMethod_var);
+		int32_t L_7 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+	}
+
+IL_0028:
+	{
+		int32_t L_8 = V_1;
+		int32_t L_9 = V_0;
+		if ((((int32_t)L_8) < ((int32_t)L_9)))
+		{
+			goto IL_000b;
+		}
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_10 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_10, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWhisperHistoryResponse::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWhisperHistoryResponse__ctor_m07AF3C4281B6552D09656EF90AB0697D4F98E7D4 (ServerWhisperHistoryResponse_t3C204ED03487299061687C278E0908A6DC50461B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mE2E7CA6FB129A5C9C0E3E08DFC0CA5532DA7849E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* L_0 = (List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932*)il2cpp_codegen_object_new(List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		List_1__ctor_mE2E7CA6FB129A5C9C0E3E08DFC0CA5532DA7849E(L_0, List_1__ctor_mE2E7CA6FB129A5C9C0E3E08DFC0CA5532DA7849E_RuntimeMethod_var);
+		__this->___U3CWhisperMessagesU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CWhisperMessagesU3Ek__BackingField_1), (void*)L_0);
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Guid Shared.Model.Messages.Server.ServerWhisperMessage::get_MessageId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t ServerWhisperMessage_get_MessageId_m89910D1E0FB50185C3DFA9157E0B9070BBA20C7A (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CMessageIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::set_MessageId(System.Guid)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_MessageId_m895CE70D6D57BD435D188E6E4C905C26D653C441 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CMessageIdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+// System.DateTime Shared.Model.Messages.Server.ServerWhisperMessage::get_SentAt()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ServerWhisperMessage_get_SentAt_mF8601069880AE277FDC82732C2CA0B792D74F932 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = __this->___U3CSentAtU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::set_SentAt(System.DateTime)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_SentAt_m6DF19D4A9F94387F83093C58A314C1FC794F6B07 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___value0, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = ___value0;
+		__this->___U3CSentAtU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+// Shared.Model.UserInfo Shared.Model.Messages.Server.ServerWhisperMessage::get_ToUser()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ServerWhisperMessage_get_ToUser_m3D09C8545AC44482A936E2F61CCB269620E3F068 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) 
+{
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_0 = __this->___U3CToUserU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::set_ToUser(Shared.Model.UserInfo)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_ToUser_m28F459FBD437A2C83D96AB3EA343F5862C8DE370 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ___value0, const RuntimeMethod* method) 
+{
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_0 = ___value0;
+		__this->___U3CToUserU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CToUserU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// Shared.Model.UserInfo Shared.Model.Messages.Server.ServerWhisperMessage::get_FromUser()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ServerWhisperMessage_get_FromUser_mD2CC73EE0208C7090E4E5B5BE9FCFD0437F4AD9F (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) 
+{
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_0 = __this->___U3CFromUserU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::set_FromUser(Shared.Model.UserInfo)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_FromUser_mA8AD58B9C3368073682AC48EBF7536B1C5774E14 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ___value0, const RuntimeMethod* method) 
+{
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_0 = ___value0;
+		__this->___U3CFromUserU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CFromUserU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Server.ServerWhisperMessage::get_Content()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ServerWhisperMessage_get_Content_m3010A8746113A5689C8E64B2070BBBCA9C8CBA27 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CContentU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::set_Content(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_Content_m7A6013B445D1D50DB1D15D627A57DCEA9779A252 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CContentU3Ek__BackingField_5 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CContentU3Ek__BackingField_5), (void*)L_0);
+		return;
+	}
+}
+// System.Boolean Shared.Model.Messages.Server.ServerWhisperMessage::get_IsNew()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ServerWhisperMessage_get_IsNew_m1132622812EC6B4F9A087AF6D27FD99F50006C20 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsNewU3Ek__BackingField_6;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::set_IsNew(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_IsNew_mF58BE8EF5671B0E883BCC5C8FC721780BE8D35C8 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsNewU3Ek__BackingField_6 = L_0;
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWhisperMessage_SerializeInternal_mB84F4D1885A1576BF91F0FD4A9238C8E2072BD53 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Guid_t_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral99C165894B2900048144F5DEF682937FE73CA541);
+		s_Il2CppMethodInitialized = true;
+	}
+	Guid_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_0;
+		L_0 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_2;
+		L_2 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_2, NULL);
+		if ((((int32_t)L_3) >= ((int32_t)5)))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_4 = ___writer0;
+		Guid_t L_5 = ((Guid_t_StaticFields*)il2cpp_codegen_static_fields_for(Guid_t_il2cpp_TypeInfo_var))->___Empty_0;
+		V_0 = L_5;
+		String_t* L_6;
+		L_6 = Guid_ToString_m2BFFD5FA726E03FA707AAFCCF065896C46D5290C((&V_0), NULL);
+		NullCheck(L_4);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_4, L_6);
+	}
+
+IL_0034:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_7 = ___writer0;
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_8;
+		L_8 = ServerWhisperMessage_get_SentAt_mF8601069880AE277FDC82732C2CA0B792D74F932_inline(__this, NULL);
+		V_1 = L_8;
+		il2cpp_codegen_runtime_class_init_inline(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_9;
+		L_9 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
+		String_t* L_10;
+		L_10 = DateTime_ToString_m27637E1131A10BED8A95639D64339023D5EBBF00((&V_1), _stringLiteral99C165894B2900048144F5DEF682937FE73CA541, L_9, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_11;
+		L_11 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_7, L_10, L_11, NULL);
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_12;
+		L_12 = ServerWhisperMessage_get_ToUser_m3D09C8545AC44482A936E2F61CCB269620E3F068_inline(__this, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_13 = ___writer0;
+		NullCheck(L_12);
+		MessageBase_Serialize_m25E4B61D72E266DF9F85BFBE203C1D33842D9D3A(L_12, L_13, NULL);
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_14;
+		L_14 = ServerWhisperMessage_get_FromUser_mD2CC73EE0208C7090E4E5B5BE9FCFD0437F4AD9F_inline(__this, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_15 = ___writer0;
+		NullCheck(L_14);
+		MessageBase_Serialize_m25E4B61D72E266DF9F85BFBE203C1D33842D9D3A(L_14, L_15, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_16 = ___writer0;
+		String_t* L_17;
+		L_17 = ServerWhisperMessage_get_Content_m3010A8746113A5689C8E64B2070BBBCA9C8CBA27_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_18;
+		L_18 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_16, L_17, L_18, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_19;
+		L_19 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_19);
+		int32_t L_20;
+		L_20 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_19, NULL);
+		if ((((int32_t)L_20) < ((int32_t)6)))
+		{
+			goto IL_009a;
+		}
+	}
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_21 = ___writer0;
+		Guid_t L_22;
+		L_22 = ServerWhisperMessage_get_MessageId_m89910D1E0FB50185C3DFA9157E0B9070BBA20C7A_inline(__this, NULL);
+		BinaryWriterExtensions_Write_mAE0A98D92B3FC7BF9E6CDD619EB84D85CABE6D59(L_21, L_22, NULL);
+	}
+
+IL_009a:
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_23;
+		L_23 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_23);
+		int32_t L_24;
+		L_24 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_23, NULL);
+		if ((((int32_t)L_24) < ((int32_t)8)))
+		{
+			goto IL_00b4;
+		}
+	}
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_25 = ___writer0;
+		bool L_26;
+		L_26 = ServerWhisperMessage_get_IsNew_m1132622812EC6B4F9A087AF6D27FD99F50006C20_inline(__this, NULL);
+		NullCheck(L_25);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_25, L_26);
+	}
+
+IL_00b4:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_27 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_27, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWhisperMessage_DeserializeInternal_m971927077D0730807BC857C75C36355DAE6EC265 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_0;
+		L_0 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_2;
+		L_2 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_2, NULL);
+		if ((((int32_t)L_3) >= ((int32_t)5)))
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_4 = ___reader0;
+		NullCheck(L_4);
+		String_t* L_5;
+		L_5 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_4);
+	}
+
+IL_0022:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_6 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_7;
+		L_7 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_8;
+		L_8 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_6, L_7, NULL);
+		il2cpp_codegen_runtime_class_init_inline(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_9;
+		L_9 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
+		il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_10;
+		L_10 = DateTime_Parse_m9FA53ACE6D7D7EDB34C808AA0856C9293D3C869C(L_8, L_9, ((int32_t)128), NULL);
+		ServerWhisperMessage_set_SentAt_m6DF19D4A9F94387F83093C58A314C1FC794F6B07_inline(__this, L_10, NULL);
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_11 = (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9*)il2cpp_codegen_object_new(UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9_il2cpp_TypeInfo_var);
+		NullCheck(L_11);
+		UserInfo__ctor_m78DAB7BFA001CB3E262EFD24A96E69122F87AB66(L_11, NULL);
+		ServerWhisperMessage_set_ToUser_m28F459FBD437A2C83D96AB3EA343F5862C8DE370_inline(__this, L_11, NULL);
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_12;
+		L_12 = ServerWhisperMessage_get_ToUser_m3D09C8545AC44482A936E2F61CCB269620E3F068_inline(__this, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_13 = ___reader0;
+		NullCheck(L_12);
+		MessageBase_Deserialize_mADBB2A7C037852480CF4823614C139E08714FA86(L_12, L_13, NULL);
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_14 = (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9*)il2cpp_codegen_object_new(UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9_il2cpp_TypeInfo_var);
+		NullCheck(L_14);
+		UserInfo__ctor_m78DAB7BFA001CB3E262EFD24A96E69122F87AB66(L_14, NULL);
+		ServerWhisperMessage_set_FromUser_mA8AD58B9C3368073682AC48EBF7536B1C5774E14_inline(__this, L_14, NULL);
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_15;
+		L_15 = ServerWhisperMessage_get_FromUser_mD2CC73EE0208C7090E4E5B5BE9FCFD0437F4AD9F_inline(__this, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_16 = ___reader0;
+		NullCheck(L_15);
+		MessageBase_Deserialize_mADBB2A7C037852480CF4823614C139E08714FA86(L_15, L_16, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_17 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_18;
+		L_18 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_19;
+		L_19 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_17, L_18, NULL);
+		ServerWhisperMessage_set_Content_m7A6013B445D1D50DB1D15D627A57DCEA9779A252_inline(__this, L_19, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_20;
+		L_20 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_20);
+		int32_t L_21;
+		L_21 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_20, NULL);
+		if ((((int32_t)L_21) < ((int32_t)6)))
+		{
+			goto IL_009b;
+		}
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_22 = ___reader0;
+		Guid_t L_23;
+		L_23 = BinaryReaderExtensions_ReadGuid_m279BF5C77D2FCFA274DBB840E76E205E38E80842(L_22, NULL);
+		ServerWhisperMessage_set_MessageId_m895CE70D6D57BD435D188E6E4C905C26D653C441_inline(__this, L_23, NULL);
+	}
+
+IL_009b:
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_24;
+		L_24 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_24);
+		int32_t L_25;
+		L_25 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_24, NULL);
+		if ((((int32_t)L_25) < ((int32_t)8)))
+		{
+			goto IL_00b5;
+		}
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_26 = ___reader0;
+		NullCheck(L_26);
+		bool L_27;
+		L_27 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_26);
+		ServerWhisperMessage_set_IsNew_mF58BE8EF5671B0E883BCC5C8FC721780BE8D35C8_inline(__this, L_27, NULL);
+	}
+
+IL_00b5:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_28 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_28, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Server.ServerWhisperMessage::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ServerWhisperMessage__ctor_m628B53F13229878C0519DA3FBA72A8F26CA1E4A9 (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) 
+{
+	{
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.ClientChannelHistoryRequest::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientChannelHistoryRequest_get_ChannelName_m01CCE27F6A63842B4A2E5F9AB59821FCF534A33C (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChannelHistoryRequest::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChannelHistoryRequest_set_ChannelName_mA8C959C849305D58D638E210B07B22AF9993A6E8 (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.Int32 Shared.Model.Messages.Client.ClientChannelHistoryRequest::get_MaxMessages()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ClientChannelHistoryRequest_get_MaxMessages_mB4988E0170F17347C5819CD923842F9EA34071B6 (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___U3CMaxMessagesU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChannelHistoryRequest::set_MaxMessages(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChannelHistoryRequest_set_MaxMessages_mC06F6A063026DD195E45126E1214176E02230BA8 (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___value0;
+		__this->___U3CMaxMessagesU3Ek__BackingField_4 = L_0;
+		return;
+	}
+}
+// System.DateTime Shared.Model.Messages.Client.ClientChannelHistoryRequest::get_MessagesOlderThan()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ClientChannelHistoryRequest_get_MessagesOlderThan_mD0F87D3BD22BFEF78F666FDABBA8B588C995DC4F (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = __this->___U3CMessagesOlderThanU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChannelHistoryRequest::set_MessagesOlderThan(System.DateTime)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChannelHistoryRequest_set_MessagesOlderThan_m44A3F6DDA3827F84C66CC03E1A214E63494B6892 (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___value0, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = ___value0;
+		__this->___U3CMessagesOlderThanU3Ek__BackingField_5 = L_0;
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChannelHistoryRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChannelHistoryRequest_DeserializeInternal_mACC55F93903A2352EDE8DEAC1B483CDA266A75B3 (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_0);
+		ClientChannelHistoryRequest_set_ChannelName_mA8C959C849305D58D638E210B07B22AF9993A6E8_inline(__this, L_1, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_2;
+		L_2 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_2, NULL);
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_4;
+		L_4 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_4, NULL);
+		if ((((int32_t)L_5) < ((int32_t)8)))
+		{
+			goto IL_0040;
+		}
+	}
+
+IL_0028:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_6 = ___reader0;
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = VirtualFuncInvoker0< int32_t >::Invoke(15 /* System.Int32 System.IO.BinaryReader::ReadInt32() */, L_6);
+		ClientChannelHistoryRequest_set_MaxMessages_mC06F6A063026DD195E45126E1214176E02230BA8_inline(__this, L_7, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_8 = ___reader0;
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_9;
+		L_9 = BinaryReaderExtensions_ReadDateTime_m0ECD65434537D0DB30BDA081A5954EFD18982311(L_8, NULL);
+		ClientChannelHistoryRequest_set_MessagesOlderThan_m44A3F6DDA3827F84C66CC03E1A214E63494B6892_inline(__this, L_9, NULL);
+	}
+
+IL_0040:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_10 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_10, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChannelHistoryRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChannelHistoryRequest_SerializeInternal_m6087FDE7E06288FF70032F5EE41B4C365569F4E4 (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ClientChannelHistoryRequest_get_ChannelName_m01CCE27F6A63842B4A2E5F9AB59821FCF534A33C_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_0, L_1);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_2;
+		L_2 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_2, NULL);
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_4;
+		L_4 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_4, NULL);
+		if ((((int32_t)L_5) < ((int32_t)8)))
+		{
+			goto IL_0040;
+		}
+	}
+
+IL_0028:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_6 = ___writer0;
+		int32_t L_7;
+		L_7 = ClientChannelHistoryRequest_get_MaxMessages_mB4988E0170F17347C5819CD923842F9EA34071B6_inline(__this, NULL);
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(16 /* System.Void System.IO.BinaryWriter::Write(System.Int32) */, L_6, L_7);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_8 = ___writer0;
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_9;
+		L_9 = ClientChannelHistoryRequest_get_MessagesOlderThan_mD0F87D3BD22BFEF78F666FDABBA8B588C995DC4F_inline(__this, NULL);
+		BinaryWriterExtensions_Write_m2B7C6587C410CFB5CD5C16C4F0BDD1695F553E48(L_8, L_9, NULL);
+	}
+
+IL_0040:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_10 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_10, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChannelHistoryRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChannelHistoryRequest__ctor_m2F36B043DC9DA1AD13CF7BE9395C66993F7DD97E (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		__this->___U3CMaxMessagesU3Ek__BackingField_4 = ((int32_t)10);
+		il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = ((DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticFields*)il2cpp_codegen_static_fields_for(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var))->___MaxValue_33;
+		__this->___U3CMessagesOlderThanU3Ek__BackingField_5 = L_0;
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.ClientChannelInfoRequest::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientChannelInfoRequest_get_ChannelName_m501FB80A40AE993A6FE1846B59A38BB9D9E2F2D9 (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChannelInfoRequest::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChannelInfoRequest_set_ChannelName_m1F165E6582F4620F743C5DB3C5A8D5D589816FCB (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.Int32 Shared.Model.Messages.Client.ClientChannelInfoRequest::get_Page()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ClientChannelInfoRequest_get_Page_m9C13B9C8D27F3615A44DC8183ECBCB7CBB613C15 (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___U3CPageU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChannelInfoRequest::set_Page(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChannelInfoRequest_set_Page_mC7CAB8007E8882726542F296E67E253F3CF62F5B (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___value0;
+		__this->___U3CPageU3Ek__BackingField_4 = L_0;
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChannelInfoRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChannelInfoRequest_SerializeInternal_m670260F84F462E6ACE94B7C2A10A8A809B2F83B6 (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ClientChannelInfoRequest_get_ChannelName_m501FB80A40AE993A6FE1846B59A38BB9D9E2F2D9_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_0, L_1);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_2;
+		L_2 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_2, NULL);
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_4;
+		L_4 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_4, NULL);
+		if ((((int32_t)L_5) <= ((int32_t)5)))
+		{
+			goto IL_0034;
+		}
+	}
+
+IL_0028:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_6 = ___writer0;
+		int32_t L_7;
+		L_7 = ClientChannelInfoRequest_get_Page_m9C13B9C8D27F3615A44DC8183ECBCB7CBB613C15_inline(__this, NULL);
+		NullCheck(L_6);
+		VirtualActionInvoker1< int32_t >::Invoke(16 /* System.Void System.IO.BinaryWriter::Write(System.Int32) */, L_6, L_7);
+	}
+
+IL_0034:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_8 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_8, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChannelInfoRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChannelInfoRequest_DeserializeInternal_m853F35909C2204A6FFF4188F3AFCE5C754D7DE16 (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_0);
+		ClientChannelInfoRequest_set_ChannelName_m1F165E6582F4620F743C5DB3C5A8D5D589816FCB_inline(__this, L_1, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_2;
+		L_2 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_2, NULL);
+		if ((((int32_t)L_3) > ((int32_t)0)))
+		{
+			goto IL_0028;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_4;
+		L_4 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_4);
+		int32_t L_5;
+		L_5 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_4, NULL);
+		if ((((int32_t)L_5) <= ((int32_t)5)))
+		{
+			goto IL_0034;
+		}
+	}
+
+IL_0028:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_6 = ___reader0;
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = VirtualFuncInvoker0< int32_t >::Invoke(15 /* System.Int32 System.IO.BinaryReader::ReadInt32() */, L_6);
+		ClientChannelInfoRequest_set_Page_mC7CAB8007E8882726542F296E67E253F3CF62F5B_inline(__this, L_7, NULL);
+	}
+
+IL_0034:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_8 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_8, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChannelInfoRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChannelInfoRequest__ctor_m31223F65DAB298F7F87A1209D82D33A275187513 (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, const RuntimeMethod* method) 
+{
+	{
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.ClientChatMessage::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientChatMessage_get_ChannelName_mD717ED332150A5188A69ECD7959D52DBBEEFB69A (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChatMessage::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChatMessage_set_ChannelName_m1953BCC0B9CCB8B53C8AF5997854A2AB5360740D (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Client.ClientChatMessage::get_Content()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientChatMessage_get_Content_m28CF2DDA46D4100FA3BB86C0300A67E98DD5E7DB (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CContentU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChatMessage::set_Content(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChatMessage_set_Content_m06B51D4ACEC7CE083039D937A42BBCAD2DCB5E11 (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CContentU3Ek__BackingField_5 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CContentU3Ek__BackingField_5), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChatMessage::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChatMessage_SerializeInternal_mAA0FF890DBF0EDAAB22CD3ACBC1BF8CD4B6831F5 (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Guid_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0;
+		L_0 = ClientChatMessage_get_ChannelName_mD717ED332150A5188A69ECD7959D52DBBEEFB69A_inline(__this, NULL);
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		String_t* L_2;
+		L_2 = ClientChatMessage_get_Content_m28CF2DDA46D4100FA3BB86C0300A67E98DD5E7DB_inline(__this, NULL);
+		bool L_3;
+		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0025;
+		}
+	}
+
+IL_001a:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_4 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		NullCheck(L_4);
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral0F1D9A53843B71F865FCDE03D34A6640FFA80BB9)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ClientChatMessage_SerializeInternal_mAA0FF890DBF0EDAAB22CD3ACBC1BF8CD4B6831F5_RuntimeMethod_var)));
+	}
+
+IL_0025:
+	{
+		String_t* L_5;
+		L_5 = ClientChatMessage_get_Content_m28CF2DDA46D4100FA3BB86C0300A67E98DD5E7DB_inline(__this, NULL);
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_5, NULL);
+		int32_t L_7 = __this->____messageMaxLength_3;
+		if ((((int32_t)L_6) <= ((int32_t)L_7)))
+		{
+			goto IL_0043;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_8 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		NullCheck(L_8);
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral9D32A2DD2BE1AEE6B2F1704305DC46A3CC8C51F1)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ClientChatMessage_SerializeInternal_mAA0FF890DBF0EDAAB22CD3ACBC1BF8CD4B6831F5_RuntimeMethod_var)));
+	}
+
+IL_0043:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_9 = ___writer0;
+		String_t* L_10;
+		L_10 = ClientChatMessage_get_ChannelName_mD717ED332150A5188A69ECD7959D52DBBEEFB69A_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_11;
+		L_11 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_9, L_10, L_11, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_12 = ___writer0;
+		String_t* L_13;
+		L_13 = ClientChatMessage_get_Content_m28CF2DDA46D4100FA3BB86C0300A67E98DD5E7DB_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_14;
+		L_14 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_12, L_13, L_14, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_15;
+		L_15 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_15);
+		int32_t L_16;
+		L_16 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_15, NULL);
+		if (L_16)
+		{
+			goto IL_008b;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_17;
+		L_17 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_17);
+		int32_t L_18;
+		L_18 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_17, NULL);
+		if ((((int32_t)L_18) >= ((int32_t)4)))
+		{
+			goto IL_008b;
+		}
+	}
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_19 = ___writer0;
+		Guid_t L_20 = ((Guid_t_StaticFields*)il2cpp_codegen_static_fields_for(Guid_t_il2cpp_TypeInfo_var))->___Empty_0;
+		BinaryWriterExtensions_Write_mAE0A98D92B3FC7BF9E6CDD619EB84D85CABE6D59(L_19, L_20, NULL);
+	}
+
+IL_008b:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_21 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_21, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChatMessage::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChatMessage_DeserializeInternal_m42C08352CD735019C0295C4C2F40E5FBBBA8C4E4 (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		ClientChatMessage_set_ChannelName_m1953BCC0B9CCB8B53C8AF5997854A2AB5360740D_inline(__this, L_2, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_3 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_4;
+		L_4 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_5;
+		L_5 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_3, L_4, NULL);
+		ClientChatMessage_set_Content_m06B51D4ACEC7CE083039D937A42BBCAD2DCB5E11_inline(__this, L_5, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_6;
+		L_6 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_6);
+		int32_t L_7;
+		L_7 = Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline(L_6, NULL);
+		if (L_7)
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_8;
+		L_8 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_8);
+		int32_t L_9;
+		L_9 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_8, NULL);
+		if ((((int32_t)L_9) >= ((int32_t)4)))
+		{
+			goto IL_0044;
+		}
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_10 = ___reader0;
+		Guid_t L_11;
+		L_11 = BinaryReaderExtensions_ReadGuid_m279BF5C77D2FCFA274DBB840E76E205E38E80842(L_10, NULL);
+	}
+
+IL_0044:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_12 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_12, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientChatMessage::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientChatMessage__ctor_m59DDEEE77A046BED3B8C09EF1F8C114DECDB347C (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, const RuntimeMethod* method) 
+{
+	{
+		__this->____messageMaxLength_3 = ((int32_t)16384);
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.ClientCredentialsResponse::get_ApplicationId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientCredentialsResponse_get_ApplicationId_m78B315FC00CA3EED59535BEF1ED054E28CF76CA3 (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CApplicationIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientCredentialsResponse::set_ApplicationId(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientCredentialsResponse_set_ApplicationId_m03ECE4AC32D27C79D0B6D2F1FBA4516E427FDC79 (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CApplicationIdU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CApplicationIdU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Client.ClientCredentialsResponse::get_ApplicationSecret()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientCredentialsResponse_get_ApplicationSecret_mA7651FA5E5396EBD751DC01B32EBFD582609B337 (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CApplicationSecretU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientCredentialsResponse::set_ApplicationSecret(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientCredentialsResponse_set_ApplicationSecret_m24A3B673122A6C619AC2EBA9450B8DCC62EC86DE (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CApplicationSecretU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CApplicationSecretU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientCredentialsResponse::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientCredentialsResponse_DeserializeInternal_mE9DB30C0CC93269B376FDFCCFD8F8CC24A7652B6 (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_0);
+		ClientCredentialsResponse_set_ApplicationId_m03ECE4AC32D27C79D0B6D2F1FBA4516E427FDC79_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		NullCheck(L_2);
+		String_t* L_3;
+		L_3 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_2);
+		ClientCredentialsResponse_set_ApplicationSecret_m24A3B673122A6C619AC2EBA9450B8DCC62EC86DE_inline(__this, L_3, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_4 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_4, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientCredentialsResponse::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientCredentialsResponse_SerializeInternal_m0FD496F3DBA79F558C0B911D6501421097CDCBD2 (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ClientCredentialsResponse_get_ApplicationId_m78B315FC00CA3EED59535BEF1ED054E28CF76CA3_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		String_t* L_3;
+		L_3 = ClientCredentialsResponse_get_ApplicationSecret_mA7651FA5E5396EBD751DC01B32EBFD582609B337_inline(__this, NULL);
+		NullCheck(L_2);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_2, L_3);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_4 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_4, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientCredentialsResponse::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientCredentialsResponse__ctor_m90A1C7857B2C99C951615F20EAF6CB3857B015AD (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, const RuntimeMethod* method) 
+{
+	{
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.ClientDeleteChannelRequest::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientDeleteChannelRequest_get_ChannelName_mDFF3A94F4E710B7C1CF672343D8CD6FB59590672 (ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientDeleteChannelRequest::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientDeleteChannelRequest_set_ChannelName_m51171CE8391A4A52BA2961D90033D425F1347D2E (ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientDeleteChannelRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientDeleteChannelRequest_SerializeInternal_m2D46BC72FB80D92E673CDC3F139DF3F8AF4A18D7 (ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ClientDeleteChannelRequest_get_ChannelName_mDFF3A94F4E710B7C1CF672343D8CD6FB59590672_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientDeleteChannelRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientDeleteChannelRequest_DeserializeInternal_m9347E77A8176D32EF181B80681A5DD2585ACB349 (ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_0);
+		ClientDeleteChannelRequest_set_ChannelName_m51171CE8391A4A52BA2961D90033D425F1347D2E_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientDeleteChannelRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientDeleteChannelRequest__ctor_m85F25DC5463E79CE19D29C871D92426ED9D0FB85 (ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE* __this, const RuntimeMethod* method) 
+{
+	{
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Byte[] Shared.Model.Messages.Client.ClientEncryptedSymmetricKey::get_EncryptedSymmetricKey()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ClientEncryptedSymmetricKey_get_EncryptedSymmetricKey_mD4B3917695097E3DE008218432016D51169074D9 (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___U3CEncryptedSymmetricKeyU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientEncryptedSymmetricKey::set_EncryptedSymmetricKey(System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientEncryptedSymmetricKey_set_EncryptedSymmetricKey_mE6E006FA5D721FE4379BDFEA89305C2B6A4EA101 (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___value0, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___value0;
+		__this->___U3CEncryptedSymmetricKeyU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CEncryptedSymmetricKeyU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.Byte[] Shared.Model.Messages.Client.ClientEncryptedSymmetricKey::get_EncryptedSymmetricIV()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ClientEncryptedSymmetricKey_get_EncryptedSymmetricIV_m4E89819C4FFC8700D77DBDD83829212698CCEE31 (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___U3CEncryptedSymmetricIVU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientEncryptedSymmetricKey::set_EncryptedSymmetricIV(System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientEncryptedSymmetricKey_set_EncryptedSymmetricIV_m069B3C9B58143B6B3A67B921FA208B6A473BAC7B (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___value0, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___value0;
+		__this->___U3CEncryptedSymmetricIVU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CEncryptedSymmetricIVU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientEncryptedSymmetricKey::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientEncryptedSymmetricKey_DeserializeInternal_mE2C1F85AA51D995BAF626291058A45192D6515CB (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
+		L_1 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(25 /* System.Byte[] System.IO.BinaryReader::ReadBytes(System.Int32) */, L_0, ((int32_t)256));
+		ClientEncryptedSymmetricKey_set_EncryptedSymmetricKey_mE6E006FA5D721FE4379BDFEA89305C2B6A4EA101_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		NullCheck(L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3;
+		L_3 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(25 /* System.Byte[] System.IO.BinaryReader::ReadBytes(System.Int32) */, L_2, ((int32_t)256));
+		ClientEncryptedSymmetricKey_set_EncryptedSymmetricIV_m069B3C9B58143B6B3A67B921FA208B6A473BAC7B_inline(__this, L_3, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_4 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_4, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientEncryptedSymmetricKey::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientEncryptedSymmetricKey_SerializeInternal_mCCD5594126BFFC364521D80D6E9ACFCB67B42D72 (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
+		L_1 = ClientEncryptedSymmetricKey_get_EncryptedSymmetricKey_mD4B3917695097E3DE008218432016D51169074D9_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(9 /* System.Void System.IO.BinaryWriter::Write(System.Byte[]) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_3;
+		L_3 = ClientEncryptedSymmetricKey_get_EncryptedSymmetricIV_m4E89819C4FFC8700D77DBDD83829212698CCEE31_inline(__this, NULL);
+		NullCheck(L_2);
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(9 /* System.Void System.IO.BinaryWriter::Write(System.Byte[]) */, L_2, L_3);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_4 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_4, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientEncryptedSymmetricKey::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientEncryptedSymmetricKey__ctor_m43F5E82C0C029A043BF8A1CCFF92DE2532DA8EB4 (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, const RuntimeMethod* method) 
+{
+	{
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.DateTime Shared.Model.Messages.Client.ClientGenerateChannelRequest::get_ChannelExpiration()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ClientGenerateChannelRequest_get_ChannelExpiration_m04A5F4D5F82E3694729F555A5EC2F203E8724610 (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A* __this, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = __this->___U3CChannelExpirationU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientGenerateChannelRequest::set_ChannelExpiration(System.DateTime)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientGenerateChannelRequest_set_ChannelExpiration_m07023AFFC28986D6C55073301BDF16DF199290EF (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___value0, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = ___value0;
+		__this->___U3CChannelExpirationU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientGenerateChannelRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientGenerateChannelRequest_SerializeInternal_m9DD769ABEAD35836EBD84D986F4F928B056ECE14 (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_1;
+		L_1 = ClientGenerateChannelRequest_get_ChannelExpiration_m04A5F4D5F82E3694729F555A5EC2F203E8724610_inline(__this, NULL);
+		BinaryWriterExtensions_Write_m2B7C6587C410CFB5CD5C16C4F0BDD1695F553E48(L_0, L_1, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientGenerateChannelRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientGenerateChannelRequest_DeserializeInternal_m0E67BE68482CD9C807AEE9BF194CA35111E99334 (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_1;
+		L_1 = BinaryReaderExtensions_ReadDateTime_m0ECD65434537D0DB30BDA081A5954EFD18982311(L_0, NULL);
+		ClientGenerateChannelRequest_set_ChannelExpiration_m07023AFFC28986D6C55073301BDF16DF199290EF_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientGenerateChannelRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientGenerateChannelRequest__ctor_m4C48457ECCAAB0D6AE1012BACD956508658E7D24 (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = ((DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticFields*)il2cpp_codegen_static_fields_for(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var))->___MaxValue_33;
+		__this->___U3CChannelExpirationU3Ek__BackingField_3 = L_0;
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.ClientGenerateNamedChannelRequest::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientGenerateNamedChannelRequest_get_ChannelName_mAC3C9EB8BA98B5D33EC44018D90C1E86FEF05B0C (ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientGenerateNamedChannelRequest::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientGenerateNamedChannelRequest_set_ChannelName_m94D60A9457E340C099D6F35C4DBD5ACDACE55C21 (ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientGenerateNamedChannelRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientGenerateNamedChannelRequest_SerializeInternal_m9162B9436C70C6D199B6CA819C5329CA064B4EE8 (ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ClientGenerateNamedChannelRequest_get_ChannelName_mAC3C9EB8BA98B5D33EC44018D90C1E86FEF05B0C_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		ClientGenerateChannelRequest_SerializeInternal_m9DD769ABEAD35836EBD84D986F4F928B056ECE14(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientGenerateNamedChannelRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientGenerateNamedChannelRequest_DeserializeInternal_m9B51C6DE81BF4068E63D3F0633476294EAD92C29 (ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_0);
+		ClientGenerateNamedChannelRequest_set_ChannelName_m94D60A9457E340C099D6F35C4DBD5ACDACE55C21_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		ClientGenerateChannelRequest_DeserializeInternal_m0E67BE68482CD9C807AEE9BF194CA35111E99334(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientGenerateNamedChannelRequest::Validate()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientGenerateNamedChannelRequest_Validate_mB49DE04964CC1A4D22B292044DEBD820D6E3C81F (ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0;
+		L_0 = ClientGenerateNamedChannelRequest_get_ChannelName_mAC3C9EB8BA98B5D33EC44018D90C1E86FEF05B0C_inline(__this, NULL);
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_2 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		NullCheck(L_2);
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralDF97E5D6A373FCBAE1FFACDAFDAFB9398695DB05)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ClientGenerateNamedChannelRequest_Validate_mB49DE04964CC1A4D22B292044DEBD820D6E3C81F_RuntimeMethod_var)));
+	}
+
+IL_0018:
+	{
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientGenerateNamedChannelRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientGenerateNamedChannelRequest__ctor_mA9130B771D7101F000E212ECEA3CCA3225FD1DA1 (ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B* __this, const RuntimeMethod* method) 
+{
+	{
+		ClientGenerateChannelRequest__ctor_m4C48457ECCAAB0D6AE1012BACD956508658E7D24(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.ClientJoinChannelRequest::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientJoinChannelRequest_get_ChannelName_m0D940E6EFDD5F4CCB3E5484C96A4DB1DDADDC857 (ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientJoinChannelRequest::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientJoinChannelRequest_set_ChannelName_mEFF4D865F84CABFEB38FC2F7A23721A84FA43C1F (ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientJoinChannelRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientJoinChannelRequest_SerializeInternal_m8B8603CF81A66FFB03505023C041F6EC0248C31F (ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ClientJoinChannelRequest_get_ChannelName_m0D940E6EFDD5F4CCB3E5484C96A4DB1DDADDC857_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientJoinChannelRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientJoinChannelRequest_DeserializeInternal_m08C920F75E888EC811F680BC249649D7D47DF3F0 (ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_0);
+		ClientJoinChannelRequest_set_ChannelName_mEFF4D865F84CABFEB38FC2F7A23721A84FA43C1F_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientJoinChannelRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientJoinChannelRequest__ctor_m1732D9B181DBBB2F36660C0E832006743773EAD4 (ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447* __this, const RuntimeMethod* method) 
+{
+	{
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.ClientLeaveChannelRequest::get_ChannelName()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientLeaveChannelRequest_get_ChannelName_m29A0265F528B0B86DC971370FBB7BD52CB417663 (ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientLeaveChannelRequest::set_ChannelName(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientLeaveChannelRequest_set_ChannelName_mD1B8BAF5032CD98DB02F454D05C34FAFFF86938F (ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientLeaveChannelRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientLeaveChannelRequest_SerializeInternal_m01FB753DCE37DAB2C8C71A5B08F212001ADE721A (ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ClientLeaveChannelRequest_get_ChannelName_m29A0265F528B0B86DC971370FBB7BD52CB417663_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientLeaveChannelRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientLeaveChannelRequest_DeserializeInternal_m990A768D317ECEAD71E521A272E160A7F2DDACAC (ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_0);
+		ClientLeaveChannelRequest_set_ChannelName_mD1B8BAF5032CD98DB02F454D05C34FAFFF86938F_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientLeaveChannelRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientLeaveChannelRequest__ctor_mE1AEA4B4E5719BE5E03F321DAEEE6970B2E98727 (ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880* __this, const RuntimeMethod* method) 
+{
+	{
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Guid Shared.Model.Messages.Client.ClientMessageBase::get_MessageId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t ClientMessageBase_get_MessageId_mF1DE89A69738618D0730BF350C854159A9AFABB3 (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CMessageIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientMessageBase::set_MessageId(System.Guid)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientMessageBase_set_MessageId_mCC64922B903E9F18D38649B0D7B9F384D97DDA97 (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CMessageIdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+// System.Boolean Shared.Model.Messages.Client.ClientMessageBase::get_IsAckRequested()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ClientMessageBase_get_IsAckRequested_mAB8499264F97EB309BC66D8C12373C97DF6DC1A4 (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsAckRequestedU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientMessageBase::set_IsAckRequested(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientMessageBase_set_IsAckRequested_m86508E23708FFF9A63DB5041DCC937C88EFDCDDA (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsAckRequestedU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientMessageBase::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_0;
+		L_0 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_0, NULL);
+		if ((((int32_t)L_1) < ((int32_t)4)))
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		Guid_t L_3;
+		L_3 = ClientMessageBase_get_MessageId_mF1DE89A69738618D0730BF350C854159A9AFABB3_inline(__this, NULL);
+		BinaryWriterExtensions_Write_mAE0A98D92B3FC7BF9E6CDD619EB84D85CABE6D59(L_2, L_3, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_4 = ___writer0;
+		bool L_5;
+		L_5 = ClientMessageBase_get_IsAckRequested_mAB8499264F97EB309BC66D8C12373C97DF6DC1A4_inline(__this, NULL);
+		NullCheck(L_4);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_4, L_5);
+	}
+
+IL_0026:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_6 = ___writer0;
+		MessageBase_SerializeInternal_mE924697EE4A9D5FED61491D8C2DC81C95ED754E3(__this, L_6, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientMessageBase::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612 (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_0;
+		L_0 = MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline(__this, NULL);
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline(L_0, NULL);
+		if ((((int32_t)L_1) < ((int32_t)4)))
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		Guid_t L_3;
+		L_3 = BinaryReaderExtensions_ReadGuid_m279BF5C77D2FCFA274DBB840E76E205E38E80842(L_2, NULL);
+		ClientMessageBase_set_MessageId_mCC64922B903E9F18D38649B0D7B9F384D97DDA97_inline(__this, L_3, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_4 = ___reader0;
+		NullCheck(L_4);
+		bool L_5;
+		L_5 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_4);
+		ClientMessageBase_set_IsAckRequested_m86508E23708FFF9A63DB5041DCC937C88EFDCDDA_inline(__this, L_5, NULL);
+	}
+
+IL_0026:
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_6 = ___reader0;
+		MessageBase_DeserializeInternal_mC160FC2042D2EA7320D99F0259DC919950A54504(__this, L_6, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientMessageBase::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74 (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0;
+		L_0 = Guid_NewGuid_m1F4894E8DC089811D6252148AD5858E58D43A7BD(NULL);
+		__this->___U3CMessageIdU3Ek__BackingField_1 = L_0;
+		__this->___U3CIsAckRequestedU3Ek__BackingField_2 = (bool)1;
+		MessageBase__ctor_mB644995D33056F45BB263C36EDCE354099483F6D(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Guid Shared.Model.Messages.Client.ClientReportChatMessageRequest::get_ReportedMessageId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t ClientReportChatMessageRequest_get_ReportedMessageId_mA0117496FA24766BB754C985D67F37566E9A52EE (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CReportedMessageIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientReportChatMessageRequest::set_ReportedMessageId(System.Guid)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientReportChatMessageRequest_set_ReportedMessageId_m849B9480D6F349DA49D8EF56010360F10D49DAC9 (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CReportedMessageIdU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Client.ClientReportChatMessageRequest::get_ReportDescription()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientReportChatMessageRequest_get_ReportDescription_m0E46E05859F06F698355B93EAAC422873AF9C2A9 (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReportDescriptionU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientReportChatMessageRequest::set_ReportDescription(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientReportChatMessageRequest_set_ReportDescription_m08EAFD4AC9DD73B0100EE0D8A352E65EFAA7CA40 (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReportDescriptionU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReportDescriptionU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientReportChatMessageRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientReportChatMessageRequest_SerializeInternal_mE2903E863AF7A37D4C930644941C7AFB1AC60591 (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		Guid_t L_1;
+		L_1 = ClientReportChatMessageRequest_get_ReportedMessageId_mA0117496FA24766BB754C985D67F37566E9A52EE_inline(__this, NULL);
+		BinaryWriterExtensions_Write_mAE0A98D92B3FC7BF9E6CDD619EB84D85CABE6D59(L_0, L_1, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		String_t* L_3;
+		L_3 = ClientReportChatMessageRequest_get_ReportDescription_m0E46E05859F06F698355B93EAAC422873AF9C2A9_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_4;
+		L_4 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_2, L_3, L_4, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_5 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_5, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientReportChatMessageRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientReportChatMessageRequest_DeserializeInternal_m3D7BF13469B09C0999E41266BA4F85434AF4B825 (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Guid_t L_1;
+		L_1 = BinaryReaderExtensions_ReadGuid_m279BF5C77D2FCFA274DBB840E76E205E38E80842(L_0, NULL);
+		ClientReportChatMessageRequest_set_ReportedMessageId_m849B9480D6F349DA49D8EF56010360F10D49DAC9_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_3;
+		L_3 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_4;
+		L_4 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_2, L_3, NULL);
+		ClientReportChatMessageRequest_set_ReportDescription_m08EAFD4AC9DD73B0100EE0D8A352E65EFAA7CA40_inline(__this, L_4, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_5 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_5, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientReportChatMessageRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientReportChatMessageRequest__ctor_m99CA817C2982E1FB6B038AE3FDBBCFB073F70A6F (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, const RuntimeMethod* method) 
+{
+	{
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.MetadataEntry::get_Key()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* MetadataEntry_get_Key_mDB677ABE819EB16C8EE171E00E2F6FCA204AF498 (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CKeyU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.MetadataEntry::set_Key(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetadataEntry_set_Key_m5D276C1CA6FC000A0CC807D8DCE92B40C5ED3027 (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CKeyU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CKeyU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Client.MetadataEntry::get_Value()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* MetadataEntry_get_Value_m3F469AFB521823882645D9D33DA396B413878133 (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CValueU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.MetadataEntry::set_Value(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetadataEntry_set_Value_m5D6CC9E8A98C4C93AC530ACDD2689F4C1AF95662 (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CValueU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CValueU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.MetadataEntry::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MetadataEntry__ctor_m254F7596789A2F3C68A024269F09ADCB2D1F3BD7 (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Collections.Generic.List`1<Shared.Model.Messages.Client.MetadataEntry> Shared.Model.Messages.Client.ClientSetMetadataRequest::get_Metadata()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* ClientSetMetadataRequest_get_Metadata_mDD15C1FB5D5FB7EB7F899990DD0E7820F6606BD6 (ClientSetMetadataRequest_t1A1F337DD916FC73B25B69EAB9C9301E83C66E97* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_0 = __this->___U3CMetadataU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientSetMetadataRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientSetMetadataRequest_SerializeInternal_m4EBC289B0C82F86A5A215D9965898EE3ECF1F3F3 (ClientSetMetadataRequest_t1A1F337DD916FC73B25B69EAB9C9301E83C66E97* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_Dispose_m36977AB7C89D3B0937249FED019BB6F4DA835F71_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_m27486D34B62FACB19A5B90701C0398D6B3DF3ADC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_get_Current_m8F3C45D4CD9B4A311A2CB4D86174F7B2C936F35C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_GetEnumerator_mDAFF2225B68FADAB34E9E26941C3083672CDD180_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m1E3AA04F915BC75287811CE259E4429F339AF184_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Enumerator_tA2AD88F944E684DEE338468022D626FC5413F35B V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* V_1 = NULL;
+	{
+		VirtualActionInvoker0::Invoke(6 /* System.Void Shared.Model.Messages.MessageBase::Validate() */, __this);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_1;
+		L_1 = ClientSetMetadataRequest_get_Metadata_mDD15C1FB5D5FB7EB7F899990DD0E7820F6606BD6_inline(__this, NULL);
+		NullCheck(L_1);
+		int32_t L_2;
+		L_2 = List_1_get_Count_m1E3AA04F915BC75287811CE259E4429F339AF184_inline(L_1, List_1_get_Count_m1E3AA04F915BC75287811CE259E4429F339AF184_RuntimeMethod_var);
+		NullCheck(L_0);
+		VirtualActionInvoker1< int32_t >::Invoke(16 /* System.Void System.IO.BinaryWriter::Write(System.Int32) */, L_0, L_2);
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_3;
+		L_3 = ClientSetMetadataRequest_get_Metadata_mDD15C1FB5D5FB7EB7F899990DD0E7820F6606BD6_inline(__this, NULL);
+		NullCheck(L_3);
+		Enumerator_tA2AD88F944E684DEE338468022D626FC5413F35B L_4;
+		L_4 = List_1_GetEnumerator_mDAFF2225B68FADAB34E9E26941C3083672CDD180(L_3, List_1_GetEnumerator_mDAFF2225B68FADAB34E9E26941C3083672CDD180_RuntimeMethod_var);
+		V_0 = L_4;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_005a:
+			{// begin finally (depth: 1)
+				Enumerator_Dispose_m36977AB7C89D3B0937249FED019BB6F4DA835F71((&V_0), Enumerator_Dispose_m36977AB7C89D3B0937249FED019BB6F4DA835F71_RuntimeMethod_var);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				goto IL_004f_1;
+			}
+
+IL_0025_1:
+			{
+				MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* L_5;
+				L_5 = Enumerator_get_Current_m8F3C45D4CD9B4A311A2CB4D86174F7B2C936F35C_inline((&V_0), Enumerator_get_Current_m8F3C45D4CD9B4A311A2CB4D86174F7B2C936F35C_RuntimeMethod_var);
+				V_1 = L_5;
+				BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_6 = ___writer0;
+				MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* L_7 = V_1;
+				NullCheck(L_7);
+				String_t* L_8;
+				L_8 = MetadataEntry_get_Key_mDB677ABE819EB16C8EE171E00E2F6FCA204AF498_inline(L_7, NULL);
+				Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_9;
+				L_9 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+				BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_6, L_8, L_9, NULL);
+				BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_10 = ___writer0;
+				MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* L_11 = V_1;
+				NullCheck(L_11);
+				String_t* L_12;
+				L_12 = MetadataEntry_get_Value_m3F469AFB521823882645D9D33DA396B413878133_inline(L_11, NULL);
+				Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_13;
+				L_13 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+				BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_10, L_12, L_13, NULL);
+			}
+
+IL_004f_1:
+			{
+				bool L_14;
+				L_14 = Enumerator_MoveNext_m27486D34B62FACB19A5B90701C0398D6B3DF3ADC((&V_0), Enumerator_MoveNext_m27486D34B62FACB19A5B90701C0398D6B3DF3ADC_RuntimeMethod_var);
+				if (L_14)
+				{
+					goto IL_0025_1;
+				}
+			}
+			{
+				goto IL_0068;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0068:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_15 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_15, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientSetMetadataRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientSetMetadataRequest_DeserializeInternal_m56B167FD2429AB022BCF35ECBEC67B82F8B4B458 (ClientSetMetadataRequest_t1A1F337DD916FC73B25B69EAB9C9301E83C66E97* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_Add_mC6165BFE826C01CE0C81F27778F0A5EF0E997B07_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	int32_t V_1 = 0;
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(15 /* System.Int32 System.IO.BinaryReader::ReadInt32() */, L_0);
+		V_0 = L_1;
+		V_1 = 0;
+		goto IL_0041;
+	}
+
+IL_000b:
+	{
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_2;
+		L_2 = ClientSetMetadataRequest_get_Metadata_mDD15C1FB5D5FB7EB7F899990DD0E7820F6606BD6_inline(__this, NULL);
+		MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* L_3 = (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B*)il2cpp_codegen_object_new(MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B_il2cpp_TypeInfo_var);
+		NullCheck(L_3);
+		MetadataEntry__ctor_m254F7596789A2F3C68A024269F09ADCB2D1F3BD7(L_3, NULL);
+		MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* L_4 = L_3;
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_5 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_6;
+		L_6 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_7;
+		L_7 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_5, L_6, NULL);
+		NullCheck(L_4);
+		MetadataEntry_set_Key_m5D276C1CA6FC000A0CC807D8DCE92B40C5ED3027_inline(L_4, L_7, NULL);
+		MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* L_8 = L_4;
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_9 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_10;
+		L_10 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_11;
+		L_11 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_9, L_10, NULL);
+		NullCheck(L_8);
+		MetadataEntry_set_Value_m5D6CC9E8A98C4C93AC530ACDD2689F4C1AF95662_inline(L_8, L_11, NULL);
+		NullCheck(L_2);
+		List_1_Add_mC6165BFE826C01CE0C81F27778F0A5EF0E997B07_inline(L_2, L_8, List_1_Add_mC6165BFE826C01CE0C81F27778F0A5EF0E997B07_RuntimeMethod_var);
+		int32_t L_12 = V_1;
+		V_1 = ((int32_t)il2cpp_codegen_add(L_12, 1));
+	}
+
+IL_0041:
+	{
+		int32_t L_13 = V_1;
+		int32_t L_14 = V_0;
+		if ((((int32_t)L_13) < ((int32_t)L_14)))
+		{
+			goto IL_000b;
+		}
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_15 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_15, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientSetMetadataRequest::Validate()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientSetMetadataRequest_Validate_mF01912DE7801B5A17FE94DF86448A41F515F68B7 (ClientSetMetadataRequest_t1A1F337DD916FC73B25B69EAB9C9301E83C66E97* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_get_Count_m1E3AA04F915BC75287811CE259E4429F339AF184_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_0;
+		L_0 = ClientSetMetadataRequest_get_Metadata_mDD15C1FB5D5FB7EB7F899990DD0E7820F6606BD6_inline(__this, NULL);
+		if (L_0)
+		{
+			goto IL_0013;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_1 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		NullCheck(L_1);
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_1, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralA05F6C4849F9D0781007092B620C8D73B9A90E24)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_1, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ClientSetMetadataRequest_Validate_mF01912DE7801B5A17FE94DF86448A41F515F68B7_RuntimeMethod_var)));
+	}
+
+IL_0013:
+	{
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_2;
+		L_2 = ClientSetMetadataRequest_get_Metadata_mDD15C1FB5D5FB7EB7F899990DD0E7820F6606BD6_inline(__this, NULL);
+		NullCheck(L_2);
+		int32_t L_3;
+		L_3 = List_1_get_Count_m1E3AA04F915BC75287811CE259E4429F339AF184_inline(L_2, List_1_get_Count_m1E3AA04F915BC75287811CE259E4429F339AF184_RuntimeMethod_var);
+		if (L_3)
+		{
+			goto IL_002b;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_4 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		NullCheck(L_4);
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralD84AC233A64B47BBBDD9545EFE09982A2A903670)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ClientSetMetadataRequest_Validate_mF01912DE7801B5A17FE94DF86448A41F515F68B7_RuntimeMethod_var)));
+	}
+
+IL_002b:
+	{
+		MessageBase_Validate_m28575016AD32EE4EB34793A219CB3E8CDF6273F9(__this, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientSetMetadataRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientSetMetadataRequest__ctor_mFB4126B27261545418950AF55548361D8AF02A1D (ClientSetMetadataRequest_t1A1F337DD916FC73B25B69EAB9C9301E83C66E97* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1__ctor_mD9A26E298DB5671987176E589698800988875D17_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&List_1_t886246011BAE7A0AB856D01F666CFC15205246CC_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_0 = (List_1_t886246011BAE7A0AB856D01F666CFC15205246CC*)il2cpp_codegen_object_new(List_1_t886246011BAE7A0AB856D01F666CFC15205246CC_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		List_1__ctor_mD9A26E298DB5671987176E589698800988875D17(L_0, List_1__ctor_mD9A26E298DB5671987176E589698800988875D17_RuntimeMethod_var);
+		__this->___U3CMetadataU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CMetadataU3Ek__BackingField_3), (void*)L_0);
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.ClientSetUsernameRequest::get_Username()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientSetUsernameRequest_get_Username_mC3980409F8BCDB0C35F1AD2BAF100C1919F8B834 (ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUsernameU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientSetUsernameRequest::set_Username(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientSetUsernameRequest_set_Username_m07B07AC3A811EFC4D92A7663C4767A933521585C (ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUsernameU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUsernameU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientSetUsernameRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientSetUsernameRequest_SerializeInternal_m3FC69257075D78EE1021C957179BF63CDDC46241 (ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ClientSetUsernameRequest_get_Username_mC3980409F8BCDB0C35F1AD2BAF100C1919F8B834_inline(__this, NULL);
+		NullCheck(L_0);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_0, L_1);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientSetUsernameRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientSetUsernameRequest_DeserializeInternal_mBECB3F18135C2E703990DCABAC3AB9483D17C932 (ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_0);
+		ClientSetUsernameRequest_set_Username_m07B07AC3A811EFC4D92A7663C4767A933521585C_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientSetUsernameRequest::Validate()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientSetUsernameRequest_Validate_m6D4D87663E4E289AD4A484C55B8D87751CA75377 (ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0;
+		L_0 = ClientSetUsernameRequest_get_Username_mC3980409F8BCDB0C35F1AD2BAF100C1919F8B834_inline(__this, NULL);
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_2 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		NullCheck(L_2);
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral805EFC54C707C0C4AE09222D666C08687FA8C487)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ClientSetUsernameRequest_Validate_m6D4D87663E4E289AD4A484C55B8D87751CA75377_RuntimeMethod_var)));
+	}
+
+IL_0018:
+	{
+		Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* L_3 = __this->____validUsernameRegex_3;
+		String_t* L_4;
+		L_4 = ClientSetUsernameRequest_get_Username_mC3980409F8BCDB0C35F1AD2BAF100C1919F8B834_inline(__this, NULL);
+		NullCheck(L_3);
+		bool L_5;
+		L_5 = Regex_IsMatch_m7E96E666FBE7259D7638A3A6A21BE824D2406F49(L_3, L_4, NULL);
+		if (L_5)
+		{
+			goto IL_0036;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_6 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		NullCheck(L_6);
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_6, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral485375F62E69EB4EDBF3A95E07DAE76847084EB7)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_6, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ClientSetUsernameRequest_Validate_m6D4D87663E4E289AD4A484C55B8D87751CA75377_RuntimeMethod_var)));
+	}
+
+IL_0036:
+	{
+		MessageBase_Validate_m28575016AD32EE4EB34793A219CB3E8CDF6273F9(__this, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientSetUsernameRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientSetUsernameRequest__ctor_mF9E664E1E701E158FFA23FCA12B57C832FB6B5E2 (ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralE6462FF1B90A3880BED32F6E7C07B340436127A1);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Regex_tE773142C2BE45C5D362B0F815AFF831707A51772* L_0 = (Regex_tE773142C2BE45C5D362B0F815AFF831707A51772*)il2cpp_codegen_object_new(Regex_tE773142C2BE45C5D362B0F815AFF831707A51772_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		Regex__ctor_m082970AA73B8236360F0CA651FA24A8D1EBF89CD(L_0, _stringLiteralE6462FF1B90A3880BED32F6E7C07B340436127A1, NULL);
+		__this->____validUsernameRegex_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->____validUsernameRegex_3), (void*)L_0);
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.ClientUserInfoRequest::get_UserDisplayId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientUserInfoRequest_get_UserDisplayId_m43FE87F7BBF2C6AD5B32717F869D7994899D04DC (ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUserDisplayIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientUserInfoRequest::set_UserDisplayId(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientUserInfoRequest_set_UserDisplayId_m1E27BE3D35F8FE3351F334BBBCFF3E652D249391 (ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUserDisplayIdU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserDisplayIdU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientUserInfoRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientUserInfoRequest_SerializeInternal_m3C6B65A694A0DD31D96C6CEC6EDCF57FDB734B75 (ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B2_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B2_1 = NULL;
+	String_t* G_B1_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B1_1 = NULL;
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ClientUserInfoRequest_get_UserDisplayId_m43FE87F7BBF2C6AD5B32717F869D7994899D04DC_inline(__this, NULL);
+		String_t* L_2 = L_1;
+		G_B1_0 = L_2;
+		G_B1_1 = L_0;
+		if (L_2)
+		{
+			G_B2_0 = L_2;
+			G_B2_1 = L_0;
+			goto IL_0010;
+		}
+	}
+	{
+		G_B2_0 = _stringLiteralDA39A3EE5E6B4B0D3255BFEF95601890AFD80709;
+		G_B2_1 = G_B1_1;
+	}
+
+IL_0010:
+	{
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_3;
+		L_3 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(G_B2_1, G_B2_0, L_3, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_4 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_4, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientUserInfoRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientUserInfoRequest_DeserializeInternal_mA4560D97371896C8DE0664AF084D16181AFE3D6D (ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		ClientUserInfoRequest_set_UserDisplayId_m1E27BE3D35F8FE3351F334BBBCFF3E652D249391_inline(__this, L_2, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_3 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_3, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientUserInfoRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientUserInfoRequest__ctor_m7986C93A16BF64ACE5D576384408AA0B553C2ACE (ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098* __this, const RuntimeMethod* method) 
+{
+	{
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.ClientUserInfoResponse::get_UniqueUserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientUserInfoResponse_get_UniqueUserId_mE1A9BECAB6685ED1AC26ED48286D936DD81F4C9C (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUniqueUserIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientUserInfoResponse::set_UniqueUserId(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientUserInfoResponse_set_UniqueUserId_m5FEB9BB868024AA02C278B6829827B8AE40D5AA0 (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUniqueUserIdU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUniqueUserIdU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Client.ClientUserInfoResponse::get_Username()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientUserInfoResponse_get_Username_m8D6E7802903CE60B7FB015508CC6ECE69D4F657A (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUsernameU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientUserInfoResponse::set_Username(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientUserInfoResponse_set_Username_m987291549B67C0C623D3B0E1C487B4808BD10660 (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUsernameU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUsernameU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientUserInfoResponse::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientUserInfoResponse_DeserializeInternal_m76C6F22BF6E359CDC65DFDB1DB0AED5E0206B996 (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		NullCheck(L_0);
+		String_t* L_1;
+		L_1 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_0);
+		ClientUserInfoResponse_set_UniqueUserId_m5FEB9BB868024AA02C278B6829827B8AE40D5AA0_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		NullCheck(L_2);
+		String_t* L_3;
+		L_3 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_2);
+		ClientUserInfoResponse_set_Username_m987291549B67C0C623D3B0E1C487B4808BD10660_inline(__this, L_3, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_4 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_4, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientUserInfoResponse::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientUserInfoResponse_SerializeInternal_m066C8D568D83C20853F248613765A9A00FFBE437 (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&String_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* G_B4_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B4_1 = NULL;
+	String_t* G_B3_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* G_B3_1 = NULL;
+	{
+		String_t* L_0;
+		L_0 = ClientUserInfoResponse_get_UniqueUserId_mE1A9BECAB6685ED1AC26ED48286D936DD81F4C9C_inline(__this, NULL);
+		bool L_1;
+		L_1 = String_IsNullOrWhiteSpace_m42E1F3B2C358068D645E46F01CF1834DC77A5A10(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0018;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_2 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		NullCheck(L_2);
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralE47FB850019FCD69B056465D387EEE141C257C88)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_2, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ClientUserInfoResponse_SerializeInternal_m066C8D568D83C20853F248613765A9A00FFBE437_RuntimeMethod_var)));
+	}
+
+IL_0018:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_3 = ___writer0;
+		String_t* L_4;
+		L_4 = ClientUserInfoResponse_get_UniqueUserId_mE1A9BECAB6685ED1AC26ED48286D936DD81F4C9C_inline(__this, NULL);
+		NullCheck(L_3);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_3, L_4);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_5 = ___writer0;
+		String_t* L_6;
+		L_6 = ClientUserInfoResponse_get_Username_m8D6E7802903CE60B7FB015508CC6ECE69D4F657A_inline(__this, NULL);
+		String_t* L_7 = L_6;
+		G_B3_0 = L_7;
+		G_B3_1 = L_5;
+		if (L_7)
+		{
+			G_B4_0 = L_7;
+			G_B4_1 = L_5;
+			goto IL_0034;
+		}
+	}
+	{
+		String_t* L_8 = ((String_t_StaticFields*)il2cpp_codegen_static_fields_for(String_t_il2cpp_TypeInfo_var))->___Empty_6;
+		G_B4_0 = L_8;
+		G_B4_1 = G_B3_1;
+	}
+
+IL_0034:
+	{
+		NullCheck(G_B4_1);
+		VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, G_B4_1, G_B4_0);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_9 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_9, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientUserInfoResponse::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientUserInfoResponse__ctor_mFE9C3F39A8A538E821C3929CD7382FDE9A2BEB29 (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, const RuntimeMethod* method) 
+{
+	{
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.ClientWhisperHistoryRequest::get_UniqueUserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientWhisperHistoryRequest_get_UniqueUserId_m08EE94AFE5E4668DFF0BA0D2E89BECFFB7D038E5 (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUniqueUserIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperHistoryRequest::set_UniqueUserId(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperHistoryRequest_set_UniqueUserId_m2E53ED33F67DDE64335C67F0611B1B3AFB6FA2C1 (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUniqueUserIdU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUniqueUserIdU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+// System.Boolean Shared.Model.Messages.Client.ClientWhisperHistoryRequest::get_NewMessagesOnly()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ClientWhisperHistoryRequest_get_NewMessagesOnly_m15A1B0900F0B6943A362D2A906ADB631D23FF9B3 (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CNewMessagesOnlyU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperHistoryRequest::set_NewMessagesOnly(System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperHistoryRequest_set_NewMessagesOnly_mB61EDD521CC236C5D0B64FD7988E20DF9E2511F3 (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CNewMessagesOnlyU3Ek__BackingField_4 = L_0;
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperHistoryRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperHistoryRequest_DeserializeInternal_m1519424FF4E65DD3D142E3892DDC4E4F06EFE572 (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		ClientWhisperHistoryRequest_set_UniqueUserId_m2E53ED33F67DDE64335C67F0611B1B3AFB6FA2C1_inline(__this, L_2, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_3 = ___reader0;
+		NullCheck(L_3);
+		bool L_4;
+		L_4 = VirtualFuncInvoker0< bool >::Invoke(9 /* System.Boolean System.IO.BinaryReader::ReadBoolean() */, L_3);
+		ClientWhisperHistoryRequest_set_NewMessagesOnly_mB61EDD521CC236C5D0B64FD7988E20DF9E2511F3_inline(__this, L_4, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_5 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_5, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperHistoryRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperHistoryRequest_SerializeInternal_mCF3BE42192E61060A2710DF3D2DDF6C02A08AF4D (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		String_t* L_1;
+		L_1 = ClientWhisperHistoryRequest_get_UniqueUserId_m08EE94AFE5E4668DFF0BA0D2E89BECFFB7D038E5_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_2;
+		L_2 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_0, L_1, L_2, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_3 = ___writer0;
+		bool L_4;
+		L_4 = ClientWhisperHistoryRequest_get_NewMessagesOnly_m15A1B0900F0B6943A362D2A906ADB631D23FF9B3_inline(__this, NULL);
+		NullCheck(L_3);
+		VirtualActionInvoker1< bool >::Invoke(7 /* System.Void System.IO.BinaryWriter::Write(System.Boolean) */, L_3, L_4);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_5 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_5, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperHistoryRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperHistoryRequest__ctor_m85F9F9528F73C0CD01F3EA078CE9FD275A00BEAD (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, const RuntimeMethod* method) 
+{
+	{
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Model.Messages.Client.ClientWhisperMessage::get_Recipient()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientWhisperMessage_get_Recipient_mCEC5E91B831855739400F1CA301F6908A212970E (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CRecipientU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperMessage::set_Recipient(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperMessage_set_Recipient_m0AE04D55D676A89FF70A2AC4DB31B997AB1D39CE (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CRecipientU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CRecipientU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+// System.String Shared.Model.Messages.Client.ClientWhisperMessage::get_Content()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ClientWhisperMessage_get_Content_mEE0A6D9E91CA1BD0B06CCCC259589690DBAAB9A8 (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CContentU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperMessage::set_Content(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperMessage_set_Content_mFFBF48E8F98FB5B59F850DF117ED90C6120A2CDF (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CContentU3Ek__BackingField_5 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CContentU3Ek__BackingField_5), (void*)L_0);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperMessage::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperMessage_SerializeInternal_mB88E4AF6F09CB64EBAFA9BC218BEE0D044BC7531 (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0;
+		L_0 = ClientWhisperMessage_get_Recipient_mCEC5E91B831855739400F1CA301F6908A212970E_inline(__this, NULL);
+		bool L_1;
+		L_1 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_0, NULL);
+		if (L_1)
+		{
+			goto IL_001a;
+		}
+	}
+	{
+		String_t* L_2;
+		L_2 = ClientWhisperMessage_get_Content_mEE0A6D9E91CA1BD0B06CCCC259589690DBAAB9A8_inline(__this, NULL);
+		bool L_3;
+		L_3 = String_IsNullOrEmpty_mEA9E3FB005AC28FE02E69FCF95A7B8456192B478(L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0025;
+		}
+	}
+
+IL_001a:
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_4 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		NullCheck(L_4);
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralE402B2335B4D17F1749A438666E8C44EE623F22A)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ClientWhisperMessage_SerializeInternal_mB88E4AF6F09CB64EBAFA9BC218BEE0D044BC7531_RuntimeMethod_var)));
+	}
+
+IL_0025:
+	{
+		String_t* L_5;
+		L_5 = ClientWhisperMessage_get_Content_mEE0A6D9E91CA1BD0B06CCCC259589690DBAAB9A8_inline(__this, NULL);
+		NullCheck(L_5);
+		int32_t L_6;
+		L_6 = String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline(L_5, NULL);
+		int32_t L_7 = __this->____messageMaxLength_3;
+		if ((((int32_t)L_6) <= ((int32_t)L_7)))
+		{
+			goto IL_0043;
+		}
+	}
+	{
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_8 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var)));
+		NullCheck(L_8);
+		ArgumentException__ctor_m026938A67AF9D36BB7ED27F80425D7194B514465(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralF35FA5104B8A0FA5283F78907DF92F710BEC96EF)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ClientWhisperMessage_SerializeInternal_mB88E4AF6F09CB64EBAFA9BC218BEE0D044BC7531_RuntimeMethod_var)));
+	}
+
+IL_0043:
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_9 = ___writer0;
+		String_t* L_10;
+		L_10 = ClientWhisperMessage_get_Recipient_mCEC5E91B831855739400F1CA301F6908A212970E_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_11;
+		L_11 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_9, L_10, L_11, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_12 = ___writer0;
+		String_t* L_13;
+		L_13 = ClientWhisperMessage_get_Content_mEE0A6D9E91CA1BD0B06CCCC259589690DBAAB9A8_inline(__this, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_14;
+		L_14 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_12, L_13, L_14, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_15 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_15, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperMessage::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperMessage_DeserializeInternal_m16D725FB7F03C9DD8A68A23D110817E74C4528BC (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		ClientWhisperMessage_set_Recipient_m0AE04D55D676A89FF70A2AC4DB31B997AB1D39CE_inline(__this, L_2, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_3 = ___reader0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_4;
+		L_4 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_5;
+		L_5 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_3, L_4, NULL);
+		ClientWhisperMessage_set_Content_mFFBF48E8F98FB5B59F850DF117ED90C6120A2CDF_inline(__this, L_5, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_6 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_6, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperMessage::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperMessage__ctor_m1BE74B90BECC9BFEBDBD8E3538B5A37FF10C9E32 (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, const RuntimeMethod* method) 
+{
+	{
+		__this->____messageMaxLength_3 = ((int32_t)1024);
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Guid Shared.Model.Messages.Client.ClientWhisperMessageReceivedRequest::get_ReceivedMessageId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t ClientWhisperMessageReceivedRequest_get_ReceivedMessageId_m2A754B7FE40404C014B40D1F7F713FCF74D07B17 (ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CReceivedMessageIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperMessageReceivedRequest::set_ReceivedMessageId(System.Guid)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperMessageReceivedRequest_set_ReceivedMessageId_m6E6027DEC3E619357AE1F02B33551883DFDEE0E0 (ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CReceivedMessageIdU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperMessageReceivedRequest::SerializeInternal(System.IO.BinaryWriter)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperMessageReceivedRequest_SerializeInternal_mC4D9FC809487555CCAC12228F534122340D90BAD (ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740* __this, BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___writer0, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___writer0;
+		Guid_t L_1;
+		L_1 = ClientWhisperMessageReceivedRequest_get_ReceivedMessageId_m2A754B7FE40404C014B40D1F7F713FCF74D07B17_inline(__this, NULL);
+		BinaryWriterExtensions_Write_mAE0A98D92B3FC7BF9E6CDD619EB84D85CABE6D59(L_0, L_1, NULL);
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_2 = ___writer0;
+		ClientMessageBase_SerializeInternal_mA7B78CBE6EE0FF1A57FEAABAE157FC1B56DE96DB(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperMessageReceivedRequest::DeserializeInternal(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperMessageReceivedRequest_DeserializeInternal_m9006A1A6861037F6BDA77EFF9183E8A71DA14289 (ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740* __this, BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___reader0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___reader0;
+		Guid_t L_1;
+		L_1 = BinaryReaderExtensions_ReadGuid_m279BF5C77D2FCFA274DBB840E76E205E38E80842(L_0, NULL);
+		ClientWhisperMessageReceivedRequest_set_ReceivedMessageId_m6E6027DEC3E619357AE1F02B33551883DFDEE0E0_inline(__this, L_1, NULL);
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_2 = ___reader0;
+		ClientMessageBase_DeserializeInternal_m9C3CC70926BB42B4BD2A7AF8E2BC42E60B7BE612(__this, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Model.Messages.Client.ClientWhisperMessageReceivedRequest::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ClientWhisperMessageReceivedRequest__ctor_mA33FD18C1F83A933B894CD4230CC4F4BF8D0688A (ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740* __this, const RuntimeMethod* method) 
+{
+	{
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Shared.Model.Messages.Client.HeartbeatMessage::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HeartbeatMessage__ctor_mB3BA918A050760911F8F1A39D3ED534BDCCE946A (HeartbeatMessage_t6CDAAED185E34AF577ADA19A51FC797B0B7948F5* __this, const RuntimeMethod* method) 
+{
+	{
+		ClientMessageBase__ctor_m593D7060F872E58E862144AE4E7C5CAE1CB87E74(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Byte[] Shared.Helpers.Crypto::EncryptSymmetricBase(System.Security.Cryptography.Aes,System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Crypto_EncryptSymmetricBase_m5D0E69CF21320D893BFEFABE80FFB4D96347255D (Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* ___aesKey0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* V_0 = NULL;
+	CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* V_1 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* V_2 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_3 = NULL;
+	{
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_0 = (MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2*)il2cpp_codegen_object_new(MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		MemoryStream__ctor_m8F3BAE0B48E65BAA13C52FB020E502B3EA22CA6B(L_0, NULL);
+		V_0 = L_0;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_004a:
+			{// begin finally (depth: 1)
+				{
+					MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_1 = V_0;
+					if (!L_1)
+					{
+						goto IL_0053;
+					}
+				}
+				{
+					MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_2 = V_0;
+					NullCheck(L_2);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_2);
+				}
+
+IL_0053:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_3 = V_0;
+				Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_4 = ___aesKey0;
+				NullCheck(L_4);
+				RuntimeObject* L_5;
+				L_5 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(22 /* System.Security.Cryptography.ICryptoTransform System.Security.Cryptography.SymmetricAlgorithm::CreateEncryptor() */, L_4);
+				CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* L_6 = (CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65*)il2cpp_codegen_object_new(CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65_il2cpp_TypeInfo_var);
+				NullCheck(L_6);
+				CryptoStream__ctor_mFCB7E1F2B96287E968978AC12DC1B1F4E44851B6(L_6, L_3, L_5, 1, NULL);
+				V_1 = L_6;
+			}
+			{
+				auto __finallyBlock = il2cpp::utils::Finally([&]
+				{
+
+FINALLY_0037_1:
+					{// begin finally (depth: 2)
+						{
+							CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* L_7 = V_1;
+							if (!L_7)
+							{
+								goto IL_0040_1;
+							}
+						}
+						{
+							CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* L_8 = V_1;
+							NullCheck(L_8);
+							InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_8);
+						}
+
+IL_0040_1:
+						{
+							return;
+						}
+					}// end finally (depth: 2)
+				});
+				try
+				{// begin try (depth: 2)
+					{
+						CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* L_9 = V_1;
+						BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_10 = (BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E*)il2cpp_codegen_object_new(BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E_il2cpp_TypeInfo_var);
+						NullCheck(L_10);
+						BinaryWriter__ctor_mF2F1235E378C3EC493A8C816597BCEB4205A9CA0(L_10, L_9, NULL);
+						V_2 = L_10;
+					}
+					{
+						auto __finallyBlock = il2cpp::utils::Finally([&]
+						{
+
+FINALLY_002d_2:
+							{// begin finally (depth: 3)
+								{
+									BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_11 = V_2;
+									if (!L_11)
+									{
+										goto IL_0036_2;
+									}
+								}
+								{
+									BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_12 = V_2;
+									NullCheck(L_12);
+									InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_12);
+								}
+
+IL_0036_2:
+								{
+									return;
+								}
+							}// end finally (depth: 3)
+						});
+						try
+						{// begin try (depth: 3)
+							BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_13 = V_2;
+							ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_14 = ___data1;
+							NullCheck(L_14);
+							NullCheck(L_13);
+							VirtualActionInvoker1< int32_t >::Invoke(16 /* System.Void System.IO.BinaryWriter::Write(System.Int32) */, L_13, ((int32_t)(((RuntimeArray*)L_14)->max_length)));
+							BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_15 = V_2;
+							ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16 = ___data1;
+							NullCheck(L_15);
+							VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(9 /* System.Void System.IO.BinaryWriter::Write(System.Byte[]) */, L_15, L_16);
+							goto IL_0041_1;
+						}// end try (depth: 3)
+						catch(Il2CppExceptionWrapper& e)
+						{
+							__finallyBlock.StoreException(e.ex);
+						}
+					}
+				}// end try (depth: 2)
+				catch(Il2CppExceptionWrapper& e)
+				{
+					__finallyBlock.StoreException(e.ex);
+				}
+			}
+
+IL_0041_1:
+			{
+				MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_17 = V_0;
+				NullCheck(L_17);
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_18;
+				L_18 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(42 /* System.Byte[] System.IO.MemoryStream::ToArray() */, L_17);
+				V_3 = L_18;
+				goto IL_0054;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0054:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_19 = V_3;
+		return L_19;
+	}
+}
+// System.Byte[] Shared.Helpers.Crypto::DecryptSymmetricBase(System.Security.Cryptography.Aes,System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Crypto_DecryptSymmetricBase_m74EC353E167405F37C54A46B4F3E2A2E7B9B2610 (Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* ___aesKey0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* V_0 = NULL;
+	CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* V_1 = NULL;
+	BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* V_2 = NULL;
+	int32_t V_3 = 0;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_4 = NULL;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___data1;
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_1 = (MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2*)il2cpp_codegen_object_new(MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		MemoryStream__ctor_m662CA0D5A0004A2E3B475FE8DCD687B654870AA2(L_1, L_0, NULL);
+		V_0 = L_1;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0054:
+			{// begin finally (depth: 1)
+				{
+					MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_2 = V_0;
+					if (!L_2)
+					{
+						goto IL_005d;
+					}
+				}
+				{
+					MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_3 = V_0;
+					NullCheck(L_3);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_3);
+				}
+
+IL_005d:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_4 = V_0;
+				Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_5 = ___aesKey0;
+				NullCheck(L_5);
+				RuntimeObject* L_6;
+				L_6 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(24 /* System.Security.Cryptography.ICryptoTransform System.Security.Cryptography.SymmetricAlgorithm::CreateDecryptor() */, L_5);
+				CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* L_7 = (CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65*)il2cpp_codegen_object_new(CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65_il2cpp_TypeInfo_var);
+				NullCheck(L_7);
+				CryptoStream__ctor_mFCB7E1F2B96287E968978AC12DC1B1F4E44851B6(L_7, L_4, L_6, 0, NULL);
+				V_1 = L_7;
+			}
+			{
+				auto __finallyBlock = il2cpp::utils::Finally([&]
+				{
+
+FINALLY_004a_1:
+					{// begin finally (depth: 2)
+						{
+							CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* L_8 = V_1;
+							if (!L_8)
+							{
+								goto IL_0053_1;
+							}
+						}
+						{
+							CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* L_9 = V_1;
+							NullCheck(L_9);
+							InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_9);
+						}
+
+IL_0053_1:
+						{
+							return;
+						}
+					}// end finally (depth: 2)
+				});
+				try
+				{// begin try (depth: 2)
+					{
+						CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* L_10 = V_1;
+						BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_11 = (BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158*)il2cpp_codegen_object_new(BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158_il2cpp_TypeInfo_var);
+						NullCheck(L_11);
+						BinaryReader__ctor_m898732FE0DBEDD480B24F6DE45A9AC696E44CC0F(L_11, L_10, NULL);
+						V_2 = L_11;
+					}
+					{
+						auto __finallyBlock = il2cpp::utils::Finally([&]
+						{
+
+FINALLY_0040_2:
+							{// begin finally (depth: 3)
+								{
+									BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_12 = V_2;
+									if (!L_12)
+									{
+										goto IL_0049_2;
+									}
+								}
+								{
+									BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_13 = V_2;
+									NullCheck(L_13);
+									InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_13);
+								}
+
+IL_0049_2:
+								{
+									return;
+								}
+							}// end finally (depth: 3)
+						});
+						try
+						{// begin try (depth: 3)
+							{
+								BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_14 = V_2;
+								NullCheck(L_14);
+								int32_t L_15;
+								L_15 = VirtualFuncInvoker0< int32_t >::Invoke(15 /* System.Int32 System.IO.BinaryReader::ReadInt32() */, L_14);
+								V_3 = L_15;
+								int32_t L_16 = V_3;
+								if ((((int32_t)L_16) <= ((int32_t)((int32_t)10485760))))
+								{
+									goto IL_0035_3;
+								}
+							}
+							{
+								ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*)SZArrayNew(ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031_il2cpp_TypeInfo_var, (uint32_t)0);
+								V_4 = L_17;
+								goto IL_005e;
+							}
+
+IL_0035_3:
+							{
+								BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_18 = V_2;
+								int32_t L_19 = V_3;
+								NullCheck(L_18);
+								ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_20;
+								L_20 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(25 /* System.Byte[] System.IO.BinaryReader::ReadBytes(System.Int32) */, L_18, L_19);
+								V_4 = L_20;
+								goto IL_005e;
+							}
+						}// end try (depth: 3)
+						catch(Il2CppExceptionWrapper& e)
+						{
+							__finallyBlock.StoreException(e.ex);
+						}
+					}
+				}// end try (depth: 2)
+				catch(Il2CppExceptionWrapper& e)
+				{
+					__finallyBlock.StoreException(e.ex);
+				}
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_005e:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_21 = V_4;
+		return L_21;
+	}
+}
+// System.String Shared.Helpers.Crypto::DecryptSymmetricBaseLegacy(System.Security.Cryptography.Aes,System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Crypto_DecryptSymmetricBaseLegacy_mEC81579D015B83C2CD686346BA8E56EF9C00C28A (Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* ___aesKey0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* V_0 = NULL;
+	CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* V_1 = NULL;
+	StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B* V_2 = NULL;
+	String_t* V_3 = NULL;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___data1;
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_1 = (MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2*)il2cpp_codegen_object_new(MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		MemoryStream__ctor_m662CA0D5A0004A2E3B475FE8DCD687B654870AA2(L_1, L_0, NULL);
+		V_0 = L_1;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0039:
+			{// begin finally (depth: 1)
+				{
+					MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_2 = V_0;
+					if (!L_2)
+					{
+						goto IL_0042;
+					}
+				}
+				{
+					MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_3 = V_0;
+					NullCheck(L_3);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_3);
+				}
+
+IL_0042:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_4 = V_0;
+				Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_5 = ___aesKey0;
+				NullCheck(L_5);
+				RuntimeObject* L_6;
+				L_6 = VirtualFuncInvoker0< RuntimeObject* >::Invoke(24 /* System.Security.Cryptography.ICryptoTransform System.Security.Cryptography.SymmetricAlgorithm::CreateDecryptor() */, L_5);
+				CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* L_7 = (CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65*)il2cpp_codegen_object_new(CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65_il2cpp_TypeInfo_var);
+				NullCheck(L_7);
+				CryptoStream__ctor_mFCB7E1F2B96287E968978AC12DC1B1F4E44851B6(L_7, L_4, L_6, 0, NULL);
+				V_1 = L_7;
+			}
+			{
+				auto __finallyBlock = il2cpp::utils::Finally([&]
+				{
+
+FINALLY_002f_1:
+					{// begin finally (depth: 2)
+						{
+							CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* L_8 = V_1;
+							if (!L_8)
+							{
+								goto IL_0038_1;
+							}
+						}
+						{
+							CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* L_9 = V_1;
+							NullCheck(L_9);
+							InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_9);
+						}
+
+IL_0038_1:
+						{
+							return;
+						}
+					}// end finally (depth: 2)
+				});
+				try
+				{// begin try (depth: 2)
+					{
+						CryptoStream_t8258B5E90AA951C21358547EA7C7BEB444441F65* L_10 = V_1;
+						StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B* L_11 = (StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B*)il2cpp_codegen_object_new(StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B_il2cpp_TypeInfo_var);
+						NullCheck(L_11);
+						StreamReader__ctor_mAFA827D6D825FEC2C29C73B65C2DD1AB9076DEC7(L_11, L_10, NULL);
+						V_2 = L_11;
+					}
+					{
+						auto __finallyBlock = il2cpp::utils::Finally([&]
+						{
+
+FINALLY_0025_2:
+							{// begin finally (depth: 3)
+								{
+									StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B* L_12 = V_2;
+									if (!L_12)
+									{
+										goto IL_002e_2;
+									}
+								}
+								{
+									StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B* L_13 = V_2;
+									NullCheck(L_13);
+									InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_13);
+								}
+
+IL_002e_2:
+								{
+									return;
+								}
+							}// end finally (depth: 3)
+						});
+						try
+						{// begin try (depth: 3)
+							StreamReader_t81027449065C1B0C339DB46241D8001A6F61130B* L_14 = V_2;
+							NullCheck(L_14);
+							String_t* L_15;
+							L_15 = VirtualFuncInvoker0< String_t* >::Invoke(12 /* System.String System.IO.TextReader::ReadToEnd() */, L_14);
+							V_3 = L_15;
+							goto IL_0043;
+						}// end try (depth: 3)
+						catch(Il2CppExceptionWrapper& e)
+						{
+							__finallyBlock.StoreException(e.ex);
+						}
+					}
+				}// end try (depth: 2)
+				catch(Il2CppExceptionWrapper& e)
+				{
+					__finallyBlock.StoreException(e.ex);
+				}
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0043:
+	{
+		String_t* L_16 = V_3;
+		return L_16;
+	}
+}
+// System.Void Shared.Helpers.Crypto::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Crypto__cctor_m3D0C062AFC95B714FB6214643C6D41E0F84BB7F4 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		((Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_StaticFields*)il2cpp_codegen_static_fields_for(Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var))->___PreferredAsymmetricKeySize_0 = ((int32_t)2048);
+		il2cpp_codegen_runtime_class_init_inline(RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09_il2cpp_TypeInfo_var);
+		RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09* L_0;
+		L_0 = RSAEncryptionPadding_get_OaepSHA1_m511192522D0CC70E9E06473CCB1040AE5DEBB44F_inline(NULL);
+		((Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_StaticFields*)il2cpp_codegen_static_fields_for(Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var))->___AsymmetricPadding_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_StaticFields*)il2cpp_codegen_static_fields_for(Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var))->___AsymmetricPadding_1), (void*)L_0);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Byte[] Shared.Helpers.Crypto/Server::DecryptSymmetric(System.Byte[],System.Byte[],System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Server_DecryptSymmetric_m6125160F01649BCAC4668D380AA9CE836A193F2A (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___key0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___iv1, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047_il2cpp_TypeInfo_var);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_0;
+		L_0 = Aes_Create_m8E61A098683C7BBB8ADF0D030CA032317AE6F890(NULL);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_1 = L_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___key0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(13 /* System.Void System.Security.Cryptography.SymmetricAlgorithm::set_Key(System.Byte[]) */, L_1, L_2);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_3 = L_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___iv1;
+		NullCheck(L_3);
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(11 /* System.Void System.Security.Cryptography.SymmetricAlgorithm::set_IV(System.Byte[]) */, L_3, L_4);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___data2;
+		il2cpp_codegen_runtime_class_init_inline(Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6;
+		L_6 = Crypto_DecryptSymmetricBase_m74EC353E167405F37C54A46B4F3E2A2E7B9B2610(L_3, L_5, NULL);
+		return L_6;
+	}
+}
+// System.String Shared.Helpers.Crypto/Server::DecryptSymmetricLegacy(System.Byte[],System.Byte[],System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Server_DecryptSymmetricLegacy_mE669559FC987AC585C0591688D823A7ABCA1BCA5 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___key0, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___iv1, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047_il2cpp_TypeInfo_var);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_0;
+		L_0 = Aes_Create_m8E61A098683C7BBB8ADF0D030CA032317AE6F890(NULL);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_1 = L_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2 = ___key0;
+		NullCheck(L_1);
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(13 /* System.Void System.Security.Cryptography.SymmetricAlgorithm::set_Key(System.Byte[]) */, L_1, L_2);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_3 = L_1;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___iv1;
+		NullCheck(L_3);
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(11 /* System.Void System.Security.Cryptography.SymmetricAlgorithm::set_IV(System.Byte[]) */, L_3, L_4);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5 = ___data2;
+		il2cpp_codegen_runtime_class_init_inline(Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		String_t* L_6;
+		L_6 = Crypto_DecryptSymmetricBaseLegacy_mEC81579D015B83C2CD686346BA8E56EF9C00C28A(L_3, L_5, NULL);
+		return L_6;
+	}
+}
+// System.Void Shared.Helpers.Crypto/Server::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Server__cctor_mC6DCB6F8C65C6E06BD401C7A56CE25C088771BF9 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Server_tEB0BE1DFF84EB106C104778F73BE45839476CFF9_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		int32_t L_0 = ((Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_StaticFields*)il2cpp_codegen_static_fields_for(Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var))->___PreferredAsymmetricKeySize_0;
+		RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C* L_1 = (RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C*)il2cpp_codegen_object_new(RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		RSACryptoServiceProvider__ctor_m74A4B904FEAADB8D68D54E0DD680AE532042FFE9(L_1, L_0, NULL);
+		((Server_tEB0BE1DFF84EB106C104778F73BE45839476CFF9_StaticFields*)il2cpp_codegen_static_fields_for(Server_tEB0BE1DFF84EB106C104778F73BE45839476CFF9_il2cpp_TypeInfo_var))->___RsaKey_0 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&((Server_tEB0BE1DFF84EB106C104778F73BE45839476CFF9_StaticFields*)il2cpp_codegen_static_fields_for(Server_tEB0BE1DFF84EB106C104778F73BE45839476CFF9_il2cpp_TypeInfo_var))->___RsaKey_0), (void*)L_1);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Shared.Helpers.Crypto/Client::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Client__cctor_m8D96CDC70CDA1527E6E90C20445E192C509678D8 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047_il2cpp_TypeInfo_var);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_0;
+		L_0 = Aes_Create_m8E61A098683C7BBB8ADF0D030CA032317AE6F890(NULL);
+		((Client_t1B017194083DA599DFED57540963DFE1030A4001_StaticFields*)il2cpp_codegen_static_fields_for(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var))->___AesKey_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((Client_t1B017194083DA599DFED57540963DFE1030A4001_StaticFields*)il2cpp_codegen_static_fields_for(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var))->___AesKey_0), (void*)L_0);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_1 = ((Client_t1B017194083DA599DFED57540963DFE1030A4001_StaticFields*)il2cpp_codegen_static_fields_for(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var))->___AesKey_0;
+		NullCheck(L_1);
+		VirtualActionInvoker0::Invoke(26 /* System.Void System.Security.Cryptography.SymmetricAlgorithm::GenerateKey() */, L_1);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_2 = ((Client_t1B017194083DA599DFED57540963DFE1030A4001_StaticFields*)il2cpp_codegen_static_fields_for(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var))->___AesKey_0;
+		NullCheck(L_2);
+		VirtualActionInvoker0::Invoke(27 /* System.Void System.Security.Cryptography.SymmetricAlgorithm::GenerateIV() */, L_2);
+		return;
+	}
+}
+// System.Byte[] Shared.Helpers.Crypto/Client::EncryptAsymmetric(System.Byte[],System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Client_EncryptAsymmetric_m995000A0D0D67DF485607F88C007159FB10473E9 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data0, String_t* ___publicKeyXml1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		int32_t L_0 = ((Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_StaticFields*)il2cpp_codegen_static_fields_for(Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var))->___PreferredAsymmetricKeySize_0;
+		RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C* L_1 = (RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C*)il2cpp_codegen_object_new(RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		RSACryptoServiceProvider__ctor_m74A4B904FEAADB8D68D54E0DD680AE532042FFE9(L_1, L_0, NULL);
+		RSACryptoServiceProvider_t5B3DF0CAFF65D4103EB90063F3C3B00FE2C6967C* L_2 = L_1;
+		String_t* L_3 = ___publicKeyXml1;
+		NullCheck(L_2);
+		VirtualActionInvoker1< String_t* >::Invoke(11 /* System.Void System.Security.Cryptography.AsymmetricAlgorithm::FromXmlString(System.String) */, L_2, L_3);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = ___data0;
+		RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09* L_5 = ((Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_StaticFields*)il2cpp_codegen_static_fields_for(Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var))->___AsymmetricPadding_1;
+		NullCheck(L_2);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6;
+		L_6 = VirtualFuncInvoker2< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09* >::Invoke(25 /* System.Byte[] System.Security.Cryptography.RSA::Encrypt(System.Byte[],System.Security.Cryptography.RSAEncryptionPadding) */, L_2, L_4, L_5);
+		return L_6;
+	}
+}
+// System.Byte[] Shared.Helpers.Crypto/Client::GetSymmetricKey()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Client_GetSymmetricKey_m72F5BCD84194F352D2D20B4C8FB187019B0A531A (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_0 = ((Client_t1B017194083DA599DFED57540963DFE1030A4001_StaticFields*)il2cpp_codegen_static_fields_for(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var))->___AesKey_0;
+		NullCheck(L_0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
+		L_1 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(12 /* System.Byte[] System.Security.Cryptography.SymmetricAlgorithm::get_Key() */, L_0);
+		return L_1;
+	}
+}
+// System.Byte[] Shared.Helpers.Crypto/Client::GetSymmetricIV()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Client_GetSymmetricIV_m1A549C794DF80A16BA919A1EE07569F49FA28FCA (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_0 = ((Client_t1B017194083DA599DFED57540963DFE1030A4001_StaticFields*)il2cpp_codegen_static_fields_for(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var))->___AesKey_0;
+		NullCheck(L_0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1;
+		L_1 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(10 /* System.Byte[] System.Security.Cryptography.SymmetricAlgorithm::get_IV() */, L_0);
+		return L_1;
+	}
+}
+// System.Byte[] Shared.Helpers.Crypto/Client::EncryptSymmetric(System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Client_EncryptSymmetric_mA82DEEEB3588670042E1DE7AAFF34A643866A497 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_0 = ((Client_t1B017194083DA599DFED57540963DFE1030A4001_StaticFields*)il2cpp_codegen_static_fields_for(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var))->___AesKey_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___data0;
+		il2cpp_codegen_runtime_class_init_inline(Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2;
+		L_2 = Crypto_EncryptSymmetricBase_m5D0E69CF21320D893BFEFABE80FFB4D96347255D(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// System.Byte[] Shared.Helpers.Crypto/Client::DecryptSymmetric(System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Client_DecryptSymmetric_mA3B6AB8E9ACD74C64F3797113585908D1DE5E66C (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_0 = ((Client_t1B017194083DA599DFED57540963DFE1030A4001_StaticFields*)il2cpp_codegen_static_fields_for(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var))->___AesKey_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___data0;
+		il2cpp_codegen_runtime_class_init_inline(Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2;
+		L_2 = Crypto_DecryptSymmetricBase_m74EC353E167405F37C54A46B4F3E2A2E7B9B2610(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+// System.String Shared.Helpers.Crypto/Client::DecryptSymmetricLegacy(System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* Client_DecryptSymmetricLegacy_m627A9FCFD56F7CDEFD5413EACBF0B0D45E5559FB (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var);
+		Aes_tC72E711D7751C8AEAF59C51CA0E61A3857068047* L_0 = ((Client_t1B017194083DA599DFED57540963DFE1030A4001_StaticFields*)il2cpp_codegen_static_fields_for(Client_t1B017194083DA599DFED57540963DFE1030A4001_il2cpp_TypeInfo_var))->___AesKey_0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_1 = ___data0;
+		il2cpp_codegen_runtime_class_init_inline(Crypto_tA24B56A11F3072D0CF71C489273C792FE84A5AAE_il2cpp_TypeInfo_var);
+		String_t* L_2;
+		L_2 = Crypto_DecryptSymmetricBaseLegacy_mEC81579D015B83C2CD686346BA8E56EF9C00C28A(L_0, L_1, NULL);
+		return L_2;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Byte[] Shared.Helpers.Serializer::Serialize(Shared.Model.Messages.MessageBase)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* Serializer_Serialize_m892618DF7E61BAC4F4BF4C581FB4200824DBAB7F (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* V_0 = NULL;
+	BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* V_1 = NULL;
+	Type_t* V_2 = NULL;
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_3 = NULL;
+	{
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_0 = (MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2*)il2cpp_codegen_object_new(MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		MemoryStream__ctor_m8F3BAE0B48E65BAA13C52FB020E502B3EA22CA6B(L_0, NULL);
+		V_0 = L_0;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0041:
+			{// begin finally (depth: 1)
+				{
+					MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_1 = V_0;
+					if (!L_1)
+					{
+						goto IL_004a;
+					}
+				}
+				{
+					MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_2 = V_0;
+					NullCheck(L_2);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_2);
+				}
+
+IL_004a:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_3 = V_0;
+				Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_4;
+				L_4 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+				BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_5 = (BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E*)il2cpp_codegen_object_new(BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E_il2cpp_TypeInfo_var);
+				NullCheck(L_5);
+				BinaryWriter__ctor_m2B32D5012023033323CE412C1093D5AA484EC052(L_5, L_3, L_4, NULL);
+				V_1 = L_5;
+			}
+			{
+				auto __finallyBlock = il2cpp::utils::Finally([&]
+				{
+
+FINALLY_002e_1:
+					{// begin finally (depth: 2)
+						{
+							BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_6 = V_1;
+							if (!L_6)
+							{
+								goto IL_0037_1;
+							}
+						}
+						{
+							BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_7 = V_1;
+							NullCheck(L_7);
+							InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_7);
+						}
+
+IL_0037_1:
+						{
+							return;
+						}
+					}// end finally (depth: 2)
+				});
+				try
+				{// begin try (depth: 2)
+					MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* L_8 = ___message0;
+					NullCheck(L_8);
+					Type_t* L_9;
+					L_9 = Object_GetType_mE10A8FC1E57F3DF29972CCBC026C2DC3942263B3(L_8, NULL);
+					V_2 = L_9;
+					BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_10 = V_1;
+					Type_t* L_11 = V_2;
+					NullCheck(L_11);
+					String_t* L_12;
+					L_12 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_11);
+					NullCheck(L_10);
+					VirtualActionInvoker1< String_t* >::Invoke(21 /* System.Void System.IO.BinaryWriter::Write(System.String) */, L_10, L_12);
+					MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* L_13 = ___message0;
+					BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_14 = V_1;
+					NullCheck(L_13);
+					MessageBase_Serialize_m25E4B61D72E266DF9F85BFBE203C1D33842D9D3A(L_13, L_14, NULL);
+					goto IL_0038_1;
+				}// end try (depth: 2)
+				catch(Il2CppExceptionWrapper& e)
+				{
+					__finallyBlock.StoreException(e.ex);
+				}
+			}
+
+IL_0038_1:
+			{
+				MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_15 = V_0;
+				NullCheck(L_15);
+				ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_16;
+				L_16 = VirtualFuncInvoker0< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(42 /* System.Byte[] System.IO.MemoryStream::ToArray() */, L_15);
+				V_3 = L_16;
+				goto IL_004b;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_004b:
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_17 = V_3;
+		return L_17;
+	}
+}
+// Shared.Model.Messages.MessageBase Shared.Helpers.Serializer::Deserialize(System.Byte[])
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* Serializer_Deserialize_m7B83A46E4049DB165913DB4E92D494074CCCCE76 (ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___data0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_ContainsKey_m95A9788FAE23DF2F9045BA809CE298906CBE13EE_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Item_m8178C7937BF2824B434F1E6FC42635E2235B17A5_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* V_0 = NULL;
+	BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* V_1 = NULL;
+	String_t* V_2 = NULL;
+	MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* V_3 = NULL;
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___data0;
+		MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_1 = (MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2*)il2cpp_codegen_object_new(MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		MemoryStream__ctor_m662CA0D5A0004A2E3B475FE8DCD687B654870AA2(L_1, L_0, NULL);
+		V_0 = L_1;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0067:
+			{// begin finally (depth: 1)
+				{
+					MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_2 = V_0;
+					if (!L_2)
+					{
+						goto IL_0070;
+					}
+				}
+				{
+					MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_3 = V_0;
+					NullCheck(L_3);
+					InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_3);
+				}
+
+IL_0070:
+				{
+					return;
+				}
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				MemoryStream_tAAED1B42172E3390584E4194308AB878E786AAC2* L_4 = V_0;
+				Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_5;
+				L_5 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+				BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_6 = (BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158*)il2cpp_codegen_object_new(BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158_il2cpp_TypeInfo_var);
+				NullCheck(L_6);
+				BinaryReader__ctor_mD85F293A64917055AA78D504B87E5F7B81E4FD46(L_6, L_4, L_5, NULL);
+				V_1 = L_6;
+			}
+			{
+				auto __finallyBlock = il2cpp::utils::Finally([&]
+				{
+
+FINALLY_005d_1:
+					{// begin finally (depth: 2)
+						{
+							BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_7 = V_1;
+							if (!L_7)
+							{
+								goto IL_0066_1;
+							}
+						}
+						{
+							BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_8 = V_1;
+							NullCheck(L_8);
+							InterfaceActionInvoker0::Invoke(0 /* System.Void System.IDisposable::Dispose() */, IDisposable_t030E0496B4E0E4E4F086825007979AF51F7248C5_il2cpp_TypeInfo_var, L_8);
+						}
+
+IL_0066_1:
+						{
+							return;
+						}
+					}// end finally (depth: 2)
+				});
+				try
+				{// begin try (depth: 2)
+					{
+						BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_9 = V_1;
+						NullCheck(L_9);
+						String_t* L_10;
+						L_10 = VirtualFuncInvoker0< String_t* >::Invoke(22 /* System.String System.IO.BinaryReader::ReadString() */, L_9);
+						V_2 = L_10;
+						il2cpp_codegen_runtime_class_init_inline(Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_il2cpp_TypeInfo_var);
+						Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_11 = ((Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_StaticFields*)il2cpp_codegen_static_fields_for(Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_il2cpp_TypeInfo_var))->____messageConstructors_0;
+						String_t* L_12 = V_2;
+						NullCheck(L_11);
+						bool L_13;
+						L_13 = Dictionary_2_ContainsKey_m95A9788FAE23DF2F9045BA809CE298906CBE13EE(L_11, L_12, Dictionary_2_ContainsKey_m95A9788FAE23DF2F9045BA809CE298906CBE13EE_RuntimeMethod_var);
+						if (L_13)
+						{
+							goto IL_0038_2;
+						}
+					}
+					{
+						String_t* L_14 = V_2;
+						String_t* L_15;
+						L_15 = String_Concat_m9E3155FB84015C823606188F53B47CB44C444991(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral8BE5984C4F5C66CC2AF6352782C6C5DEDEECDA20)), L_14, NULL);
+						TypeLoadException_t6333E3083F7BFF1A582969E6F67ACBA8B0035C32* L_16 = (TypeLoadException_t6333E3083F7BFF1A582969E6F67ACBA8B0035C32*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&TypeLoadException_t6333E3083F7BFF1A582969E6F67ACBA8B0035C32_il2cpp_TypeInfo_var)));
+						NullCheck(L_16);
+						TypeLoadException__ctor_m8C6FC5CF78B256F19356A241115BF03E64B7C00A(L_16, L_15, NULL);
+						IL2CPP_RAISE_MANAGED_EXCEPTION(L_16, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Serializer_Deserialize_m7B83A46E4049DB165913DB4E92D494074CCCCE76_RuntimeMethod_var)));
+					}
+
+IL_0038_2:
+					{
+						il2cpp_codegen_runtime_class_init_inline(Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_il2cpp_TypeInfo_var);
+						Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_17 = ((Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_StaticFields*)il2cpp_codegen_static_fields_for(Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_il2cpp_TypeInfo_var))->____messageConstructors_0;
+						String_t* L_18 = V_2;
+						NullCheck(L_17);
+						ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_19;
+						L_19 = Dictionary_2_get_Item_m8178C7937BF2824B434F1E6FC42635E2235B17A5(L_17, L_18, Dictionary_2_get_Item_m8178C7937BF2824B434F1E6FC42635E2235B17A5_RuntimeMethod_var);
+						ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_20 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)SZArrayNew(ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918_il2cpp_TypeInfo_var, (uint32_t)0);
+						NullCheck(L_19);
+						RuntimeObject* L_21;
+						L_21 = ConstructorInfo_Invoke_m15FDF2B682BD01CC934BE4D314EF2193103CECFE(L_19, L_20, NULL);
+						MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* L_22 = ((MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E*)CastclassClass((RuntimeObject*)L_21, MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E_il2cpp_TypeInfo_var));
+						BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_23 = V_1;
+						NullCheck(L_22);
+						MessageBase_Deserialize_mADBB2A7C037852480CF4823614C139E08714FA86(L_22, L_23, NULL);
+						V_3 = L_22;
+						goto IL_0071;
+					}
+				}// end try (depth: 2)
+				catch(Il2CppExceptionWrapper& e)
+				{
+					__finallyBlock.StoreException(e.ex);
+				}
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0071:
+	{
+		MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* L_24 = V_3;
+		return L_24;
+	}
+}
+// System.Void Shared.Helpers.Serializer::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Serializer__cctor_mD1C0F17B49FFF9CF40371D1562AB7B8CB4E36B4F (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientSetMetadataRequest_t1A1F337DD916FC73B25B69EAB9C9301E83C66E97_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m338CB467B0CC6B188669AABC73F73EFBF0856963_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&HeartbeatMessage_t6CDAAED185E34AF577ADA19A51FC797B0B7948F5_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerCredentialsRequest_tFB5578B02C10DA03E1D10B9D955C591EC6598F3C_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerGenerateNamedChannelResponse_t46B420630CEA5BC8E35250AA492099B501556230_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerUserInfoRequest_tA808F4A2FA6DBB590A2F477A585119343F64A239_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerWhisperHistoryResponse_t3C204ED03487299061687C278E0908A6DC50461B_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Type_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* V_0 = NULL;
+	{
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_0 = (Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1*)il2cpp_codegen_object_new(Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		Dictionary_2__ctor_m338CB467B0CC6B188669AABC73F73EFBF0856963(L_0, Dictionary_2__ctor_m338CB467B0CC6B188669AABC73F73EFBF0856963_RuntimeMethod_var);
+		V_0 = L_0;
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_1 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_2 = { reinterpret_cast<intptr_t> (ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(Type_t_il2cpp_TypeInfo_var);
+		Type_t* L_3;
+		L_3 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_2, NULL);
+		NullCheck(L_3);
+		String_t* L_4;
+		L_4 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_3);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_5 = { reinterpret_cast<intptr_t> (ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD_0_0_0_var) };
+		Type_t* L_6;
+		L_6 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_5, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_7 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_6);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_8;
+		L_8 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_6, L_7, NULL);
+		NullCheck(L_1);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_1, L_4, L_8, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_9 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_10 = { reinterpret_cast<intptr_t> (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84_0_0_0_var) };
+		Type_t* L_11;
+		L_11 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_10, NULL);
+		NullCheck(L_11);
+		String_t* L_12;
+		L_12 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_11);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_13 = { reinterpret_cast<intptr_t> (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84_0_0_0_var) };
+		Type_t* L_14;
+		L_14 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_13, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_15 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_14);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_16;
+		L_16 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_14, L_15, NULL);
+		NullCheck(L_9);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_9, L_12, L_16, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_17 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_18 = { reinterpret_cast<intptr_t> (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299_0_0_0_var) };
+		Type_t* L_19;
+		L_19 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_18, NULL);
+		NullCheck(L_19);
+		String_t* L_20;
+		L_20 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_19);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_21 = { reinterpret_cast<intptr_t> (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299_0_0_0_var) };
+		Type_t* L_22;
+		L_22 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_21, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_23 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_22);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_24;
+		L_24 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_22, L_23, NULL);
+		NullCheck(L_17);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_17, L_20, L_24, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_25 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_26 = { reinterpret_cast<intptr_t> (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228_0_0_0_var) };
+		Type_t* L_27;
+		L_27 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_26, NULL);
+		NullCheck(L_27);
+		String_t* L_28;
+		L_28 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_27);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_29 = { reinterpret_cast<intptr_t> (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228_0_0_0_var) };
+		Type_t* L_30;
+		L_30 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_29, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_31 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_30);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_32;
+		L_32 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_30, L_31, NULL);
+		NullCheck(L_25);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_25, L_28, L_32, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_33 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_34 = { reinterpret_cast<intptr_t> (ServerCredentialsRequest_tFB5578B02C10DA03E1D10B9D955C591EC6598F3C_0_0_0_var) };
+		Type_t* L_35;
+		L_35 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_34, NULL);
+		NullCheck(L_35);
+		String_t* L_36;
+		L_36 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_35);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_37 = { reinterpret_cast<intptr_t> (ServerCredentialsRequest_tFB5578B02C10DA03E1D10B9D955C591EC6598F3C_0_0_0_var) };
+		Type_t* L_38;
+		L_38 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_37, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_39 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_38);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_40;
+		L_40 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_38, L_39, NULL);
+		NullCheck(L_33);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_33, L_36, L_40, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_41 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_42 = { reinterpret_cast<intptr_t> (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A_0_0_0_var) };
+		Type_t* L_43;
+		L_43 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_42, NULL);
+		NullCheck(L_43);
+		String_t* L_44;
+		L_44 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_43);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_45 = { reinterpret_cast<intptr_t> (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A_0_0_0_var) };
+		Type_t* L_46;
+		L_46 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_45, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_47 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_46);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_48;
+		L_48 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_46, L_47, NULL);
+		NullCheck(L_41);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_41, L_44, L_48, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_49 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_50 = { reinterpret_cast<intptr_t> (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7_0_0_0_var) };
+		Type_t* L_51;
+		L_51 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_50, NULL);
+		NullCheck(L_51);
+		String_t* L_52;
+		L_52 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_51);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_53 = { reinterpret_cast<intptr_t> (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7_0_0_0_var) };
+		Type_t* L_54;
+		L_54 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_53, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_55 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_54);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_56;
+		L_56 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_54, L_55, NULL);
+		NullCheck(L_49);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_49, L_52, L_56, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_57 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_58 = { reinterpret_cast<intptr_t> (ServerGenerateNamedChannelResponse_t46B420630CEA5BC8E35250AA492099B501556230_0_0_0_var) };
+		Type_t* L_59;
+		L_59 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_58, NULL);
+		NullCheck(L_59);
+		String_t* L_60;
+		L_60 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_59);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_61 = { reinterpret_cast<intptr_t> (ServerGenerateNamedChannelResponse_t46B420630CEA5BC8E35250AA492099B501556230_0_0_0_var) };
+		Type_t* L_62;
+		L_62 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_61, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_63 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_62);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_64;
+		L_64 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_62, L_63, NULL);
+		NullCheck(L_57);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_57, L_60, L_64, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_65 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_66 = { reinterpret_cast<intptr_t> (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC_0_0_0_var) };
+		Type_t* L_67;
+		L_67 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_66, NULL);
+		NullCheck(L_67);
+		String_t* L_68;
+		L_68 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_67);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_69 = { reinterpret_cast<intptr_t> (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC_0_0_0_var) };
+		Type_t* L_70;
+		L_70 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_69, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_71 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_70);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_72;
+		L_72 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_70, L_71, NULL);
+		NullCheck(L_65);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_65, L_68, L_72, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_73 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_74 = { reinterpret_cast<intptr_t> (ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF_0_0_0_var) };
+		Type_t* L_75;
+		L_75 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_74, NULL);
+		NullCheck(L_75);
+		String_t* L_76;
+		L_76 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_75);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_77 = { reinterpret_cast<intptr_t> (ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF_0_0_0_var) };
+		Type_t* L_78;
+		L_78 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_77, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_79 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_78);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_80;
+		L_80 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_78, L_79, NULL);
+		NullCheck(L_73);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_73, L_76, L_80, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_81 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_82 = { reinterpret_cast<intptr_t> (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438_0_0_0_var) };
+		Type_t* L_83;
+		L_83 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_82, NULL);
+		NullCheck(L_83);
+		String_t* L_84;
+		L_84 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_83);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_85 = { reinterpret_cast<intptr_t> (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438_0_0_0_var) };
+		Type_t* L_86;
+		L_86 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_85, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_87 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_86);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_88;
+		L_88 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_86, L_87, NULL);
+		NullCheck(L_81);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_81, L_84, L_88, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_89 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_90 = { reinterpret_cast<intptr_t> (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4_0_0_0_var) };
+		Type_t* L_91;
+		L_91 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_90, NULL);
+		NullCheck(L_91);
+		String_t* L_92;
+		L_92 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_91);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_93 = { reinterpret_cast<intptr_t> (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4_0_0_0_var) };
+		Type_t* L_94;
+		L_94 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_93, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_95 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_94);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_96;
+		L_96 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_94, L_95, NULL);
+		NullCheck(L_89);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_89, L_92, L_96, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_97 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_98 = { reinterpret_cast<intptr_t> (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6_0_0_0_var) };
+		Type_t* L_99;
+		L_99 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_98, NULL);
+		NullCheck(L_99);
+		String_t* L_100;
+		L_100 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_99);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_101 = { reinterpret_cast<intptr_t> (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6_0_0_0_var) };
+		Type_t* L_102;
+		L_102 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_101, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_103 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_102);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_104;
+		L_104 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_102, L_103, NULL);
+		NullCheck(L_97);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_97, L_100, L_104, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_105 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_106 = { reinterpret_cast<intptr_t> (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B_0_0_0_var) };
+		Type_t* L_107;
+		L_107 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_106, NULL);
+		NullCheck(L_107);
+		String_t* L_108;
+		L_108 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_107);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_109 = { reinterpret_cast<intptr_t> (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B_0_0_0_var) };
+		Type_t* L_110;
+		L_110 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_109, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_111 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_110);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_112;
+		L_112 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_110, L_111, NULL);
+		NullCheck(L_105);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_105, L_108, L_112, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_113 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_114 = { reinterpret_cast<intptr_t> (ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6_0_0_0_var) };
+		Type_t* L_115;
+		L_115 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_114, NULL);
+		NullCheck(L_115);
+		String_t* L_116;
+		L_116 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_115);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_117 = { reinterpret_cast<intptr_t> (ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6_0_0_0_var) };
+		Type_t* L_118;
+		L_118 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_117, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_119 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_118);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_120;
+		L_120 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_118, L_119, NULL);
+		NullCheck(L_113);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_113, L_116, L_120, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_121 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_122 = { reinterpret_cast<intptr_t> (ServerUserInfoRequest_tA808F4A2FA6DBB590A2F477A585119343F64A239_0_0_0_var) };
+		Type_t* L_123;
+		L_123 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_122, NULL);
+		NullCheck(L_123);
+		String_t* L_124;
+		L_124 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_123);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_125 = { reinterpret_cast<intptr_t> (ServerUserInfoRequest_tA808F4A2FA6DBB590A2F477A585119343F64A239_0_0_0_var) };
+		Type_t* L_126;
+		L_126 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_125, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_127 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_126);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_128;
+		L_128 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_126, L_127, NULL);
+		NullCheck(L_121);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_121, L_124, L_128, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_129 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_130 = { reinterpret_cast<intptr_t> (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793_0_0_0_var) };
+		Type_t* L_131;
+		L_131 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_130, NULL);
+		NullCheck(L_131);
+		String_t* L_132;
+		L_132 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_131);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_133 = { reinterpret_cast<intptr_t> (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793_0_0_0_var) };
+		Type_t* L_134;
+		L_134 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_133, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_135 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_134);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_136;
+		L_136 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_134, L_135, NULL);
+		NullCheck(L_129);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_129, L_132, L_136, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_137 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_138 = { reinterpret_cast<intptr_t> (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B_0_0_0_var) };
+		Type_t* L_139;
+		L_139 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_138, NULL);
+		NullCheck(L_139);
+		String_t* L_140;
+		L_140 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_139);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_141 = { reinterpret_cast<intptr_t> (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B_0_0_0_var) };
+		Type_t* L_142;
+		L_142 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_141, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_143 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_142);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_144;
+		L_144 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_142, L_143, NULL);
+		NullCheck(L_137);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_137, L_140, L_144, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_145 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_146 = { reinterpret_cast<intptr_t> (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284_0_0_0_var) };
+		Type_t* L_147;
+		L_147 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_146, NULL);
+		NullCheck(L_147);
+		String_t* L_148;
+		L_148 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_147);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_149 = { reinterpret_cast<intptr_t> (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284_0_0_0_var) };
+		Type_t* L_150;
+		L_150 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_149, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_151 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_150);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_152;
+		L_152 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_150, L_151, NULL);
+		NullCheck(L_145);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_145, L_148, L_152, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_153 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_154 = { reinterpret_cast<intptr_t> (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70_0_0_0_var) };
+		Type_t* L_155;
+		L_155 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_154, NULL);
+		NullCheck(L_155);
+		String_t* L_156;
+		L_156 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_155);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_157 = { reinterpret_cast<intptr_t> (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70_0_0_0_var) };
+		Type_t* L_158;
+		L_158 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_157, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_159 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_158);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_160;
+		L_160 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_158, L_159, NULL);
+		NullCheck(L_153);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_153, L_156, L_160, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_161 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_162 = { reinterpret_cast<intptr_t> (ServerWhisperHistoryResponse_t3C204ED03487299061687C278E0908A6DC50461B_0_0_0_var) };
+		Type_t* L_163;
+		L_163 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_162, NULL);
+		NullCheck(L_163);
+		String_t* L_164;
+		L_164 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_163);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_165 = { reinterpret_cast<intptr_t> (ServerWhisperHistoryResponse_t3C204ED03487299061687C278E0908A6DC50461B_0_0_0_var) };
+		Type_t* L_166;
+		L_166 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_165, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_167 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_166);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_168;
+		L_168 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_166, L_167, NULL);
+		NullCheck(L_161);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_161, L_164, L_168, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_169 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_170 = { reinterpret_cast<intptr_t> (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92_0_0_0_var) };
+		Type_t* L_171;
+		L_171 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_170, NULL);
+		NullCheck(L_171);
+		String_t* L_172;
+		L_172 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_171);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_173 = { reinterpret_cast<intptr_t> (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92_0_0_0_var) };
+		Type_t* L_174;
+		L_174 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_173, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_175 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_174);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_176;
+		L_176 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_174, L_175, NULL);
+		NullCheck(L_169);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_169, L_172, L_176, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_177 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_178 = { reinterpret_cast<intptr_t> (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21_0_0_0_var) };
+		Type_t* L_179;
+		L_179 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_178, NULL);
+		NullCheck(L_179);
+		String_t* L_180;
+		L_180 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_179);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_181 = { reinterpret_cast<intptr_t> (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21_0_0_0_var) };
+		Type_t* L_182;
+		L_182 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_181, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_183 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_182);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_184;
+		L_184 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_182, L_183, NULL);
+		NullCheck(L_177);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_177, L_180, L_184, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_185 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_186 = { reinterpret_cast<intptr_t> (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48_0_0_0_var) };
+		Type_t* L_187;
+		L_187 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_186, NULL);
+		NullCheck(L_187);
+		String_t* L_188;
+		L_188 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_187);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_189 = { reinterpret_cast<intptr_t> (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48_0_0_0_var) };
+		Type_t* L_190;
+		L_190 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_189, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_191 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_190);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_192;
+		L_192 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_190, L_191, NULL);
+		NullCheck(L_185);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_185, L_188, L_192, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_193 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_194 = { reinterpret_cast<intptr_t> (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F_0_0_0_var) };
+		Type_t* L_195;
+		L_195 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_194, NULL);
+		NullCheck(L_195);
+		String_t* L_196;
+		L_196 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_195);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_197 = { reinterpret_cast<intptr_t> (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F_0_0_0_var) };
+		Type_t* L_198;
+		L_198 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_197, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_199 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_198);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_200;
+		L_200 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_198, L_199, NULL);
+		NullCheck(L_193);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_193, L_196, L_200, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_201 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_202 = { reinterpret_cast<intptr_t> (ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE_0_0_0_var) };
+		Type_t* L_203;
+		L_203 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_202, NULL);
+		NullCheck(L_203);
+		String_t* L_204;
+		L_204 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_203);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_205 = { reinterpret_cast<intptr_t> (ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE_0_0_0_var) };
+		Type_t* L_206;
+		L_206 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_205, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_207 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_206);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_208;
+		L_208 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_206, L_207, NULL);
+		NullCheck(L_201);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_201, L_204, L_208, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_209 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_210 = { reinterpret_cast<intptr_t> (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D_0_0_0_var) };
+		Type_t* L_211;
+		L_211 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_210, NULL);
+		NullCheck(L_211);
+		String_t* L_212;
+		L_212 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_211);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_213 = { reinterpret_cast<intptr_t> (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D_0_0_0_var) };
+		Type_t* L_214;
+		L_214 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_213, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_215 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_214);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_216;
+		L_216 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_214, L_215, NULL);
+		NullCheck(L_209);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_209, L_212, L_216, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_217 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_218 = { reinterpret_cast<intptr_t> (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A_0_0_0_var) };
+		Type_t* L_219;
+		L_219 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_218, NULL);
+		NullCheck(L_219);
+		String_t* L_220;
+		L_220 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_219);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_221 = { reinterpret_cast<intptr_t> (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A_0_0_0_var) };
+		Type_t* L_222;
+		L_222 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_221, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_223 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_222);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_224;
+		L_224 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_222, L_223, NULL);
+		NullCheck(L_217);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_217, L_220, L_224, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_225 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_226 = { reinterpret_cast<intptr_t> (ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B_0_0_0_var) };
+		Type_t* L_227;
+		L_227 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_226, NULL);
+		NullCheck(L_227);
+		String_t* L_228;
+		L_228 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_227);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_229 = { reinterpret_cast<intptr_t> (ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B_0_0_0_var) };
+		Type_t* L_230;
+		L_230 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_229, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_231 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_230);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_232;
+		L_232 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_230, L_231, NULL);
+		NullCheck(L_225);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_225, L_228, L_232, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_233 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_234 = { reinterpret_cast<intptr_t> (ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447_0_0_0_var) };
+		Type_t* L_235;
+		L_235 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_234, NULL);
+		NullCheck(L_235);
+		String_t* L_236;
+		L_236 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_235);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_237 = { reinterpret_cast<intptr_t> (ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447_0_0_0_var) };
+		Type_t* L_238;
+		L_238 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_237, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_239 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_238);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_240;
+		L_240 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_238, L_239, NULL);
+		NullCheck(L_233);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_233, L_236, L_240, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_241 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_242 = { reinterpret_cast<intptr_t> (ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880_0_0_0_var) };
+		Type_t* L_243;
+		L_243 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_242, NULL);
+		NullCheck(L_243);
+		String_t* L_244;
+		L_244 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_243);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_245 = { reinterpret_cast<intptr_t> (ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880_0_0_0_var) };
+		Type_t* L_246;
+		L_246 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_245, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_247 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_246);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_248;
+		L_248 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_246, L_247, NULL);
+		NullCheck(L_241);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_241, L_244, L_248, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_249 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_250 = { reinterpret_cast<intptr_t> (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE_0_0_0_var) };
+		Type_t* L_251;
+		L_251 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_250, NULL);
+		NullCheck(L_251);
+		String_t* L_252;
+		L_252 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_251);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_253 = { reinterpret_cast<intptr_t> (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE_0_0_0_var) };
+		Type_t* L_254;
+		L_254 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_253, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_255 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_254);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_256;
+		L_256 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_254, L_255, NULL);
+		NullCheck(L_249);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_249, L_252, L_256, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_257 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_258 = { reinterpret_cast<intptr_t> (ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD_0_0_0_var) };
+		Type_t* L_259;
+		L_259 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_258, NULL);
+		NullCheck(L_259);
+		String_t* L_260;
+		L_260 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_259);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_261 = { reinterpret_cast<intptr_t> (ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD_0_0_0_var) };
+		Type_t* L_262;
+		L_262 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_261, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_263 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_262);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_264;
+		L_264 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_262, L_263, NULL);
+		NullCheck(L_257);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_257, L_260, L_264, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_265 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_266 = { reinterpret_cast<intptr_t> (ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098_0_0_0_var) };
+		Type_t* L_267;
+		L_267 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_266, NULL);
+		NullCheck(L_267);
+		String_t* L_268;
+		L_268 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_267);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_269 = { reinterpret_cast<intptr_t> (ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098_0_0_0_var) };
+		Type_t* L_270;
+		L_270 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_269, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_271 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_270);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_272;
+		L_272 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_270, L_271, NULL);
+		NullCheck(L_265);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_265, L_268, L_272, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_273 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_274 = { reinterpret_cast<intptr_t> (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7_0_0_0_var) };
+		Type_t* L_275;
+		L_275 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_274, NULL);
+		NullCheck(L_275);
+		String_t* L_276;
+		L_276 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_275);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_277 = { reinterpret_cast<intptr_t> (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7_0_0_0_var) };
+		Type_t* L_278;
+		L_278 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_277, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_279 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_278);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_280;
+		L_280 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_278, L_279, NULL);
+		NullCheck(L_273);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_273, L_276, L_280, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_281 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_282 = { reinterpret_cast<intptr_t> (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A_0_0_0_var) };
+		Type_t* L_283;
+		L_283 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_282, NULL);
+		NullCheck(L_283);
+		String_t* L_284;
+		L_284 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_283);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_285 = { reinterpret_cast<intptr_t> (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A_0_0_0_var) };
+		Type_t* L_286;
+		L_286 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_285, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_287 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_286);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_288;
+		L_288 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_286, L_287, NULL);
+		NullCheck(L_281);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_281, L_284, L_288, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_289 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_290 = { reinterpret_cast<intptr_t> (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0_0_0_0_var) };
+		Type_t* L_291;
+		L_291 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_290, NULL);
+		NullCheck(L_291);
+		String_t* L_292;
+		L_292 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_291);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_293 = { reinterpret_cast<intptr_t> (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0_0_0_0_var) };
+		Type_t* L_294;
+		L_294 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_293, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_295 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_294);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_296;
+		L_296 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_294, L_295, NULL);
+		NullCheck(L_289);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_289, L_292, L_296, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_297 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_298 = { reinterpret_cast<intptr_t> (ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740_0_0_0_var) };
+		Type_t* L_299;
+		L_299 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_298, NULL);
+		NullCheck(L_299);
+		String_t* L_300;
+		L_300 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_299);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_301 = { reinterpret_cast<intptr_t> (ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740_0_0_0_var) };
+		Type_t* L_302;
+		L_302 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_301, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_303 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_302);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_304;
+		L_304 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_302, L_303, NULL);
+		NullCheck(L_297);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_297, L_300, L_304, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_305 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_306 = { reinterpret_cast<intptr_t> (HeartbeatMessage_t6CDAAED185E34AF577ADA19A51FC797B0B7948F5_0_0_0_var) };
+		Type_t* L_307;
+		L_307 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_306, NULL);
+		NullCheck(L_307);
+		String_t* L_308;
+		L_308 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_307);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_309 = { reinterpret_cast<intptr_t> (HeartbeatMessage_t6CDAAED185E34AF577ADA19A51FC797B0B7948F5_0_0_0_var) };
+		Type_t* L_310;
+		L_310 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_309, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_311 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_310);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_312;
+		L_312 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_310, L_311, NULL);
+		NullCheck(L_305);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_305, L_308, L_312, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_313 = V_0;
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_314 = { reinterpret_cast<intptr_t> (ClientSetMetadataRequest_t1A1F337DD916FC73B25B69EAB9C9301E83C66E97_0_0_0_var) };
+		Type_t* L_315;
+		L_315 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_314, NULL);
+		NullCheck(L_315);
+		String_t* L_316;
+		L_316 = VirtualFuncInvoker0< String_t* >::Invoke(27 /* System.String System.Type::get_FullName() */, L_315);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_317 = { reinterpret_cast<intptr_t> (ClientSetMetadataRequest_t1A1F337DD916FC73B25B69EAB9C9301E83C66E97_0_0_0_var) };
+		Type_t* L_318;
+		L_318 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_317, NULL);
+		TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* L_319 = (TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB*)SZArrayNew(TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB_il2cpp_TypeInfo_var, (uint32_t)0);
+		NullCheck(L_318);
+		ConstructorInfo_t1B5967EE7E5554272F79F8880183C70AD240EEEB* L_320;
+		L_320 = Type_GetConstructor_m7F0E5E1A61477DE81B35AE780C21FA6830124554(L_318, L_319, NULL);
+		NullCheck(L_313);
+		Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759(L_313, L_316, L_320, Dictionary_2_Add_m2A51B8F3820C0C7009D3B3F9E2D2D0CF26846759_RuntimeMethod_var);
+		Dictionary_2_tBD6D1D487C6FC31F702BDABF7608B427F81F51F1* L_321 = V_0;
+		((Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_StaticFields*)il2cpp_codegen_static_fields_for(Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_il2cpp_TypeInfo_var))->____messageConstructors_0 = L_321;
+		Il2CppCodeGenWriteBarrier((void**)(&((Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_StaticFields*)il2cpp_codegen_static_fields_for(Serializer_tB125812991AA3C2323EAA5C589C03392AAC73012_il2cpp_TypeInfo_var))->____messageConstructors_0), (void*)L_321);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Extensions.BinaryReaderExtensions::ReadString(System.IO.BinaryReader,System.Text.Encoding)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0 (BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___self0, Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___encoding1, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___self0;
+		NullCheck(L_0);
+		int32_t L_1;
+		L_1 = VirtualFuncInvoker0< int32_t >::Invoke(15 /* System.Int32 System.IO.BinaryReader::ReadInt32() */, L_0);
+		V_0 = L_1;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_2 = ___encoding1;
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_3 = ___self0;
+		int32_t L_4 = V_0;
+		NullCheck(L_3);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_5;
+		L_5 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, int32_t >::Invoke(25 /* System.Byte[] System.IO.BinaryReader::ReadBytes(System.Int32) */, L_3, L_4);
+		NullCheck(L_2);
+		String_t* L_6;
+		L_6 = VirtualFuncInvoker1< String_t*, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(36 /* System.String System.Text.Encoding::GetString(System.Byte[]) */, L_2, L_5);
+		return L_6;
+	}
+}
+// System.Version Shared.Extensions.BinaryReaderExtensions::ReadVersion(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* BinaryReaderExtensions_ReadVersion_m046694328850802AC7BC6D058AEB6B7082E8B273 (BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___self0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___self0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_3 = (Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7*)il2cpp_codegen_object_new(Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7_il2cpp_TypeInfo_var);
+		NullCheck(L_3);
+		Version__ctor_m52D06833AE6481C0A9B72085BDC4D09A723CEF7F(L_3, L_2, NULL);
+		return L_3;
+	}
+}
+// System.Guid Shared.Extensions.BinaryReaderExtensions::ReadGuid(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Guid_t BinaryReaderExtensions_ReadGuid_m279BF5C77D2FCFA274DBB840E76E205E38E80842 (BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___self0, const RuntimeMethod* method) 
+{
+	{
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___self0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		Guid_t L_3;
+		L_3 = Guid_Parse_mC068B0047F86921D817F600C75C6EBFE15A461D0(L_2, NULL);
+		return L_3;
+	}
+}
+// System.DateTime Shared.Extensions.BinaryReaderExtensions::ReadDateTime(System.IO.BinaryReader)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D BinaryReaderExtensions_ReadDateTime_m0ECD65434537D0DB30BDA081A5954EFD18982311 (BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* ___self0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6A03051D9DA95870835CC7F38352805228F97DC0);
+		s_Il2CppMethodInitialized = true;
+	}
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	try
+	{// begin try (depth: 1)
+		BinaryReader_t9A6D85F0FE9AE4EBB5E8D66997DFD1D84939E158* L_0 = ___self0;
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_1;
+		L_1 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		String_t* L_2;
+		L_2 = BinaryReaderExtensions_ReadString_m3517B3BD35FB0BF8D0CD3564EB7F5E9134BDA6A0(L_0, L_1, NULL);
+		il2cpp_codegen_runtime_class_init_inline(CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0_il2cpp_TypeInfo_var);
+		CultureInfo_t9BA817D41AD55AC8BD07480DD8AC22F8FFA378E0* L_3;
+		L_3 = CultureInfo_get_InvariantCulture_mD1E96DC845E34B10F78CB744B0CB5D7D63CEB1E6(NULL);
+		il2cpp_codegen_runtime_class_init_inline(DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var);
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_4;
+		L_4 = DateTime_ParseExact_mF80363C5D1BCDC159D3BB564B6F84B8496421914(L_2, _stringLiteral6A03051D9DA95870835CC7F38352805228F97DC0, L_3, NULL);
+		V_0 = L_4;
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_5;
+		L_5 = DateTime_ToUniversalTime_m52CA1EAD0BE0A357BCACC38747ECA4A8810155A9((&V_0), NULL);
+		V_0 = L_5;
+		goto IL_002e;
+	}// end try (depth: 1)
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_0025;
+		}
+		throw e;
+	}
+
+CATCH_0025:
+	{// begin catch(System.Exception)
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var)));
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_6 = ((DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_StaticFields*)il2cpp_codegen_static_fields_for(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D_il2cpp_TypeInfo_var))))->___MaxValue_33;
+		V_0 = L_6;
+		IL2CPP_POP_ACTIVE_EXCEPTION();
+		goto IL_002e;
+	}// end catch (depth: 1)
+
+IL_002e:
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_7 = V_0;
+		return L_7;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Shared.Extensions.BinaryWriterExtensions::Write(System.IO.BinaryWriter,System.String,System.Text.Encoding)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E (BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___self0, String_t* ___data1, Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* ___encoding2, const RuntimeMethod* method) 
+{
+	ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* V_0 = NULL;
+	{
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_0 = ___encoding2;
+		String_t* L_1 = ___data1;
+		NullCheck(L_0);
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_2;
+		L_2 = VirtualFuncInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031*, String_t* >::Invoke(19 /* System.Byte[] System.Text.Encoding::GetBytes(System.String) */, L_0, L_1);
+		V_0 = L_2;
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_3 = ___self0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_4 = V_0;
+		NullCheck(L_4);
+		NullCheck(L_3);
+		VirtualActionInvoker1< int32_t >::Invoke(16 /* System.Void System.IO.BinaryWriter::Write(System.Int32) */, L_3, ((int32_t)(((RuntimeArray*)L_4)->max_length)));
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_5 = ___self0;
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_6 = V_0;
+		NullCheck(L_5);
+		VirtualActionInvoker1< ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* >::Invoke(9 /* System.Void System.IO.BinaryWriter::Write(System.Byte[]) */, L_5, L_6);
+		return;
+	}
+}
+// System.Void Shared.Extensions.BinaryWriterExtensions::Write(System.IO.BinaryWriter,System.Version)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BinaryWriterExtensions_Write_m29D6D6C04D4F1B7E5A900DC1719F4CD165EDECCB (BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___self0, Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* ___version1, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___self0;
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_1 = ___version1;
+		NullCheck(L_1);
+		String_t* L_2;
+		L_2 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, L_1);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_3;
+		L_3 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_0, L_2, L_3, NULL);
+		return;
+	}
+}
+// System.Void Shared.Extensions.BinaryWriterExtensions::Write(System.IO.BinaryWriter,System.Guid)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BinaryWriterExtensions_Write_mAE0A98D92B3FC7BF9E6CDD619EB84D85CABE6D59 (BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___self0, Guid_t ___id1, const RuntimeMethod* method) 
+{
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___self0;
+		String_t* L_1;
+		L_1 = Guid_ToString_m2BFFD5FA726E03FA707AAFCCF065896C46D5290C((&___id1), NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_2;
+		L_2 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_0, L_1, L_2, NULL);
+		return;
+	}
+}
+// System.Void Shared.Extensions.BinaryWriterExtensions::Write(System.IO.BinaryWriter,System.DateTime)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void BinaryWriterExtensions_Write_m2B7C6587C410CFB5CD5C16C4F0BDD1695F553E48 (BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* ___self0, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___time1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral6A03051D9DA95870835CC7F38352805228F97DC0);
+		s_Il2CppMethodInitialized = true;
+	}
+	DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		BinaryWriter_tFB94D67EDFA3F6A34744A163BDABE287FDF2ED1E* L_0 = ___self0;
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_1;
+		L_1 = DateTime_ToUniversalTime_m52CA1EAD0BE0A357BCACC38747ECA4A8810155A9((&___time1), NULL);
+		V_0 = L_1;
+		String_t* L_2;
+		L_2 = DateTime_ToString_m6963A84785C320DA776C9FCFFEDAF26C8F1A8D78((&V_0), _stringLiteral6A03051D9DA95870835CC7F38352805228F97DC0, NULL);
+		Encoding_t65CDEF28CF20A7B8C92E85A4E808920C2465F095* L_3;
+		L_3 = Encoding_get_UTF8_m9FA98A53CE96FD6D02982625C5246DD36C1235C9(NULL);
+		BinaryWriterExtensions_Write_m19A61D29F56076BB900843D2D9F3B4C913C8503E(L_0, L_2, L_3, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.String Shared.Extensions.ExceptionExtensions::InnerMostMessage(System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* ExceptionExtensions_InnerMostMessage_m4262AB7F59384373E0DE68ACEB5EA0BD142ACCEC (Exception_t* ___e0, const RuntimeMethod* method) 
+{
+	{
+		Exception_t* L_0 = ___e0;
+		NullCheck(L_0);
+		Exception_t* L_1;
+		L_1 = Exception_get_InnerException_m0C1BDB339C786BA4DA7D2C1AD214571CFBBB1410_inline(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0014;
+		}
+	}
+	{
+		Exception_t* L_2 = ___e0;
+		NullCheck(L_2);
+		Exception_t* L_3;
+		L_3 = Exception_get_InnerException_m0C1BDB339C786BA4DA7D2C1AD214571CFBBB1410_inline(L_2, NULL);
+		String_t* L_4;
+		L_4 = ExceptionExtensions_InnerMostMessage_m4262AB7F59384373E0DE68ACEB5EA0BD142ACCEC(L_3, NULL);
+		return L_4;
+	}
+
+IL_0014:
+	{
+		Exception_t* L_5 = ___e0;
+		NullCheck(L_5);
+		String_t* L_6;
+		L_6 = VirtualFuncInvoker0< String_t* >::Invoke(5 /* System.String System.Exception::get_Message() */, L_5);
+		return L_6;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* TcpClient_get_Client_m38B7DCD73EB42C6BBE6340B5E4C0A8432C1140C0_inline (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* __this, const RuntimeMethod* method) 
+{
+	{
+		Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* L_0 = __this->___m_ClientSocket_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool Socket_get_Connected_m6E61ADEB0124FB8D46AC1EDFDC268D3C9F7869C5_inline (Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___is_connected_30;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void TcpClient_set_Client_m145E6A35F13B52AF10DE077FD19DE79A622E5F5C_inline (TcpClient_t753B702EE06B59897564F75CEBFB6C8AFF10BD58* __this, Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* ___value0, const RuntimeMethod* method) 
+{
+	{
+		Socket_t1F49472CDA22B581C29A258225ABF3ADA9DED67E* L_0 = ___value0;
+		__this->___m_ClientSocket_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___m_ClientSocket_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ClientToken_get_Key_mE83074A8B5C1F86C3E67673571633B231E8352C5_inline (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___U3CKeyU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ClientToken_get_Iv_m70EE28B7575177F1FFAF2AB704BB5AA9996B6943_inline (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___U3CIvU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ClientToken_get_IsRateLimited_mE70F319F4D2E3A7760C70DC53DABFFD1D18D3B73_inline (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsRateLimitedU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ClientToken_get_LimitAtRate_m45CC3871011AE69A27C387995054E82F02A9EE6C_inline (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___U3CLimitAtRateU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ClientToken_get_RateLimitIntervalInMs_m5E2793AC5836CD942A4416892A55898A3595737B_inline (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___U3CRateLimitIntervalInMsU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3* Console_get_Error_m0132A8360914E80AD6EEF7A353BC1C75A29AE4BF_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Console_t5EDF9498D011BD48287171978EDBBA6964829C3E_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(Console_t5EDF9498D011BD48287171978EDBBA6964829C3E_il2cpp_TypeInfo_var);
+		TextWriter_tA9E5461506CF806E17B6BBBF2119359DEDA3F0F3* L_0 = ((Console_t5EDF9498D011BD48287171978EDBBA6964829C3E_StaticFields*)il2cpp_codegen_static_fields_for(Console_t5EDF9498D011BD48287171978EDBBA6964829C3E_il2cpp_TypeInfo_var))->___stderr_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientToken_set_IsRateLimited_mF31C358BCBDBA94883541C222A9334955877988B_inline (ClientToken_t8C7BC6644CFBEB61FBC2D2D7FF36E552897C8124* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsRateLimitedU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ChannelInfo_get_Id_m0FB2DECEED3E1ECE1BAB2A5CF855CDA09F6509D1_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ChannelInfo_get_Name_mF162BE6E5543CA8B5001E0BAAA336F4F24702E95_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CNameU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ChannelInfo_get_IsDefault_mCF022591B257BCA7E88B8906CBAC075291EDDA1B_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsDefaultU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ChannelInfo_get_IsMember_m5D19FEE8B13087380998975D15FDF254EFCDAC86_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsMemberU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* ChannelInfo_get_Members_mD0740822A46FF829DFAFEB5C9D261DB1366FA652_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_0 = __this->___U3CMembersU3Ek__BackingField_6;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* MessageBase_get_ApiVersion_mD78C956040AE21885A198832755F1AC266A9C3E1_inline (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, const RuntimeMethod* method) 
+{
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_0 = __this->___U3CApiVersionU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Version_get_Major_m1F782BA72C64627627ADC2090C147CF887CE7795_inline (Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____Major_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Version_get_Minor_m5EEC53977DFD0A9D8F3276DA2532E8DC1644F80E_inline (Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____Minor_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ChannelInfo_get_IsSilenced_m05466334FB3867945429F1B26F8349C05D2B3811_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsSilencedU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ChannelInfo_set_Id_m77556E976EE4A2EBFA3B7A703506C36B41AB9AAB_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CIdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ChannelInfo_set_Name_m002EB4443BBB03ABA68A950FE566F58FAF879215_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CNameU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ChannelInfo_set_IsDefault_mCB940B5A025AA671AC33C8AC23660AC41B5FEBDF_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsDefaultU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ChannelInfo_set_IsMember_mADE08C6F73F632D9E313C2F030990E7538D73EB6_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsMemberU3Ek__BackingField_4 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ChannelInfo_set_IsSilenced_m16B29B83C08D293CD614D33EA4C550399FD2D4A9_inline (ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsSilencedU3Ek__BackingField_5 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* UserInfo_get_Name_m374BE2B99588DE9F7ACAB3D8AA9D03FF9EE908B7_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CNameU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* UserInfo_get_DisplayId_m6C78FCD0CB50F62C4AFB043A0C8FD419153F4DA6_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CDisplayIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UserInfo_get_UserType_m5E8F70F2F02DC061FE01C8A7698A367D76B5510E_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___U3CUserTypeU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* UserInfo_get_Metadata_m526374F2BCA2C8C1D00FE38183BEE0B47860126A_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_0 = __this->___U3CMetadataU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* MetadataEntry_get_Key_mDB677ABE819EB16C8EE171E00E2F6FCA204AF498_inline (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CKeyU3Ek__BackingField_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* MetadataEntry_get_Value_m3F469AFB521823882645D9D33DA396B413878133_inline (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CValueU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UserInfo_set_Id_m3DF75BBEE27E6D8782DE544C9F740F2A9727DBDB_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CIdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UserInfo_set_Name_m3CFFB570B5D9593C43EBA51FC69F69174C44BE0D_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CNameU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CNameU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UserInfo_set_DisplayId_m09B9B558C57515A29655ED3BF11EC6A9CBE24949_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CDisplayIdU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDisplayIdU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void UserInfo_set_UserType_m70F2E6066670E2ADDEF5B69EE657C236052E76F1_inline (UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___value0;
+		__this->___U3CUserTypeU3Ek__BackingField_4 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MetadataEntry_set_Key_m5D276C1CA6FC000A0CC807D8DCE92B40C5ED3027_inline (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CKeyU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CKeyU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MetadataEntry_set_Value_m5D6CC9E8A98C4C93AC530ACDD2689F4C1AF95662_inline (MetadataEntry_t6099FA7CCA4E850B5459F188F819D3BF207D248B* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CValueU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CValueU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MessageBase_set_ApiVersion_m6ECF70F6C6A0D57DEE9DA68672E38F6B6AD994AE_inline (MessageBase_tCB70B6BAF3DABD3E8CD8D3C1BD15C5F6F6045B7E* __this, Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* ___value0, const RuntimeMethod* method) 
+{
+	{
+		Version_tE426DB5655D0F22920AE16A2AA9AB7781B8255A7* L_0 = ___value0;
+		__this->___U3CApiVersionU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CApiVersionU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void MessageContainer_set_Payload_mDC0B536CC444D7B1DE686D206B2A0CF253E55F8B_inline (MessageContainer_tD59BFAA33C30A20B40E7D81DD7524CED54448CD5* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CPayloadU3Ek__BackingField_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CPayloadU3Ek__BackingField_0), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ServerAck_get_MessageId_m47A008F55BC39E9D9BF39556B15F2D74C6BEFE17_inline (ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CMessageIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerAck_set_MessageId_mD7F00DA63B7CB824BEC9F3F1412CC6515C0FB195_inline (ServerAck_tB884D7B7353E98F9C41BA21DA2E50720D4DBF3AD* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CMessageIdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerChannelHistoryResponse_get_ChannelName_mAE4EAD0A74A3229E74DE151E8E3DCE098B878AEB_inline (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* ServerChannelHistoryResponse_get_ChatMessages_m0E07E4D17EBFFB0CBAAC8D6D3C3DFEC1993018AC_inline (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t8DA942F65C62914CA1740B0902D12FF382E68503* L_0 = __this->___U3CChatMessagesU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChannelHistoryResponse_set_ChannelName_m79260B46BBA8166BB7DE5F7FCF7C5A9DC43560A1_inline (ServerChannelHistoryResponse_t5A1C399834B36499EC523D089DB5F204AF253A84* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerChannelInfoResponse_get_ChannelName_m7A07C18D03406EA99E6E7592E47E0A748FD28B2C_inline (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* ServerChannelInfoResponse_get_Users_m113FE9E69865EF8D35F7367D30EB59A0EA0E4E04_inline (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t87BD929EEF7CB794591664D5EAD70204976BCA5F* L_0 = __this->___U3CUsersU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ServerChannelInfoResponse_get_Page_m3E80EAEECBE5AF427434032F45F6219A66E880FA_inline (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___U3CPageU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChannelInfoResponse_set_ChannelName_mF2C581C297BE55100691A98CB46F9A9B5EC02A33_inline (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChannelInfoResponse_set_Page_m3F942C6E41A07B75FF56FF95F0DFB20722D58694_inline (ServerChannelInfoResponse_tD5F27F07F189F84B501EE177FB70DE9E4BBE2299* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___value0;
+		__this->___U3CPageU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerChatMessage_get_ChannelName_m79C338376543C1D4CE5CD51F7A5C32798019CBDF_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerChatMessage_get_Content_m8BF03BBB99F5D5AF9161225CF6B8142F29F03AAE_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CContentU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ServerChatMessage_get_ApplicationId_mF587ED44919D6221BDCB0BCF662138979850FF29_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CApplicationIdU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ServerChatMessage_get_SentAt_mAE3209D0445FF8FD9C5F160008F89572AB8094B3_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = __this->___U3CSentAtU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ServerChatMessage_get_FromUser_m64903F0C4BFF74448522390E734BFE4962225752_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) 
+{
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_0 = __this->___U3CFromUserU3Ek__BackingField_6;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ServerChatMessage_get_MessageId_m1A8EB7A56C2B32FA3BEB6CACBF563C715AE8600B_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CMessageIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChatMessage_set_ApplicationId_mE5F761DCC8518CAFF43D43200F3C0E6F71B6B864_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CApplicationIdU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChatMessage_set_SentAt_mB397231AFE720302020061ED2891C54910E2FC1F_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___value0, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = ___value0;
+		__this->___U3CSentAtU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChatMessage_set_ChannelName_mD47BC7974FD8F3F512F8803725C6CF7C71630899_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChatMessage_set_Content_m122D422C2ED4A19EB1B4583F4DE440616E75DDD0_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CContentU3Ek__BackingField_5 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CContentU3Ek__BackingField_5), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChatMessage_set_FromUser_mBC419C5C385C61F5F665869F9998DCBADA93097F_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ___value0, const RuntimeMethod* method) 
+{
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_0 = ___value0;
+		__this->___U3CFromUserU3Ek__BackingField_6 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CFromUserU3Ek__BackingField_6), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerChatMessage_set_MessageId_m2C1B98E3C883AB7B481B5BF48535895E779B8338_inline (ServerChatMessage_tA1927A7399A98B3107AD03086363AFBD27BB8228* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CMessageIdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerDeleteChannelResponse_get_Success_mB45F92039D1FF8EEFED88DBA9747EDC56FB2C57C_inline (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CSuccessU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerDeleteChannelResponse_get_Reason_m4AEA2089A5D187A075ECA65BE83F0F71FFA73000_inline (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerDeleteChannelResponse_set_Success_m2E061B4330B0967475F450B8479F62695D6FB227_inline (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CSuccessU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerDeleteChannelResponse_set_Reason_mF1F4FD49D88BC650B8CB168F756012652EB4A8FA_inline (ServerDeleteChannelResponse_t25CB3D3E32D2A7BF6073C14BFA1C4DF6E242006A* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerGenerateChannelResponse_get_Success_m33EF2CAC3D3A3F3FE2FA34F90FA8986701599F53_inline (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CSuccessU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerGenerateChannelResponse_get_Reason_m94D4CA761426F2FBCE3FB4D882F109628E11FF1B_inline (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ServerGenerateChannelResponse_get_ChannelInfo_mB2E34FCA9842C377AB615CABD256AD35E1B205BA_inline (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, const RuntimeMethod* method) 
+{
+	{
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_0 = __this->___U3CChannelInfoU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerGenerateChannelResponse_set_Success_mB33158468D4222E17CEB9108EAED000CA5FBFB69_inline (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CSuccessU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerGenerateChannelResponse_set_Reason_m90158FDDA17EDE6B57110EC4723CFBA864BF332B_inline (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerGenerateChannelResponse_set_ChannelInfo_m3A50CEFDC52B05540CAE630598BBF160788B972F_inline (ServerGenerateChannelResponse_tEB5019274177FFC6E97F7DD404A0C4DCFCAE6EC7* __this, ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ___value0, const RuntimeMethod* method) 
+{
+	{
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_0 = ___value0;
+		__this->___U3CChannelInfoU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelInfoU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerGoodbye_set_AllowAutoReconnect_mC69F32F1C87102C4700797783E4B7D05A659BB20_inline (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CAllowAutoReconnectU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerGoodbye_set_Reason_m8AAE1B7D0129BB44982495F345342463229DC1DB_inline (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerGoodbye_get_AllowAutoReconnect_m5C6E0944B9895728E19AA514BFE57D94C7F97475_inline (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CAllowAutoReconnectU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerGoodbye_get_Reason_mAF7166FE635E202CC7E55E482743FAA3F4079D80_inline (ServerGoodbye_t3744383360D78A7DEA98E4F0B006B4FA72B8ABFC* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerHello_set_PublicKeyXml_m46890DA4916E8E84500D0677C61D8AAB819F8414_inline (ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CPublicKeyXmlU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CPublicKeyXmlU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerHello_get_PublicKeyXml_m277A37DC5A5CDB3A47016E727889257EC53B1DF1_inline (ServerHello_t0092E49A858B8AA4679D8E68120CA2D6A4872DCF* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CPublicKeyXmlU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerJoinChannelResponse_get_Success_m789FF56553A2E743D2AE35BB250E96CD2F6CB035_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CSuccessU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerJoinChannelResponse_get_Reason_m8E867345F32506E0C6C9B5EF476C5045F91AEB44_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ServerJoinChannelResponse_get_ChannelInfo_m0F6BFE8C05B7550F3EB816A237F821D46C5F97D4_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, const RuntimeMethod* method) 
+{
+	{
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_0 = __this->___U3CChannelInfoU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerJoinChannelResponse_get_IsSilenced_m6C908DF324277B6D8DF4F45C37078CBD32E208E4_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsSilencedU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_set_Success_m7EBFE99B02DEB46FE68BBBC63B28199A57B3E790_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CSuccessU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_set_Reason_mA6AEBB31D4109462DFB0BE9E77A727041C9F656B_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_set_ChannelInfo_m2B2351CE06BD315DBA2EA096348D793816C94BB5_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* ___value0, const RuntimeMethod* method) 
+{
+	{
+		ChannelInfo_t33FCC348931D1F98E8EF3BC2CCE501F1F6B3405D* L_0 = ___value0;
+		__this->___U3CChannelInfoU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelInfoU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerJoinChannelResponse_set_IsSilenced_mFD39F350E90716989DFC6D068B93CF7BB1F6F902_inline (ServerJoinChannelResponse_t1B30588C3363C2C367C7169D818EF8320A6E6438* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsSilencedU3Ek__BackingField_4 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerLeaveChannelResponse_get_Success_m780239A7B4861DA816714190322C251D813882A3_inline (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CSuccessU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerLeaveChannelResponse_get_Reason_m7AE5F48602EDD6A7EBB8EBCF18E25329563619DD_inline (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerLeaveChannelResponse_get_ChannelName_m226DC5BB41157B4D805609ED2FF139BD66CBE8E9_inline (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerLeaveChannelResponse_set_Success_mAEDF6FED0B7DAB8217213461477A7341B472CE9A_inline (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CSuccessU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerLeaveChannelResponse_set_Reason_m88A8247449C974171B79B78A56804B44B523F63E_inline (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerLeaveChannelResponse_set_ChannelName_m86075AE5B4623285F8CD49234812CDCCE7B1B9AE_inline (ServerLeaveChannelResponse_t238038E2221014075B889A067865F978523DBEE4* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerSetUsernameResponse_get_Success_m990AE206B11CCB1DA172ACCFDB75D8297E390F0D_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CSuccessU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerSetUsernameResponse_get_Reason_m8A824427CAD3C87C585F3276E6935BC74A6DEB1E_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerSetUsernameResponse_get_Username_m909CCDBEDB05DCE93B73BA8BAB75921468C6C6F6_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUsernameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerSetUsernameResponse_get_DisplayId_m02DE178506215B960F88A29815D4D5E81C709F48_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CDisplayIdU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_set_Success_m711B4EB8B5C7366418608CF41144313407DB257B_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CSuccessU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_set_Reason_mA065C9E13E090A964C2B2CF0C701F02A68227178_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_set_Username_mF24E2AEA77A86FE08321D9198189B13EFDD0B649_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUsernameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUsernameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerSetUsernameResponse_set_DisplayId_m5DFBBFBC277EC99BFC83C6C0F9E3A6A7C3B73DA0_inline (ServerSetUsernameResponse_t8D24046C16EAECD2196BA37D57BF1A4498E2A3D6* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CDisplayIdU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDisplayIdU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserBanInfoMessage_set_ChannelName_mE3170BC10267683E1E77DFAB1514154DBE6ACD1B_inline (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserBanInfoMessage_set_IsBanned_mEA229DC3CFC4469939F4BDC95C247A0AA290E91B_inline (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsBannedU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerUserBanInfoMessage_get_ChannelName_mD98E266378C60654774C9B3A7CE60CC342BFD0E5_inline (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerUserBanInfoMessage_get_IsBanned_mA83E7B5B54C7E810C82E9F4F3F5179205CD5B22A_inline (ServerUserBanInfoMessage_tA57DCDECDF3CC0BDADD619CD954C2CFB24F3089B* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsBannedU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerUserInfoResponse_get_Success_mA988E53F3BEA08D6231129E3842CBE5D9D1B8BBC_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CSuccessU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerUserInfoResponse_get_Reason_m0F0F91173A4E5D7B8A512337D18C807FAE3FC40D_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReasonU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerUserInfoResponse_get_Username_m2EE9766FD6F75B310CC2FB4014F7536FC4DE40C6_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUsernameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerUserInfoResponse_get_UserDisplayId_m278BD56CED99473F211F7345A46EE818D693A77C_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUserDisplayIdU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserInfoResponse_set_Success_m1828707DA81789660D68ED0CD5DB6D9600E6E383_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CSuccessU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserInfoResponse_set_Reason_m954B5B1DF401FEAF4A5164A969C7459C406E151D_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReasonU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReasonU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserInfoResponse_set_Username_mE72A0B4C9F3AD19F577CE051D4E7DA666C6ADE9A_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUsernameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUsernameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserInfoResponse_set_UserDisplayId_m0A31AD3F31C9FC080D6637F996B0FFF7570EE265_inline (ServerUserInfoResponse_t2E1A73D35E5E5CAA7E1313EA9C80989ED51AB793* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUserDisplayIdU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserDisplayIdU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserKickInfoMessage_set_ChannelName_m79D86B8C66E9D6A20A71B60FA26512D7D70FE901_inline (ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerUserKickInfoMessage_get_ChannelName_mF4E0EE967B59EF216DBCB15B25EA82C0F96A20B0_inline (ServerUserKickInfoMessage_t1572739FD9B165BFE148B674E620149449F355D6* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserSilenceInfoMessage_set_ChannelName_m8F87A9F2B85A8999BE3B042767591C0D63087296_inline (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_1), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerUserSilenceInfoMessage_set_IsSilenced_m6373F7486F8CEF54226143771DA2FCE2AFADDA2D_inline (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsSilencedU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerUserSilenceInfoMessage_get_ChannelName_mAA462B418DF77626DF2AEA23A5691983DC72B2F6_inline (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerUserSilenceInfoMessage_get_IsSilenced_m939E77E3EF8063D4C7B2A24AF1B1DCACCB1B41EC_inline (ServerUserSilenceInfoMessage_t69EF3C742BB4943504909597712987E0749CD73B* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsSilencedU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* ServerWelcome_get_AvailableChannels_m6901781F101D534F2DF9B8A896184F0D6D1E5F71_inline (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t845D25C901CC226D16CD1904FF7FC241841B5A5E* L_0 = __this->___U3CAvailableChannelsU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWelcome_set_DisplayId_m29CB66A5DDD016DFED59DBFC49F2175BC639BAB7_inline (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CDisplayIdU3Ek__BackingField_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CDisplayIdU3Ek__BackingField_2), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerWelcome_get_DisplayId_m77CD5819BC8B8B38C9220E49A53C9D878E12ED78_inline (ServerWelcome_tA4E358546F95C2039524E1FC67D76F664AB50284* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CDisplayIdU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* ServerWhisperHistoryResponse_get_WhisperMessages_mBAACD5CA750A49981447CF02CABEC6FC89B5BADF_inline (ServerWhisperHistoryResponse_t3C204ED03487299061687C278E0908A6DC50461B* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t4D3173BBCC19A0CEF96D09D24263D0135B323932* L_0 = __this->___U3CWhisperMessagesU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ServerWhisperMessage_get_SentAt_mF8601069880AE277FDC82732C2CA0B792D74F932_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = __this->___U3CSentAtU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ServerWhisperMessage_get_ToUser_m3D09C8545AC44482A936E2F61CCB269620E3F068_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) 
+{
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_0 = __this->___U3CToUserU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ServerWhisperMessage_get_FromUser_mD2CC73EE0208C7090E4E5B5BE9FCFD0437F4AD9F_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) 
+{
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_0 = __this->___U3CFromUserU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ServerWhisperMessage_get_Content_m3010A8746113A5689C8E64B2070BBBCA9C8CBA27_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CContentU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ServerWhisperMessage_get_MessageId_m89910D1E0FB50185C3DFA9157E0B9070BBA20C7A_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CMessageIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ServerWhisperMessage_get_IsNew_m1132622812EC6B4F9A087AF6D27FD99F50006C20_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsNewU3Ek__BackingField_6;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_SentAt_m6DF19D4A9F94387F83093C58A314C1FC794F6B07_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___value0, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = ___value0;
+		__this->___U3CSentAtU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_ToUser_m28F459FBD437A2C83D96AB3EA343F5862C8DE370_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ___value0, const RuntimeMethod* method) 
+{
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_0 = ___value0;
+		__this->___U3CToUserU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CToUserU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_FromUser_mA8AD58B9C3368073682AC48EBF7536B1C5774E14_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* ___value0, const RuntimeMethod* method) 
+{
+	{
+		UserInfo_tD3CF1D8F78947D2F1DA308823A4C3C9007AA8AC9* L_0 = ___value0;
+		__this->___U3CFromUserU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CFromUserU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_Content_m7A6013B445D1D50DB1D15D627A57DCEA9779A252_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CContentU3Ek__BackingField_5 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CContentU3Ek__BackingField_5), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_MessageId_m895CE70D6D57BD435D188E6E4C905C26D653C441_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CMessageIdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ServerWhisperMessage_set_IsNew_mF58BE8EF5671B0E883BCC5C8FC721780BE8D35C8_inline (ServerWhisperMessage_t7FE518B7C7A4E60021386FDDF0885B570F971C70* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsNewU3Ek__BackingField_6 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChannelHistoryRequest_set_ChannelName_mA8C959C849305D58D638E210B07B22AF9993A6E8_inline (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChannelHistoryRequest_set_MaxMessages_mC06F6A063026DD195E45126E1214176E02230BA8_inline (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___value0;
+		__this->___U3CMaxMessagesU3Ek__BackingField_4 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChannelHistoryRequest_set_MessagesOlderThan_m44A3F6DDA3827F84C66CC03E1A214E63494B6892_inline (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___value0, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = ___value0;
+		__this->___U3CMessagesOlderThanU3Ek__BackingField_5 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientChannelHistoryRequest_get_ChannelName_m01CCE27F6A63842B4A2E5F9AB59821FCF534A33C_inline (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ClientChannelHistoryRequest_get_MaxMessages_mB4988E0170F17347C5819CD923842F9EA34071B6_inline (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___U3CMaxMessagesU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ClientChannelHistoryRequest_get_MessagesOlderThan_mD0F87D3BD22BFEF78F666FDABBA8B588C995DC4F_inline (ClientChannelHistoryRequest_t9B545B3DDF1EEA477ED13DDF5FFA5521D4A6AE92* __this, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = __this->___U3CMessagesOlderThanU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientChannelInfoRequest_get_ChannelName_m501FB80A40AE993A6FE1846B59A38BB9D9E2F2D9_inline (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ClientChannelInfoRequest_get_Page_m9C13B9C8D27F3615A44DC8183ECBCB7CBB613C15_inline (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->___U3CPageU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChannelInfoRequest_set_ChannelName_m1F165E6582F4620F743C5DB3C5A8D5D589816FCB_inline (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChannelInfoRequest_set_Page_mC7CAB8007E8882726542F296E67E253F3CF62F5B_inline (ClientChannelInfoRequest_tC550C39F4D6AEA0F23A73690C5C279137EF6DB21* __this, int32_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = ___value0;
+		__this->___U3CPageU3Ek__BackingField_4 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientChatMessage_get_ChannelName_mD717ED332150A5188A69ECD7959D52DBBEEFB69A_inline (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientChatMessage_get_Content_m28CF2DDA46D4100FA3BB86C0300A67E98DD5E7DB_inline (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CContentU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t String_get_Length_m42625D67623FA5CC7A44D47425CE86FB946542D2_inline (String_t* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = __this->____stringLength_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChatMessage_set_ChannelName_m1953BCC0B9CCB8B53C8AF5997854A2AB5360740D_inline (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientChatMessage_set_Content_m06B51D4ACEC7CE083039D937A42BBCAD2DCB5E11_inline (ClientChatMessage_tACA0206A43C0B55601F236BA8E1E3E6F1CD92B48* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CContentU3Ek__BackingField_5 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CContentU3Ek__BackingField_5), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientCredentialsResponse_set_ApplicationId_m03ECE4AC32D27C79D0B6D2F1FBA4516E427FDC79_inline (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CApplicationIdU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CApplicationIdU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientCredentialsResponse_set_ApplicationSecret_m24A3B673122A6C619AC2EBA9450B8DCC62EC86DE_inline (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CApplicationSecretU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CApplicationSecretU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientCredentialsResponse_get_ApplicationId_m78B315FC00CA3EED59535BEF1ED054E28CF76CA3_inline (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CApplicationIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientCredentialsResponse_get_ApplicationSecret_mA7651FA5E5396EBD751DC01B32EBFD582609B337_inline (ClientCredentialsResponse_t1AC9939C63213282B82D96FCA47F2D4CFBFFBC3F* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CApplicationSecretU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientDeleteChannelRequest_get_ChannelName_mDFF3A94F4E710B7C1CF672343D8CD6FB59590672_inline (ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientDeleteChannelRequest_set_ChannelName_m51171CE8391A4A52BA2961D90033D425F1347D2E_inline (ClientDeleteChannelRequest_t26682000D977C527C1850996C50D14E0A0353EBE* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientEncryptedSymmetricKey_set_EncryptedSymmetricKey_mE6E006FA5D721FE4379BDFEA89305C2B6A4EA101_inline (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___value0, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___value0;
+		__this->___U3CEncryptedSymmetricKeyU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CEncryptedSymmetricKeyU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientEncryptedSymmetricKey_set_EncryptedSymmetricIV_m069B3C9B58143B6B3A67B921FA208B6A473BAC7B_inline (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ___value0, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = ___value0;
+		__this->___U3CEncryptedSymmetricIVU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CEncryptedSymmetricIVU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ClientEncryptedSymmetricKey_get_EncryptedSymmetricKey_mD4B3917695097E3DE008218432016D51169074D9_inline (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___U3CEncryptedSymmetricKeyU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* ClientEncryptedSymmetricKey_get_EncryptedSymmetricIV_m4E89819C4FFC8700D77DBDD83829212698CCEE31_inline (ClientEncryptedSymmetricKey_t0ECC28F8A64B88B7B263C14296351001449C7C7D* __this, const RuntimeMethod* method) 
+{
+	{
+		ByteU5BU5D_tA6237BF417AE52AD70CFB4EF24A7A82613DF9031* L_0 = __this->___U3CEncryptedSymmetricIVU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ClientGenerateChannelRequest_get_ChannelExpiration_m04A5F4D5F82E3694729F555A5EC2F203E8724610_inline (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A* __this, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = __this->___U3CChannelExpirationU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientGenerateChannelRequest_set_ChannelExpiration_m07023AFFC28986D6C55073301BDF16DF199290EF_inline (ClientGenerateChannelRequest_tCA89181C4672688B1D04653C56E98A05EFDDF25A* __this, DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D ___value0, const RuntimeMethod* method) 
+{
+	{
+		DateTime_t66193957C73913903DDAD89FEDC46139BCA5802D L_0 = ___value0;
+		__this->___U3CChannelExpirationU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientGenerateNamedChannelRequest_get_ChannelName_mAC3C9EB8BA98B5D33EC44018D90C1E86FEF05B0C_inline (ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientGenerateNamedChannelRequest_set_ChannelName_m94D60A9457E340C099D6F35C4DBD5ACDACE55C21_inline (ClientGenerateNamedChannelRequest_t5D4A53A487B60019D381B1A606C0853A23F7D44B* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientJoinChannelRequest_get_ChannelName_m0D940E6EFDD5F4CCB3E5484C96A4DB1DDADDC857_inline (ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientJoinChannelRequest_set_ChannelName_mEFF4D865F84CABFEB38FC2F7A23721A84FA43C1F_inline (ClientJoinChannelRequest_tBF2F9C4621BE9C4A83507435C9806A3BD68CD447* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientLeaveChannelRequest_get_ChannelName_m29A0265F528B0B86DC971370FBB7BD52CB417663_inline (ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CChannelNameU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientLeaveChannelRequest_set_ChannelName_mD1B8BAF5032CD98DB02F454D05C34FAFFF86938F_inline (ClientLeaveChannelRequest_t0ABB3160B6046568114A3333783DA93E3F224880* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CChannelNameU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CChannelNameU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ClientMessageBase_get_MessageId_mF1DE89A69738618D0730BF350C854159A9AFABB3_inline (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CMessageIdU3Ek__BackingField_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ClientMessageBase_get_IsAckRequested_mAB8499264F97EB309BC66D8C12373C97DF6DC1A4_inline (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CIsAckRequestedU3Ek__BackingField_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientMessageBase_set_MessageId_mCC64922B903E9F18D38649B0D7B9F384D97DDA97_inline (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CMessageIdU3Ek__BackingField_1 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientMessageBase_set_IsAckRequested_m86508E23708FFF9A63DB5041DCC937C88EFDCDDA_inline (ClientMessageBase_tB4ED6C70AC810D976D027ACE7A595D49D688438E* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CIsAckRequestedU3Ek__BackingField_2 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ClientReportChatMessageRequest_get_ReportedMessageId_mA0117496FA24766BB754C985D67F37566E9A52EE_inline (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CReportedMessageIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientReportChatMessageRequest_get_ReportDescription_m0E46E05859F06F698355B93EAAC422873AF9C2A9_inline (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CReportDescriptionU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientReportChatMessageRequest_set_ReportedMessageId_m849B9480D6F349DA49D8EF56010360F10D49DAC9_inline (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CReportedMessageIdU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientReportChatMessageRequest_set_ReportDescription_m08EAFD4AC9DD73B0100EE0D8A352E65EFAA7CA40_inline (ClientReportChatMessageRequest_t13CD82F3BEAF797BB69466447C5E37DEF7D550AE* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CReportDescriptionU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CReportDescriptionU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* ClientSetMetadataRequest_get_Metadata_mDD15C1FB5D5FB7EB7F899990DD0E7820F6606BD6_inline (ClientSetMetadataRequest_t1A1F337DD916FC73B25B69EAB9C9301E83C66E97* __this, const RuntimeMethod* method) 
+{
+	{
+		List_1_t886246011BAE7A0AB856D01F666CFC15205246CC* L_0 = __this->___U3CMetadataU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientSetUsernameRequest_get_Username_mC3980409F8BCDB0C35F1AD2BAF100C1919F8B834_inline (ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUsernameU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientSetUsernameRequest_set_Username_m07B07AC3A811EFC4D92A7663C4767A933521585C_inline (ClientSetUsernameRequest_tCA1170860AC1758AD2949DF6A7EF1A61A76AB6CD* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUsernameU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUsernameU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientUserInfoRequest_get_UserDisplayId_m43FE87F7BBF2C6AD5B32717F869D7994899D04DC_inline (ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUserDisplayIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientUserInfoRequest_set_UserDisplayId_m1E27BE3D35F8FE3351F334BBBCFF3E652D249391_inline (ClientUserInfoRequest_t8838305E750F19F8B5FB76EBF785D49A73128098* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUserDisplayIdU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUserDisplayIdU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientUserInfoResponse_set_UniqueUserId_m5FEB9BB868024AA02C278B6829827B8AE40D5AA0_inline (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUniqueUserIdU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUniqueUserIdU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientUserInfoResponse_set_Username_m987291549B67C0C623D3B0E1C487B4808BD10660_inline (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUsernameU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUsernameU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientUserInfoResponse_get_UniqueUserId_mE1A9BECAB6685ED1AC26ED48286D936DD81F4C9C_inline (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUniqueUserIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientUserInfoResponse_get_Username_m8D6E7802903CE60B7FB015508CC6ECE69D4F657A_inline (ClientUserInfoResponse_t97174472618553D0F9D9C4A3904B9D85A10313E7* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUsernameU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientWhisperHistoryRequest_set_UniqueUserId_m2E53ED33F67DDE64335C67F0611B1B3AFB6FA2C1_inline (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CUniqueUserIdU3Ek__BackingField_3 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CUniqueUserIdU3Ek__BackingField_3), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientWhisperHistoryRequest_set_NewMessagesOnly_mB61EDD521CC236C5D0B64FD7988E20DF9E2511F3_inline (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, bool ___value0, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = ___value0;
+		__this->___U3CNewMessagesOnlyU3Ek__BackingField_4 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientWhisperHistoryRequest_get_UniqueUserId_m08EE94AFE5E4668DFF0BA0D2E89BECFFB7D038E5_inline (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CUniqueUserIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool ClientWhisperHistoryRequest_get_NewMessagesOnly_m15A1B0900F0B6943A362D2A906ADB631D23FF9B3_inline (ClientWhisperHistoryRequest_t19266927F5EFA2973DD01A04613BE2C28A38C6F0* __this, const RuntimeMethod* method) 
+{
+	{
+		bool L_0 = __this->___U3CNewMessagesOnlyU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientWhisperMessage_get_Recipient_mCEC5E91B831855739400F1CA301F6908A212970E_inline (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CRecipientU3Ek__BackingField_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR String_t* ClientWhisperMessage_get_Content_mEE0A6D9E91CA1BD0B06CCCC259589690DBAAB9A8_inline (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = __this->___U3CContentU3Ek__BackingField_5;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientWhisperMessage_set_Recipient_m0AE04D55D676A89FF70A2AC4DB31B997AB1D39CE_inline (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CRecipientU3Ek__BackingField_4 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CRecipientU3Ek__BackingField_4), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientWhisperMessage_set_Content_mFFBF48E8F98FB5B59F850DF117ED90C6120A2CDF_inline (ClientWhisperMessage_tB88548FB603E4001B0C31F8AB305FB7BD2B0209A* __this, String_t* ___value0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___value0;
+		__this->___U3CContentU3Ek__BackingField_5 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___U3CContentU3Ek__BackingField_5), (void*)L_0);
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Guid_t ClientWhisperMessageReceivedRequest_get_ReceivedMessageId_m2A754B7FE40404C014B40D1F7F713FCF74D07B17_inline (ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740* __this, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = __this->___U3CReceivedMessageIdU3Ek__BackingField_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void ClientWhisperMessageReceivedRequest_set_ReceivedMessageId_m6E6027DEC3E619357AE1F02B33551883DFDEE0E0_inline (ClientWhisperMessageReceivedRequest_t8327D2098CCED4E95991533C97E3CA68B438A740* __this, Guid_t ___value0, const RuntimeMethod* method) 
+{
+	{
+		Guid_t L_0 = ___value0;
+		__this->___U3CReceivedMessageIdU3Ek__BackingField_3 = L_0;
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09* RSAEncryptionPadding_get_OaepSHA1_m511192522D0CC70E9E06473CCB1040AE5DEBB44F_inline (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09_il2cpp_TypeInfo_var);
+		RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09* L_0 = ((RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09_StaticFields*)il2cpp_codegen_static_fields_for(RSAEncryptionPadding_t6B5A26CB95013612A694FE0B9C39093E75FF6E09_il2cpp_TypeInfo_var))->___s_oaepSHA1_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Exception_t* Exception_get_InnerException_m0C1BDB339C786BA4DA7D2C1AD214571CFBBB1410_inline (Exception_t* __this, const RuntimeMethod* method) 
+{
+	{
+		Exception_t* L_0 = __this->____innerException_4;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___obj0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___obj0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t Queue_1_get_Count_m606FA806D37C8A32C6A8CF96B04D6A5EBD46A53F_gshared_inline (Queue_1_t868713CFD8F1753EF129641B4EAEC12191C1F00F* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = (int32_t)__this->____size_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t List_1_get_Count_m4407E4C389F22B8CEC282C15D56516658746C383_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
+{
+	{
+		int32_t L_0 = (int32_t)__this->____size_2;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6330F15D18EE4F547C05DF9BF83C5EB710376027_gshared_inline (Enumerator_t9473BAB568A27E2339D48C1F91319E0F6D244D7A* __this, const RuntimeMethod* method) 
+{
+	{
+		RuntimeObject* L_0 = (RuntimeObject*)__this->____current_3;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Clear_m16C1F2C61FED5955F10EB36BC1CB2DF34B128994_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, const RuntimeMethod* method) 
+{
+	int32_t V_0 = 0;
+	{
+		int32_t L_0 = (int32_t)__this->____version_3;
+		__this->____version_3 = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		if (!true)
+		{
+			goto IL_0035;
+		}
+	}
+	{
+		int32_t L_1 = (int32_t)__this->____size_2;
+		V_0 = L_1;
+		__this->____size_2 = 0;
+		int32_t L_2 = V_0;
+		if ((((int32_t)L_2) <= ((int32_t)0)))
+		{
+			goto IL_003c;
+		}
+	}
+	{
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_3 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)__this->____items_1;
+		int32_t L_4 = V_0;
+		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_3, 0, L_4, NULL);
+		return;
+	}
+
+IL_0035:
+	{
+		__this->____size_2 = 0;
+	}
+
+IL_003c:
+	{
+		return;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void List_1_Add_mEBCF994CC3814631017F46A387B1A192ED6C85C7_gshared_inline (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D* __this, RuntimeObject* ___item0, const RuntimeMethod* method) 
+{
+	ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* V_0 = NULL;
+	int32_t V_1 = 0;
+	{
+		int32_t L_0 = (int32_t)__this->____version_3;
+		__this->____version_3 = ((int32_t)il2cpp_codegen_add(L_0, 1));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_1 = (ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918*)__this->____items_1;
+		V_0 = L_1;
+		int32_t L_2 = (int32_t)__this->____size_2;
+		V_1 = L_2;
+		int32_t L_3 = V_1;
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_4 = V_0;
+		NullCheck(L_4);
+		if ((!(((uint32_t)L_3) < ((uint32_t)((int32_t)(((RuntimeArray*)L_4)->max_length))))))
+		{
+			goto IL_0034;
+		}
+	}
+	{
+		int32_t L_5 = V_1;
+		__this->____size_2 = ((int32_t)il2cpp_codegen_add(L_5, 1));
+		ObjectU5BU5D_t8061030B0A12A55D5AD8652A20C922FE99450918* L_6 = V_0;
+		int32_t L_7 = V_1;
+		RuntimeObject* L_8 = ___item0;
+		NullCheck(L_6);
+		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(L_7), (RuntimeObject*)L_8);
+		return;
+	}
+
+IL_0034:
+	{
+		RuntimeObject* L_9 = ___item0;
+		((  void (*) (List_1_tA239CB83DE5615F348BB0507E45F490F4F7C9A8D*, RuntimeObject*, const RuntimeMethod*))il2cpp_codegen_get_method_pointer(il2cpp_rgctx_method(method->klass->rgctx_data, 11)))(__this, L_9, il2cpp_rgctx_method(method->klass->rgctx_data, 11));
+		return;
+	}
+}

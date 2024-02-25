@@ -1,0 +1,10250 @@
+﻿#include "pch-cpp.hpp"
+
+#ifndef _MSC_VER
+# include <alloca.h>
+#else
+# include <malloc.h>
+#endif
+
+
+#include <limits>
+#include <stdint.h>
+
+
+struct VirtualActionInvoker0
+{
+	typedef void (*Action)(void*, const RuntimeMethod*);
+
+	static inline void Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		((Action)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+template <typename R>
+struct VirtualFuncInvoker0
+{
+	typedef R (*Func)(void*, const RuntimeMethod*);
+
+	static inline R Invoke (Il2CppMethodSlot slot, RuntimeObject* obj)
+	{
+		const VirtualInvokeData& invokeData = il2cpp_codegen_get_virtual_invoke_data(slot, obj);
+		return ((Func)invokeData.methodPtr)(obj, invokeData.method);
+	}
+};
+struct InvokerActionInvoker0
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj)
+	{
+		method->invoker_method(methodPtr, method, obj, NULL, NULL);
+	}
+};
+template <typename T1>
+struct InvokerActionInvoker1
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1 p1)
+	{
+		void* params[1] = { &p1 };
+		method->invoker_method(methodPtr, method, obj, params, NULL);
+	}
+};
+template <typename T1>
+struct InvokerActionInvoker1<T1*>
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1* p1)
+	{
+		void* params[1] = { p1 };
+		method->invoker_method(methodPtr, method, obj, params, NULL);
+	}
+};
+template <typename T1, typename T2>
+struct InvokerActionInvoker2
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1 p1, T2 p2)
+	{
+		void* params[2] = { &p1, &p2 };
+		method->invoker_method(methodPtr, method, obj, params, NULL);
+	}
+};
+template <typename T1, typename T2>
+struct InvokerActionInvoker2<T1*, T2>
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1* p1, T2 p2)
+	{
+		void* params[2] = { p1, &p2 };
+		method->invoker_method(methodPtr, method, obj, params, NULL);
+	}
+};
+template <typename T1, typename T2>
+struct InvokerActionInvoker2<T1, T2*>
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1 p1, T2* p2)
+	{
+		void* params[2] = { &p1, p2 };
+		method->invoker_method(methodPtr, method, obj, params, NULL);
+	}
+};
+template <typename T1, typename T2>
+struct InvokerActionInvoker2<T1*, T2*>
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1* p1, T2* p2)
+	{
+		void* params[2] = { p1, p2 };
+		method->invoker_method(methodPtr, method, obj, params, NULL);
+	}
+};
+template <typename T1, typename T2, typename T3>
+struct InvokerActionInvoker3;
+template <typename T1, typename T2, typename T3>
+struct InvokerActionInvoker3<T1*, T2, T3>
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1* p1, T2 p2, T3 p3)
+	{
+		void* params[3] = { p1, &p2, &p3 };
+		method->invoker_method(methodPtr, method, obj, params, NULL);
+	}
+};
+template <typename T1, typename T2, typename T3>
+struct InvokerActionInvoker3<T1, T2*, T3>
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1 p1, T2* p2, T3 p3)
+	{
+		void* params[3] = { &p1, p2, &p3 };
+		method->invoker_method(methodPtr, method, obj, params, NULL);
+	}
+};
+template <typename T1, typename T2, typename T3>
+struct InvokerActionInvoker3<T1*, T2, T3*>
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1* p1, T2 p2, T3* p3)
+	{
+		void* params[3] = { p1, &p2, p3 };
+		method->invoker_method(methodPtr, method, obj, params, NULL);
+	}
+};
+template <typename T1, typename T2, typename T3>
+struct InvokerActionInvoker3<T1*, T2*, T3*>
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1* p1, T2* p2, T3* p3)
+	{
+		void* params[3] = { p1, p2, p3 };
+		method->invoker_method(methodPtr, method, obj, params, NULL);
+	}
+};
+template <typename T1, typename T2, typename T3, typename T4>
+struct InvokerActionInvoker4;
+template <typename T1, typename T2, typename T3, typename T4>
+struct InvokerActionInvoker4<T1*, T2, T3*, T4>
+{
+	static inline void Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1* p1, T2 p2, T3* p3, T4 p4)
+	{
+		void* params[4] = { p1, &p2, p3, &p4 };
+		method->invoker_method(methodPtr, method, obj, params, NULL);
+	}
+};
+template <typename R, typename T1>
+struct InvokerFuncInvoker1;
+template <typename R, typename T1>
+struct InvokerFuncInvoker1<R, T1*>
+{
+	static inline R Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1* p1)
+	{
+		R ret;
+		void* params[1] = { p1 };
+		method->invoker_method(methodPtr, method, obj, params, &ret);
+		return ret;
+	}
+};
+template <typename R, typename T1, typename T2>
+struct InvokerFuncInvoker2;
+template <typename R, typename T1, typename T2>
+struct InvokerFuncInvoker2<R, T1*, T2*>
+{
+	static inline R Invoke (Il2CppMethodPointer methodPtr, const RuntimeMethod* method, void* obj, T1* p1, T2* p2)
+	{
+		R ret;
+		void* params[2] = { p1, p2 };
+		method->invoker_method(methodPtr, method, obj, params, &ret);
+		return ret;
+	}
+};
+
+// System.Action`1<System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser>>
+struct Action_1_t7A72BB5CDA51C7604122D1F351F54CD826121DA9;
+// System.Action`1<System.Threading.Tasks.Task`1<System.Object>>
+struct Action_1_t0328A8A468C762DAECEC2BDBE23D4E47955D8678;
+// System.Action`1<Firebase.Auth.FirebaseAuth>
+struct Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17;
+// System.Action`1<System.Object>
+struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87;
+// System.Collections.Generic.Dictionary`2<Firebase.Auth.FirebaseAuth,Firebase.Auth.PhoneAuthProvider>
+struct Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3;
+// System.Collections.Generic.Dictionary`2<System.Int32,System.IntPtr>
+struct Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574;
+// System.Collections.Generic.Dictionary`2<System.Int32,System.Object>
+struct Dictionary_2_tA75D1125AC9BE8F005BA9B868B373398E643C907;
+// System.Collections.Generic.Dictionary`2<System.Int32,System.Threading.Tasks.Task>
+struct Dictionary_2_t403063CE4960B4F46C688912237C6A27E550FF55;
+// System.Collections.Generic.Dictionary`2<System.Int32,Firebase.Auth.Future_User/Action>
+struct Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732;
+// System.Collections.Generic.Dictionary`2<System.Int32,Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates>
+struct Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB;
+// System.Collections.Generic.Dictionary`2<System.IntPtr,Firebase.FirebaseApp>
+struct Dictionary_2_tD81F54C87D78FE70A5DE7DAA170AE5EB4E54E8C3;
+// System.Collections.Generic.Dictionary`2<System.IntPtr,Firebase.Auth.FirebaseAuth>
+struct Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2;
+// System.Collections.Generic.Dictionary`2<System.IntPtr,System.Object>
+struct Dictionary_2_tD63EB1AE0932E2A4B7488F4CBA95C4C7520684F1;
+// System.Collections.Generic.Dictionary`2<System.Object,System.Object>
+struct Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA;
+// System.Collections.Generic.Dictionary`2<System.String,Firebase.FirebaseApp>
+struct Dictionary_2_t070EAA8A0D7DC2B4DA1223E3809A83B3933BF21A;
+// System.Func`1<System.Boolean>
+struct Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457;
+// System.Func`1<Firebase.DependencyStatus>
+struct Func_1_tB6381823DCD9F89B9A71E30B5258FBBE2ED482AE;
+// System.Func`1<System.Threading.Tasks.Task/ContingentProperties>
+struct Func_1_tD59A12717D79BFB403BF973694B1BE5B85474BD1;
+// System.Func`2<System.Threading.Tasks.Task`1<Firebase.DependencyStatus>,System.Threading.Tasks.Task`1<Firebase.DependencyStatus>>
+struct Func_2_t5CB4EF138CF2C1A8C937FFA22680521119BE3305;
+// System.Func`2<System.Threading.Tasks.Task,System.Threading.Tasks.Task`1<Firebase.DependencyStatus>>
+struct Func_2_t9BE3E8B687E18A04BF29999D209D4EEF1B34F7BF;
+// System.Collections.Generic.IEqualityComparer`1<Firebase.Auth.FirebaseAuth>
+struct IEqualityComparer_1_tE9EABDF72D3F5E920706E9C5A2F65BF598040C09;
+// System.Collections.Generic.IEqualityComparer`1<System.Int32>
+struct IEqualityComparer_1_tDBFC8496F14612776AF930DBF84AFE7D06D1F0E9;
+// System.Collections.Generic.IEqualityComparer`1<System.IntPtr>
+struct IEqualityComparer_1_t0C62219A7981BC3254B9E9404B17F934FE7D7908;
+// System.Collections.Generic.Dictionary`2/KeyCollection<Firebase.Auth.FirebaseAuth,Firebase.Auth.PhoneAuthProvider>
+struct KeyCollection_t854A5A92254D33866CBDA5FDAE21273451AC092F;
+// System.Collections.Generic.Dictionary`2/KeyCollection<System.Int32,System.IntPtr>
+struct KeyCollection_t48E7A2D7EBA33AF6094F2E7C955DD69648BFCF5B;
+// System.Collections.Generic.Dictionary`2/KeyCollection<System.Int32,Firebase.Auth.Future_User/Action>
+struct KeyCollection_t4086C49B4C1F2946B8DBC4865F916CD48FD89EC8;
+// System.Collections.Generic.Dictionary`2/KeyCollection<System.Int32,Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates>
+struct KeyCollection_t899564677FFBF0836F79FEE8DFEE59489A303879;
+// System.Collections.Generic.Dictionary`2/KeyCollection<System.IntPtr,Firebase.Auth.FirebaseAuth>
+struct KeyCollection_t3D13752A4658CCDE00708745AB656C70E9C3C9BC;
+// System.Predicate`1<System.Object>
+struct Predicate_1_t8342C85FF4E41CD1F7024AC0CDC3E5312A32CB12;
+// System.Predicate`1<System.Threading.Tasks.Task>
+struct Predicate_1_t7F48518B008C1472339EEEBABA3DE203FE1F26ED;
+// System.Collections.ObjectModel.ReadOnlyCollection`1<System.Exception>
+struct ReadOnlyCollection_1_t0A3EEA206F04C2F9E8303E24D863C2E7FD258886;
+// System.Threading.Tasks.TaskCompletionSource`1<Firebase.Auth.FirebaseUser>
+struct TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7;
+// System.Threading.Tasks.TaskCompletionSource`1<System.Object>
+struct TaskCompletionSource_1_tB4EF81F69CCF7C4F0D956F9B26127C0634A24A37;
+// System.Threading.Tasks.TaskFactory`1<Firebase.Auth.FirebaseUser>
+struct TaskFactory_1_t7C8300A7F1C0B035B03E4868A6198B7D12FEA84F;
+// System.Threading.Tasks.TaskFactory`1<System.Object>
+struct TaskFactory_1_t6F188FE70F3006B0386002E392B799D85100732B;
+// System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser>
+struct Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B;
+// System.Threading.Tasks.Task`1<System.Object>
+struct Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2;
+// System.Collections.Generic.Dictionary`2/ValueCollection<Firebase.Auth.FirebaseAuth,Firebase.Auth.PhoneAuthProvider>
+struct ValueCollection_t44364C51AB7EE3D23ED46C680F6CF75A4AFCE534;
+// System.Collections.Generic.Dictionary`2/ValueCollection<System.Int32,System.IntPtr>
+struct ValueCollection_t9BB8A0119B0BBA328FF0FB53EC1025EA2C0FE349;
+// System.Collections.Generic.Dictionary`2/ValueCollection<System.Int32,Firebase.Auth.Future_User/Action>
+struct ValueCollection_t8500C66C51989A40CD020FAF501F081D24021A24;
+// System.Collections.Generic.Dictionary`2/ValueCollection<System.Int32,Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates>
+struct ValueCollection_tFB5CBC61B6CDA537D07B4486AC1CA47B8541BFF5;
+// System.Collections.Generic.Dictionary`2/ValueCollection<System.IntPtr,Firebase.Auth.FirebaseAuth>
+struct ValueCollection_t9CB0ACF9154F201291AA613E4FFC3DE25BA69B24;
+// System.Collections.Generic.Dictionary`2/Entry<Firebase.Auth.FirebaseAuth,Firebase.Auth.PhoneAuthProvider>[]
+struct EntryU5BU5D_t720A3CDF43FD726F9432EB9AC61E3C6A004FD58A;
+// System.Collections.Generic.Dictionary`2/Entry<System.Int32,System.IntPtr>[]
+struct EntryU5BU5D_tDD7A3A7D9C3748BA74F4A805F51ECC32A28CBCD2;
+// System.Collections.Generic.Dictionary`2/Entry<System.Int32,Firebase.Auth.Future_User/Action>[]
+struct EntryU5BU5D_t7885DEDA3A261DE989C321910CBD3A316B99A798;
+// System.Collections.Generic.Dictionary`2/Entry<System.Int32,Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates>[]
+struct EntryU5BU5D_t38CE78CFCA2DB8CA6F434B890C081C5AE126D627;
+// System.Collections.Generic.Dictionary`2/Entry<System.IntPtr,Firebase.Auth.FirebaseAuth>[]
+struct EntryU5BU5D_t7E823F775D4CCF50F69687D5BAA1B80E4E2E5511;
+// System.Delegate[]
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+// System.Int32[]
+struct Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C;
+// System.IntPtr[]
+struct IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832;
+// System.Diagnostics.StackTrace[]
+struct StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF;
+// System.Type[]
+struct TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB;
+// System.Action
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07;
+// System.AggregateException
+struct AggregateException_t51B6205846DFB356B94452702201DD239D44422F;
+// System.ApplicationException
+struct ApplicationException_tA744BED4E90266BD255285CD4CF909BAB3EE811A;
+// System.ArgumentException
+struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263;
+// System.ArgumentNullException
+struct ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129;
+// System.ArgumentOutOfRangeException
+struct ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F;
+// System.ArithmeticException
+struct ArithmeticException_t07E77822D0007642BC8959A671E70D1F33C84FEA;
+// System.AsyncCallback
+struct AsyncCallback_t7FEF460CBDCFB9C5FA2EF776984778B9A4145F4C;
+// System.Reflection.Binder
+struct Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235;
+// System.Threading.ContextCallback
+struct ContextCallback_tE8AFBDBFCC040FDA8DA8C1EEFE9BD66B16BDA007;
+// Firebase.Auth.Credential
+struct Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1;
+// System.Delegate
+struct Delegate_t;
+// System.DelegateData
+struct DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E;
+// System.DivideByZeroException
+struct DivideByZeroException_tC43171E50A38F5CD4242D258D0B0C6B74898C279;
+// System.EventArgs
+struct EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377;
+// System.EventHandler
+struct EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82;
+// System.Exception
+struct Exception_t;
+// Firebase.FirebaseApp
+struct FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25;
+// Firebase.Platform.FirebaseAppPlatform
+struct FirebaseAppPlatform_t5AD8517EA34467536BAC8C7C6EB4D4B6880312A2;
+// Firebase.Auth.FirebaseAuth
+struct FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF;
+// Firebase.FirebaseException
+struct FirebaseException_t9E9B64098EF276E794C8CFFFA87E23904F33F3ED;
+// Firebase.Auth.FirebaseUser
+struct FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A;
+// Firebase.Auth.ForceResendingToken
+struct ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015;
+// Firebase.FutureBase
+struct FutureBase_tF38FE6B48C073E6DAD0949D535A166EE13CCAA36;
+// Firebase.Auth.Future_User
+struct Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236;
+// System.IAsyncResult
+struct IAsyncResult_t7B9B5A0ECB35DCEC31B8A8122C37D687369253B5;
+// System.Collections.IDictionary
+struct IDictionary_t6D03155AF1FA9083817AA5B6AD7DEEACC26AB220;
+// System.IO.IOException
+struct IOException_t5D599190B003D41D45D4839A9B6B9AB53A755910;
+// System.IndexOutOfRangeException
+struct IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82;
+// Firebase.InitializationException
+struct InitializationException_t20C1D7EF5FABCAF5A71F226B433ABC58C64A1E2E;
+// System.InvalidCastException
+struct InvalidCastException_t47FC62F21A3937E814D20381DDACEF240E95AC2E;
+// System.InvalidOperationException
+struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB;
+// System.Reflection.MemberFilter
+struct MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553;
+// System.MethodAccessException
+struct MethodAccessException_tEE5D4A3F7FB5554F5D3848D4DFC7BA9429F7B7E0;
+// System.Reflection.MethodInfo
+struct MethodInfo_t;
+// System.NullReferenceException
+struct NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB;
+// System.OutOfMemoryException
+struct OutOfMemoryException_tE6DC2F937EC4A8699271D5151C4DF83BDE99EE7F;
+// System.OverflowException
+struct OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C;
+// Firebase.Auth.PhoneAuthProvider
+struct PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11;
+// Firebase.Auth.PhoneAuthProviderInternal
+struct PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD;
+// System.Runtime.Serialization.SafeSerializationManager
+struct SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6;
+// System.Threading.Tasks.StackGuard
+struct StackGuard_tACE063A1B7374BDF4AD472DE4585D05AD8745352;
+// System.String
+struct String_t;
+// System.SystemException
+struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295;
+// System.Threading.Tasks.Task
+struct Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572;
+// System.Threading.Tasks.TaskFactory
+struct TaskFactory_tF781BD37BE23917412AD83424D1497C7C1509DF0;
+// System.Threading.Tasks.TaskScheduler
+struct TaskScheduler_t3F0550EBEF7C41F74EC8C08FF4BED0D8CE66006E;
+// System.Type
+struct Type_t;
+// System.Void
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915;
+// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper
+struct SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270;
+// Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper
+struct SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D;
+// Firebase.FirebaseApp/CreateDelegate
+struct CreateDelegate_tC2B37930B020E09BB7E6EBC451C2864B0B29DE73;
+// Firebase.Auth.FirebaseAuth/<ForwardStateChange>c__AnonStorey3
+struct U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C;
+// Firebase.Auth.FirebaseAuth/<ForwardStateChange>c__AnonStorey4
+struct U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156;
+// Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey1
+struct U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA;
+// Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey2
+struct U3CGetAuthU3Ec__AnonStorey2_tEAB58A8D609E1F781E336920318773734331D016;
+// Firebase.Auth.FirebaseAuth/<SignInWithCredentialAsync>c__AnonStorey7
+struct U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C;
+// Firebase.Auth.FirebaseAuth/StateChangedDelegate
+struct StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051;
+// Firebase.Auth.Future_User/<GetTask>c__AnonStorey0
+struct U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F;
+// Firebase.Auth.Future_User/Action
+struct Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C;
+// Firebase.Auth.Future_User/SWIG_CompletionDelegate
+struct SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78;
+// Firebase.Auth.PhoneAuthProvider/<CodeSentHandler>c__AnonStorey2
+struct U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116;
+// Firebase.Auth.PhoneAuthProvider/<TimeOutHandler>c__AnonStorey3
+struct U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0;
+// Firebase.Auth.PhoneAuthProvider/<VerificationCompletedHandler>c__AnonStorey0
+struct U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601;
+// Firebase.Auth.PhoneAuthProvider/<VerificationFailedHandler>c__AnonStorey1
+struct U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B;
+// Firebase.Auth.PhoneAuthProvider/CodeAutoRetrievalTimeOut
+struct CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E;
+// Firebase.Auth.PhoneAuthProvider/CodeSent
+struct CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF;
+// Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates
+struct PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54;
+// Firebase.Auth.PhoneAuthProvider/VerificationCompleted
+struct VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0;
+// Firebase.Auth.PhoneAuthProvider/VerificationFailed
+struct VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8;
+// Firebase.Auth.PhoneAuthProviderInternal/CodeSentDelegate
+struct CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735;
+// Firebase.Auth.PhoneAuthProviderInternal/TimeOutDelegate
+struct TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427;
+// Firebase.Auth.PhoneAuthProviderInternal/VerificationCompletedDelegate
+struct VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4;
+// Firebase.Auth.PhoneAuthProviderInternal/VerificationFailedDelegate
+struct VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5;
+// System.Threading.Tasks.Task/ContingentProperties
+struct ContingentProperties_t3FA59480914505CEA917B1002EC675F29D0CB540;
+// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate
+struct ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1;
+// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate
+struct ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A;
+// Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper/SWIGStringDelegate
+struct SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820;
+
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_1_t7A72BB5CDA51C7604122D1F351F54CD826121DA9_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ApplicationException_tA744BED4E90266BD255285CD4CF909BAB3EE811A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ArithmeticException_t07E77822D0007642BC8959A671E70D1F33C84FEA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* DivideByZeroException_tC43171E50A38F5CD4242D258D0B0C6B74898C279_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Exception_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* FirebaseException_t9E9B64098EF276E794C8CFFFA87E23904F33F3ED_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IOException_t5D599190B003D41D45D4839A9B6B9AB53A755910_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* InitializationException_t20C1D7EF5FABCAF5A71F226B433ABC58C64A1E2E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* IntPtr_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* InvalidCastException_t47FC62F21A3937E814D20381DDACEF240E95AC2E_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* LogUtil_t004F911611FD3AE3085F5CA8159A798C3CA16D39_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* MethodAccessException_tEE5D4A3F7FB5554F5D3848D4DFC7BA9429F7B7E0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OutOfMemoryException_tE6DC2F937EC4A8699271D5151C4DF83BDE99EE7F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* RuntimeObject_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* Type_t_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CGetAuthU3Ec__AnonStorey2_tEAB58A8D609E1F781E336920318773734331D016_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C RuntimeClass* VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5_il2cpp_TypeInfo_var;
+IL2CPP_EXTERN_C String_t* _stringLiteral0B47BC9031A69F662702621810EC706E2C081467;
+IL2CPP_EXTERN_C String_t* _stringLiteral32E8916355B734142247F16D33AC51F0ABA2C28F;
+IL2CPP_EXTERN_C String_t* _stringLiteralB3F14BF976EFD974E34846B742502C802FABAE9D;
+IL2CPP_EXTERN_C String_t* _stringLiteralBDC976839D65581464FE3F4DB84C2D27603F0F18;
+IL2CPP_EXTERN_C String_t* _stringLiteralCB9902E2A4DFEBC0D9FA90B929984CE8637D6BAE;
+IL2CPP_EXTERN_C String_t* _stringLiteralE952D19344D880EF06EC8AACBF9B79603FCE8F3A;
+IL2CPP_EXTERN_C String_t* _stringLiteralFDABCE729268A676A97D9D1EC324478A8E03CD75;
+IL2CPP_EXTERN_C const RuntimeMethod* AuthUtil_CreateAuthStateListener_mD22744C56BD1CE6B28D72EF8C0C4E6EAD33419D6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AuthUtil_CreateIdTokenListener_m8C6F2E7117ACC51D7CF40F116E11CD28609EE616_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AuthUtil_DestroyAuthStateListener_m6F9EC8163EEEEEF16C95440A873991C3E90E2D83_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* AuthUtil_DestroyIdTokenListener_m087ED37EF1A7E0FCBDC0EFD4D4AD649C5046A504_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Add_mB5D533005E577A7C246F0F727C44F07C7374CF27_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Add_mDFDFE0E001065CA7063719DB397A5C867C187EDD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Clear_m392FA02193C96CD50987578CD37BFADE5E7ED2DD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Remove_mFA48B358BD9B09CBF4EB6578D59B3F9C16B167E4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_Remove_mFDAF9A9CC24374B8CD161F5249847DD1AD3004D0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_m2E0A935E599F11118B4620741CAFA61C7EB43F41_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_m8DE99D67967291A3EA1E9FC95A5D2C7628E8E910_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_TryGetValue_mBC922ED9464F76A4865E69F2424AFE1902138E39_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m604C1E3A2EA5D7FA04C07FE4EA978556F4A8D9E2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m6CA682461D2CF9256A108B618A7E89E731393F65_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_m97E7D12C9590422F3ECCA246F7433E3879AE66B9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_mDFE9D4590AFCD2C8E3D2D8AA4D98ECB3491E3228_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2__ctor_mEC5C75419C4794BBD2BDC871F63F20C180956259_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_get_Values_mFC2D734F52A61003414411FC1DF844187214621C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_m0125750016304D2457B5851E166252BA80B34C2A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_mE4759E7AD2DB6ABAFC8B05EDC7C19E97DA81F61F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Dictionary_2_set_Item_mF7F504692CCBB0834A57249FFC09FFFD7709A5E7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_Dispose_mAA8FA6A0FC9A7051595D4D0AE67B29062C060248_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_MoveNext_m3BAB7A1738C4096F06FB463B0E360D0532E65ADF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Enumerator_get_Current_m1A0DB9A93FE0F6F7D12AED89A8A59DC1789BF42F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* FirebaseAuth_GetAuthInternal_m55709A4143C7E2EC3108ACF3706A971567ECF5E4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* FirebaseAuth_IdTokenChangedFunction_mAA679E88457386BCDC9EAF2045CCE3CDA56C10DA_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* FirebaseAuth_OnAppDisposed_m2E2A8B66F4B39F27E3CEE795B182F2D50EDC4E48_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* FirebaseAuth_ReleaseReferenceInternal_mC40BBDB8654D089090D0CD2FE6944B4C8CB07B4E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* FirebaseAuth_SignInWithCredentialInternalAsync_mAA7A7978B4084AF60EBA28BEA1A50FA1EBE16FC6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* FirebaseAuth_StateChangedFunction_m00EA0FD26C6875CD5AE555412B07B2590F621561_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* FirebaseAuth_ThrowIfNull_m75B5ACDD65C62406B8D55EBDD062B6A48795C065_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* FirebaseAuth_U3CIdTokenChangedFunctionU3Em__1_m4378C96FD9C47F6B4888242E61C6A15BC8B298FE_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* FirebaseAuth_U3CStateChangedFunctionU3Em__0_mE3B323E2109877E22E67FC1ADA275CA93C265730_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* FirebaseAuth_get_CurrentUserInternal_m056E7E027AFCF6EB9C63FBCF9001DD6503E545AC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* FirebaseUser_get_PhoneNumber_m879165AF173CDC96FEF04ADA6580AF96B1A699D8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* FirebaseUser_get_ProviderId_m22843206D20375ADB027CF2A7FF81C4AC27C40A8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* FirebaseUser_get_UserId_mAF49403FBD3030631002AAC0B21BAE9E4F9473E0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Future_User_GetResult_mCC89E0C0C618E82468F3ECAC3EB96894290B5A2B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Future_User_SWIG_CompletionDispatcher_m4D8780428EE377272E731A6E9988328C64CFC82E_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Future_User_SWIG_FreeCompletionData_m8F3A20ADF11FB34B93D0E2A10E9E6DDB6C3574D5_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Future_User_SWIG_OnCompletion_m4423B04C2D94704B96D6F9658E3A595B32281BE6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Future_User_ThrowIfDisposed_m63693BBFEEC103A351DEBA56ADE6E028547A46E6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PhoneAuthProviderInternal_DestroyListenerImplInternal_m66FF943897F01668957B7379EDAA9C80C7E1C462_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PhoneAuthProviderInternal_Dispose_m05D7DB5B9574219F8E6FDAC1E3D914E4A88E45E6_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PhoneAuthProviderInternal_GetCredential_m5A9B9FD4A37E7CAAF9682155B26F289D6909AA06_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PhoneAuthProviderInternal_GetInstance_mD0854A3A6F5DC04474992A154D89082E0AF997ED_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PhoneAuthProviderInternal_SetCallbacks_m82616675232E0DBBCB2E3A3EFB5A823953B0CA8F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PhoneAuthProviderInternal_VerifyPhoneNumberInternal_m871309AB0A164294CBA047C7BDEDEFF8EA251139_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PhoneAuthProvider_CodeSentHandler_m0085620DFFF492AC07A692C3F1F1D5FDD9A1B10D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PhoneAuthProvider_TimeOutHandler_m23FEC91423C3DBADF29DB5BF6D13E1E936659AD7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PhoneAuthProvider_VerificationCompletedHandler_m1908E067FBA7D0523B22DF76F34160260C9853A8_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* PhoneAuthProvider_VerificationFailedHandler_m5C2381D34CDDDEC8B8ABEB91816F694C69389C89_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingApplicationException_mD3D5DF4565F2D8B785CECDDE06C94EB1AF3B7ACD_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingArgumentException_m21B2170535EECF45751C6F48948BC1322346A5F0_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingArgumentNullException_m09944997FE4F760BD1423A7DC3082736F605535C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_m7111A0768AC3707D3151755C7456E30482F974DF_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingArithmeticException_m6D48FAE1D40F739EBE2EB7B7A2D35A4C38E273D2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingDivideByZeroException_m5E4DFAD8B4B70C66EA34EC78307E69F6B0D8F7E7_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingIOException_m097E27E1B950DDEDBE75ECAA525FBA1F9CCC55FC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m05738E7A913471982107EC9DAFF8E575AD16D09D_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingInvalidCastException_m7CEBADF8ADECB392731AD0215CA9D2162344E3EB_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingInvalidOperationException_m946F88971C00DC640C4A7FEFB4D820E03AFCBA8A_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingNullReferenceException_m7103FEC1AD9831462CD640AF2BD4BD51B457BE24_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingOutOfMemoryException_m477DE4F591DB31AFA8DFACEBACA2CCA81CD28367_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingOverflowException_m5E2F92E1488F0943C4B43806F9F6EF812073D384_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGExceptionHelper_SetPendingSystemException_m988E84E7A45B7FCE1EC1597585471AFA78B06887_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* SWIGStringHelper_CreateString_m973E9F1971668A0D3BEA767B3479889D49CC39E3_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TaskCompletionSourceCompat_1_SetException_mA8B5E5BD2B53FE86D96533E63D7F9409838A6A66_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TaskCompletionSource_1_SetCanceled_m3BCD8A3933D86F155005ACEC30431C292BE070CC_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TaskCompletionSource_1_SetException_m9E418F55F0F0FF8C793BB1BCAC6A5F84D29F8835_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TaskCompletionSource_1_SetResult_m24FDB6300E1FD71FF3832D96E8668C8E9554DE7C_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TaskCompletionSource_1__ctor_m07417FCCF4B1AFC798B6E6689EF51B56E50957A9_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* TaskCompletionSource_1_get_Task_mF187F846976EC355B497BEF2732E7DB334DFF486_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Task_1_ContinueWith_m549608C19B9ED5ECA2FD9094527278477B3A2E38_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* Task_1_get_Result_m26F14C4A359E9DF5528B9C5045782846D1ABE73F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CCodeSentHandlerU3Ec__AnonStorey2_U3CU3Em__0_mB0E3FC242CCCED9687AEEF5139C67B718458A320_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CForwardStateChangeU3Ec__AnonStorey4_U3CU3Em__0_m28141DF6D9AD011E333CDB27F2A151DE348B859F_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CGetAuthU3Ec__AnonStorey2_U3CU3Em__0_m3042D1D8E72EBA522750A55BDE1AE0B8B7755C67_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CGetTaskU3Ec__AnonStorey0_U3CU3Em__0_m53BEA2BDEADC5676B93FA8BF4C9141036145EBE4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_U3CU3Em__0_m4C4D111C8E3F4175D23DE25C6ACC875276EDF9E4_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CTimeOutHandlerU3Ec__AnonStorey3_U3CU3Em__0_mD1E7A68663FE18BA755228645E202F220C666AD2_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CVerificationCompletedHandlerU3Ec__AnonStorey0_U3CU3Em__0_m3F8814B4BE72535A4274F10A34A062AE5CDFB478_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* U3CVerificationFailedHandlerU3Ec__AnonStorey1_U3CU3Em__0_m920E4FD2328FFA8544A70E6FFB18CECE5BD9CAED_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeMethod* ValueCollection_GetEnumerator_mF312F3965423FA5D86BCF7CE559E78AB64850807_RuntimeMethod_var;
+IL2CPP_EXTERN_C const RuntimeType* AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_0_0_0_var;
+struct Delegate_t_marshaled_com;
+struct Delegate_t_marshaled_pinvoke;
+struct Exception_t_marshaled_com;
+struct Exception_t_marshaled_pinvoke;
+
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771;
+
+IL2CPP_EXTERN_C_BEGIN
+IL2CPP_EXTERN_C_END
+
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+
+// <Module>
+struct U3CModuleU3E_t7C47F8C646DD002BCFED7D95CB522C10585F50D7 
+{
+};
+
+// System.Collections.Generic.Dictionary`2<Firebase.Auth.FirebaseAuth,Firebase.Auth.PhoneAuthProvider>
+struct Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3  : public RuntimeObject
+{
+	// System.Int32[] System.Collections.Generic.Dictionary`2::_buckets
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets_0;
+	// System.Collections.Generic.Dictionary`2/Entry<TKey,TValue>[] System.Collections.Generic.Dictionary`2::_entries
+	EntryU5BU5D_t720A3CDF43FD726F9432EB9AC61E3C6A004FD58A* ____entries_1;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_count
+	int32_t ____count_2;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeList
+	int32_t ____freeList_3;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeCount
+	int32_t ____freeCount_4;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_version
+	int32_t ____version_5;
+	// System.Collections.Generic.IEqualityComparer`1<TKey> System.Collections.Generic.Dictionary`2::_comparer
+	RuntimeObject* ____comparer_6;
+	// System.Collections.Generic.Dictionary`2/KeyCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_keys
+	KeyCollection_t854A5A92254D33866CBDA5FDAE21273451AC092F* ____keys_7;
+	// System.Collections.Generic.Dictionary`2/ValueCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_values
+	ValueCollection_t44364C51AB7EE3D23ED46C680F6CF75A4AFCE534* ____values_8;
+	// System.Object System.Collections.Generic.Dictionary`2::_syncRoot
+	RuntimeObject* ____syncRoot_9;
+};
+
+// System.Collections.Generic.Dictionary`2<System.Int32,System.IntPtr>
+struct Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574  : public RuntimeObject
+{
+	// System.Int32[] System.Collections.Generic.Dictionary`2::_buckets
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets_0;
+	// System.Collections.Generic.Dictionary`2/Entry<TKey,TValue>[] System.Collections.Generic.Dictionary`2::_entries
+	EntryU5BU5D_tDD7A3A7D9C3748BA74F4A805F51ECC32A28CBCD2* ____entries_1;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_count
+	int32_t ____count_2;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeList
+	int32_t ____freeList_3;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeCount
+	int32_t ____freeCount_4;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_version
+	int32_t ____version_5;
+	// System.Collections.Generic.IEqualityComparer`1<TKey> System.Collections.Generic.Dictionary`2::_comparer
+	RuntimeObject* ____comparer_6;
+	// System.Collections.Generic.Dictionary`2/KeyCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_keys
+	KeyCollection_t48E7A2D7EBA33AF6094F2E7C955DD69648BFCF5B* ____keys_7;
+	// System.Collections.Generic.Dictionary`2/ValueCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_values
+	ValueCollection_t9BB8A0119B0BBA328FF0FB53EC1025EA2C0FE349* ____values_8;
+	// System.Object System.Collections.Generic.Dictionary`2::_syncRoot
+	RuntimeObject* ____syncRoot_9;
+};
+
+// System.Collections.Generic.Dictionary`2<System.Int32,Firebase.Auth.Future_User/Action>
+struct Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732  : public RuntimeObject
+{
+	// System.Int32[] System.Collections.Generic.Dictionary`2::_buckets
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets_0;
+	// System.Collections.Generic.Dictionary`2/Entry<TKey,TValue>[] System.Collections.Generic.Dictionary`2::_entries
+	EntryU5BU5D_t7885DEDA3A261DE989C321910CBD3A316B99A798* ____entries_1;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_count
+	int32_t ____count_2;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeList
+	int32_t ____freeList_3;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeCount
+	int32_t ____freeCount_4;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_version
+	int32_t ____version_5;
+	// System.Collections.Generic.IEqualityComparer`1<TKey> System.Collections.Generic.Dictionary`2::_comparer
+	RuntimeObject* ____comparer_6;
+	// System.Collections.Generic.Dictionary`2/KeyCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_keys
+	KeyCollection_t4086C49B4C1F2946B8DBC4865F916CD48FD89EC8* ____keys_7;
+	// System.Collections.Generic.Dictionary`2/ValueCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_values
+	ValueCollection_t8500C66C51989A40CD020FAF501F081D24021A24* ____values_8;
+	// System.Object System.Collections.Generic.Dictionary`2::_syncRoot
+	RuntimeObject* ____syncRoot_9;
+};
+
+// System.Collections.Generic.Dictionary`2<System.Int32,Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates>
+struct Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB  : public RuntimeObject
+{
+	// System.Int32[] System.Collections.Generic.Dictionary`2::_buckets
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets_0;
+	// System.Collections.Generic.Dictionary`2/Entry<TKey,TValue>[] System.Collections.Generic.Dictionary`2::_entries
+	EntryU5BU5D_t38CE78CFCA2DB8CA6F434B890C081C5AE126D627* ____entries_1;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_count
+	int32_t ____count_2;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeList
+	int32_t ____freeList_3;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeCount
+	int32_t ____freeCount_4;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_version
+	int32_t ____version_5;
+	// System.Collections.Generic.IEqualityComparer`1<TKey> System.Collections.Generic.Dictionary`2::_comparer
+	RuntimeObject* ____comparer_6;
+	// System.Collections.Generic.Dictionary`2/KeyCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_keys
+	KeyCollection_t899564677FFBF0836F79FEE8DFEE59489A303879* ____keys_7;
+	// System.Collections.Generic.Dictionary`2/ValueCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_values
+	ValueCollection_tFB5CBC61B6CDA537D07B4486AC1CA47B8541BFF5* ____values_8;
+	// System.Object System.Collections.Generic.Dictionary`2::_syncRoot
+	RuntimeObject* ____syncRoot_9;
+};
+
+// System.Collections.Generic.Dictionary`2<System.IntPtr,Firebase.Auth.FirebaseAuth>
+struct Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2  : public RuntimeObject
+{
+	// System.Int32[] System.Collections.Generic.Dictionary`2::_buckets
+	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ____buckets_0;
+	// System.Collections.Generic.Dictionary`2/Entry<TKey,TValue>[] System.Collections.Generic.Dictionary`2::_entries
+	EntryU5BU5D_t7E823F775D4CCF50F69687D5BAA1B80E4E2E5511* ____entries_1;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_count
+	int32_t ____count_2;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeList
+	int32_t ____freeList_3;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_freeCount
+	int32_t ____freeCount_4;
+	// System.Int32 System.Collections.Generic.Dictionary`2::_version
+	int32_t ____version_5;
+	// System.Collections.Generic.IEqualityComparer`1<TKey> System.Collections.Generic.Dictionary`2::_comparer
+	RuntimeObject* ____comparer_6;
+	// System.Collections.Generic.Dictionary`2/KeyCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_keys
+	KeyCollection_t3D13752A4658CCDE00708745AB656C70E9C3C9BC* ____keys_7;
+	// System.Collections.Generic.Dictionary`2/ValueCollection<TKey,TValue> System.Collections.Generic.Dictionary`2::_values
+	ValueCollection_t9CB0ACF9154F201291AA613E4FFC3DE25BA69B24* ____values_8;
+	// System.Object System.Collections.Generic.Dictionary`2::_syncRoot
+	RuntimeObject* ____syncRoot_9;
+};
+
+// System.Threading.Tasks.TaskCompletionSource`1<Firebase.Auth.FirebaseUser>
+struct TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7  : public RuntimeObject
+{
+	// System.Threading.Tasks.Task`1<TResult> System.Threading.Tasks.TaskCompletionSource`1::_task
+	Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* ____task_0;
+};
+
+// System.Threading.Tasks.TaskCompletionSource`1<System.Object>
+struct TaskCompletionSource_1_tB4EF81F69CCF7C4F0D956F9B26127C0634A24A37  : public RuntimeObject
+{
+	// System.Threading.Tasks.Task`1<TResult> System.Threading.Tasks.TaskCompletionSource`1::_task
+	Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* ____task_0;
+};
+
+// System.Collections.Generic.Dictionary`2/ValueCollection<System.Int32,System.IntPtr>
+struct ValueCollection_t9BB8A0119B0BBA328FF0FB53EC1025EA2C0FE349  : public RuntimeObject
+{
+	// System.Collections.Generic.Dictionary`2<TKey,TValue> System.Collections.Generic.Dictionary`2/ValueCollection::_dictionary
+	Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* ____dictionary_0;
+};
+struct Il2CppArrayBounds;
+
+// Firebase.Auth.AuthUtil
+struct AuthUtil_t8EE1E6800343A54D198ED93603284F34262CB222  : public RuntimeObject
+{
+};
+
+// Firebase.Auth.AuthUtilPINVOKE
+struct AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6  : public RuntimeObject
+{
+};
+
+struct AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_StaticFields
+{
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper Firebase.Auth.AuthUtilPINVOKE::swigExceptionHelper
+	SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270* ___swigExceptionHelper_0;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper Firebase.Auth.AuthUtilPINVOKE::swigStringHelper
+	SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D* ___swigStringHelper_1;
+};
+
+// System.EventArgs
+struct EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377  : public RuntimeObject
+{
+};
+
+struct EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377_StaticFields
+{
+	// System.EventArgs System.EventArgs::Empty
+	EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377* ___Empty_0;
+};
+
+// System.Reflection.MemberInfo
+struct MemberInfo_t  : public RuntimeObject
+{
+};
+
+// Firebase.Auth.PhoneAuthProvider
+struct PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11  : public RuntimeObject
+{
+	// System.Collections.Generic.Dictionary`2<System.Int32,System.IntPtr> Firebase.Auth.PhoneAuthProvider::cppListeners
+	Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* ___cppListeners_2;
+	// Firebase.Auth.PhoneAuthProviderInternal Firebase.Auth.PhoneAuthProvider::InternalProvider
+	PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* ___InternalProvider_8;
+};
+
+struct PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields
+{
+	// System.Int32 Firebase.Auth.PhoneAuthProvider::uidGenerator
+	int32_t ___uidGenerator_0;
+	// System.Collections.Generic.Dictionary`2<System.Int32,Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates> Firebase.Auth.PhoneAuthProvider::authCallbacks
+	Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* ___authCallbacks_1;
+	// Firebase.Auth.PhoneAuthProviderInternal/VerificationCompletedDelegate Firebase.Auth.PhoneAuthProvider::verificationCompletedDelegate
+	VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* ___verificationCompletedDelegate_3;
+	// Firebase.Auth.PhoneAuthProviderInternal/VerificationFailedDelegate Firebase.Auth.PhoneAuthProvider::verificationFailedDelegate
+	VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* ___verificationFailedDelegate_4;
+	// Firebase.Auth.PhoneAuthProviderInternal/CodeSentDelegate Firebase.Auth.PhoneAuthProvider::codeSentDelegate
+	CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* ___codeSentDelegate_5;
+	// Firebase.Auth.PhoneAuthProviderInternal/TimeOutDelegate Firebase.Auth.PhoneAuthProvider::timeOutDelegate
+	TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* ___timeOutDelegate_6;
+	// System.Boolean Firebase.Auth.PhoneAuthProvider::callbacksInitialized
+	bool ___callbacksInitialized_7;
+	// System.Collections.Generic.Dictionary`2<Firebase.Auth.FirebaseAuth,Firebase.Auth.PhoneAuthProvider> Firebase.Auth.PhoneAuthProvider::CachedProviders
+	Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3* ___CachedProviders_9;
+};
+
+// System.String
+struct String_t  : public RuntimeObject
+{
+	// System.Int32 System.String::_stringLength
+	int32_t ____stringLength_4;
+	// System.Char System.String::_firstChar
+	Il2CppChar ____firstChar_5;
+};
+
+struct String_t_StaticFields
+{
+	// System.String System.String::Empty
+	String_t* ___Empty_6;
+};
+
+// System.Threading.Tasks.Task
+struct Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572  : public RuntimeObject
+{
+	// System.Int32 modreq(System.Runtime.CompilerServices.IsVolatile) System.Threading.Tasks.Task::m_taskId
+	int32_t ___m_taskId_1;
+	// System.Delegate System.Threading.Tasks.Task::m_action
+	Delegate_t* ___m_action_2;
+	// System.Object System.Threading.Tasks.Task::m_stateObject
+	RuntimeObject* ___m_stateObject_3;
+	// System.Threading.Tasks.TaskScheduler System.Threading.Tasks.Task::m_taskScheduler
+	TaskScheduler_t3F0550EBEF7C41F74EC8C08FF4BED0D8CE66006E* ___m_taskScheduler_4;
+	// System.Threading.Tasks.Task System.Threading.Tasks.Task::m_parent
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___m_parent_5;
+	// System.Int32 modreq(System.Runtime.CompilerServices.IsVolatile) System.Threading.Tasks.Task::m_stateFlags
+	int32_t ___m_stateFlags_6;
+	// System.Object modreq(System.Runtime.CompilerServices.IsVolatile) System.Threading.Tasks.Task::m_continuationObject
+	RuntimeObject* ___m_continuationObject_23;
+	// System.Threading.Tasks.Task/ContingentProperties modreq(System.Runtime.CompilerServices.IsVolatile) System.Threading.Tasks.Task::m_contingentProperties
+	ContingentProperties_t3FA59480914505CEA917B1002EC675F29D0CB540* ___m_contingentProperties_26;
+};
+
+struct Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_StaticFields
+{
+	// System.Int32 System.Threading.Tasks.Task::s_taskIdCounter
+	int32_t ___s_taskIdCounter_0;
+	// System.Object System.Threading.Tasks.Task::s_taskCompletionSentinel
+	RuntimeObject* ___s_taskCompletionSentinel_24;
+	// System.Boolean System.Threading.Tasks.Task::s_asyncDebuggingEnabled
+	bool ___s_asyncDebuggingEnabled_25;
+	// System.Action`1<System.Object> System.Threading.Tasks.Task::s_taskCancelCallback
+	Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* ___s_taskCancelCallback_27;
+	// System.Func`1<System.Threading.Tasks.Task/ContingentProperties> System.Threading.Tasks.Task::s_createContingentProperties
+	Func_1_tD59A12717D79BFB403BF973694B1BE5B85474BD1* ___s_createContingentProperties_30;
+	// System.Threading.Tasks.TaskFactory System.Threading.Tasks.Task::<Factory>k__BackingField
+	TaskFactory_tF781BD37BE23917412AD83424D1497C7C1509DF0* ___U3CFactoryU3Ek__BackingField_31;
+	// System.Threading.Tasks.Task System.Threading.Tasks.Task::<CompletedTask>k__BackingField
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___U3CCompletedTaskU3Ek__BackingField_32;
+	// System.Predicate`1<System.Threading.Tasks.Task> System.Threading.Tasks.Task::s_IsExceptionObservedByParentPredicate
+	Predicate_1_t7F48518B008C1472339EEEBABA3DE203FE1F26ED* ___s_IsExceptionObservedByParentPredicate_33;
+	// System.Threading.ContextCallback System.Threading.Tasks.Task::s_ecCallback
+	ContextCallback_tE8AFBDBFCC040FDA8DA8C1EEFE9BD66B16BDA007* ___s_ecCallback_34;
+	// System.Predicate`1<System.Object> System.Threading.Tasks.Task::s_IsTaskContinuationNullPredicate
+	Predicate_1_t8342C85FF4E41CD1F7024AC0CDC3E5312A32CB12* ___s_IsTaskContinuationNullPredicate_35;
+	// System.Collections.Generic.Dictionary`2<System.Int32,System.Threading.Tasks.Task> System.Threading.Tasks.Task::s_currentActiveTasks
+	Dictionary_2_t403063CE4960B4F46C688912237C6A27E550FF55* ___s_currentActiveTasks_36;
+	// System.Object System.Threading.Tasks.Task::s_activeTasksLock
+	RuntimeObject* ___s_activeTasksLock_37;
+};
+
+struct Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572_ThreadStaticFields
+{
+	// System.Threading.Tasks.Task System.Threading.Tasks.Task::t_currentTask
+	Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* ___t_currentTask_28;
+	// System.Threading.Tasks.StackGuard System.Threading.Tasks.Task::t_stackGuard
+	StackGuard_tACE063A1B7374BDF4AD472DE4585D05AD8745352* ___t_stackGuard_29;
+};
+
+// System.ValueType
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F  : public RuntimeObject
+{
+};
+// Native definition for P/Invoke marshalling of System.ValueType
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_pinvoke
+{
+};
+// Native definition for COM marshalling of System.ValueType
+struct ValueType_t6D9B272BD21782F0A9A14F2E41F85A50E97A986F_marshaled_com
+{
+};
+
+// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper
+struct SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270  : public RuntimeObject
+{
+};
+
+struct SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields
+{
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::applicationDelegate
+	ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___applicationDelegate_0;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::arithmeticDelegate
+	ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___arithmeticDelegate_1;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::divideByZeroDelegate
+	ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___divideByZeroDelegate_2;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::indexOutOfRangeDelegate
+	ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___indexOutOfRangeDelegate_3;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::invalidCastDelegate
+	ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___invalidCastDelegate_4;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::invalidOperationDelegate
+	ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___invalidOperationDelegate_5;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::ioDelegate
+	ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___ioDelegate_6;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::nullReferenceDelegate
+	ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___nullReferenceDelegate_7;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::outOfMemoryDelegate
+	ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___outOfMemoryDelegate_8;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::overflowDelegate
+	ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___overflowDelegate_9;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::systemDelegate
+	ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___systemDelegate_10;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::argumentDelegate
+	ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* ___argumentDelegate_11;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::argumentNullDelegate
+	ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* ___argumentNullDelegate_12;
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::argumentOutOfRangeDelegate
+	ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* ___argumentOutOfRangeDelegate_13;
+};
+
+// Firebase.Auth.AuthUtilPINVOKE/SWIGPendingException
+struct SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A  : public RuntimeObject
+{
+};
+
+struct SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_StaticFields
+{
+	// System.Int32 Firebase.Auth.AuthUtilPINVOKE/SWIGPendingException::numExceptionsPending
+	int32_t ___numExceptionsPending_1;
+};
+
+struct SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_ThreadStaticFields
+{
+	// System.Exception Firebase.Auth.AuthUtilPINVOKE/SWIGPendingException::pendingException
+	Exception_t* ___pendingException_0;
+};
+
+// Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper
+struct SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D  : public RuntimeObject
+{
+};
+
+struct SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D_StaticFields
+{
+	// Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper/SWIGStringDelegate Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper::stringDelegate
+	SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* ___stringDelegate_0;
+};
+
+// Firebase.Auth.FirebaseAuth/<ForwardStateChange>c__AnonStorey3
+struct U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C  : public RuntimeObject
+{
+	// System.Action`1<Firebase.Auth.FirebaseAuth> Firebase.Auth.FirebaseAuth/<ForwardStateChange>c__AnonStorey3::stateChangeClosure
+	Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* ___stateChangeClosure_0;
+};
+
+// Firebase.Auth.FirebaseAuth/<ForwardStateChange>c__AnonStorey4
+struct U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156  : public RuntimeObject
+{
+	// Firebase.Auth.FirebaseAuth Firebase.Auth.FirebaseAuth/<ForwardStateChange>c__AnonStorey4::auth
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth_0;
+	// Firebase.Auth.FirebaseAuth/<ForwardStateChange>c__AnonStorey3 Firebase.Auth.FirebaseAuth/<ForwardStateChange>c__AnonStorey4::<>f__ref$3
+	U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C* ___U3CU3Ef__refU243_1;
+};
+
+// Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey1
+struct U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA  : public RuntimeObject
+{
+	// Firebase.FirebaseApp Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey1::app
+	FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* ___app_0;
+	// Firebase.Auth.FirebaseAuth Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey1::auth
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth_1;
+};
+
+// Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey2
+struct U3CGetAuthU3Ec__AnonStorey2_tEAB58A8D609E1F781E336920318773734331D016  : public RuntimeObject
+{
+	// Firebase.InitResult Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey2::init_result
+	int32_t ___init_result_0;
+	// Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey1 Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey2::<>f__ref$1
+	U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* ___U3CU3Ef__refU241_1;
+};
+
+// Firebase.Auth.FirebaseAuth/<SignInWithCredentialAsync>c__AnonStorey7
+struct U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C  : public RuntimeObject
+{
+	// System.Threading.Tasks.TaskCompletionSource`1<Firebase.Auth.FirebaseUser> Firebase.Auth.FirebaseAuth/<SignInWithCredentialAsync>c__AnonStorey7::taskCompletionSource
+	TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* ___taskCompletionSource_0;
+	// Firebase.Auth.FirebaseAuth Firebase.Auth.FirebaseAuth/<SignInWithCredentialAsync>c__AnonStorey7::$this
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___U24this_1;
+};
+
+// Firebase.Auth.Future_User/<GetTask>c__AnonStorey0
+struct U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F  : public RuntimeObject
+{
+	// Firebase.Auth.Future_User Firebase.Auth.Future_User/<GetTask>c__AnonStorey0::fu
+	Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* ___fu_0;
+	// System.Threading.Tasks.TaskCompletionSource`1<Firebase.Auth.FirebaseUser> Firebase.Auth.Future_User/<GetTask>c__AnonStorey0::tcs
+	TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* ___tcs_1;
+};
+
+// Firebase.Auth.PhoneAuthProvider/<TimeOutHandler>c__AnonStorey3
+struct U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0  : public RuntimeObject
+{
+	// System.Int32 Firebase.Auth.PhoneAuthProvider/<TimeOutHandler>c__AnonStorey3::callbackId
+	int32_t ___callbackId_0;
+	// System.String Firebase.Auth.PhoneAuthProvider/<TimeOutHandler>c__AnonStorey3::verificationId
+	String_t* ___verificationId_1;
+};
+
+// Firebase.Auth.PhoneAuthProvider/<VerificationFailedHandler>c__AnonStorey1
+struct U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B  : public RuntimeObject
+{
+	// System.Int32 Firebase.Auth.PhoneAuthProvider/<VerificationFailedHandler>c__AnonStorey1::callbackId
+	int32_t ___callbackId_0;
+	// System.String Firebase.Auth.PhoneAuthProvider/<VerificationFailedHandler>c__AnonStorey1::error
+	String_t* ___error_1;
+};
+
+// Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates
+struct PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54  : public RuntimeObject
+{
+	// Firebase.Auth.PhoneAuthProvider/VerificationCompleted Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates::verificationCompleted
+	VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* ___verificationCompleted_0;
+	// Firebase.Auth.PhoneAuthProvider/VerificationFailed Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates::verificationFailed
+	VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* ___verificationFailed_1;
+	// Firebase.Auth.PhoneAuthProvider/CodeSent Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates::codeSent
+	CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* ___codeSent_2;
+	// Firebase.Auth.PhoneAuthProvider/CodeAutoRetrievalTimeOut Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates::timeOut
+	CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* ___timeOut_3;
+};
+
+// System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser>
+struct Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B  : public Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572
+{
+	// TResult System.Threading.Tasks.Task`1::m_result
+	FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* ___m_result_38;
+};
+
+struct Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B_StaticFields
+{
+	// System.Threading.Tasks.TaskFactory`1<TResult> System.Threading.Tasks.Task`1::s_defaultFactory
+	TaskFactory_1_t7C8300A7F1C0B035B03E4868A6198B7D12FEA84F* ___s_defaultFactory_39;
+};
+
+// System.Threading.Tasks.Task`1<System.Object>
+struct Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2  : public Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572
+{
+	// TResult System.Threading.Tasks.Task`1::m_result
+	RuntimeObject* ___m_result_38;
+};
+
+struct Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2_StaticFields
+{
+	// System.Threading.Tasks.TaskFactory`1<TResult> System.Threading.Tasks.Task`1::s_defaultFactory
+	TaskFactory_1_t6F188FE70F3006B0386002E392B799D85100732B* ___s_defaultFactory_39;
+};
+
+// System.Boolean
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22 
+{
+	// System.Boolean System.Boolean::m_value
+	bool ___m_value_0;
+};
+
+struct Boolean_t09A6377A54BE2F9E6985A8149F19234FD7DDFE22_StaticFields
+{
+	// System.String System.Boolean::TrueString
+	String_t* ___TrueString_5;
+	// System.String System.Boolean::FalseString
+	String_t* ___FalseString_6;
+};
+
+// System.Int32
+struct Int32_t680FF22E76F6EFAD4375103CBBFFA0421349384C 
+{
+	// System.Int32 System.Int32::m_value
+	int32_t ___m_value_0;
+};
+
+// System.IntPtr
+struct IntPtr_t 
+{
+	// System.Void* System.IntPtr::m_value
+	void* ___m_value_0;
+};
+
+struct IntPtr_t_StaticFields
+{
+	// System.IntPtr System.IntPtr::Zero
+	intptr_t ___Zero_1;
+};
+
+// System.UInt32
+struct UInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B 
+{
+	// System.UInt32 System.UInt32::m_value
+	uint32_t ___m_value_0;
+};
+
+// System.Void
+struct Void_t4861ACF8F4594C3437BB48B6E56783494B843915 
+{
+	union
+	{
+		struct
+		{
+		};
+		uint8_t Void_t4861ACF8F4594C3437BB48B6E56783494B843915__padding[1];
+	};
+};
+
+// System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator<System.Int32,System.IntPtr>
+struct Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1 
+{
+	// System.Collections.Generic.Dictionary`2<TKey,TValue> System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator::_dictionary
+	Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* ____dictionary_0;
+	// System.Int32 System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator::_index
+	int32_t ____index_1;
+	// System.Int32 System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator::_version
+	int32_t ____version_2;
+	// TValue System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator::_currentValue
+	intptr_t ____currentValue_3;
+};
+
+// System.Delegate
+struct Delegate_t  : public RuntimeObject
+{
+	// System.IntPtr System.Delegate::method_ptr
+	Il2CppMethodPointer ___method_ptr_0;
+	// System.IntPtr System.Delegate::invoke_impl
+	intptr_t ___invoke_impl_1;
+	// System.Object System.Delegate::m_target
+	RuntimeObject* ___m_target_2;
+	// System.IntPtr System.Delegate::method
+	intptr_t ___method_3;
+	// System.IntPtr System.Delegate::delegate_trampoline
+	intptr_t ___delegate_trampoline_4;
+	// System.IntPtr System.Delegate::extra_arg
+	intptr_t ___extra_arg_5;
+	// System.IntPtr System.Delegate::method_code
+	intptr_t ___method_code_6;
+	// System.IntPtr System.Delegate::interp_method
+	intptr_t ___interp_method_7;
+	// System.IntPtr System.Delegate::interp_invoke_impl
+	intptr_t ___interp_invoke_impl_8;
+	// System.Reflection.MethodInfo System.Delegate::method_info
+	MethodInfo_t* ___method_info_9;
+	// System.Reflection.MethodInfo System.Delegate::original_method_info
+	MethodInfo_t* ___original_method_info_10;
+	// System.DelegateData System.Delegate::data
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data_11;
+	// System.Boolean System.Delegate::method_is_virtual
+	bool ___method_is_virtual_12;
+};
+// Native definition for P/Invoke marshalling of System.Delegate
+struct Delegate_t_marshaled_pinvoke
+{
+	intptr_t ___method_ptr_0;
+	intptr_t ___invoke_impl_1;
+	Il2CppIUnknown* ___m_target_2;
+	intptr_t ___method_3;
+	intptr_t ___delegate_trampoline_4;
+	intptr_t ___extra_arg_5;
+	intptr_t ___method_code_6;
+	intptr_t ___interp_method_7;
+	intptr_t ___interp_invoke_impl_8;
+	MethodInfo_t* ___method_info_9;
+	MethodInfo_t* ___original_method_info_10;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data_11;
+	int32_t ___method_is_virtual_12;
+};
+// Native definition for COM marshalling of System.Delegate
+struct Delegate_t_marshaled_com
+{
+	intptr_t ___method_ptr_0;
+	intptr_t ___invoke_impl_1;
+	Il2CppIUnknown* ___m_target_2;
+	intptr_t ___method_3;
+	intptr_t ___delegate_trampoline_4;
+	intptr_t ___extra_arg_5;
+	intptr_t ___method_code_6;
+	intptr_t ___interp_method_7;
+	intptr_t ___interp_invoke_impl_8;
+	MethodInfo_t* ___method_info_9;
+	MethodInfo_t* ___original_method_info_10;
+	DelegateData_t9B286B493293CD2D23A5B2B5EF0E5B1324C2B77E* ___data_11;
+	int32_t ___method_is_virtual_12;
+};
+
+// System.Exception
+struct Exception_t  : public RuntimeObject
+{
+	// System.String System.Exception::_className
+	String_t* ____className_1;
+	// System.String System.Exception::_message
+	String_t* ____message_2;
+	// System.Collections.IDictionary System.Exception::_data
+	RuntimeObject* ____data_3;
+	// System.Exception System.Exception::_innerException
+	Exception_t* ____innerException_4;
+	// System.String System.Exception::_helpURL
+	String_t* ____helpURL_5;
+	// System.Object System.Exception::_stackTrace
+	RuntimeObject* ____stackTrace_6;
+	// System.String System.Exception::_stackTraceString
+	String_t* ____stackTraceString_7;
+	// System.String System.Exception::_remoteStackTraceString
+	String_t* ____remoteStackTraceString_8;
+	// System.Int32 System.Exception::_remoteStackIndex
+	int32_t ____remoteStackIndex_9;
+	// System.Object System.Exception::_dynamicMethods
+	RuntimeObject* ____dynamicMethods_10;
+	// System.Int32 System.Exception::_HResult
+	int32_t ____HResult_11;
+	// System.String System.Exception::_source
+	String_t* ____source_12;
+	// System.Runtime.Serialization.SafeSerializationManager System.Exception::_safeSerializationManager
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager_13;
+	// System.Diagnostics.StackTrace[] System.Exception::captured_traces
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces_14;
+	// System.IntPtr[] System.Exception::native_trace_ips
+	IntPtrU5BU5D_tFD177F8C806A6921AD7150264CCC62FA00CAD832* ___native_trace_ips_15;
+	// System.Int32 System.Exception::caught_in_unmanaged
+	int32_t ___caught_in_unmanaged_16;
+};
+
+struct Exception_t_StaticFields
+{
+	// System.Object System.Exception::s_EDILock
+	RuntimeObject* ___s_EDILock_0;
+};
+// Native definition for P/Invoke marshalling of System.Exception
+struct Exception_t_marshaled_pinvoke
+{
+	char* ____className_1;
+	char* ____message_2;
+	RuntimeObject* ____data_3;
+	Exception_t_marshaled_pinvoke* ____innerException_4;
+	char* ____helpURL_5;
+	Il2CppIUnknown* ____stackTrace_6;
+	char* ____stackTraceString_7;
+	char* ____remoteStackTraceString_8;
+	int32_t ____remoteStackIndex_9;
+	Il2CppIUnknown* ____dynamicMethods_10;
+	int32_t ____HResult_11;
+	char* ____source_12;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager_13;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces_14;
+	Il2CppSafeArray/*NONE*/* ___native_trace_ips_15;
+	int32_t ___caught_in_unmanaged_16;
+};
+// Native definition for COM marshalling of System.Exception
+struct Exception_t_marshaled_com
+{
+	Il2CppChar* ____className_1;
+	Il2CppChar* ____message_2;
+	RuntimeObject* ____data_3;
+	Exception_t_marshaled_com* ____innerException_4;
+	Il2CppChar* ____helpURL_5;
+	Il2CppIUnknown* ____stackTrace_6;
+	Il2CppChar* ____stackTraceString_7;
+	Il2CppChar* ____remoteStackTraceString_8;
+	int32_t ____remoteStackIndex_9;
+	Il2CppIUnknown* ____dynamicMethods_10;
+	int32_t ____HResult_11;
+	Il2CppChar* ____source_12;
+	SafeSerializationManager_tCBB85B95DFD1634237140CD892E82D06ECB3F5E6* ____safeSerializationManager_13;
+	StackTraceU5BU5D_t32FBCB20930EAF5BAE3F450FF75228E5450DA0DF* ___captured_traces_14;
+	Il2CppSafeArray/*NONE*/* ___native_trace_ips_15;
+	int32_t ___caught_in_unmanaged_16;
+};
+
+// System.Runtime.InteropServices.HandleRef
+struct HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F 
+{
+	// System.Object System.Runtime.InteropServices.HandleRef::_wrapper
+	RuntimeObject* ____wrapper_0;
+	// System.IntPtr System.Runtime.InteropServices.HandleRef::_handle
+	intptr_t ____handle_1;
+};
+
+// System.RuntimeTypeHandle
+struct RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B 
+{
+	// System.IntPtr System.RuntimeTypeHandle::value
+	intptr_t ___value_0;
+};
+
+// Firebase.Auth.PhoneAuthProvider/<CodeSentHandler>c__AnonStorey2
+struct U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116  : public RuntimeObject
+{
+	// System.IntPtr Firebase.Auth.PhoneAuthProvider/<CodeSentHandler>c__AnonStorey2::token
+	intptr_t ___token_0;
+	// System.Int32 Firebase.Auth.PhoneAuthProvider/<CodeSentHandler>c__AnonStorey2::callbackId
+	int32_t ___callbackId_1;
+	// System.String Firebase.Auth.PhoneAuthProvider/<CodeSentHandler>c__AnonStorey2::verificationId
+	String_t* ___verificationId_2;
+};
+
+// Firebase.Auth.PhoneAuthProvider/<VerificationCompletedHandler>c__AnonStorey0
+struct U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601  : public RuntimeObject
+{
+	// System.IntPtr Firebase.Auth.PhoneAuthProvider/<VerificationCompletedHandler>c__AnonStorey0::credential
+	intptr_t ___credential_0;
+	// System.Int32 Firebase.Auth.PhoneAuthProvider/<VerificationCompletedHandler>c__AnonStorey0::callbackId
+	int32_t ___callbackId_1;
+};
+
+// System.AggregateException
+struct AggregateException_t51B6205846DFB356B94452702201DD239D44422F  : public Exception_t
+{
+	// System.Collections.ObjectModel.ReadOnlyCollection`1<System.Exception> System.AggregateException::m_innerExceptions
+	ReadOnlyCollection_1_t0A3EEA206F04C2F9E8303E24D863C2E7FD258886* ___m_innerExceptions_18;
+};
+
+// System.ApplicationException
+struct ApplicationException_tA744BED4E90266BD255285CD4CF909BAB3EE811A  : public Exception_t
+{
+};
+
+// Firebase.Auth.Credential
+struct Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1  : public RuntimeObject
+{
+	// System.Runtime.InteropServices.HandleRef Firebase.Auth.Credential::swigCPtr
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___swigCPtr_0;
+	// System.Boolean Firebase.Auth.Credential::swigCMemOwn
+	bool ___swigCMemOwn_1;
+};
+
+// Firebase.FirebaseApp
+struct FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25  : public RuntimeObject
+{
+	// System.Runtime.InteropServices.HandleRef Firebase.FirebaseApp::swigCPtr
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___swigCPtr_0;
+	// System.Boolean Firebase.FirebaseApp::swigCMemOwn
+	bool ___swigCMemOwn_1;
+	// System.String Firebase.FirebaseApp::name
+	String_t* ___name_3;
+	// System.EventHandler Firebase.FirebaseApp::AppDisposed
+	EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* ___AppDisposed_4;
+	// Firebase.Platform.FirebaseAppPlatform Firebase.FirebaseApp::appPlatform
+	FirebaseAppPlatform_t5AD8517EA34467536BAC8C7C6EB4D4B6880312A2* ___appPlatform_15;
+};
+
+struct FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_StaticFields
+{
+	// System.Object Firebase.FirebaseApp::disposeLock
+	RuntimeObject* ___disposeLock_2;
+	// System.Collections.Generic.Dictionary`2<System.String,Firebase.FirebaseApp> Firebase.FirebaseApp::nameToProxy
+	Dictionary_2_t070EAA8A0D7DC2B4DA1223E3809A83B3933BF21A* ___nameToProxy_5;
+	// System.Collections.Generic.Dictionary`2<System.IntPtr,Firebase.FirebaseApp> Firebase.FirebaseApp::cPtrToProxy
+	Dictionary_2_tD81F54C87D78FE70A5DE7DAA170AE5EB4E54E8C3* ___cPtrToProxy_6;
+	// System.Boolean Firebase.FirebaseApp::AppUtilCallbacksInitialized
+	bool ___AppUtilCallbacksInitialized_7;
+	// System.Object Firebase.FirebaseApp::AppUtilCallbacksLock
+	RuntimeObject* ___AppUtilCallbacksLock_8;
+	// System.Boolean Firebase.FirebaseApp::PreventOnAllAppsDestroyed
+	bool ___PreventOnAllAppsDestroyed_9;
+	// System.Boolean Firebase.FirebaseApp::crashlyticsInitializationAttempted
+	bool ___crashlyticsInitializationAttempted_10;
+	// System.Int32 Firebase.FirebaseApp::CheckDependenciesThread
+	int32_t ___CheckDependenciesThread_13;
+	// System.Object Firebase.FirebaseApp::CheckDependenciesThreadLock
+	RuntimeObject* ___CheckDependenciesThreadLock_14;
+	// Firebase.FirebaseApp/CreateDelegate Firebase.FirebaseApp::<>f__am$cache0
+	CreateDelegate_tC2B37930B020E09BB7E6EBC451C2864B0B29DE73* ___U3CU3Ef__amU24cache0_16;
+	// System.Func`1<System.Boolean> Firebase.FirebaseApp::<>f__am$cache1
+	Func_1_t2BE7F58348C9CC544A8973B3A9E55541DE43C457* ___U3CU3Ef__amU24cache1_17;
+	// System.Func`1<Firebase.DependencyStatus> Firebase.FirebaseApp::<>f__am$cache2
+	Func_1_tB6381823DCD9F89B9A71E30B5258FBBE2ED482AE* ___U3CU3Ef__amU24cache2_18;
+	// System.Func`2<System.Threading.Tasks.Task`1<Firebase.DependencyStatus>,System.Threading.Tasks.Task`1<Firebase.DependencyStatus>> Firebase.FirebaseApp::<>f__am$cache3
+	Func_2_t5CB4EF138CF2C1A8C937FFA22680521119BE3305* ___U3CU3Ef__amU24cache3_19;
+	// System.Func`2<System.Threading.Tasks.Task,System.Threading.Tasks.Task`1<Firebase.DependencyStatus>> Firebase.FirebaseApp::<>f__am$cache4
+	Func_2_t9BE3E8B687E18A04BF29999D209D4EEF1B34F7BF* ___U3CU3Ef__amU24cache4_20;
+};
+
+// Firebase.Auth.FirebaseAuth
+struct FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF  : public RuntimeObject
+{
+	// System.Runtime.InteropServices.HandleRef Firebase.Auth.FirebaseAuth::swigCPtr
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___swigCPtr_0;
+	// System.Boolean Firebase.Auth.FirebaseAuth::swigCMemOwn
+	bool ___swigCMemOwn_1;
+	// Firebase.FirebaseApp Firebase.Auth.FirebaseAuth::appProxy
+	FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* ___appProxy_2;
+	// System.IntPtr Firebase.Auth.FirebaseAuth::appCPtr
+	intptr_t ___appCPtr_3;
+	// System.IntPtr Firebase.Auth.FirebaseAuth::authStateListener
+	intptr_t ___authStateListener_4;
+	// System.IntPtr Firebase.Auth.FirebaseAuth::idTokenListener
+	intptr_t ___idTokenListener_5;
+	// Firebase.Auth.FirebaseUser Firebase.Auth.FirebaseAuth::currentUser
+	FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* ___currentUser_6;
+	// System.EventHandler Firebase.Auth.FirebaseAuth::stateChangedImpl
+	EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* ___stateChangedImpl_7;
+	// System.EventHandler Firebase.Auth.FirebaseAuth::idTokenChangedImpl
+	EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* ___idTokenChangedImpl_8;
+	// System.Boolean Firebase.Auth.FirebaseAuth::persistentLoaded
+	bool ___persistentLoaded_9;
+};
+
+struct FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields
+{
+	// System.Collections.Generic.Dictionary`2<System.IntPtr,Firebase.Auth.FirebaseAuth> Firebase.Auth.FirebaseAuth::appCPtrToAuth
+	Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* ___appCPtrToAuth_10;
+	// Firebase.Auth.FirebaseAuth/StateChangedDelegate Firebase.Auth.FirebaseAuth::<>f__mg$cache0
+	StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* ___U3CU3Ef__mgU24cache0_11;
+	// Firebase.Auth.FirebaseAuth/StateChangedDelegate Firebase.Auth.FirebaseAuth::<>f__mg$cache1
+	StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* ___U3CU3Ef__mgU24cache1_12;
+	// System.Action`1<Firebase.Auth.FirebaseAuth> Firebase.Auth.FirebaseAuth::<>f__am$cache0
+	Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* ___U3CU3Ef__amU24cache0_13;
+	// System.Action`1<Firebase.Auth.FirebaseAuth> Firebase.Auth.FirebaseAuth::<>f__am$cache1
+	Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* ___U3CU3Ef__amU24cache1_14;
+};
+
+// Firebase.FirebaseException
+struct FirebaseException_t9E9B64098EF276E794C8CFFFA87E23904F33F3ED  : public Exception_t
+{
+	// System.Int32 Firebase.FirebaseException::<ErrorCode>k__BackingField
+	int32_t ___U3CErrorCodeU3Ek__BackingField_18;
+};
+
+// Firebase.Auth.FirebaseUser
+struct FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A  : public RuntimeObject
+{
+	// System.Boolean Firebase.Auth.FirebaseUser::swigCMemOwn
+	bool ___swigCMemOwn_0;
+	// System.Runtime.InteropServices.HandleRef Firebase.Auth.FirebaseUser::swigCPtr
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___swigCPtr_1;
+	// Firebase.Auth.FirebaseAuth Firebase.Auth.FirebaseUser::authProxy
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___authProxy_2;
+};
+
+// Firebase.Auth.ForceResendingToken
+struct ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015  : public RuntimeObject
+{
+	// System.Runtime.InteropServices.HandleRef Firebase.Auth.ForceResendingToken::swigCPtr
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___swigCPtr_0;
+	// System.Boolean Firebase.Auth.ForceResendingToken::swigCMemOwn
+	bool ___swigCMemOwn_1;
+};
+
+// Firebase.FutureBase
+struct FutureBase_tF38FE6B48C073E6DAD0949D535A166EE13CCAA36  : public RuntimeObject
+{
+	// System.Runtime.InteropServices.HandleRef Firebase.FutureBase::swigCPtr
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___swigCPtr_0;
+	// System.Boolean Firebase.FutureBase::swigCMemOwn
+	bool ___swigCMemOwn_1;
+};
+
+// Firebase.InitializationException
+struct InitializationException_t20C1D7EF5FABCAF5A71F226B433ABC58C64A1E2E  : public Exception_t
+{
+	// Firebase.InitResult Firebase.InitializationException::<InitResult>k__BackingField
+	int32_t ___U3CInitResultU3Ek__BackingField_18;
+};
+
+// System.MulticastDelegate
+struct MulticastDelegate_t  : public Delegate_t
+{
+	// System.Delegate[] System.MulticastDelegate::delegates
+	DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771* ___delegates_13;
+};
+// Native definition for P/Invoke marshalling of System.MulticastDelegate
+struct MulticastDelegate_t_marshaled_pinvoke : public Delegate_t_marshaled_pinvoke
+{
+	Delegate_t_marshaled_pinvoke** ___delegates_13;
+};
+// Native definition for COM marshalling of System.MulticastDelegate
+struct MulticastDelegate_t_marshaled_com : public Delegate_t_marshaled_com
+{
+	Delegate_t_marshaled_com** ___delegates_13;
+};
+
+// Firebase.Auth.PhoneAuthProviderInternal
+struct PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD  : public RuntimeObject
+{
+	// System.Runtime.InteropServices.HandleRef Firebase.Auth.PhoneAuthProviderInternal::swigCPtr
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___swigCPtr_0;
+	// System.Boolean Firebase.Auth.PhoneAuthProviderInternal::swigCMemOwn
+	bool ___swigCMemOwn_1;
+};
+
+// System.SystemException
+struct SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295  : public Exception_t
+{
+};
+
+// System.Type
+struct Type_t  : public MemberInfo_t
+{
+	// System.RuntimeTypeHandle System.Type::_impl
+	RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ____impl_8;
+};
+
+struct Type_t_StaticFields
+{
+	// System.Reflection.Binder modreq(System.Runtime.CompilerServices.IsVolatile) System.Type::s_defaultBinder
+	Binder_t91BFCE95A7057FADF4D8A1A342AFE52872246235* ___s_defaultBinder_0;
+	// System.Char System.Type::Delimiter
+	Il2CppChar ___Delimiter_1;
+	// System.Type[] System.Type::EmptyTypes
+	TypeU5BU5D_t97234E1129B564EB38B8D85CAC2AD8B5B9522FFB* ___EmptyTypes_2;
+	// System.Object System.Type::Missing
+	RuntimeObject* ___Missing_3;
+	// System.Reflection.MemberFilter System.Type::FilterAttribute
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterAttribute_4;
+	// System.Reflection.MemberFilter System.Type::FilterName
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterName_5;
+	// System.Reflection.MemberFilter System.Type::FilterNameIgnoreCase
+	MemberFilter_tF644F1AE82F611B677CE1964D5A3277DDA21D553* ___FilterNameIgnoreCase_6;
+};
+
+// System.Action`1<System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser>>
+struct Action_1_t7A72BB5CDA51C7604122D1F351F54CD826121DA9  : public MulticastDelegate_t
+{
+};
+
+// System.Action`1<Firebase.Auth.FirebaseAuth>
+struct Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17  : public MulticastDelegate_t
+{
+};
+
+// System.Action`1<System.Object>
+struct Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87  : public MulticastDelegate_t
+{
+};
+
+// System.Action
+struct Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07  : public MulticastDelegate_t
+{
+};
+
+// System.ArgumentException
+struct ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+	// System.String System.ArgumentException::_paramName
+	String_t* ____paramName_18;
+};
+
+// System.ArithmeticException
+struct ArithmeticException_t07E77822D0007642BC8959A671E70D1F33C84FEA  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// System.EventHandler
+struct EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.Future_User
+struct Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236  : public FutureBase_tF38FE6B48C073E6DAD0949D535A166EE13CCAA36
+{
+	// System.Runtime.InteropServices.HandleRef Firebase.Auth.Future_User::swigCPtr
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___swigCPtr_2;
+	// System.IntPtr Firebase.Auth.Future_User::callbackData
+	intptr_t ___callbackData_6;
+	// Firebase.Auth.Future_User/SWIG_CompletionDelegate Firebase.Auth.Future_User::SWIG_CompletionCB
+	SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* ___SWIG_CompletionCB_7;
+};
+
+struct Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields
+{
+	// System.Collections.Generic.Dictionary`2<System.Int32,Firebase.Auth.Future_User/Action> Firebase.Auth.Future_User::Callbacks
+	Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732* ___Callbacks_3;
+	// System.Int32 Firebase.Auth.Future_User::CallbackIndex
+	int32_t ___CallbackIndex_4;
+	// System.Object Firebase.Auth.Future_User::CallbackLock
+	RuntimeObject* ___CallbackLock_5;
+};
+
+// System.IO.IOException
+struct IOException_t5D599190B003D41D45D4839A9B6B9AB53A755910  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// System.IndexOutOfRangeException
+struct IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// System.InvalidCastException
+struct InvalidCastException_t47FC62F21A3937E814D20381DDACEF240E95AC2E  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// System.InvalidOperationException
+struct InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// System.MemberAccessException
+struct MemberAccessException_t4BB9AF02B906BB4818600FC8988DECA4D37F2EFC  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// System.NullReferenceException
+struct NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// System.OutOfMemoryException
+struct OutOfMemoryException_tE6DC2F937EC4A8699271D5151C4DF83BDE99EE7F  : public SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295
+{
+};
+
+// Firebase.Auth.FirebaseAuth/StateChangedDelegate
+struct StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.Future_User/Action
+struct Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.Future_User/SWIG_CompletionDelegate
+struct SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.PhoneAuthProvider/CodeAutoRetrievalTimeOut
+struct CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.PhoneAuthProvider/CodeSent
+struct CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.PhoneAuthProvider/VerificationCompleted
+struct VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.PhoneAuthProvider/VerificationFailed
+struct VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.PhoneAuthProviderInternal/CodeSentDelegate
+struct CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.PhoneAuthProviderInternal/TimeOutDelegate
+struct TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.PhoneAuthProviderInternal/VerificationCompletedDelegate
+struct VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.PhoneAuthProviderInternal/VerificationFailedDelegate
+struct VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate
+struct ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate
+struct ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A  : public MulticastDelegate_t
+{
+};
+
+// Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper/SWIGStringDelegate
+struct SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820  : public MulticastDelegate_t
+{
+};
+
+// System.ArgumentNullException
+struct ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129  : public ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263
+{
+};
+
+// System.ArgumentOutOfRangeException
+struct ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F  : public ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263
+{
+	// System.Object System.ArgumentOutOfRangeException::_actualValue
+	RuntimeObject* ____actualValue_19;
+};
+
+// System.DivideByZeroException
+struct DivideByZeroException_tC43171E50A38F5CD4242D258D0B0C6B74898C279  : public ArithmeticException_t07E77822D0007642BC8959A671E70D1F33C84FEA
+{
+};
+
+// System.MethodAccessException
+struct MethodAccessException_tEE5D4A3F7FB5554F5D3848D4DFC7BA9429F7B7E0  : public MemberAccessException_t4BB9AF02B906BB4818600FC8988DECA4D37F2EFC
+{
+};
+
+// System.OverflowException
+struct OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C  : public ArithmeticException_t07E77822D0007642BC8959A671E70D1F33C84FEA
+{
+};
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+// System.Delegate[]
+struct DelegateU5BU5D_tC5AB7E8F745616680F337909D3A8E6C722CDF771  : public RuntimeArray
+{
+	ALIGN_FIELD (8) Delegate_t* m_Items[1];
+
+	inline Delegate_t* GetAt(il2cpp_array_size_t index) const
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items[index];
+	}
+	inline Delegate_t** GetAddressAt(il2cpp_array_size_t index)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		return m_Items + index;
+	}
+	inline void SetAt(il2cpp_array_size_t index, Delegate_t* value)
+	{
+		IL2CPP_ARRAY_BOUNDS_CHECK(index, (uint32_t)(this)->max_length);
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+	inline Delegate_t* GetAtUnchecked(il2cpp_array_size_t index) const
+	{
+		return m_Items[index];
+	}
+	inline Delegate_t** GetAddressAtUnchecked(il2cpp_array_size_t index)
+	{
+		return m_Items + index;
+	}
+	inline void SetAtUnchecked(il2cpp_array_size_t index, Delegate_t* value)
+	{
+		m_Items[index] = value;
+		Il2CppCodeGenWriteBarrier((void**)m_Items + index, (void*)value);
+	}
+};
+
+
+// System.Boolean System.Collections.Generic.Dictionary`2<System.IntPtr,System.Object>::TryGetValue(TKey,TValue&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_mC888754AF30F27F9125E704FCB28F45DD7787133_gshared (Dictionary_2_tD63EB1AE0932E2A4B7488F4CBA95C4C7520684F1* __this, intptr_t ___key0, RuntimeObject** ___value1, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.IntPtr,System.Object>::set_Item(TKey,TValue)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_set_Item_m49E653F9387FBC8B06893771CB33D3ED4B6BD83C_gshared (Dictionary_2_tD63EB1AE0932E2A4B7488F4CBA95C4C7520684F1* __this, intptr_t ___key0, RuntimeObject* ___value1, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.Dictionary`2<System.IntPtr,System.Object>::Remove(TKey)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_Remove_m4FF1F26584D1323C922E1C4C73F77D0637A37E5A_gshared (Dictionary_2_tD63EB1AE0932E2A4B7488F4CBA95C4C7520684F1* __this, intptr_t ___key0, const RuntimeMethod* method) ;
+// System.Void System.Action`1<System.Object>::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void System.Threading.Tasks.TaskCompletionSource`1<System.Object>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TaskCompletionSource_1__ctor_mBF9A903AD14C4E9CF044B227776C532BA9C40D60_gshared (TaskCompletionSource_1_tB4EF81F69CCF7C4F0D956F9B26127C0634A24A37* __this, const RuntimeMethod* method) ;
+// System.Threading.Tasks.Task System.Threading.Tasks.Task`1<System.Object>::ContinueWith(System.Action`1<System.Threading.Tasks.Task`1<TResult>>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* Task_1_ContinueWith_mA0846133B2903064AAD1D23FE61AE736A033F866_gshared (Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* __this, Action_1_t0328A8A468C762DAECEC2BDBE23D4E47955D8678* ___continuationAction0, const RuntimeMethod* method) ;
+// System.Threading.Tasks.Task`1<TResult> System.Threading.Tasks.TaskCompletionSource`1<System.Object>::get_Task()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* TaskCompletionSource_1_get_Task_mF44990297C25C7DBE1E65241C03D0120CB551552_gshared_inline (TaskCompletionSource_1_tB4EF81F69CCF7C4F0D956F9B26127C0634A24A37* __this, const RuntimeMethod* method) ;
+// System.Void System.Threading.Tasks.TaskCompletionSource`1<System.Object>::SetCanceled()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TaskCompletionSource_1_SetCanceled_mA69C039F3F3D08D1CCD6ADE3E9693B6157038ABB_gshared (TaskCompletionSource_1_tB4EF81F69CCF7C4F0D956F9B26127C0634A24A37* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Internal.TaskCompletionSourceCompat`1<System.Object>::SetException(System.Threading.Tasks.TaskCompletionSource`1<T>,System.AggregateException)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TaskCompletionSourceCompat_1_SetException_m753D427634B43A49F70B321D44FBCC141A87BA7B_gshared (TaskCompletionSource_1_tB4EF81F69CCF7C4F0D956F9B26127C0634A24A37* ___tcs0, AggregateException_t51B6205846DFB356B94452702201DD239D44422F* ___exception1, const RuntimeMethod* method) ;
+// TResult System.Threading.Tasks.Task`1<System.Object>::get_Result()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR RuntimeObject* Task_1_get_Result_m6897AA7D4A583F9E81EC01C1BF788372D64C5A26_gshared (Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* __this, const RuntimeMethod* method) ;
+// System.Void System.Threading.Tasks.TaskCompletionSource`1<System.Object>::SetResult(TResult)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TaskCompletionSource_1_SetResult_m948378015A7A0E42647452EB7003466406B831A4_gshared (TaskCompletionSource_1_tB4EF81F69CCF7C4F0D956F9B26127C0634A24A37* __this, RuntimeObject* ___result0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.IntPtr,System.Object>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m3E3D57799E239C05EC32CBC974A451DD6578EBC2_gshared (Dictionary_2_tD63EB1AE0932E2A4B7488F4CBA95C4C7520684F1* __this, const RuntimeMethod* method) ;
+// System.Void System.Action`1<System.Object>::Invoke(T)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___obj0, const RuntimeMethod* method) ;
+// System.Void System.Threading.Tasks.TaskCompletionSource`1<System.Object>::SetException(System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TaskCompletionSource_1_SetException_m7DB7E6251CB92C741F7E081E2ECAA06FF79E212F_gshared (TaskCompletionSource_1_tB4EF81F69CCF7C4F0D956F9B26127C0634A24A37* __this, Exception_t* ___exception0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Int32,System.Object>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m92E9AB321FBD7147CA109C822D99C8B0610C27B7_gshared (Dictionary_2_tA75D1125AC9BE8F005BA9B868B373398E643C907* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Int32,System.Object>::set_Item(TKey,TValue)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_set_Item_m2888D71A14F2B8510102F24FEE90552E91B124C1_gshared (Dictionary_2_tA75D1125AC9BE8F005BA9B868B373398E643C907* __this, int32_t ___key0, RuntimeObject* ___value1, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.Dictionary`2<System.Int32,System.Object>::TryGetValue(TKey,TValue&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_m7316301B8CF47FB538886B229B2749EC160B9D5C_gshared (Dictionary_2_tA75D1125AC9BE8F005BA9B868B373398E643C907* __this, int32_t ___key0, RuntimeObject** ___value1, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.Dictionary`2<System.Int32,System.Object>::Remove(TKey)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_Remove_m12BAB2F82E34CAA21A7245AB61E48F106340C1A4_gshared (Dictionary_2_tA75D1125AC9BE8F005BA9B868B373398E643C907* __this, int32_t ___key0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Int32,System.IntPtr>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m97E7D12C9590422F3ECCA246F7433E3879AE66B9_gshared (Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Int32,System.IntPtr>::Add(TKey,TValue)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Add_mDFDFE0E001065CA7063719DB397A5C867C187EDD_gshared (Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* __this, int32_t ___key0, intptr_t ___value1, const RuntimeMethod* method) ;
+// System.Collections.Generic.Dictionary`2/ValueCollection<TKey,TValue> System.Collections.Generic.Dictionary`2<System.Int32,System.IntPtr>::get_Values()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR ValueCollection_t9BB8A0119B0BBA328FF0FB53EC1025EA2C0FE349* Dictionary_2_get_Values_mFC2D734F52A61003414411FC1DF844187214621C_gshared (Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* __this, const RuntimeMethod* method) ;
+// System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator<TKey,TValue> System.Collections.Generic.Dictionary`2/ValueCollection<System.Int32,System.IntPtr>::GetEnumerator()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1 ValueCollection_GetEnumerator_mF312F3965423FA5D86BCF7CE559E78AB64850807_gshared (ValueCollection_t9BB8A0119B0BBA328FF0FB53EC1025EA2C0FE349* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator<System.Int32,System.IntPtr>::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Enumerator_Dispose_mAA8FA6A0FC9A7051595D4D0AE67B29062C060248_gshared (Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1* __this, const RuntimeMethod* method) ;
+// TValue System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator<System.Int32,System.IntPtr>::get_Current()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t Enumerator_get_Current_m1A0DB9A93FE0F6F7D12AED89A8A59DC1789BF42F_gshared_inline (Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator<System.Int32,System.IntPtr>::MoveNext()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Enumerator_MoveNext_m3BAB7A1738C4096F06FB463B0E360D0532E65ADF_gshared (Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Int32,System.IntPtr>::Clear()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Clear_m392FA02193C96CD50987578CD37BFADE5E7ED2DD_gshared (Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.Dictionary`2<System.Object,System.Object>::TryGetValue(TKey,TValue&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Dictionary_2_TryGetValue_mD15380A4ED7CDEE99EA45881577D26BA9CE1B849_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___key0, RuntimeObject** ___value1, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Object,System.Object>::Add(TKey,TValue)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, RuntimeObject* ___key0, RuntimeObject* ___value1, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Object,System.Object>::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared (Dictionary_2_t14FE4A752A83D53771C584E4C8D14E01F2AFD7BA* __this, const RuntimeMethod* method) ;
+
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper__ctor_m6709B95358A2A3B65272194E10E6AFD106926A1C (SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGStringHelper__ctor_mC8327633A09D4DD655AA5FEA5A2A7BF7C841430E (SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingApplicationException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingApplicationException_mD3D5DF4565F2D8B785CECDDE06C94EB1AF3B7ACD (String_t* ___message0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingArithmeticException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingArithmeticException_m6D48FAE1D40F739EBE2EB7B7A2D35A4C38E273D2 (String_t* ___message0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingDivideByZeroException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingDivideByZeroException_m5E4DFAD8B4B70C66EA34EC78307E69F6B0D8F7E7 (String_t* ___message0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingIndexOutOfRangeException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m05738E7A913471982107EC9DAFF8E575AD16D09D (String_t* ___message0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingInvalidCastException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingInvalidCastException_m7CEBADF8ADECB392731AD0215CA9D2162344E3EB (String_t* ___message0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingInvalidOperationException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingInvalidOperationException_m946F88971C00DC640C4A7FEFB4D820E03AFCBA8A (String_t* ___message0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingIOException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingIOException_m097E27E1B950DDEDBE75ECAA525FBA1F9CCC55FC (String_t* ___message0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingNullReferenceException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingNullReferenceException_m7103FEC1AD9831462CD640AF2BD4BD51B457BE24 (String_t* ___message0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingOutOfMemoryException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingOutOfMemoryException_m477DE4F591DB31AFA8DFACEBACA2CCA81CD28367 (String_t* ___message0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingOverflowException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingOverflowException_m5E2F92E1488F0943C4B43806F9F6EF812073D384 (String_t* ___message0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingSystemException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingSystemException_m988E84E7A45B7FCE1EC1597585471AFA78B06887 (String_t* ___message0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingArgumentException(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingArgumentException_m21B2170535EECF45751C6F48948BC1322346A5F0 (String_t* ___message0, String_t* ___paramName1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingArgumentNullException(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingArgumentNullException_m09944997FE4F760BD1423A7DC3082736F605535C (String_t* ___message0, String_t* ___paramName1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingArgumentOutOfRangeException(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_m7111A0768AC3707D3151755C7456E30482F974DF (String_t* ___message0, String_t* ___paramName1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExceptionDelegate__ctor_m499CCC99321ACEAB5A59666F10B707010802EFE5 (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExceptionArgumentDelegate__ctor_m3F2FB66273FFCF78BE237864E1209316F6FC195A (ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SWIGRegisterExceptionCallbacks_AuthUtil(Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SWIGRegisterExceptionCallbacks_AuthUtil_m5A0AC467CB894DA14A8D5FC72E1C4C0923C12E61 (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___applicationDelegate0, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___arithmeticDelegate1, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___divideByZeroDelegate2, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___indexOutOfRangeDelegate3, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___invalidCastDelegate4, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___invalidOperationDelegate5, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___ioDelegate6, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___nullReferenceDelegate7, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___outOfMemoryDelegate8, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___overflowDelegate9, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___systemExceptionDelegate10, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SWIGRegisterExceptionCallbacksArgument_AuthUtil(Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SWIGRegisterExceptionCallbacksArgument_AuthUtil_mAD9B1407D55B00A38D10D3CE2B615942F9BDDF0B (ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* ___argumentDelegate0, ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* ___argumentNullDelegate1, ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* ___argumentOutOfRangeDelegate2, const RuntimeMethod* method) ;
+// System.Void System.Object::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+// System.Exception Firebase.Auth.AuthUtilPINVOKE/SWIGPendingException::Retrieve()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Exception_t* SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E (const RuntimeMethod* method) ;
+// System.Void System.ApplicationException::.ctor(System.String,System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ApplicationException__ctor_m924E77609BAFA0595453363EB8B7BCCBA03B32DD (ApplicationException_tA744BED4E90266BD255285CD4CF909BAB3EE811A* __this, String_t* ___message0, Exception_t* ___innerException1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGPendingException::Set(System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B (Exception_t* ___e0, const RuntimeMethod* method) ;
+// System.Void System.ArithmeticException::.ctor(System.String,System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArithmeticException__ctor_m880D58CC9B6CD2F0E867298BA748343216D89A8B (ArithmeticException_t07E77822D0007642BC8959A671E70D1F33C84FEA* __this, String_t* ___message0, Exception_t* ___innerException1, const RuntimeMethod* method) ;
+// System.Void System.DivideByZeroException::.ctor(System.String,System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void DivideByZeroException__ctor_mE15900048AEEE9B66A4DD9F2ACAC4448D85D4F23 (DivideByZeroException_tC43171E50A38F5CD4242D258D0B0C6B74898C279* __this, String_t* ___message0, Exception_t* ___innerException1, const RuntimeMethod* method) ;
+// System.Void System.IndexOutOfRangeException::.ctor(System.String,System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IndexOutOfRangeException__ctor_m390691571A232F79022C84ED002FDEF8974255E1 (IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82* __this, String_t* ___message0, Exception_t* ___innerException1, const RuntimeMethod* method) ;
+// System.Void System.InvalidCastException::.ctor(System.String,System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidCastException__ctor_m40BCFD6C1C79DE81191B829AF71BEB590E300396 (InvalidCastException_t47FC62F21A3937E814D20381DDACEF240E95AC2E* __this, String_t* ___message0, Exception_t* ___innerException1, const RuntimeMethod* method) ;
+// System.Void System.InvalidOperationException::.ctor(System.String,System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InvalidOperationException__ctor_m63F5561BE647F655D22C8289E53A5D3A2196B668 (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* __this, String_t* ___message0, Exception_t* ___innerException1, const RuntimeMethod* method) ;
+// System.Void System.IO.IOException::.ctor(System.String,System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void IOException__ctor_mFA9F39D1AF43FBC40BFA68A7BFE07852D1EF8B1B (IOException_t5D599190B003D41D45D4839A9B6B9AB53A755910* __this, String_t* ___message0, Exception_t* ___innerException1, const RuntimeMethod* method) ;
+// System.Void System.NullReferenceException::.ctor(System.String,System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullReferenceException__ctor_mD00D7FE987C285C8DB23883700F44BC0025F55EF (NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB* __this, String_t* ___message0, Exception_t* ___innerException1, const RuntimeMethod* method) ;
+// System.Void System.OutOfMemoryException::.ctor(System.String,System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OutOfMemoryException__ctor_mC60E0CF8E50CA43F0518570ACC051F6BA8A1D1F2 (OutOfMemoryException_tE6DC2F937EC4A8699271D5151C4DF83BDE99EE7F* __this, String_t* ___message0, Exception_t* ___innerException1, const RuntimeMethod* method) ;
+// System.Void System.OverflowException::.ctor(System.String,System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void OverflowException__ctor_mB00A07CDB7E5230B8D2BB31696E63F3CB1C36EF9 (OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C* __this, String_t* ___message0, Exception_t* ___innerException1, const RuntimeMethod* method) ;
+// System.Void System.SystemException::.ctor(System.String,System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SystemException__ctor_m0FC84CACD2A5D66222998AA601A5C41CEC36A611 (SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295* __this, String_t* ___message0, Exception_t* ___innerException1, const RuntimeMethod* method) ;
+// System.Void System.ArgumentException::.ctor(System.String,System.String,System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentException__ctor_m790F28810569425B0503056EF1A9CDDF9AFBB3F0 (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* __this, String_t* ___message0, String_t* ___paramName1, Exception_t* ___innerException2, const RuntimeMethod* method) ;
+// System.String System.String::Concat(System.String,System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B (String_t* ___str00, String_t* ___str11, String_t* ___str22, const RuntimeMethod* method) ;
+// System.Void System.ArgumentNullException::.ctor(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentNullException__ctor_m6D9C7B47EA708382838B264BA02EBB7576DFA155 (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* __this, String_t* ___paramName0, String_t* ___message1, const RuntimeMethod* method) ;
+// System.Void System.ArgumentOutOfRangeException::.ctor(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentOutOfRangeException__ctor_mE5B2755F0BEA043CACF915D5CE140859EE58FA66 (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* __this, String_t* ___paramName0, String_t* ___message1, const RuntimeMethod* method) ;
+// System.Type System.Type::GetTypeFromHandle(System.RuntimeTypeHandle)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Type_t* Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57 (RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B ___handle0, const RuntimeMethod* method) ;
+// System.Void System.Threading.Monitor::Enter(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93 (RuntimeObject* ___obj0, const RuntimeMethod* method) ;
+// System.Void System.Threading.Monitor::Exit(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA (RuntimeObject* ___obj0, const RuntimeMethod* method) ;
+// System.String Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper::CreateString(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SWIGStringHelper_CreateString_m973E9F1971668A0D3BEA767B3479889D49CC39E3 (String_t* ___cString0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper/SWIGStringDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGStringDelegate__ctor_m39AE1969D572DCB5A0266DC4EAE96243DFFEDE6D (SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper::SWIGRegisterStringCallback_AuthUtil(Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper/SWIGStringDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGStringHelper_SWIGRegisterStringCallback_AuthUtil_mF1E51D0E5816C991DC9BD57E0668EEDCF81CA902 (SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* ___stringDelegate0, const RuntimeMethod* method) ;
+// System.Runtime.InteropServices.HandleRef Firebase.Auth.FirebaseAuth::getCPtr(Firebase.Auth.FirebaseAuth)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F FirebaseAuth_getCPtr_mF3D3A8469B4C252267CB1EBAC51D24A9DD11B6B8 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___obj0, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::CreateAuthStateListener(System.Runtime.InteropServices.HandleRef,Firebase.Auth.FirebaseAuth/StateChangedDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_CreateAuthStateListener_m0A51BCF7288AC201F2774CB5506D5F5DEFFD2682 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* ___jarg21, const RuntimeMethod* method) ;
+// System.Boolean Firebase.AppUtilPINVOKE/SWIGPendingException::get_Pending()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE (const RuntimeMethod* method) ;
+// System.Exception Firebase.AppUtilPINVOKE/SWIGPendingException::Retrieve()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Exception_t* SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51 (const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE::DestroyAuthStateListener(System.Runtime.InteropServices.HandleRef,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_DestroyAuthStateListener_m79297782C9683325F91FB03C0577B3B02664EC31 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, intptr_t ___jarg21, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::CreateIdTokenListener(System.Runtime.InteropServices.HandleRef,Firebase.Auth.FirebaseAuth/StateChangedDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_CreateIdTokenListener_m38F412B973371F0CFF8D891D71C97CE99022FDC5 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* ___jarg21, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE::DestroyIdTokenListener(System.Runtime.InteropServices.HandleRef,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_DestroyIdTokenListener_mACBDFF676A4BC45B7951C31647CFBDCED08D1B4D (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, intptr_t ___jarg21, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseAuth::StateChangedFunction(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_StateChangedFunction_m00EA0FD26C6875CD5AE555412B07B2590F621561 (intptr_t ___appCPtr0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseAuth::IdTokenChangedFunction(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_IdTokenChangedFunction_mAA679E88457386BCDC9EAF2045CCE3CDA56C10DA (intptr_t ___appCPtr0, const RuntimeMethod* method) ;
+// System.Void System.Runtime.InteropServices.HandleRef::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F* __this, RuntimeObject* ___wrapper0, intptr_t ___handle1, const RuntimeMethod* method) ;
+// System.Void System.Object::Finalize()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2 (RuntimeObject* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseAuth::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_Dispose_mB18CAF1EFC8848B2E9372C18B7E3A322E28B6E2B (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseAuth::DisposeInternal()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_DisposeInternal_m91A20FEFCF1EF71AC451CDF5E24AF3296C3CC4AA (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.Dictionary`2<System.IntPtr,Firebase.Auth.FirebaseAuth>::TryGetValue(TKey,TValue&)
+inline bool Dictionary_2_TryGetValue_m2E0A935E599F11118B4620741CAFA61C7EB43F41 (Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* __this, intptr_t ___key0, FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF** ___value1, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2*, intptr_t, FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF**, const RuntimeMethod*))Dictionary_2_TryGetValue_mC888754AF30F27F9125E704FCB28F45DD7787133_gshared)(__this, ___key0, ___value1, method);
+}
+// System.IntPtr System.Runtime.InteropServices.HandleRef::get_Handle()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F* __this, const RuntimeMethod* method) ;
+// System.Boolean System.IntPtr::op_Equality(System.IntPtr,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271 (intptr_t ___value10, intptr_t ___value21, const RuntimeMethod* method) ;
+// System.Void System.NullReferenceException::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void NullReferenceException__ctor_mD26D62094A5E49C18D817817E17FDFBC1D3BD752 (NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey1::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetAuthU3Ec__AnonStorey1__ctor_m1A90203CBFD90A06F025B06B8092E96FE268D0A1 (U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey2::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetAuthU3Ec__AnonStorey2__ctor_m1C92FEB5C25B75E2A78AAE9934D3D03C250B23D3 (U3CGetAuthU3Ec__AnonStorey2_tEAB58A8D609E1F781E336920318773734331D016* __this, const RuntimeMethod* method) ;
+// System.Runtime.InteropServices.HandleRef Firebase.FirebaseApp::getCPtr(Firebase.FirebaseApp)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F FirebaseApp_getCPtr_m54B5DAC73BA43E79771E0181BEFD846BBE06C84F (FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* ___obj0, const RuntimeMethod* method) ;
+// Firebase.Auth.FirebaseAuth Firebase.Auth.FirebaseAuth::ProxyFromAppCPtr(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* FirebaseAuth_ProxyFromAppCPtr_mD5C867BF65F336BCB8A7F513BD9D476DA2821961 (intptr_t ___appCPtr0, const RuntimeMethod* method) ;
+// System.Void System.Action::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void Firebase.FirebaseApp::TranslateDllNotFoundException(System.Action)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseApp_TranslateDllNotFoundException_m8A53BF93797E69E0A396E5D387C8BE2FAC5A887E (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___closureToExecute0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseAuth/StateChangedDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StateChangedDelegate__ctor_m971B96650420F9DD96060A076F8D39527962C42F (StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.AuthUtil::CreateAuthStateListener(Firebase.Auth.FirebaseAuth,Firebase.Auth.FirebaseAuth/StateChangedDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtil_CreateAuthStateListener_mD22744C56BD1CE6B28D72EF8C0C4E6EAD33419D6 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* ___state_changed_delegate1, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.AuthUtil::CreateIdTokenListener(Firebase.Auth.FirebaseAuth,Firebase.Auth.FirebaseAuth/StateChangedDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtil_CreateIdTokenListener_m8C6F2E7117ACC51D7CF40F116E11CD28609EE616 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* ___state_changed_delegate1, const RuntimeMethod* method) ;
+// System.Void System.EventHandler::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void EventHandler__ctor_m95444CE8D5A6F1AFC9793866C3FE884E732DCEB2 (EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void Firebase.FirebaseApp::add_AppDisposed(System.EventHandler)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseApp_add_AppDisposed_m849DD816EFE8D669DBFA139254D5E3C4D8C78F85 (FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* __this, EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* ___value0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.IntPtr,Firebase.Auth.FirebaseAuth>::set_Item(TKey,TValue)
+inline void Dictionary_2_set_Item_mF7F504692CCBB0834A57249FFC09FFFD7709A5E7 (Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* __this, intptr_t ___key0, FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___value1, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2*, intptr_t, FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF*, const RuntimeMethod*))Dictionary_2_set_Item_m49E653F9387FBC8B06893771CB33D3ED4B6BD83C_gshared)(__this, ___key0, ___value1, method);
+}
+// System.Void System.GC::SuppressFinalize(System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65 (RuntimeObject* ___obj0, const RuntimeMethod* method) ;
+// System.Boolean System.IntPtr::op_Inequality(System.IntPtr,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B (intptr_t ___value10, intptr_t ___value21, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.Dictionary`2<System.IntPtr,Firebase.Auth.FirebaseAuth>::Remove(TKey)
+inline bool Dictionary_2_Remove_mFDAF9A9CC24374B8CD161F5249847DD1AD3004D0 (Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* __this, intptr_t ___key0, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2*, intptr_t, const RuntimeMethod*))Dictionary_2_Remove_m4FF1F26584D1323C922E1C4C73F77D0637A37E5A_gshared)(__this, ___key0, method);
+}
+// System.Void Firebase.FirebaseApp::remove_AppDisposed(System.EventHandler)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseApp_remove_AppDisposed_mAAF77EA50314A467CBB4481448C72FA9B7173289 (FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* __this, EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* ___value0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseUser::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseUser_Dispose_m27A4F8F111E40692F1C7D57D94F51BB3B50333DE (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtil::DestroyAuthStateListener(Firebase.Auth.FirebaseAuth,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtil_DestroyAuthStateListener_m6F9EC8163EEEEEF16C95440A873991C3E90E2D83 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, intptr_t ___listener1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtil::DestroyIdTokenListener(Firebase.Auth.FirebaseAuth,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtil_DestroyIdTokenListener_m087ED37EF1A7E0FCBDC0EFD4D4AD649C5046A504 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, intptr_t ___listener1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseAuth::ReleaseReferenceInternal(Firebase.Auth.FirebaseAuth)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_ReleaseReferenceInternal_mC40BBDB8654D089090D0CD2FE6944B4C8CB07B4E (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___instance0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseAuth/<ForwardStateChange>c__AnonStorey3::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CForwardStateChangeU3Ec__AnonStorey3__ctor_mEA73CB3E5A468481EF32D587D4925FD314FBE379 (U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseAuth/<ForwardStateChange>c__AnonStorey4::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CForwardStateChangeU3Ec__AnonStorey4__ctor_m7CD4A08254B73B388F9109DDEED22B797B5E613F (U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.ExceptionAggregator::Wrap(System.Action)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExceptionAggregator_Wrap_m634CB376212591B294956C0EEAECF47DA7D1DA73 (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* ___action0, const RuntimeMethod* method) ;
+// System.Void System.Action`1<Firebase.Auth.FirebaseAuth>::.ctor(System.Object,System.IntPtr)
+inline void Action_1__ctor_mCEFE148B5861F0552A70B8F2B958AF20DB3B04BA (Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared)(__this, ___object0, ___method1, method);
+}
+// System.Void Firebase.Auth.FirebaseAuth::ForwardStateChange(System.IntPtr,System.Action`1<Firebase.Auth.FirebaseAuth>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_ForwardStateChange_m9898EE4EC1826FA343E715A8C4EA25281C6D7759 (intptr_t ___appCPtr0, Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* ___stateChangeClosure1, const RuntimeMethod* method) ;
+// Firebase.FirebaseApp Firebase.FirebaseApp::get_DefaultInstance()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* FirebaseApp_get_DefaultInstance_m2387909BEFA7CA8F51D87B62700EAE8DA6FC13A0 (const RuntimeMethod* method) ;
+// Firebase.Auth.FirebaseAuth Firebase.Auth.FirebaseAuth::GetAuth(Firebase.FirebaseApp)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* FirebaseAuth_GetAuth_m87E0F1B3A6841C85AEDF8ED9C916360BA063C081 (FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* ___app0, const RuntimeMethod* method) ;
+// System.Runtime.InteropServices.HandleRef Firebase.Auth.FirebaseUser::getCPtr(Firebase.Auth.FirebaseUser)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F FirebaseUser_getCPtr_m7E40369A31F1A725E399F01966A02CAABF32A869 (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* ___obj0, const RuntimeMethod* method) ;
+// Firebase.Auth.FirebaseUser Firebase.Auth.FirebaseAuth::get_CurrentUserInternal()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* FirebaseAuth_get_CurrentUserInternal_m056E7E027AFCF6EB9C63FBCF9001DD6503E545AC (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, const RuntimeMethod* method) ;
+// Firebase.Auth.FirebaseUser Firebase.Auth.FirebaseAuth::UpdateCurrentUser(Firebase.Auth.FirebaseUser)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* FirebaseAuth_UpdateCurrentUser_m8C0906D45788F454E7E19A8C929FEBA42792A06B (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* ___proxy0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseAuth/<SignInWithCredentialAsync>c__AnonStorey7::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSignInWithCredentialAsyncU3Ec__AnonStorey7__ctor_m38B53913A81C62644172BDF8AC639FA367B50FD7 (U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseAuth::ThrowIfNull()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_ThrowIfNull_m75B5ACDD65C62406B8D55EBDD062B6A48795C065 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, const RuntimeMethod* method) ;
+// System.Void System.Threading.Tasks.TaskCompletionSource`1<Firebase.Auth.FirebaseUser>::.ctor()
+inline void TaskCompletionSource_1__ctor_m07417FCCF4B1AFC798B6E6689EF51B56E50957A9 (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* __this, const RuntimeMethod* method)
+{
+	((  void (*) (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7*, const RuntimeMethod*))TaskCompletionSource_1__ctor_mBF9A903AD14C4E9CF044B227776C532BA9C40D60_gshared)(__this, method);
+}
+// System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser> Firebase.Auth.FirebaseAuth::SignInWithCredentialInternalAsync(Firebase.Auth.Credential)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* FirebaseAuth_SignInWithCredentialInternalAsync_mAA7A7978B4084AF60EBA28BEA1A50FA1EBE16FC6 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* ___credential0, const RuntimeMethod* method) ;
+// System.Void System.Action`1<System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser>>::.ctor(System.Object,System.IntPtr)
+inline void Action_1__ctor_mA1A3987C0999C379F2DE5C4FC11270A1C6B91007 (Action_1_t7A72BB5CDA51C7604122D1F351F54CD826121DA9* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t7A72BB5CDA51C7604122D1F351F54CD826121DA9*, RuntimeObject*, intptr_t, const RuntimeMethod*))Action_1__ctor_m2E1DFA67718FC1A0B6E5DFEB78831FFE9C059EB4_gshared)(__this, ___object0, ___method1, method);
+}
+// System.Threading.Tasks.Task System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser>::ContinueWith(System.Action`1<System.Threading.Tasks.Task`1<TResult>>)
+inline Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* Task_1_ContinueWith_m549608C19B9ED5ECA2FD9094527278477B3A2E38 (Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* __this, Action_1_t7A72BB5CDA51C7604122D1F351F54CD826121DA9* ___continuationAction0, const RuntimeMethod* method)
+{
+	return ((  Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* (*) (Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B*, Action_1_t7A72BB5CDA51C7604122D1F351F54CD826121DA9*, const RuntimeMethod*))Task_1_ContinueWith_mA0846133B2903064AAD1D23FE61AE736A033F866_gshared)(__this, ___continuationAction0, method);
+}
+// System.Threading.Tasks.Task`1<TResult> System.Threading.Tasks.TaskCompletionSource`1<Firebase.Auth.FirebaseUser>::get_Task()
+inline Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* TaskCompletionSource_1_get_Task_mF187F846976EC355B497BEF2732E7DB334DFF486_inline (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* __this, const RuntimeMethod* method)
+{
+	return ((  Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* (*) (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7*, const RuntimeMethod*))TaskCompletionSource_1_get_Task_mF44990297C25C7DBE1E65241C03D0120CB551552_gshared_inline)(__this, method);
+}
+// System.Boolean System.Threading.Tasks.Task::get_IsCanceled()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Task_get_IsCanceled_m96A8D3F85158A9CB3AEA50A00A55BE4E0F0E21FA (Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* __this, const RuntimeMethod* method) ;
+// System.Void System.Threading.Tasks.TaskCompletionSource`1<Firebase.Auth.FirebaseUser>::SetCanceled()
+inline void TaskCompletionSource_1_SetCanceled_m3BCD8A3933D86F155005ACEC30431C292BE070CC (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* __this, const RuntimeMethod* method)
+{
+	((  void (*) (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7*, const RuntimeMethod*))TaskCompletionSource_1_SetCanceled_mA69C039F3F3D08D1CCD6ADE3E9693B6157038ABB_gshared)(__this, method);
+}
+// System.Boolean System.Threading.Tasks.Task::get_IsFaulted()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool Task_get_IsFaulted_mC0AD3EA4EAF3B47C1F5FE9624541F0A00B9426D9 (Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* __this, const RuntimeMethod* method) ;
+// System.AggregateException System.Threading.Tasks.Task::get_Exception()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AggregateException_t51B6205846DFB356B94452702201DD239D44422F* Task_get_Exception_m11317CABA220E351C84B3E94B8A98F1565F42B45 (Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Internal.TaskCompletionSourceCompat`1<Firebase.Auth.FirebaseUser>::SetException(System.Threading.Tasks.TaskCompletionSource`1<T>,System.AggregateException)
+inline void TaskCompletionSourceCompat_1_SetException_mA8B5E5BD2B53FE86D96533E63D7F9409838A6A66 (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* ___tcs0, AggregateException_t51B6205846DFB356B94452702201DD239D44422F* ___exception1, const RuntimeMethod* method)
+{
+	((  void (*) (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7*, AggregateException_t51B6205846DFB356B94452702201DD239D44422F*, const RuntimeMethod*))TaskCompletionSourceCompat_1_SetException_m753D427634B43A49F70B321D44FBCC141A87BA7B_gshared)(___tcs0, ___exception1, method);
+}
+// TResult System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser>::get_Result()
+inline FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* Task_1_get_Result_m26F14C4A359E9DF5528B9C5045782846D1ABE73F (Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* __this, const RuntimeMethod* method)
+{
+	return ((  FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* (*) (Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B*, const RuntimeMethod*))Task_1_get_Result_m6897AA7D4A583F9E81EC01C1BF788372D64C5A26_gshared)(__this, method);
+}
+// System.Void System.Threading.Tasks.TaskCompletionSource`1<Firebase.Auth.FirebaseUser>::SetResult(TResult)
+inline void TaskCompletionSource_1_SetResult_m24FDB6300E1FD71FF3832D96E8668C8E9554DE7C (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* __this, FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* ___result0, const RuntimeMethod* method)
+{
+	((  void (*) (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7*, FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A*, const RuntimeMethod*))TaskCompletionSource_1_SetResult_m948378015A7A0E42647452EB7003466406B831A4_gshared)(__this, ___result0, method);
+}
+// System.Runtime.InteropServices.HandleRef Firebase.Auth.Credential::getCPtr(Firebase.Auth.Credential)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F Credential_getCPtr_m8E7872F98919E36F7A67DF50D27AE2B890D38CC1 (Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* ___obj0, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::FirebaseAuth_SignInWithCredentialInternal(System.Runtime.InteropServices.HandleRef,System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_FirebaseAuth_SignInWithCredentialInternal_m3BA64866D0A1958123C6A0FEC1B77BEE1A2D6358 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg21, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.Future_User::.ctor(System.IntPtr,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User__ctor_m4921804BE72053DD67804F59F83DBDC31CC33B59 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, intptr_t ___cPtr0, bool ___cMemoryOwn1, const RuntimeMethod* method) ;
+// System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser> Firebase.Auth.Future_User::GetTask(Firebase.Auth.Future_User)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* Future_User_GetTask_m6F04A551DD05AC7F83B046814B211FD1F94BE732 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* ___fu0, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::FirebaseAuth_GetAuthInternal(System.Runtime.InteropServices.HandleRef,System.Int32&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_FirebaseAuth_GetAuthInternal_m3E83970E2674AEC5DDD01FD9818845156FE134AB (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, int32_t* ___jarg21, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseAuth::.ctor(System.IntPtr,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth__ctor_mEC6DE61B81F05CB9FDE8A906A83F0E5F1399613C (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, intptr_t ___cPtr0, bool ___cMemoryOwn1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE::FirebaseAuth_ReleaseReferenceInternal(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_FirebaseAuth_ReleaseReferenceInternal_mFED7F33D46743757B5DE19BF3D91C701F5671876 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::FirebaseAuth_CurrentUserInternal_get(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_FirebaseAuth_CurrentUserInternal_get_mB1ED6160407E8C4982746296099A9B1DE21D5DAC (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.FirebaseUser::.ctor(System.IntPtr,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseUser__ctor_mD6A2E9077DE9A427BA26ACE7091EE8C4936EE809 (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* __this, intptr_t ___cPtr0, bool ___cMemoryOwn1, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.IntPtr,Firebase.Auth.FirebaseAuth>::.ctor()
+inline void Dictionary_2__ctor_m6CA682461D2CF9256A108B618A7E89E731393F65 (Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2*, const RuntimeMethod*))Dictionary_2__ctor_m3E3D57799E239C05EC32CBC974A451DD6578EBC2_gshared)(__this, method);
+}
+// System.Void System.EventHandler::Invoke(System.Object,System.EventArgs)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EventHandler_Invoke_m9D3126CBE291A3E7E7C304094E1DA846832F9B96_inline (EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* __this, RuntimeObject* ___sender0, EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377* ___e1, const RuntimeMethod* method) ;
+// Firebase.Auth.FirebaseAuth Firebase.Auth.FirebaseAuth::GetAuthInternal(Firebase.FirebaseApp,Firebase.InitResult&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* FirebaseAuth_GetAuthInternal_m55709A4143C7E2EC3108ACF3706A971567ECF5E4 (FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* ___app0, int32_t* ___init_result_out1, const RuntimeMethod* method) ;
+// System.Void Firebase.InitializationException::.ctor(Firebase.InitResult)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void InitializationException__ctor_m68E3C1F4B8BE16E94441B47A815203360CC4E47D (InitializationException_t20C1D7EF5FABCAF5A71F226B433ABC58C64A1E2E* __this, int32_t ___result0, const RuntimeMethod* method) ;
+// System.Void System.Action`1<Firebase.Auth.FirebaseAuth>::Invoke(T)
+inline void Action_1_Invoke_m1E7F3EF0DE14DA642C9C76E520CCF3422001A3B0_inline (Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* __this, FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___obj0, const RuntimeMethod* method)
+{
+	((  void (*) (Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17*, FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF*, const RuntimeMethod*))Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline)(__this, ___obj0, method);
+}
+// System.Void Firebase.Auth.FirebaseAuth::CompleteFirebaseUserTask(System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser>,System.Threading.Tasks.TaskCompletionSource`1<Firebase.Auth.FirebaseUser>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_CompleteFirebaseUserTask_m8B737EC46AD5F532A0DE7E90341A5FBC3E28DFC8 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* ___task0, TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* ___taskCompletionSource1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE::delete_FirebaseUser(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_delete_FirebaseUser_m49FDDF59500F3E43F730B2043E1C95332F6F81DD (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) ;
+// System.String Firebase.Auth.AuthUtilPINVOKE::FirebaseUser_PhoneNumber_get(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuthUtilPINVOKE_FirebaseUser_PhoneNumber_get_m233EB29AECA62DCCEE51A49F7B1907BFC0ACFAA3 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) ;
+// System.String Firebase.Auth.AuthUtilPINVOKE::FirebaseUser_ProviderId_get(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuthUtilPINVOKE_FirebaseUser_ProviderId_get_mDE50598B17BCA84D6C50ECDAF7AFA5A3EE743CD6 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) ;
+// System.String Firebase.Auth.AuthUtilPINVOKE::FirebaseUser_UserId_get(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuthUtilPINVOKE_FirebaseUser_UserId_get_m9AC71A907AB6237CCB8C73CB163FE659DC7D4006 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.ForceResendingToken::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceResendingToken_Dispose_m61E9016E40F2571A3DB20741D5FDCB6AF46F51FF (ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE::delete_ForceResendingToken(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_delete_ForceResendingToken_m18E6CE43B5A109C55871748835E56723A8D8D435 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) ;
+// System.Void System.MethodAccessException::.ctor(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void MethodAccessException__ctor_m9680ABEB23DA1898812AF8AAA8FAF6F7CADD12B0 (MethodAccessException_tEE5D4A3F7FB5554F5D3848D4DFC7BA9429F7B7E0* __this, String_t* ___message0, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::PhoneAuthProviderInternal_GetCredential(System.Runtime.InteropServices.HandleRef,System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_PhoneAuthProviderInternal_GetCredential_mFCACC5EF4DEE6668200113E1025C437D1E1746CA (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, String_t* ___jarg21, String_t* ___jarg32, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.Credential::.ctor(System.IntPtr,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Credential__ctor_m4A17C65E57E8B4CAA8F25248AA8E645B71F32B02 (Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* __this, intptr_t ___cPtr0, bool ___cMemoryOwn1, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::PhoneAuthProviderInternal_GetInstance(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_PhoneAuthProviderInternal_GetInstance_m632B14F423442FF16C572D8FC1ED26DBC19D48F6 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProviderInternal::.ctor(System.IntPtr,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProviderInternal__ctor_m1D8C04B0B1383E7771E8A8A93C17515407FC9607 (PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* __this, intptr_t ___cPtr0, bool ___cMemoryOwn1, const RuntimeMethod* method) ;
+// System.Runtime.InteropServices.HandleRef Firebase.Auth.ForceResendingToken::getCPtr(Firebase.Auth.ForceResendingToken)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ForceResendingToken_getCPtr_mB4C0DD60CDFA62DDD8DD041DA0983413FC7D6F69 (ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* ___obj0, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::PhoneAuthProviderInternal_VerifyPhoneNumberInternal(System.Runtime.InteropServices.HandleRef,System.String,System.UInt32,System.Runtime.InteropServices.HandleRef,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_PhoneAuthProviderInternal_VerifyPhoneNumberInternal_m8F5F220379B64594E5B29DA8CC8F6D13FB7C2B63 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, String_t* ___jarg21, uint32_t ___jarg32, HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg43, int32_t ___jarg54, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE::PhoneAuthProviderInternal_DestroyListenerImplInternal(System.Runtime.InteropServices.HandleRef,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_PhoneAuthProviderInternal_DestroyListenerImplInternal_mD925379203712DFED35B212AE3BB08BB4FFAED56 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, intptr_t ___jarg21, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE::PhoneAuthProviderInternal_SetCallbacks(Firebase.Auth.PhoneAuthProviderInternal/VerificationCompletedDelegate,Firebase.Auth.PhoneAuthProviderInternal/VerificationFailedDelegate,Firebase.Auth.PhoneAuthProviderInternal/CodeSentDelegate,Firebase.Auth.PhoneAuthProviderInternal/TimeOutDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_PhoneAuthProviderInternal_SetCallbacks_m303A49078B2A09E6D63C22A5445465C74DDD85D4 (VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* ___jarg10, VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* ___jarg21, CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* ___jarg32, TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* ___jarg43, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.Credential::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Credential_Dispose_m442C8D4C0921BAB54013A17D1BBC9D4A340398BC (Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE::delete_Credential(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_delete_Credential_m9BBFD0335963236DDC1ACD3F4F34C50A395083E7 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.Future_User::SWIG_CompletionDispatcher(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User_SWIG_CompletionDispatcher_m4D8780428EE377272E731A6E9988328C64CFC82E (int32_t ___key0, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::Future_User_SWIGUpcast(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_Future_User_SWIGUpcast_m8351BB3FFF59BBB0E79A615DE27479EE2D490B27 (intptr_t ___jarg10, const RuntimeMethod* method) ;
+// System.Void Firebase.FutureBase::.ctor(System.IntPtr,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FutureBase__ctor_m98C8AE4F030730C1CEE7E0B4A1816C623F2B9BE0 (FutureBase_tF38FE6B48C073E6DAD0949D535A166EE13CCAA36* __this, intptr_t ___cPtr0, bool ___cMemoryOwn1, const RuntimeMethod* method) ;
+// System.Void Firebase.FutureBase::Finalize()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FutureBase_Finalize_m9CD99D25C0199A337732E16288ABCE051A4D5CB7 (FutureBase_tF38FE6B48C073E6DAD0949D535A166EE13CCAA36* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.Future_User::SetCompletionData(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User_SetCompletionData_m9B0F0C6E70D2635D44B671021F34588C0E995491 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, intptr_t ___data0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE::delete_Future_User(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_delete_Future_User_mDE5DCFBB612138DDA4A71F05AE25A3FC55385D53 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) ;
+// System.Void Firebase.FutureBase::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FutureBase_Dispose_m32193D02DE4608C6C3EDF42F3D0495707DA4D15E (FutureBase_tF38FE6B48C073E6DAD0949D535A166EE13CCAA36* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.Future_User/<GetTask>c__AnonStorey0::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetTaskU3Ec__AnonStorey0__ctor_m780C8B6E006BC8E2A07490985D498E32104611E7 (U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* __this, const RuntimeMethod* method) ;
+// System.Boolean Firebase.Auth.AuthUtilPINVOKE/SWIGPendingException::get_Pending()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SWIGPendingException_get_Pending_m882B63921C8EAF5A22A08AFD6851BE6F4400A48C (const RuntimeMethod* method) ;
+// System.Void System.Threading.Tasks.TaskCompletionSource`1<Firebase.Auth.FirebaseUser>::SetException(System.Exception)
+inline void TaskCompletionSource_1_SetException_m9E418F55F0F0FF8C793BB1BCAC6A5F84D29F8835 (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* __this, Exception_t* ___exception0, const RuntimeMethod* method)
+{
+	((  void (*) (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7*, Exception_t*, const RuntimeMethod*))TaskCompletionSource_1_SetException_m7DB7E6251CB92C741F7E081E2ECAA06FF79E212F_gshared)(__this, ___exception0, method);
+}
+// Firebase.FutureStatus Firebase.FutureBase::status()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t FutureBase_status_mC75FD35438B176F95462D3A5D7D9194629211902 (FutureBase_tF38FE6B48C073E6DAD0949D535A166EE13CCAA36* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.FirebaseException::.ctor(System.Int32,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseException__ctor_m18D67DA955D2B4EA2BC58BCE0E96AC0A177DD70F (FirebaseException_t9E9B64098EF276E794C8CFFFA87E23904F33F3ED* __this, int32_t ___errorCode0, String_t* ___message1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.Future_User/Action::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action__ctor_m36EB2EEF5DEC591F7A825B3DDEBE00060E132492 (Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.Future_User::SetOnCompletionCallback(Firebase.Auth.Future_User/Action)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User_SetOnCompletionCallback_mE74D483740D50328FEED02B74BC8C4D36B072844 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* ___userCompletionCallback0, const RuntimeMethod* method) ;
+// System.Void System.ArgumentNullException::.ctor(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* __this, String_t* ___paramName0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.Future_User::ThrowIfDisposed()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User_ThrowIfDisposed_m63693BBFEEC103A351DEBA56ADE6E028547A46E6 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.Future_User/SWIG_CompletionDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIG_CompletionDelegate__ctor_m230CBDCDB23532B178FCCEEFF97D4CB2B9402FD3 (SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Int32,Firebase.Auth.Future_User/Action>::.ctor()
+inline void Dictionary_2__ctor_mEC5C75419C4794BBD2BDC871F63F20C180956259 (Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732*, const RuntimeMethod*))Dictionary_2__ctor_m92E9AB321FBD7147CA109C822D99C8B0610C27B7_gshared)(__this, method);
+}
+// System.Void System.Collections.Generic.Dictionary`2<System.Int32,Firebase.Auth.Future_User/Action>::set_Item(TKey,TValue)
+inline void Dictionary_2_set_Item_m0125750016304D2457B5851E166252BA80B34C2A (Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732* __this, int32_t ___key0, Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* ___value1, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732*, int32_t, Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C*, const RuntimeMethod*))Dictionary_2_set_Item_m2888D71A14F2B8510102F24FEE90552E91B124C1_gshared)(__this, ___key0, ___value1, method);
+}
+// System.IntPtr Firebase.Auth.Future_User::SWIG_OnCompletion(Firebase.Auth.Future_User/SWIG_CompletionDelegate,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Future_User_SWIG_OnCompletion_m4423B04C2D94704B96D6F9658E3A595B32281BE6 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* ___cs_callback0, int32_t ___cs_key1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.Future_User::SWIG_FreeCompletionData(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User_SWIG_FreeCompletionData_m8F3A20ADF11FB34B93D0E2A10E9E6DDB6C3574D5 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, intptr_t ___data0, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.Dictionary`2<System.Int32,Firebase.Auth.Future_User/Action>::TryGetValue(TKey,TValue&)
+inline bool Dictionary_2_TryGetValue_m8DE99D67967291A3EA1E9FC95A5D2C7628E8E910 (Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732* __this, int32_t ___key0, Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C** ___value1, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732*, int32_t, Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C**, const RuntimeMethod*))Dictionary_2_TryGetValue_m7316301B8CF47FB538886B229B2749EC160B9D5C_gshared)(__this, ___key0, ___value1, method);
+}
+// System.Boolean System.Collections.Generic.Dictionary`2<System.Int32,Firebase.Auth.Future_User/Action>::Remove(TKey)
+inline bool Dictionary_2_Remove_mFA48B358BD9B09CBF4EB6578D59B3F9C16B167E4 (Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732* __this, int32_t ___key0, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732*, int32_t, const RuntimeMethod*))Dictionary_2_Remove_m12BAB2F82E34CAA21A7245AB61E48F106340C1A4_gshared)(__this, ___key0, method);
+}
+// System.Void Firebase.Auth.Future_User/Action::Invoke()
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_mD0A5243978A9C45E0F19C49CF290539F912DEECA_inline (Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* __this, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::Future_User_SWIG_OnCompletion(System.Runtime.InteropServices.HandleRef,Firebase.Auth.Future_User/SWIG_CompletionDelegate,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_Future_User_SWIG_OnCompletion_m296C5844E099430387E2F721F1D6A24FD54AF941 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* ___jarg21, int32_t ___jarg32, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.AuthUtilPINVOKE::Future_User_SWIG_FreeCompletionData(System.Runtime.InteropServices.HandleRef,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_Future_User_SWIG_FreeCompletionData_mCC85615B9EA0C81F14B6931EFEE22EE54688779A (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, intptr_t ___jarg21, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::Future_User_GetResult(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_Future_User_GetResult_m0C533833AEE8C39D03639B1C4E7118AF22C643F4 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) ;
+// System.Int32 Firebase.FutureBase::error()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t FutureBase_error_m47E3B5E0A43B4C19510A77B3658EE5D7D10B6030 (FutureBase_tF38FE6B48C073E6DAD0949D535A166EE13CCAA36* __this, const RuntimeMethod* method) ;
+// System.String Firebase.FutureBase::error_message()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* FutureBase_error_message_m5CC18319253B1ECC3C8AC675B213A08B1755D527 (FutureBase_tF38FE6B48C073E6DAD0949D535A166EE13CCAA36* __this, const RuntimeMethod* method) ;
+// Firebase.Auth.FirebaseUser Firebase.Auth.Future_User::GetResult()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* Future_User_GetResult_mCC89E0C0C618E82468F3ECAC3EB96894290B5A2B (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, const RuntimeMethod* method) ;
+// System.String System.String::Format(System.String,System.Object)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8 (String_t* ___format0, RuntimeObject* ___arg01, const RuntimeMethod* method) ;
+// System.Void Firebase.LogUtil::LogMessage(Firebase.LogLevel,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void LogUtil_LogMessage_mA96CEACFEBC0F9B08D7F282A4E55685F6E803A49 (int32_t ___logLevel0, String_t* ___message1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProvider::VerificationCompletedHandler(System.Int32,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider_VerificationCompletedHandler_m1908E067FBA7D0523B22DF76F34160260C9853A8 (int32_t ___callbackId0, intptr_t ___credential1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProvider::VerificationFailedHandler(System.Int32,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider_VerificationFailedHandler_m5C2381D34CDDDEC8B8ABEB91816F694C69389C89 (int32_t ___callbackId0, String_t* ___error1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProvider::CodeSentHandler(System.Int32,System.String,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider_CodeSentHandler_m0085620DFFF492AC07A692C3F1F1D5FDD9A1B10D (int32_t ___callbackId0, String_t* ___verificationId1, intptr_t ___token2, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProvider::TimeOutHandler(System.Int32,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider_TimeOutHandler_m23FEC91423C3DBADF29DB5BF6D13E1E936659AD7 (int32_t ___callbackId0, String_t* ___verificationId1, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Int32,System.IntPtr>::.ctor()
+inline void Dictionary_2__ctor_m97E7D12C9590422F3ECCA246F7433E3879AE66B9 (Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574*, const RuntimeMethod*))Dictionary_2__ctor_m97E7D12C9590422F3ECCA246F7433E3879AE66B9_gshared)(__this, method);
+}
+// System.Void Firebase.Auth.PhoneAuthProvider::InitializeCallbacks()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider_InitializeCallbacks_mCBF03370DF8830BAD66D92ADBBD0A2C71BE17A6D (const RuntimeMethod* method) ;
+// Firebase.Auth.PhoneAuthProviderInternal Firebase.Auth.PhoneAuthProviderInternal::GetInstance(Firebase.Auth.FirebaseAuth)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* PhoneAuthProviderInternal_GetInstance_mD0854A3A6F5DC04474992A154D89082E0AF997ED (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthDelegates__ctor_m9E605B58247D0BE125651079AB0684975FBD2624 (PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* __this, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Int32,Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates>::set_Item(TKey,TValue)
+inline void Dictionary_2_set_Item_mE4759E7AD2DB6ABAFC8B05EDC7C19E97DA81F61F (Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* __this, int32_t ___key0, PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* ___value1, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB*, int32_t, PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54*, const RuntimeMethod*))Dictionary_2_set_Item_m2888D71A14F2B8510102F24FEE90552E91B124C1_gshared)(__this, ___key0, ___value1, method);
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/<VerificationCompletedHandler>c__AnonStorey0::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CVerificationCompletedHandlerU3Ec__AnonStorey0__ctor_m60ACAFE476A590F75EA8C7744A505F35D69DCDF6 (U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProvider/<VerificationFailedHandler>c__AnonStorey1::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CVerificationFailedHandlerU3Ec__AnonStorey1__ctor_mFE5BFB792F2EA117C9CBBDA5E557F1174441DBB5 (U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProvider/<CodeSentHandler>c__AnonStorey2::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCodeSentHandlerU3Ec__AnonStorey2__ctor_m655F2782363B9BA35F9F51A78C84414DF7A8282D (U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProvider/<TimeOutHandler>c__AnonStorey3::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTimeOutHandlerU3Ec__AnonStorey3__ctor_m3B491C7D81F4E0A2060B43C2B1211D3FC7A002DF (U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0* __this, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProviderInternal::SetCallbacks(Firebase.Auth.PhoneAuthProviderInternal/VerificationCompletedDelegate,Firebase.Auth.PhoneAuthProviderInternal/VerificationFailedDelegate,Firebase.Auth.PhoneAuthProviderInternal/CodeSentDelegate,Firebase.Auth.PhoneAuthProviderInternal/TimeOutDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProviderInternal_SetCallbacks_m82616675232E0DBBCB2E3A3EFB5A823953B0CA8F (VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* ___completedCallback0, VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* ___failedCallback1, CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* ___sentCallback2, TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* ___timeOutCallback3, const RuntimeMethod* method) ;
+// System.Int32 Firebase.Auth.PhoneAuthProvider::SaveCallbacks(Firebase.Auth.PhoneAuthProvider/VerificationCompleted,Firebase.Auth.PhoneAuthProvider/VerificationFailed,Firebase.Auth.PhoneAuthProvider/CodeSent,Firebase.Auth.PhoneAuthProvider/CodeAutoRetrievalTimeOut)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PhoneAuthProvider_SaveCallbacks_mA0738FEBD4D6D566C1D702BC664F944F48FD1A66 (VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* ___verificationCompleted0, VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* ___verificationFailed1, CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* ___codeSent2, CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* ___timeOut3, const RuntimeMethod* method) ;
+// System.IntPtr Firebase.Auth.PhoneAuthProviderInternal::VerifyPhoneNumberInternal(System.String,System.UInt32,Firebase.Auth.ForceResendingToken,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t PhoneAuthProviderInternal_VerifyPhoneNumberInternal_m871309AB0A164294CBA047C7BDEDEFF8EA251139 (PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* __this, String_t* ___phone_number0, uint32_t ___auto_verify_time_out_ms1, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* ___token2, int32_t ___callback_id3, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Int32,System.IntPtr>::Add(TKey,TValue)
+inline void Dictionary_2_Add_mDFDFE0E001065CA7063719DB397A5C867C187EDD (Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* __this, int32_t ___key0, intptr_t ___value1, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574*, int32_t, intptr_t, const RuntimeMethod*))Dictionary_2_Add_mDFDFE0E001065CA7063719DB397A5C867C187EDD_gshared)(__this, ___key0, ___value1, method);
+}
+// System.Collections.Generic.Dictionary`2/ValueCollection<TKey,TValue> System.Collections.Generic.Dictionary`2<System.Int32,System.IntPtr>::get_Values()
+inline ValueCollection_t9BB8A0119B0BBA328FF0FB53EC1025EA2C0FE349* Dictionary_2_get_Values_mFC2D734F52A61003414411FC1DF844187214621C (Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* __this, const RuntimeMethod* method)
+{
+	return ((  ValueCollection_t9BB8A0119B0BBA328FF0FB53EC1025EA2C0FE349* (*) (Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574*, const RuntimeMethod*))Dictionary_2_get_Values_mFC2D734F52A61003414411FC1DF844187214621C_gshared)(__this, method);
+}
+// System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator<TKey,TValue> System.Collections.Generic.Dictionary`2/ValueCollection<System.Int32,System.IntPtr>::GetEnumerator()
+inline Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1 ValueCollection_GetEnumerator_mF312F3965423FA5D86BCF7CE559E78AB64850807 (ValueCollection_t9BB8A0119B0BBA328FF0FB53EC1025EA2C0FE349* __this, const RuntimeMethod* method)
+{
+	return ((  Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1 (*) (ValueCollection_t9BB8A0119B0BBA328FF0FB53EC1025EA2C0FE349*, const RuntimeMethod*))ValueCollection_GetEnumerator_mF312F3965423FA5D86BCF7CE559E78AB64850807_gshared)(__this, method);
+}
+// System.Void System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator<System.Int32,System.IntPtr>::Dispose()
+inline void Enumerator_Dispose_mAA8FA6A0FC9A7051595D4D0AE67B29062C060248 (Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1*, const RuntimeMethod*))Enumerator_Dispose_mAA8FA6A0FC9A7051595D4D0AE67B29062C060248_gshared)(__this, method);
+}
+// TValue System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator<System.Int32,System.IntPtr>::get_Current()
+inline intptr_t Enumerator_get_Current_m1A0DB9A93FE0F6F7D12AED89A8A59DC1789BF42F_inline (Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1* __this, const RuntimeMethod* method)
+{
+	return ((  intptr_t (*) (Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1*, const RuntimeMethod*))Enumerator_get_Current_m1A0DB9A93FE0F6F7D12AED89A8A59DC1789BF42F_gshared_inline)(__this, method);
+}
+// System.Void Firebase.Auth.PhoneAuthProviderInternal::DestroyListenerImplInternal(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProviderInternal_DestroyListenerImplInternal_m66FF943897F01668957B7379EDAA9C80C7E1C462 (PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* __this, intptr_t ___listener0, const RuntimeMethod* method) ;
+// System.Boolean System.Collections.Generic.Dictionary`2/ValueCollection/Enumerator<System.Int32,System.IntPtr>::MoveNext()
+inline bool Enumerator_MoveNext_m3BAB7A1738C4096F06FB463B0E360D0532E65ADF (Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1* __this, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1*, const RuntimeMethod*))Enumerator_MoveNext_m3BAB7A1738C4096F06FB463B0E360D0532E65ADF_gshared)(__this, method);
+}
+// System.Void System.Collections.Generic.Dictionary`2<System.Int32,System.IntPtr>::Clear()
+inline void Dictionary_2_Clear_m392FA02193C96CD50987578CD37BFADE5E7ED2DD (Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574*, const RuntimeMethod*))Dictionary_2_Clear_m392FA02193C96CD50987578CD37BFADE5E7ED2DD_gshared)(__this, method);
+}
+// System.Boolean System.Collections.Generic.Dictionary`2<Firebase.Auth.FirebaseAuth,Firebase.Auth.PhoneAuthProvider>::TryGetValue(TKey,TValue&)
+inline bool Dictionary_2_TryGetValue_mBC922ED9464F76A4865E69F2424AFE1902138E39 (Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3* __this, FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___key0, PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11** ___value1, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3*, FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF*, PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11**, const RuntimeMethod*))Dictionary_2_TryGetValue_mD15380A4ED7CDEE99EA45881577D26BA9CE1B849_gshared)(__this, ___key0, ___value1, method);
+}
+// System.Void Firebase.Auth.PhoneAuthProvider::.ctor(Firebase.Auth.FirebaseAuth)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider__ctor_m909AA476B1361B9824979119CC373646A51878E2 (PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11* __this, FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<Firebase.Auth.FirebaseAuth,Firebase.Auth.PhoneAuthProvider>::Add(TKey,TValue)
+inline void Dictionary_2_Add_mB5D533005E577A7C246F0F727C44F07C7374CF27 (Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3* __this, FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___key0, PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11* ___value1, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3*, FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF*, PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11*, const RuntimeMethod*))Dictionary_2_Add_m93FFFABE8FCE7FA9793F0915E2A8842C7CD0C0C1_gshared)(__this, ___key0, ___value1, method);
+}
+// Firebase.Auth.Credential Firebase.Auth.PhoneAuthProviderInternal::GetCredential(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* PhoneAuthProviderInternal_GetCredential_m5A9B9FD4A37E7CAAF9682155B26F289D6909AA06 (PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* __this, String_t* ___verificationId0, String_t* ___verificationCode1, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<System.Int32,Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates>::.ctor()
+inline void Dictionary_2__ctor_mDFE9D4590AFCD2C8E3D2D8AA4D98ECB3491E3228 (Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB*, const RuntimeMethod*))Dictionary_2__ctor_m92E9AB321FBD7147CA109C822D99C8B0610C27B7_gshared)(__this, method);
+}
+// System.Void Firebase.Auth.PhoneAuthProviderInternal/VerificationCompletedDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VerificationCompletedDelegate__ctor_m155F0AA045C5E79AB3C4C0DE5649A0DDCF9F3AD5 (VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProviderInternal/VerificationFailedDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VerificationFailedDelegate__ctor_m72AFD93FB57C8910CE5DDE233B750613BE90A911 (VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProviderInternal/CodeSentDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeSentDelegate__ctor_m39C6527D428C8A8703A37D961A0B72E98AFB7C8C (CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProviderInternal/TimeOutDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TimeOutDelegate__ctor_mC2EE55BD942A5E96A63CF5CD366C9A1F27283B37 (TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) ;
+// System.Void System.Collections.Generic.Dictionary`2<Firebase.Auth.FirebaseAuth,Firebase.Auth.PhoneAuthProvider>::.ctor()
+inline void Dictionary_2__ctor_m604C1E3A2EA5D7FA04C07FE4EA978556F4A8D9E2 (Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3* __this, const RuntimeMethod* method)
+{
+	((  void (*) (Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3*, const RuntimeMethod*))Dictionary_2__ctor_m5B32FBC624618211EB461D59CFBB10E987FD1329_gshared)(__this, method);
+}
+// System.Boolean System.Collections.Generic.Dictionary`2<System.Int32,Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates>::TryGetValue(TKey,TValue&)
+inline bool Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1 (Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* __this, int32_t ___key0, PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54** ___value1, const RuntimeMethod* method)
+{
+	return ((  bool (*) (Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB*, int32_t, PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54**, const RuntimeMethod*))Dictionary_2_TryGetValue_m7316301B8CF47FB538886B229B2749EC160B9D5C_gshared)(__this, ___key0, ___value1, method);
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/VerificationCompleted::Invoke(Firebase.Auth.Credential)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323_inline (VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* __this, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* ___credential0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProvider/VerificationFailed::Invoke(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721_inline (VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* __this, String_t* ___error0, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.ForceResendingToken::.ctor(System.IntPtr,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceResendingToken__ctor_m0D6DFBA2FC29D1B3BA1EE59428F5783B6FC2A813 (ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* __this, intptr_t ___cPtr0, bool ___cMemoryOwn1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProvider/CodeSent::Invoke(System.String,Firebase.Auth.ForceResendingToken)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658_inline (CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* __this, String_t* ___verificationId0, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* ___forceResendingToken1, const RuntimeMethod* method) ;
+// System.Void Firebase.Auth.PhoneAuthProvider/CodeAutoRetrievalTimeOut::Invoke(System.String)
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09_inline (CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* __this, String_t* ___verificationId0, const RuntimeMethod* method) ;
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C intptr_t DEFAULT_CALL Firebase_Auth_CSharp_Future_User_SWIG_OnCompletion(void*, Il2CppMethodPointer, int32_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL Firebase_Auth_CSharp_Future_User_SWIG_FreeCompletionData(void*, intptr_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C intptr_t DEFAULT_CALL Firebase_Auth_CSharp_Future_User_GetResult(void*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL Firebase_Auth_CSharp_delete_Future_User(void*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL Firebase_Auth_CSharp_delete_Credential(void*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C intptr_t DEFAULT_CALL Firebase_Auth_CSharp_PhoneAuthProviderInternal_GetCredential(void*, char*, char*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C intptr_t DEFAULT_CALL Firebase_Auth_CSharp_PhoneAuthProviderInternal_GetInstance(void*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C intptr_t DEFAULT_CALL Firebase_Auth_CSharp_PhoneAuthProviderInternal_VerifyPhoneNumberInternal(void*, char*, uint32_t, void*, int32_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL Firebase_Auth_CSharp_PhoneAuthProviderInternal_DestroyListenerImplInternal(void*, intptr_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL Firebase_Auth_CSharp_PhoneAuthProviderInternal_SetCallbacks(Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL Firebase_Auth_CSharp_delete_ForceResendingToken(void*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL Firebase_Auth_CSharp_delete_FirebaseUser(void*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C char* DEFAULT_CALL Firebase_Auth_CSharp_FirebaseUser_PhoneNumber_get(void*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C char* DEFAULT_CALL Firebase_Auth_CSharp_FirebaseUser_ProviderId_get(void*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C char* DEFAULT_CALL Firebase_Auth_CSharp_FirebaseUser_UserId_get(void*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C intptr_t DEFAULT_CALL Firebase_Auth_CSharp_FirebaseAuth_SignInWithCredentialInternal(void*, void*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C intptr_t DEFAULT_CALL Firebase_Auth_CSharp_FirebaseAuth_GetAuthInternal(void*, int32_t*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL Firebase_Auth_CSharp_FirebaseAuth_ReleaseReferenceInternal(void*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C intptr_t DEFAULT_CALL Firebase_Auth_CSharp_FirebaseAuth_CurrentUserInternal_get(void*);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C intptr_t DEFAULT_CALL Firebase_Auth_CSharp_CreateAuthStateListener(void*, Il2CppMethodPointer);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL Firebase_Auth_CSharp_DestroyAuthStateListener(void*, intptr_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C intptr_t DEFAULT_CALL Firebase_Auth_CSharp_CreateIdTokenListener(void*, Il2CppMethodPointer);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL Firebase_Auth_CSharp_DestroyIdTokenListener(void*, intptr_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C intptr_t DEFAULT_CALL Firebase_Auth_CSharp_Future_User_SWIGUpcast(intptr_t);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL SWIGRegisterExceptionCallbacks_AuthUtil(Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL SWIGRegisterExceptionArgumentCallbacks_AuthUtil(Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer);
+#endif
+#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+IL2CPP_EXTERN_C void DEFAULT_CALL SWIGRegisterStringCallback_AuthUtil(Il2CppMethodPointer);
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.AuthUtilPINVOKE::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE__cctor_m1630D95EAAE6E61E8A8E565239682157B7385C38 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270* L_0 = (SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270*)il2cpp_codegen_object_new(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		SWIGExceptionHelper__ctor_m6709B95358A2A3B65272194E10E6AFD106926A1C(L_0, NULL);
+		((AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_StaticFields*)il2cpp_codegen_static_fields_for(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var))->___swigExceptionHelper_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_StaticFields*)il2cpp_codegen_static_fields_for(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var))->___swigExceptionHelper_0), (void*)L_0);
+		SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D* L_1 = (SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D*)il2cpp_codegen_object_new(SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		SWIGStringHelper__ctor_mC8327633A09D4DD655AA5FEA5A2A7BF7C841430E(L_1, NULL);
+		((AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_StaticFields*)il2cpp_codegen_static_fields_for(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var))->___swigStringHelper_1 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&((AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_StaticFields*)il2cpp_codegen_static_fields_for(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var))->___swigStringHelper_1), (void*)L_1);
+		return;
+	}
+}
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::Future_User_SWIG_OnCompletion(System.Runtime.InteropServices.HandleRef,Firebase.Auth.Future_User/SWIG_CompletionDelegate,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_Future_User_SWIG_OnCompletion_m296C5844E099430387E2F721F1D6A24FD54AF941 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* ___jarg21, int32_t ___jarg32, const RuntimeMethod* method) 
+{
+	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) (void*, Il2CppMethodPointer, int32_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(void*) + sizeof(int32_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_Future_User_SWIG_OnCompletion", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Marshaling of parameter '___jarg21' to native representation
+	Il2CppMethodPointer ____jarg21_marshaled = NULL;
+	____jarg21_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___jarg21));
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_Future_User_SWIG_OnCompletion)(____jarg10_marshaled, ____jarg21_marshaled, ___jarg32);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(____jarg10_marshaled, ____jarg21_marshaled, ___jarg32);
+	#endif
+
+	return returnValue;
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE::Future_User_SWIG_FreeCompletionData(System.Runtime.InteropServices.HandleRef,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_Future_User_SWIG_FreeCompletionData_mCC85615B9EA0C81F14B6931EFEE22EE54688779A (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, intptr_t ___jarg21, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (void*, intptr_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(intptr_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_Future_User_SWIG_FreeCompletionData", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_Future_User_SWIG_FreeCompletionData)(____jarg10_marshaled, ___jarg21);
+	#else
+	il2cppPInvokeFunc(____jarg10_marshaled, ___jarg21);
+	#endif
+
+}
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::Future_User_GetResult(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_Future_User_GetResult_m0C533833AEE8C39D03639B1C4E7118AF22C643F4 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) 
+{
+	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) (void*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_Future_User_GetResult", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_Future_User_GetResult)(____jarg10_marshaled);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(____jarg10_marshaled);
+	#endif
+
+	return returnValue;
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE::delete_Future_User(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_delete_Future_User_mDE5DCFBB612138DDA4A71F05AE25A3FC55385D53 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (void*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_delete_Future_User", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_delete_Future_User)(____jarg10_marshaled);
+	#else
+	il2cppPInvokeFunc(____jarg10_marshaled);
+	#endif
+
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE::delete_Credential(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_delete_Credential_m9BBFD0335963236DDC1ACD3F4F34C50A395083E7 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (void*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_delete_Credential", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_delete_Credential)(____jarg10_marshaled);
+	#else
+	il2cppPInvokeFunc(____jarg10_marshaled);
+	#endif
+
+}
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::PhoneAuthProviderInternal_GetCredential(System.Runtime.InteropServices.HandleRef,System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_PhoneAuthProviderInternal_GetCredential_mFCACC5EF4DEE6668200113E1025C437D1E1746CA (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, String_t* ___jarg21, String_t* ___jarg32, const RuntimeMethod* method) 
+{
+	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) (void*, char*, char*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(char*) + sizeof(char*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_PhoneAuthProviderInternal_GetCredential", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Marshaling of parameter '___jarg21' to native representation
+	char* ____jarg21_marshaled = NULL;
+	____jarg21_marshaled = il2cpp_codegen_marshal_string(___jarg21);
+
+	// Marshaling of parameter '___jarg32' to native representation
+	char* ____jarg32_marshaled = NULL;
+	____jarg32_marshaled = il2cpp_codegen_marshal_string(___jarg32);
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_PhoneAuthProviderInternal_GetCredential)(____jarg10_marshaled, ____jarg21_marshaled, ____jarg32_marshaled);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(____jarg10_marshaled, ____jarg21_marshaled, ____jarg32_marshaled);
+	#endif
+
+	// Marshaling cleanup of parameter '___jarg21' native representation
+	il2cpp_codegen_marshal_free(____jarg21_marshaled);
+	____jarg21_marshaled = NULL;
+
+	// Marshaling cleanup of parameter '___jarg32' native representation
+	il2cpp_codegen_marshal_free(____jarg32_marshaled);
+	____jarg32_marshaled = NULL;
+
+	return returnValue;
+}
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::PhoneAuthProviderInternal_GetInstance(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_PhoneAuthProviderInternal_GetInstance_m632B14F423442FF16C572D8FC1ED26DBC19D48F6 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) 
+{
+	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) (void*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_PhoneAuthProviderInternal_GetInstance", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_PhoneAuthProviderInternal_GetInstance)(____jarg10_marshaled);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(____jarg10_marshaled);
+	#endif
+
+	return returnValue;
+}
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::PhoneAuthProviderInternal_VerifyPhoneNumberInternal(System.Runtime.InteropServices.HandleRef,System.String,System.UInt32,System.Runtime.InteropServices.HandleRef,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_PhoneAuthProviderInternal_VerifyPhoneNumberInternal_m8F5F220379B64594E5B29DA8CC8F6D13FB7C2B63 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, String_t* ___jarg21, uint32_t ___jarg32, HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg43, int32_t ___jarg54, const RuntimeMethod* method) 
+{
+	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) (void*, char*, uint32_t, void*, int32_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(char*) + sizeof(uint32_t) + sizeof(void*) + sizeof(int32_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_PhoneAuthProviderInternal_VerifyPhoneNumberInternal", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Marshaling of parameter '___jarg21' to native representation
+	char* ____jarg21_marshaled = NULL;
+	____jarg21_marshaled = il2cpp_codegen_marshal_string(___jarg21);
+
+	// Marshaling of parameter '___jarg43' to native representation
+	void* ____jarg43_marshaled = NULL;
+	____jarg43_marshaled = (void*)___jarg43.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_PhoneAuthProviderInternal_VerifyPhoneNumberInternal)(____jarg10_marshaled, ____jarg21_marshaled, ___jarg32, ____jarg43_marshaled, ___jarg54);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(____jarg10_marshaled, ____jarg21_marshaled, ___jarg32, ____jarg43_marshaled, ___jarg54);
+	#endif
+
+	// Marshaling cleanup of parameter '___jarg21' native representation
+	il2cpp_codegen_marshal_free(____jarg21_marshaled);
+	____jarg21_marshaled = NULL;
+
+	return returnValue;
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE::PhoneAuthProviderInternal_DestroyListenerImplInternal(System.Runtime.InteropServices.HandleRef,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_PhoneAuthProviderInternal_DestroyListenerImplInternal_mD925379203712DFED35B212AE3BB08BB4FFAED56 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, intptr_t ___jarg21, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (void*, intptr_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(intptr_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_PhoneAuthProviderInternal_DestroyListenerImplInternal", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_PhoneAuthProviderInternal_DestroyListenerImplInternal)(____jarg10_marshaled, ___jarg21);
+	#else
+	il2cppPInvokeFunc(____jarg10_marshaled, ___jarg21);
+	#endif
+
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE::PhoneAuthProviderInternal_SetCallbacks(Firebase.Auth.PhoneAuthProviderInternal/VerificationCompletedDelegate,Firebase.Auth.PhoneAuthProviderInternal/VerificationFailedDelegate,Firebase.Auth.PhoneAuthProviderInternal/CodeSentDelegate,Firebase.Auth.PhoneAuthProviderInternal/TimeOutDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_PhoneAuthProviderInternal_SetCallbacks_m303A49078B2A09E6D63C22A5445465C74DDD85D4 (VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* ___jarg10, VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* ___jarg21, CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* ___jarg32, TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* ___jarg43, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(void*) + sizeof(void*) + sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_PhoneAuthProviderInternal_SetCallbacks", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	Il2CppMethodPointer ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___jarg10));
+
+	// Marshaling of parameter '___jarg21' to native representation
+	Il2CppMethodPointer ____jarg21_marshaled = NULL;
+	____jarg21_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___jarg21));
+
+	// Marshaling of parameter '___jarg32' to native representation
+	Il2CppMethodPointer ____jarg32_marshaled = NULL;
+	____jarg32_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___jarg32));
+
+	// Marshaling of parameter '___jarg43' to native representation
+	Il2CppMethodPointer ____jarg43_marshaled = NULL;
+	____jarg43_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___jarg43));
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_PhoneAuthProviderInternal_SetCallbacks)(____jarg10_marshaled, ____jarg21_marshaled, ____jarg32_marshaled, ____jarg43_marshaled);
+	#else
+	il2cppPInvokeFunc(____jarg10_marshaled, ____jarg21_marshaled, ____jarg32_marshaled, ____jarg43_marshaled);
+	#endif
+
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE::delete_ForceResendingToken(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_delete_ForceResendingToken_m18E6CE43B5A109C55871748835E56723A8D8D435 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (void*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_delete_ForceResendingToken", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_delete_ForceResendingToken)(____jarg10_marshaled);
+	#else
+	il2cppPInvokeFunc(____jarg10_marshaled);
+	#endif
+
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE::delete_FirebaseUser(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_delete_FirebaseUser_m49FDDF59500F3E43F730B2043E1C95332F6F81DD (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (void*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_delete_FirebaseUser", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_delete_FirebaseUser)(____jarg10_marshaled);
+	#else
+	il2cppPInvokeFunc(____jarg10_marshaled);
+	#endif
+
+}
+// System.String Firebase.Auth.AuthUtilPINVOKE::FirebaseUser_PhoneNumber_get(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuthUtilPINVOKE_FirebaseUser_PhoneNumber_get_m233EB29AECA62DCCEE51A49F7B1907BFC0ACFAA3 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) 
+{
+	typedef char* (DEFAULT_CALL *PInvokeFunc) (void*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_FirebaseUser_PhoneNumber_get", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	char* returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_FirebaseUser_PhoneNumber_get)(____jarg10_marshaled);
+	#else
+	char* returnValue = il2cppPInvokeFunc(____jarg10_marshaled);
+	#endif
+
+	// Marshaling of return value back from native representation
+	String_t* _returnValue_unmarshaled = NULL;
+	_returnValue_unmarshaled = il2cpp_codegen_marshal_string_result(returnValue);
+
+	// Marshaling cleanup of return value native representation
+	il2cpp_codegen_marshal_free(returnValue);
+	returnValue = NULL;
+
+	return _returnValue_unmarshaled;
+}
+// System.String Firebase.Auth.AuthUtilPINVOKE::FirebaseUser_ProviderId_get(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuthUtilPINVOKE_FirebaseUser_ProviderId_get_mDE50598B17BCA84D6C50ECDAF7AFA5A3EE743CD6 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) 
+{
+	typedef char* (DEFAULT_CALL *PInvokeFunc) (void*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_FirebaseUser_ProviderId_get", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	char* returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_FirebaseUser_ProviderId_get)(____jarg10_marshaled);
+	#else
+	char* returnValue = il2cppPInvokeFunc(____jarg10_marshaled);
+	#endif
+
+	// Marshaling of return value back from native representation
+	String_t* _returnValue_unmarshaled = NULL;
+	_returnValue_unmarshaled = il2cpp_codegen_marshal_string_result(returnValue);
+
+	// Marshaling cleanup of return value native representation
+	il2cpp_codegen_marshal_free(returnValue);
+	returnValue = NULL;
+
+	return _returnValue_unmarshaled;
+}
+// System.String Firebase.Auth.AuthUtilPINVOKE::FirebaseUser_UserId_get(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* AuthUtilPINVOKE_FirebaseUser_UserId_get_m9AC71A907AB6237CCB8C73CB163FE659DC7D4006 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) 
+{
+	typedef char* (DEFAULT_CALL *PInvokeFunc) (void*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_FirebaseUser_UserId_get", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	char* returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_FirebaseUser_UserId_get)(____jarg10_marshaled);
+	#else
+	char* returnValue = il2cppPInvokeFunc(____jarg10_marshaled);
+	#endif
+
+	// Marshaling of return value back from native representation
+	String_t* _returnValue_unmarshaled = NULL;
+	_returnValue_unmarshaled = il2cpp_codegen_marshal_string_result(returnValue);
+
+	// Marshaling cleanup of return value native representation
+	il2cpp_codegen_marshal_free(returnValue);
+	returnValue = NULL;
+
+	return _returnValue_unmarshaled;
+}
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::FirebaseAuth_SignInWithCredentialInternal(System.Runtime.InteropServices.HandleRef,System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_FirebaseAuth_SignInWithCredentialInternal_m3BA64866D0A1958123C6A0FEC1B77BEE1A2D6358 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg21, const RuntimeMethod* method) 
+{
+	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) (void*, void*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_FirebaseAuth_SignInWithCredentialInternal", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Marshaling of parameter '___jarg21' to native representation
+	void* ____jarg21_marshaled = NULL;
+	____jarg21_marshaled = (void*)___jarg21.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_FirebaseAuth_SignInWithCredentialInternal)(____jarg10_marshaled, ____jarg21_marshaled);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(____jarg10_marshaled, ____jarg21_marshaled);
+	#endif
+
+	return returnValue;
+}
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::FirebaseAuth_GetAuthInternal(System.Runtime.InteropServices.HandleRef,System.Int32&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_FirebaseAuth_GetAuthInternal_m3E83970E2674AEC5DDD01FD9818845156FE134AB (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, int32_t* ___jarg21, const RuntimeMethod* method) 
+{
+	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) (void*, int32_t*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(int32_t*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_FirebaseAuth_GetAuthInternal", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_FirebaseAuth_GetAuthInternal)(____jarg10_marshaled, ___jarg21);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(____jarg10_marshaled, ___jarg21);
+	#endif
+
+	return returnValue;
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE::FirebaseAuth_ReleaseReferenceInternal(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_FirebaseAuth_ReleaseReferenceInternal_mFED7F33D46743757B5DE19BF3D91C701F5671876 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (void*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_FirebaseAuth_ReleaseReferenceInternal", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_FirebaseAuth_ReleaseReferenceInternal)(____jarg10_marshaled);
+	#else
+	il2cppPInvokeFunc(____jarg10_marshaled);
+	#endif
+
+}
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::FirebaseAuth_CurrentUserInternal_get(System.Runtime.InteropServices.HandleRef)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_FirebaseAuth_CurrentUserInternal_get_mB1ED6160407E8C4982746296099A9B1DE21D5DAC (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, const RuntimeMethod* method) 
+{
+	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) (void*);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_FirebaseAuth_CurrentUserInternal_get", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_FirebaseAuth_CurrentUserInternal_get)(____jarg10_marshaled);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(____jarg10_marshaled);
+	#endif
+
+	return returnValue;
+}
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::CreateAuthStateListener(System.Runtime.InteropServices.HandleRef,Firebase.Auth.FirebaseAuth/StateChangedDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_CreateAuthStateListener_m0A51BCF7288AC201F2774CB5506D5F5DEFFD2682 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* ___jarg21, const RuntimeMethod* method) 
+{
+	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) (void*, Il2CppMethodPointer);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_CreateAuthStateListener", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Marshaling of parameter '___jarg21' to native representation
+	Il2CppMethodPointer ____jarg21_marshaled = NULL;
+	____jarg21_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___jarg21));
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_CreateAuthStateListener)(____jarg10_marshaled, ____jarg21_marshaled);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(____jarg10_marshaled, ____jarg21_marshaled);
+	#endif
+
+	return returnValue;
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE::DestroyAuthStateListener(System.Runtime.InteropServices.HandleRef,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_DestroyAuthStateListener_m79297782C9683325F91FB03C0577B3B02664EC31 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, intptr_t ___jarg21, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (void*, intptr_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(intptr_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_DestroyAuthStateListener", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_DestroyAuthStateListener)(____jarg10_marshaled, ___jarg21);
+	#else
+	il2cppPInvokeFunc(____jarg10_marshaled, ___jarg21);
+	#endif
+
+}
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::CreateIdTokenListener(System.Runtime.InteropServices.HandleRef,Firebase.Auth.FirebaseAuth/StateChangedDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_CreateIdTokenListener_m38F412B973371F0CFF8D891D71C97CE99022FDC5 (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* ___jarg21, const RuntimeMethod* method) 
+{
+	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) (void*, Il2CppMethodPointer);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_CreateIdTokenListener", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Marshaling of parameter '___jarg21' to native representation
+	Il2CppMethodPointer ____jarg21_marshaled = NULL;
+	____jarg21_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___jarg21));
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_CreateIdTokenListener)(____jarg10_marshaled, ____jarg21_marshaled);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(____jarg10_marshaled, ____jarg21_marshaled);
+	#endif
+
+	return returnValue;
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE::DestroyIdTokenListener(System.Runtime.InteropServices.HandleRef,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtilPINVOKE_DestroyIdTokenListener_mACBDFF676A4BC45B7951C31647CFBDCED08D1B4D (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ___jarg10, intptr_t ___jarg21, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (void*, intptr_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(intptr_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_DestroyIdTokenListener", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___jarg10' to native representation
+	void* ____jarg10_marshaled = NULL;
+	____jarg10_marshaled = (void*)___jarg10.____handle_1;
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_DestroyIdTokenListener)(____jarg10_marshaled, ___jarg21);
+	#else
+	il2cppPInvokeFunc(____jarg10_marshaled, ___jarg21);
+	#endif
+
+}
+// System.IntPtr Firebase.Auth.AuthUtilPINVOKE::Future_User_SWIGUpcast(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtilPINVOKE_Future_User_SWIGUpcast_m8351BB3FFF59BBB0E79A615DE27479EE2D490B27 (intptr_t ___jarg10, const RuntimeMethod* method) 
+{
+	typedef intptr_t (DEFAULT_CALL *PInvokeFunc) (intptr_t);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(intptr_t);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "Firebase_Auth_CSharp_Future_User_SWIGUpcast", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	intptr_t returnValue = reinterpret_cast<PInvokeFunc>(Firebase_Auth_CSharp_Future_User_SWIGUpcast)(___jarg10);
+	#else
+	intptr_t returnValue = il2cppPInvokeFunc(___jarg10);
+	#endif
+
+	return returnValue;
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingApplicationException_mD3D5DF4565F2D8B785CECDDE06C94EB1AF3B7ACD(char* ___message0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingApplicationException_mD3D5DF4565F2D8B785CECDDE06C94EB1AF3B7ACD(____message0_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingArithmeticException_m6D48FAE1D40F739EBE2EB7B7A2D35A4C38E273D2(char* ___message0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingArithmeticException_m6D48FAE1D40F739EBE2EB7B7A2D35A4C38E273D2(____message0_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingDivideByZeroException_m5E4DFAD8B4B70C66EA34EC78307E69F6B0D8F7E7(char* ___message0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingDivideByZeroException_m5E4DFAD8B4B70C66EA34EC78307E69F6B0D8F7E7(____message0_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m05738E7A913471982107EC9DAFF8E575AD16D09D(char* ___message0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m05738E7A913471982107EC9DAFF8E575AD16D09D(____message0_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingInvalidCastException_m7CEBADF8ADECB392731AD0215CA9D2162344E3EB(char* ___message0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingInvalidCastException_m7CEBADF8ADECB392731AD0215CA9D2162344E3EB(____message0_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingInvalidOperationException_m946F88971C00DC640C4A7FEFB4D820E03AFCBA8A(char* ___message0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingInvalidOperationException_m946F88971C00DC640C4A7FEFB4D820E03AFCBA8A(____message0_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingIOException_m097E27E1B950DDEDBE75ECAA525FBA1F9CCC55FC(char* ___message0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingIOException_m097E27E1B950DDEDBE75ECAA525FBA1F9CCC55FC(____message0_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingNullReferenceException_m7103FEC1AD9831462CD640AF2BD4BD51B457BE24(char* ___message0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingNullReferenceException_m7103FEC1AD9831462CD640AF2BD4BD51B457BE24(____message0_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingOutOfMemoryException_m477DE4F591DB31AFA8DFACEBACA2CCA81CD28367(char* ___message0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingOutOfMemoryException_m477DE4F591DB31AFA8DFACEBACA2CCA81CD28367(____message0_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingOverflowException_m5E2F92E1488F0943C4B43806F9F6EF812073D384(char* ___message0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingOverflowException_m5E2F92E1488F0943C4B43806F9F6EF812073D384(____message0_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingSystemException_m988E84E7A45B7FCE1EC1597585471AFA78B06887(char* ___message0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingSystemException_m988E84E7A45B7FCE1EC1597585471AFA78B06887(____message0_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingArgumentException_m21B2170535EECF45751C6F48948BC1322346A5F0(char* ___message0, char* ___paramName1)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Marshaling of parameter '___paramName1' to managed representation
+	String_t* ____paramName1_unmarshaled = NULL;
+	____paramName1_unmarshaled = il2cpp_codegen_marshal_string_result(___paramName1);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingArgumentException_m21B2170535EECF45751C6F48948BC1322346A5F0(____message0_unmarshaled, ____paramName1_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingArgumentNullException_m09944997FE4F760BD1423A7DC3082736F605535C(char* ___message0, char* ___paramName1)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Marshaling of parameter '___paramName1' to managed representation
+	String_t* ____paramName1_unmarshaled = NULL;
+	____paramName1_unmarshaled = il2cpp_codegen_marshal_string_result(___paramName1);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingArgumentNullException_m09944997FE4F760BD1423A7DC3082736F605535C(____message0_unmarshaled, ____paramName1_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_m7111A0768AC3707D3151755C7456E30482F974DF(char* ___message0, char* ___paramName1)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___message0' to managed representation
+	String_t* ____message0_unmarshaled = NULL;
+	____message0_unmarshaled = il2cpp_codegen_marshal_string_result(___message0);
+
+	// Marshaling of parameter '___paramName1' to managed representation
+	String_t* ____paramName1_unmarshaled = NULL;
+	____paramName1_unmarshaled = il2cpp_codegen_marshal_string_result(___paramName1);
+
+	// Managed method invocation
+	SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_m7111A0768AC3707D3151755C7456E30482F974DF(____message0_unmarshaled, ____paramName1_unmarshaled, NULL);
+
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper__cctor_m082E44E87C697836CECA0760676EF7FC0FFCC789 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingApplicationException_mD3D5DF4565F2D8B785CECDDE06C94EB1AF3B7ACD_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingArgumentException_m21B2170535EECF45751C6F48948BC1322346A5F0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingArgumentNullException_m09944997FE4F760BD1423A7DC3082736F605535C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_m7111A0768AC3707D3151755C7456E30482F974DF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingArithmeticException_m6D48FAE1D40F739EBE2EB7B7A2D35A4C38E273D2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingDivideByZeroException_m5E4DFAD8B4B70C66EA34EC78307E69F6B0D8F7E7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingIOException_m097E27E1B950DDEDBE75ECAA525FBA1F9CCC55FC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m05738E7A913471982107EC9DAFF8E575AD16D09D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingInvalidCastException_m7CEBADF8ADECB392731AD0215CA9D2162344E3EB_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingInvalidOperationException_m946F88971C00DC640C4A7FEFB4D820E03AFCBA8A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingNullReferenceException_m7103FEC1AD9831462CD640AF2BD4BD51B457BE24_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingOutOfMemoryException_m477DE4F591DB31AFA8DFACEBACA2CCA81CD28367_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingOverflowException_m5E2F92E1488F0943C4B43806F9F6EF812073D384_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_SetPendingSystemException_m988E84E7A45B7FCE1EC1597585471AFA78B06887_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_0 = (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A*)il2cpp_codegen_object_new(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		ExceptionDelegate__ctor_m499CCC99321ACEAB5A59666F10B707010802EFE5(L_0, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingApplicationException_mD3D5DF4565F2D8B785CECDDE06C94EB1AF3B7ACD_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___applicationDelegate_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___applicationDelegate_0), (void*)L_0);
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_1 = (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A*)il2cpp_codegen_object_new(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		ExceptionDelegate__ctor_m499CCC99321ACEAB5A59666F10B707010802EFE5(L_1, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingArithmeticException_m6D48FAE1D40F739EBE2EB7B7A2D35A4C38E273D2_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___arithmeticDelegate_1 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___arithmeticDelegate_1), (void*)L_1);
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_2 = (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A*)il2cpp_codegen_object_new(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		ExceptionDelegate__ctor_m499CCC99321ACEAB5A59666F10B707010802EFE5(L_2, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingDivideByZeroException_m5E4DFAD8B4B70C66EA34EC78307E69F6B0D8F7E7_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___divideByZeroDelegate_2 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___divideByZeroDelegate_2), (void*)L_2);
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_3 = (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A*)il2cpp_codegen_object_new(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A_il2cpp_TypeInfo_var);
+		NullCheck(L_3);
+		ExceptionDelegate__ctor_m499CCC99321ACEAB5A59666F10B707010802EFE5(L_3, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m05738E7A913471982107EC9DAFF8E575AD16D09D_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___indexOutOfRangeDelegate_3 = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___indexOutOfRangeDelegate_3), (void*)L_3);
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_4 = (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A*)il2cpp_codegen_object_new(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A_il2cpp_TypeInfo_var);
+		NullCheck(L_4);
+		ExceptionDelegate__ctor_m499CCC99321ACEAB5A59666F10B707010802EFE5(L_4, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingInvalidCastException_m7CEBADF8ADECB392731AD0215CA9D2162344E3EB_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___invalidCastDelegate_4 = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___invalidCastDelegate_4), (void*)L_4);
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_5 = (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A*)il2cpp_codegen_object_new(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A_il2cpp_TypeInfo_var);
+		NullCheck(L_5);
+		ExceptionDelegate__ctor_m499CCC99321ACEAB5A59666F10B707010802EFE5(L_5, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingInvalidOperationException_m946F88971C00DC640C4A7FEFB4D820E03AFCBA8A_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___invalidOperationDelegate_5 = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___invalidOperationDelegate_5), (void*)L_5);
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_6 = (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A*)il2cpp_codegen_object_new(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A_il2cpp_TypeInfo_var);
+		NullCheck(L_6);
+		ExceptionDelegate__ctor_m499CCC99321ACEAB5A59666F10B707010802EFE5(L_6, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingIOException_m097E27E1B950DDEDBE75ECAA525FBA1F9CCC55FC_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___ioDelegate_6 = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___ioDelegate_6), (void*)L_6);
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_7 = (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A*)il2cpp_codegen_object_new(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A_il2cpp_TypeInfo_var);
+		NullCheck(L_7);
+		ExceptionDelegate__ctor_m499CCC99321ACEAB5A59666F10B707010802EFE5(L_7, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingNullReferenceException_m7103FEC1AD9831462CD640AF2BD4BD51B457BE24_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___nullReferenceDelegate_7 = L_7;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___nullReferenceDelegate_7), (void*)L_7);
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_8 = (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A*)il2cpp_codegen_object_new(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A_il2cpp_TypeInfo_var);
+		NullCheck(L_8);
+		ExceptionDelegate__ctor_m499CCC99321ACEAB5A59666F10B707010802EFE5(L_8, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingOutOfMemoryException_m477DE4F591DB31AFA8DFACEBACA2CCA81CD28367_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___outOfMemoryDelegate_8 = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___outOfMemoryDelegate_8), (void*)L_8);
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_9 = (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A*)il2cpp_codegen_object_new(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A_il2cpp_TypeInfo_var);
+		NullCheck(L_9);
+		ExceptionDelegate__ctor_m499CCC99321ACEAB5A59666F10B707010802EFE5(L_9, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingOverflowException_m5E2F92E1488F0943C4B43806F9F6EF812073D384_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___overflowDelegate_9 = L_9;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___overflowDelegate_9), (void*)L_9);
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_10 = (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A*)il2cpp_codegen_object_new(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A_il2cpp_TypeInfo_var);
+		NullCheck(L_10);
+		ExceptionDelegate__ctor_m499CCC99321ACEAB5A59666F10B707010802EFE5(L_10, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingSystemException_m988E84E7A45B7FCE1EC1597585471AFA78B06887_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___systemDelegate_10 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___systemDelegate_10), (void*)L_10);
+		ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* L_11 = (ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1*)il2cpp_codegen_object_new(ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1_il2cpp_TypeInfo_var);
+		NullCheck(L_11);
+		ExceptionArgumentDelegate__ctor_m3F2FB66273FFCF78BE237864E1209316F6FC195A(L_11, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingArgumentException_m21B2170535EECF45751C6F48948BC1322346A5F0_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___argumentDelegate_11 = L_11;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___argumentDelegate_11), (void*)L_11);
+		ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* L_12 = (ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1*)il2cpp_codegen_object_new(ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1_il2cpp_TypeInfo_var);
+		NullCheck(L_12);
+		ExceptionArgumentDelegate__ctor_m3F2FB66273FFCF78BE237864E1209316F6FC195A(L_12, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingArgumentNullException_m09944997FE4F760BD1423A7DC3082736F605535C_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___argumentNullDelegate_12 = L_12;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___argumentNullDelegate_12), (void*)L_12);
+		ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* L_13 = (ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1*)il2cpp_codegen_object_new(ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1_il2cpp_TypeInfo_var);
+		NullCheck(L_13);
+		ExceptionArgumentDelegate__ctor_m3F2FB66273FFCF78BE237864E1209316F6FC195A(L_13, NULL, (intptr_t)((void*)SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_m7111A0768AC3707D3151755C7456E30482F974DF_RuntimeMethod_var), NULL);
+		((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___argumentOutOfRangeDelegate_13 = L_13;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___argumentOutOfRangeDelegate_13), (void*)L_13);
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_14 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___applicationDelegate_0;
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_15 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___arithmeticDelegate_1;
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_16 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___divideByZeroDelegate_2;
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_17 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___indexOutOfRangeDelegate_3;
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_18 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___invalidCastDelegate_4;
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_19 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___invalidOperationDelegate_5;
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_20 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___ioDelegate_6;
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_21 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___nullReferenceDelegate_7;
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_22 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___outOfMemoryDelegate_8;
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_23 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___overflowDelegate_9;
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* L_24 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___systemDelegate_10;
+		SWIGExceptionHelper_SWIGRegisterExceptionCallbacks_AuthUtil_m5A0AC467CB894DA14A8D5FC72E1C4C0923C12E61(L_14, L_15, L_16, L_17, L_18, L_19, L_20, L_21, L_22, L_23, L_24, NULL);
+		ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* L_25 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___argumentDelegate_11;
+		ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* L_26 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___argumentNullDelegate_12;
+		ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* L_27 = ((SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_StaticFields*)il2cpp_codegen_static_fields_for(SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270_il2cpp_TypeInfo_var))->___argumentOutOfRangeDelegate_13;
+		SWIGExceptionHelper_SWIGRegisterExceptionCallbacksArgument_AuthUtil_mAD9B1407D55B00A38D10D3CE2B615942F9BDDF0B(L_25, L_26, L_27, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper__ctor_m6709B95358A2A3B65272194E10E6AFD106926A1C (SWIGExceptionHelper_t05DAD01A90446484A21E9CC1112DA02202C77270* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SWIGRegisterExceptionCallbacks_AuthUtil(Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SWIGRegisterExceptionCallbacks_AuthUtil_m5A0AC467CB894DA14A8D5FC72E1C4C0923C12E61 (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___applicationDelegate0, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___arithmeticDelegate1, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___divideByZeroDelegate2, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___indexOutOfRangeDelegate3, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___invalidCastDelegate4, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___invalidOperationDelegate5, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___ioDelegate6, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___nullReferenceDelegate7, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___outOfMemoryDelegate8, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___overflowDelegate9, ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* ___systemExceptionDelegate10, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(void*) + sizeof(void*) + sizeof(void*) + sizeof(void*) + sizeof(void*) + sizeof(void*) + sizeof(void*) + sizeof(void*) + sizeof(void*) + sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "SWIGRegisterExceptionCallbacks_AuthUtil", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___applicationDelegate0' to native representation
+	Il2CppMethodPointer ____applicationDelegate0_marshaled = NULL;
+	____applicationDelegate0_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___applicationDelegate0));
+
+	// Marshaling of parameter '___arithmeticDelegate1' to native representation
+	Il2CppMethodPointer ____arithmeticDelegate1_marshaled = NULL;
+	____arithmeticDelegate1_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___arithmeticDelegate1));
+
+	// Marshaling of parameter '___divideByZeroDelegate2' to native representation
+	Il2CppMethodPointer ____divideByZeroDelegate2_marshaled = NULL;
+	____divideByZeroDelegate2_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___divideByZeroDelegate2));
+
+	// Marshaling of parameter '___indexOutOfRangeDelegate3' to native representation
+	Il2CppMethodPointer ____indexOutOfRangeDelegate3_marshaled = NULL;
+	____indexOutOfRangeDelegate3_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___indexOutOfRangeDelegate3));
+
+	// Marshaling of parameter '___invalidCastDelegate4' to native representation
+	Il2CppMethodPointer ____invalidCastDelegate4_marshaled = NULL;
+	____invalidCastDelegate4_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___invalidCastDelegate4));
+
+	// Marshaling of parameter '___invalidOperationDelegate5' to native representation
+	Il2CppMethodPointer ____invalidOperationDelegate5_marshaled = NULL;
+	____invalidOperationDelegate5_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___invalidOperationDelegate5));
+
+	// Marshaling of parameter '___ioDelegate6' to native representation
+	Il2CppMethodPointer ____ioDelegate6_marshaled = NULL;
+	____ioDelegate6_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___ioDelegate6));
+
+	// Marshaling of parameter '___nullReferenceDelegate7' to native representation
+	Il2CppMethodPointer ____nullReferenceDelegate7_marshaled = NULL;
+	____nullReferenceDelegate7_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___nullReferenceDelegate7));
+
+	// Marshaling of parameter '___outOfMemoryDelegate8' to native representation
+	Il2CppMethodPointer ____outOfMemoryDelegate8_marshaled = NULL;
+	____outOfMemoryDelegate8_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___outOfMemoryDelegate8));
+
+	// Marshaling of parameter '___overflowDelegate9' to native representation
+	Il2CppMethodPointer ____overflowDelegate9_marshaled = NULL;
+	____overflowDelegate9_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___overflowDelegate9));
+
+	// Marshaling of parameter '___systemExceptionDelegate10' to native representation
+	Il2CppMethodPointer ____systemExceptionDelegate10_marshaled = NULL;
+	____systemExceptionDelegate10_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___systemExceptionDelegate10));
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	reinterpret_cast<PInvokeFunc>(SWIGRegisterExceptionCallbacks_AuthUtil)(____applicationDelegate0_marshaled, ____arithmeticDelegate1_marshaled, ____divideByZeroDelegate2_marshaled, ____indexOutOfRangeDelegate3_marshaled, ____invalidCastDelegate4_marshaled, ____invalidOperationDelegate5_marshaled, ____ioDelegate6_marshaled, ____nullReferenceDelegate7_marshaled, ____outOfMemoryDelegate8_marshaled, ____overflowDelegate9_marshaled, ____systemExceptionDelegate10_marshaled);
+	#else
+	il2cppPInvokeFunc(____applicationDelegate0_marshaled, ____arithmeticDelegate1_marshaled, ____divideByZeroDelegate2_marshaled, ____indexOutOfRangeDelegate3_marshaled, ____invalidCastDelegate4_marshaled, ____invalidOperationDelegate5_marshaled, ____ioDelegate6_marshaled, ____nullReferenceDelegate7_marshaled, ____outOfMemoryDelegate8_marshaled, ____overflowDelegate9_marshaled, ____systemExceptionDelegate10_marshaled);
+	#endif
+
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SWIGRegisterExceptionCallbacksArgument_AuthUtil(Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate,Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SWIGRegisterExceptionCallbacksArgument_AuthUtil_mAD9B1407D55B00A38D10D3CE2B615942F9BDDF0B (ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* ___argumentDelegate0, ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* ___argumentNullDelegate1, ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* ___argumentOutOfRangeDelegate2, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (Il2CppMethodPointer, Il2CppMethodPointer, Il2CppMethodPointer);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*) + sizeof(void*) + sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "SWIGRegisterExceptionArgumentCallbacks_AuthUtil", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___argumentDelegate0' to native representation
+	Il2CppMethodPointer ____argumentDelegate0_marshaled = NULL;
+	____argumentDelegate0_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___argumentDelegate0));
+
+	// Marshaling of parameter '___argumentNullDelegate1' to native representation
+	Il2CppMethodPointer ____argumentNullDelegate1_marshaled = NULL;
+	____argumentNullDelegate1_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___argumentNullDelegate1));
+
+	// Marshaling of parameter '___argumentOutOfRangeDelegate2' to native representation
+	Il2CppMethodPointer ____argumentOutOfRangeDelegate2_marshaled = NULL;
+	____argumentOutOfRangeDelegate2_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___argumentOutOfRangeDelegate2));
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	reinterpret_cast<PInvokeFunc>(SWIGRegisterExceptionArgumentCallbacks_AuthUtil)(____argumentDelegate0_marshaled, ____argumentNullDelegate1_marshaled, ____argumentOutOfRangeDelegate2_marshaled);
+	#else
+	il2cppPInvokeFunc(____argumentDelegate0_marshaled, ____argumentNullDelegate1_marshaled, ____argumentOutOfRangeDelegate2_marshaled);
+	#endif
+
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingApplicationException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingApplicationException_mD3D5DF4565F2D8B785CECDDE06C94EB1AF3B7ACD (String_t* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ApplicationException_tA744BED4E90266BD255285CD4CF909BAB3EE811A_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0 = ___message0;
+		Exception_t* L_1;
+		L_1 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		ApplicationException_tA744BED4E90266BD255285CD4CF909BAB3EE811A* L_2 = (ApplicationException_tA744BED4E90266BD255285CD4CF909BAB3EE811A*)il2cpp_codegen_object_new(ApplicationException_tA744BED4E90266BD255285CD4CF909BAB3EE811A_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		ApplicationException__ctor_m924E77609BAFA0595453363EB8B7BCCBA03B32DD(L_2, L_0, L_1, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_2, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingArithmeticException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingArithmeticException_m6D48FAE1D40F739EBE2EB7B7A2D35A4C38E273D2 (String_t* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArithmeticException_t07E77822D0007642BC8959A671E70D1F33C84FEA_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0 = ___message0;
+		Exception_t* L_1;
+		L_1 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		ArithmeticException_t07E77822D0007642BC8959A671E70D1F33C84FEA* L_2 = (ArithmeticException_t07E77822D0007642BC8959A671E70D1F33C84FEA*)il2cpp_codegen_object_new(ArithmeticException_t07E77822D0007642BC8959A671E70D1F33C84FEA_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		ArithmeticException__ctor_m880D58CC9B6CD2F0E867298BA748343216D89A8B(L_2, L_0, L_1, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_2, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingDivideByZeroException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingDivideByZeroException_m5E4DFAD8B4B70C66EA34EC78307E69F6B0D8F7E7 (String_t* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&DivideByZeroException_tC43171E50A38F5CD4242D258D0B0C6B74898C279_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0 = ___message0;
+		Exception_t* L_1;
+		L_1 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		DivideByZeroException_tC43171E50A38F5CD4242D258D0B0C6B74898C279* L_2 = (DivideByZeroException_tC43171E50A38F5CD4242D258D0B0C6B74898C279*)il2cpp_codegen_object_new(DivideByZeroException_tC43171E50A38F5CD4242D258D0B0C6B74898C279_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		DivideByZeroException__ctor_mE15900048AEEE9B66A4DD9F2ACAC4448D85D4F23(L_2, L_0, L_1, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_2, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingIndexOutOfRangeException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m05738E7A913471982107EC9DAFF8E575AD16D09D (String_t* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0 = ___message0;
+		Exception_t* L_1;
+		L_1 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82* L_2 = (IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82*)il2cpp_codegen_object_new(IndexOutOfRangeException_t7ECB35264FB6CA8FAA516BD958F4B2ADC78E8A82_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		IndexOutOfRangeException__ctor_m390691571A232F79022C84ED002FDEF8974255E1(L_2, L_0, L_1, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_2, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingInvalidCastException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingInvalidCastException_m7CEBADF8ADECB392731AD0215CA9D2162344E3EB (String_t* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InvalidCastException_t47FC62F21A3937E814D20381DDACEF240E95AC2E_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0 = ___message0;
+		Exception_t* L_1;
+		L_1 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		InvalidCastException_t47FC62F21A3937E814D20381DDACEF240E95AC2E* L_2 = (InvalidCastException_t47FC62F21A3937E814D20381DDACEF240E95AC2E*)il2cpp_codegen_object_new(InvalidCastException_t47FC62F21A3937E814D20381DDACEF240E95AC2E_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		InvalidCastException__ctor_m40BCFD6C1C79DE81191B829AF71BEB590E300396(L_2, L_0, L_1, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_2, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingInvalidOperationException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingInvalidOperationException_m946F88971C00DC640C4A7FEFB4D820E03AFCBA8A (String_t* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0 = ___message0;
+		Exception_t* L_1;
+		L_1 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB* L_2 = (InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB*)il2cpp_codegen_object_new(InvalidOperationException_t5DDE4D49B7405FAAB1E4576F4715A42A3FAD4BAB_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		InvalidOperationException__ctor_m63F5561BE647F655D22C8289E53A5D3A2196B668(L_2, L_0, L_1, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_2, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingIOException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingIOException_m097E27E1B950DDEDBE75ECAA525FBA1F9CCC55FC (String_t* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IOException_t5D599190B003D41D45D4839A9B6B9AB53A755910_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0 = ___message0;
+		Exception_t* L_1;
+		L_1 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		IOException_t5D599190B003D41D45D4839A9B6B9AB53A755910* L_2 = (IOException_t5D599190B003D41D45D4839A9B6B9AB53A755910*)il2cpp_codegen_object_new(IOException_t5D599190B003D41D45D4839A9B6B9AB53A755910_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		IOException__ctor_mFA9F39D1AF43FBC40BFA68A7BFE07852D1EF8B1B(L_2, L_0, L_1, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_2, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingNullReferenceException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingNullReferenceException_m7103FEC1AD9831462CD640AF2BD4BD51B457BE24 (String_t* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0 = ___message0;
+		Exception_t* L_1;
+		L_1 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB* L_2 = (NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB*)il2cpp_codegen_object_new(NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		NullReferenceException__ctor_mD00D7FE987C285C8DB23883700F44BC0025F55EF(L_2, L_0, L_1, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_2, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingOutOfMemoryException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingOutOfMemoryException_m477DE4F591DB31AFA8DFACEBACA2CCA81CD28367 (String_t* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OutOfMemoryException_tE6DC2F937EC4A8699271D5151C4DF83BDE99EE7F_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0 = ___message0;
+		Exception_t* L_1;
+		L_1 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		OutOfMemoryException_tE6DC2F937EC4A8699271D5151C4DF83BDE99EE7F* L_2 = (OutOfMemoryException_tE6DC2F937EC4A8699271D5151C4DF83BDE99EE7F*)il2cpp_codegen_object_new(OutOfMemoryException_tE6DC2F937EC4A8699271D5151C4DF83BDE99EE7F_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		OutOfMemoryException__ctor_mC60E0CF8E50CA43F0518570ACC051F6BA8A1D1F2(L_2, L_0, L_1, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_2, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingOverflowException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingOverflowException_m5E2F92E1488F0943C4B43806F9F6EF812073D384 (String_t* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0 = ___message0;
+		Exception_t* L_1;
+		L_1 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C* L_2 = (OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C*)il2cpp_codegen_object_new(OverflowException_t6F6AD8CACE20C37F701C05B373A215C4802FAB0C_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		OverflowException__ctor_mB00A07CDB7E5230B8D2BB31696E63F3CB1C36EF9(L_2, L_0, L_1, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_2, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingSystemException(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingSystemException_m988E84E7A45B7FCE1EC1597585471AFA78B06887 (String_t* ___message0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0 = ___message0;
+		Exception_t* L_1;
+		L_1 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295* L_2 = (SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295*)il2cpp_codegen_object_new(SystemException_tCC48D868298F4C0705279823E34B00F4FBDB7295_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		SystemException__ctor_m0FC84CACD2A5D66222998AA601A5C41CEC36A611(L_2, L_0, L_1, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_2, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingArgumentException(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingArgumentException_m21B2170535EECF45751C6F48948BC1322346A5F0 (String_t* ___message0, String_t* ___paramName1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		String_t* L_0 = ___message0;
+		String_t* L_1 = ___paramName1;
+		Exception_t* L_2;
+		L_2 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263* L_3 = (ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263*)il2cpp_codegen_object_new(ArgumentException_tAD90411542A20A9C72D5CDA3A84181D8B947A263_il2cpp_TypeInfo_var);
+		NullCheck(L_3);
+		ArgumentException__ctor_m790F28810569425B0503056EF1A9CDDF9AFBB3F0(L_3, L_0, L_1, L_2, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_3, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingArgumentNullException(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingArgumentNullException_m09944997FE4F760BD1423A7DC3082736F605535C (String_t* ___message0, String_t* ___paramName1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0B47BC9031A69F662702621810EC706E2C081467);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* V_0 = NULL;
+	{
+		Exception_t* L_0;
+		L_0 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		V_0 = L_0;
+		Exception_t* L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		String_t* L_2 = ___message0;
+		Exception_t* L_3 = V_0;
+		NullCheck(L_3);
+		String_t* L_4;
+		L_4 = VirtualFuncInvoker0< String_t* >::Invoke(5 /* System.String System.Exception::get_Message() */, L_3);
+		String_t* L_5;
+		L_5 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_2, _stringLiteral0B47BC9031A69F662702621810EC706E2C081467, L_4, NULL);
+		___message0 = L_5;
+	}
+
+IL_001f:
+	{
+		String_t* L_6 = ___paramName1;
+		String_t* L_7 = ___message0;
+		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_8 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var);
+		NullCheck(L_8);
+		ArgumentNullException__ctor_m6D9C7B47EA708382838B264BA02EBB7576DFA155(L_8, L_6, L_7, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_8, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper::SetPendingArgumentOutOfRangeException(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_m7111A0768AC3707D3151755C7456E30482F974DF (String_t* ___message0, String_t* ___paramName1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteral0B47BC9031A69F662702621810EC706E2C081467);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* V_0 = NULL;
+	{
+		Exception_t* L_0;
+		L_0 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		V_0 = L_0;
+		Exception_t* L_1 = V_0;
+		if (!L_1)
+		{
+			goto IL_001f;
+		}
+	}
+	{
+		String_t* L_2 = ___message0;
+		Exception_t* L_3 = V_0;
+		NullCheck(L_3);
+		String_t* L_4;
+		L_4 = VirtualFuncInvoker0< String_t* >::Invoke(5 /* System.String System.Exception::get_Message() */, L_3);
+		String_t* L_5;
+		L_5 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(L_2, _stringLiteral0B47BC9031A69F662702621810EC706E2C081467, L_4, NULL);
+		___message0 = L_5;
+	}
+
+IL_001f:
+	{
+		String_t* L_6 = ___paramName1;
+		String_t* L_7 = ___message0;
+		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_8 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var);
+		NullCheck(L_8);
+		ArgumentOutOfRangeException__ctor_mE5B2755F0BEA043CACF915D5CE140859EE58FA66(L_8, L_6, L_7, NULL);
+		SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B(L_8, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void ExceptionDelegate_Invoke_m46C9C9C3E1F3AE938DC4A5F07B91AE94FED25E0C_Multicast(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* __this, String_t* ___message0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* currentDelegate = reinterpret_cast<ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___message0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void ExceptionDelegate_Invoke_m46C9C9C3E1F3AE938DC4A5F07B91AE94FED25E0C_OpenInst(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* __this, String_t* ___message0, const RuntimeMethod* method)
+{
+	NullCheck(___message0);
+	typedef void (*FunctionPointerType) (String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___message0, method);
+}
+void ExceptionDelegate_Invoke_m46C9C9C3E1F3AE938DC4A5F07B91AE94FED25E0C_OpenStatic(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* __this, String_t* ___message0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___message0, method);
+}
+void ExceptionDelegate_Invoke_m46C9C9C3E1F3AE938DC4A5F07B91AE94FED25E0C_OpenStaticInvoker(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* __this, String_t* ___message0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< String_t* >::Invoke(__this->___method_ptr_0, method, NULL, ___message0);
+}
+void ExceptionDelegate_Invoke_m46C9C9C3E1F3AE938DC4A5F07B91AE94FED25E0C_ClosedStaticInvoker(ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* __this, String_t* ___message0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, String_t* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___message0);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* __this, String_t* ___message0, const RuntimeMethod* method)
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc)(char*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Marshaling of parameter '___message0' to native representation
+	char* ____message0_marshaled = NULL;
+	____message0_marshaled = il2cpp_codegen_marshal_string(___message0);
+
+	// Native function invocation
+	il2cppPInvokeFunc(____message0_marshaled);
+
+	// Marshaling cleanup of parameter '___message0' native representation
+	il2cpp_codegen_marshal_free(____message0_marshaled);
+	____message0_marshaled = NULL;
+
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExceptionDelegate__ctor_m499CCC99321ACEAB5A59666F10B707010802EFE5 (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&ExceptionDelegate_Invoke_m46C9C9C3E1F3AE938DC4A5F07B91AE94FED25E0C_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&ExceptionDelegate_Invoke_m46C9C9C3E1F3AE938DC4A5F07B91AE94FED25E0C_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&ExceptionDelegate_Invoke_m46C9C9C3E1F3AE938DC4A5F07B91AE94FED25E0C_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&ExceptionDelegate_Invoke_m46C9C9C3E1F3AE938DC4A5F07B91AE94FED25E0C_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&ExceptionDelegate_Invoke_m46C9C9C3E1F3AE938DC4A5F07B91AE94FED25E0C_Multicast;
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionDelegate::Invoke(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExceptionDelegate_Invoke_m46C9C9C3E1F3AE938DC4A5F07B91AE94FED25E0C (ExceptionDelegate_tBD5E636A02BB2A87476121A0D154ABDE69916D8A* __this, String_t* ___message0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___message0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void ExceptionArgumentDelegate_Invoke_m62CBEE541DBAA197B82571A6D8125143F4469C0D_Multicast(ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* __this, String_t* ___message0, String_t* ___paramName1, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* currentDelegate = reinterpret_cast<ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, String_t*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___message0, ___paramName1, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void ExceptionArgumentDelegate_Invoke_m62CBEE541DBAA197B82571A6D8125143F4469C0D_OpenInst(ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* __this, String_t* ___message0, String_t* ___paramName1, const RuntimeMethod* method)
+{
+	NullCheck(___message0);
+	typedef void (*FunctionPointerType) (String_t*, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___message0, ___paramName1, method);
+}
+void ExceptionArgumentDelegate_Invoke_m62CBEE541DBAA197B82571A6D8125143F4469C0D_OpenStatic(ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* __this, String_t* ___message0, String_t* ___paramName1, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (String_t*, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___message0, ___paramName1, method);
+}
+void ExceptionArgumentDelegate_Invoke_m62CBEE541DBAA197B82571A6D8125143F4469C0D_OpenStaticInvoker(ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* __this, String_t* ___message0, String_t* ___paramName1, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< String_t*, String_t* >::Invoke(__this->___method_ptr_0, method, NULL, ___message0, ___paramName1);
+}
+void ExceptionArgumentDelegate_Invoke_m62CBEE541DBAA197B82571A6D8125143F4469C0D_ClosedStaticInvoker(ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* __this, String_t* ___message0, String_t* ___paramName1, const RuntimeMethod* method)
+{
+	InvokerActionInvoker3< RuntimeObject*, String_t*, String_t* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___message0, ___paramName1);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1 (ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* __this, String_t* ___message0, String_t* ___paramName1, const RuntimeMethod* method)
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc)(char*, char*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Marshaling of parameter '___message0' to native representation
+	char* ____message0_marshaled = NULL;
+	____message0_marshaled = il2cpp_codegen_marshal_string(___message0);
+
+	// Marshaling of parameter '___paramName1' to native representation
+	char* ____paramName1_marshaled = NULL;
+	____paramName1_marshaled = il2cpp_codegen_marshal_string(___paramName1);
+
+	// Native function invocation
+	il2cppPInvokeFunc(____message0_marshaled, ____paramName1_marshaled);
+
+	// Marshaling cleanup of parameter '___message0' native representation
+	il2cpp_codegen_marshal_free(____message0_marshaled);
+	____message0_marshaled = NULL;
+
+	// Marshaling cleanup of parameter '___paramName1' native representation
+	il2cpp_codegen_marshal_free(____paramName1_marshaled);
+	____paramName1_marshaled = NULL;
+
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExceptionArgumentDelegate__ctor_m3F2FB66273FFCF78BE237864E1209316F6FC195A (ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 2;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&ExceptionArgumentDelegate_Invoke_m62CBEE541DBAA197B82571A6D8125143F4469C0D_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&ExceptionArgumentDelegate_Invoke_m62CBEE541DBAA197B82571A6D8125143F4469C0D_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&ExceptionArgumentDelegate_Invoke_m62CBEE541DBAA197B82571A6D8125143F4469C0D_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&ExceptionArgumentDelegate_Invoke_m62CBEE541DBAA197B82571A6D8125143F4469C0D_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&ExceptionArgumentDelegate_Invoke_m62CBEE541DBAA197B82571A6D8125143F4469C0D_Multicast;
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate::Invoke(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ExceptionArgumentDelegate_Invoke_m62CBEE541DBAA197B82571A6D8125143F4469C0D (ExceptionArgumentDelegate_t2CB92E157C904122629802F9D5EBAC4BBF5981A1* __this, String_t* ___message0, String_t* ___paramName1, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___message0, ___paramName1, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Boolean Firebase.Auth.AuthUtilPINVOKE/SWIGPendingException::get_Pending()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool SWIGPendingException_get_Pending_m882B63921C8EAF5A22A08AFD6851BE6F4400A48C (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	bool V_0 = false;
+	{
+		V_0 = (bool)0;
+		int32_t L_0 = ((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_StaticFields*)il2cpp_codegen_static_fields_for(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___numExceptionsPending_1;
+		if ((((int32_t)L_0) <= ((int32_t)0)))
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		Exception_t* L_1 = ((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___pendingException_0;
+		if (!L_1)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		V_0 = (bool)1;
+	}
+
+IL_0019:
+	{
+		bool L_2 = V_0;
+		return L_2;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGPendingException::Set(System.Exception)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B (Exception_t* ___e0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Type_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	{
+		Exception_t* L_0 = ((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___pendingException_0;
+		if (!L_0)
+		{
+			goto IL_002a;
+		}
+	}
+	{
+		Exception_t* L_1 = ((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))))->___pendingException_0;
+		NullCheck(L_1);
+		String_t* L_2;
+		L_2 = VirtualFuncInvoker0< String_t* >::Invoke(3 /* System.String System.Object::ToString() */, L_1);
+		String_t* L_3;
+		L_3 = String_Concat_m8855A6DE10F84DA7F4EC113CADDB59873A25573B(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralCB9902E2A4DFEBC0D9FA90B929984CE8637D6BAE)), L_2, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralB3F14BF976EFD974E34846B742502C802FABAE9D)), NULL);
+		Exception_t* L_4 = ___e0;
+		ApplicationException_tA744BED4E90266BD255285CD4CF909BAB3EE811A* L_5 = (ApplicationException_tA744BED4E90266BD255285CD4CF909BAB3EE811A*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ApplicationException_tA744BED4E90266BD255285CD4CF909BAB3EE811A_il2cpp_TypeInfo_var)));
+		NullCheck(L_5);
+		ApplicationException__ctor_m924E77609BAFA0595453363EB8B7BCCBA03B32DD(L_5, L_3, L_4, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&SWIGPendingException_Set_m7DB36E92553934D1116607493BD5D44F78710D9B_RuntimeMethod_var)));
+	}
+
+IL_002a:
+	{
+		Exception_t* L_6 = ___e0;
+		((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___pendingException_0 = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___pendingException_0), (void*)L_6);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_7 = { reinterpret_cast<intptr_t> (AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(Type_t_il2cpp_TypeInfo_var);
+		Type_t* L_8;
+		L_8 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_7, NULL);
+		V_0 = L_8;
+		RuntimeObject* L_9 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_9, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0052:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_10 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_10, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			int32_t L_11 = ((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_StaticFields*)il2cpp_codegen_static_fields_for(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___numExceptionsPending_1;
+			((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_StaticFields*)il2cpp_codegen_static_fields_for(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___numExceptionsPending_1 = ((int32_t)il2cpp_codegen_add(L_11, 1));
+			goto IL_0059;
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0059:
+	{
+		return;
+	}
+}
+// System.Exception Firebase.Auth.AuthUtilPINVOKE/SWIGPendingException::Retrieve()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Exception_t* SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_0_0_0_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Type_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Exception_t* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	{
+		V_0 = (Exception_t*)NULL;
+		int32_t L_0 = ((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_StaticFields*)il2cpp_codegen_static_fields_for(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___numExceptionsPending_1;
+		if ((((int32_t)L_0) <= ((int32_t)0)))
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		Exception_t* L_1 = ((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___pendingException_0;
+		if (!L_1)
+		{
+			goto IL_004c;
+		}
+	}
+	{
+		Exception_t* L_2 = ((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___pendingException_0;
+		V_0 = L_2;
+		((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___pendingException_0 = (Exception_t*)NULL;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_ThreadStaticFields*)il2cpp_codegen_get_thread_static_data(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___pendingException_0), (void*)(Exception_t*)NULL);
+		RuntimeTypeHandle_t332A452B8B6179E4469B69525D0FE82A88030F7B L_3 = { reinterpret_cast<intptr_t> (AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_0_0_0_var) };
+		il2cpp_codegen_runtime_class_init_inline(Type_t_il2cpp_TypeInfo_var);
+		Type_t* L_4;
+		L_4 = Type_GetTypeFromHandle_m6062B81682F79A4D6DF2640692EE6D9987858C57(L_3, NULL);
+		V_1 = L_4;
+		RuntimeObject* L_5 = V_1;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_5, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0045:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_6 = V_1;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_6, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			int32_t L_7 = ((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_StaticFields*)il2cpp_codegen_static_fields_for(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___numExceptionsPending_1;
+			((SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_StaticFields*)il2cpp_codegen_static_fields_for(SWIGPendingException_tE736A8E3A7119D121CB6D496E3E1C282C8C9B89A_il2cpp_TypeInfo_var))->___numExceptionsPending_1 = ((int32_t)il2cpp_codegen_subtract(L_7, 1));
+			goto IL_004c;
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_004c:
+	{
+		Exception_t* L_8 = V_0;
+		return L_8;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+extern "C" char* DEFAULT_CALL ReversePInvokeWrapper_SWIGStringHelper_CreateString_m973E9F1971668A0D3BEA767B3479889D49CC39E3(char* ___cString0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___cString0' to managed representation
+	String_t* ____cString0_unmarshaled = NULL;
+	____cString0_unmarshaled = il2cpp_codegen_marshal_string_result(___cString0);
+
+	// Managed method invocation
+	String_t* returnValue;
+	returnValue = SWIGStringHelper_CreateString_m973E9F1971668A0D3BEA767B3479889D49CC39E3(____cString0_unmarshaled, NULL);
+
+	// Marshaling of return value back from managed representation
+	char* _returnValue_marshaled = NULL;
+	_returnValue_marshaled = il2cpp_codegen_marshal_string(returnValue);
+
+	return _returnValue_marshaled;
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGStringHelper__cctor_m4233D189A57454B02357CBCC668E53E2B93F71D1 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGStringHelper_CreateString_m973E9F1971668A0D3BEA767B3479889D49CC39E3_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* L_0 = (SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820*)il2cpp_codegen_object_new(SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		SWIGStringDelegate__ctor_m39AE1969D572DCB5A0266DC4EAE96243DFFEDE6D(L_0, NULL, (intptr_t)((void*)SWIGStringHelper_CreateString_m973E9F1971668A0D3BEA767B3479889D49CC39E3_RuntimeMethod_var), NULL);
+		((SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D_StaticFields*)il2cpp_codegen_static_fields_for(SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D_il2cpp_TypeInfo_var))->___stringDelegate_0 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D_StaticFields*)il2cpp_codegen_static_fields_for(SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D_il2cpp_TypeInfo_var))->___stringDelegate_0), (void*)L_0);
+		SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* L_1 = ((SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D_StaticFields*)il2cpp_codegen_static_fields_for(SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D_il2cpp_TypeInfo_var))->___stringDelegate_0;
+		SWIGStringHelper_SWIGRegisterStringCallback_AuthUtil_mF1E51D0E5816C991DC9BD57E0668EEDCF81CA902(L_1, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGStringHelper__ctor_mC8327633A09D4DD655AA5FEA5A2A7BF7C841430E (SWIGStringHelper_t54C89246F8AD42733FDD4305243013933303AE2D* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper::SWIGRegisterStringCallback_AuthUtil(Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper/SWIGStringDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGStringHelper_SWIGRegisterStringCallback_AuthUtil_mF1E51D0E5816C991DC9BD57E0668EEDCF81CA902 (SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* ___stringDelegate0, const RuntimeMethod* method) 
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc) (Il2CppMethodPointer);
+	#if !FORCE_PINVOKE_INTERNAL && !FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	static PInvokeFunc il2cppPInvokeFunc;
+	if (il2cppPInvokeFunc == NULL)
+	{
+		int parameterSize = sizeof(void*);
+		il2cppPInvokeFunc = il2cpp_codegen_resolve_pinvoke<PInvokeFunc>(IL2CPP_NATIVE_STRING("FirebaseCppApp-8_7_0"), "SWIGRegisterStringCallback_AuthUtil", IL2CPP_CALL_DEFAULT, CHARSET_NOT_SPECIFIED, parameterSize, false);
+		IL2CPP_ASSERT(il2cppPInvokeFunc != NULL);
+	}
+	#endif
+
+	// Marshaling of parameter '___stringDelegate0' to native representation
+	Il2CppMethodPointer ____stringDelegate0_marshaled = NULL;
+	____stringDelegate0_marshaled = il2cpp_codegen_marshal_delegate(reinterpret_cast<MulticastDelegate_t*>(___stringDelegate0));
+
+	// Native function invocation
+	#if FORCE_PINVOKE_INTERNAL || FORCE_PINVOKE_FirebaseCppApp_8_7_0_INTERNAL
+	reinterpret_cast<PInvokeFunc>(SWIGRegisterStringCallback_AuthUtil)(____stringDelegate0_marshaled);
+	#else
+	il2cppPInvokeFunc(____stringDelegate0_marshaled);
+	#endif
+
+}
+// System.String Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper::CreateString(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SWIGStringHelper_CreateString_m973E9F1971668A0D3BEA767B3479889D49CC39E3 (String_t* ___cString0, const RuntimeMethod* method) 
+{
+	{
+		String_t* L_0 = ___cString0;
+		return L_0;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+String_t* SWIGStringDelegate_Invoke_m2D64F3CEBF8E1B722FE1679E830742A423261D1E_Multicast(SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* __this, String_t* ___message0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	String_t* retVal = NULL;
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* currentDelegate = reinterpret_cast<SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820*>(delegatesToInvoke[i]);
+		typedef String_t* (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
+		retVal = ((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___message0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+	return retVal;
+}
+String_t* SWIGStringDelegate_Invoke_m2D64F3CEBF8E1B722FE1679E830742A423261D1E_OpenInst(SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* __this, String_t* ___message0, const RuntimeMethod* method)
+{
+	NullCheck(___message0);
+	typedef String_t* (*FunctionPointerType) (String_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___method_ptr_0)(___message0, method);
+}
+String_t* SWIGStringDelegate_Invoke_m2D64F3CEBF8E1B722FE1679E830742A423261D1E_OpenStatic(SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* __this, String_t* ___message0, const RuntimeMethod* method)
+{
+	typedef String_t* (*FunctionPointerType) (String_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___method_ptr_0)(___message0, method);
+}
+String_t* SWIGStringDelegate_Invoke_m2D64F3CEBF8E1B722FE1679E830742A423261D1E_OpenStaticInvoker(SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* __this, String_t* ___message0, const RuntimeMethod* method)
+{
+	return InvokerFuncInvoker1< String_t*, String_t* >::Invoke(__this->___method_ptr_0, method, NULL, ___message0);
+}
+String_t* SWIGStringDelegate_Invoke_m2D64F3CEBF8E1B722FE1679E830742A423261D1E_ClosedStaticInvoker(SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* __this, String_t* ___message0, const RuntimeMethod* method)
+{
+	return InvokerFuncInvoker2< String_t*, RuntimeObject*, String_t* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___message0);
+}
+IL2CPP_EXTERN_C  String_t* DelegatePInvokeWrapper_SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820 (SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* __this, String_t* ___message0, const RuntimeMethod* method)
+{
+	typedef char* (DEFAULT_CALL *PInvokeFunc)(char*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Marshaling of parameter '___message0' to native representation
+	char* ____message0_marshaled = NULL;
+	____message0_marshaled = il2cpp_codegen_marshal_string(___message0);
+
+	// Native function invocation
+	char* returnValue = il2cppPInvokeFunc(____message0_marshaled);
+
+	// Marshaling of return value back from native representation
+	String_t* _returnValue_unmarshaled = NULL;
+	_returnValue_unmarshaled = il2cpp_codegen_marshal_string_result(returnValue);
+
+	// Marshaling cleanup of return value native representation
+	il2cpp_codegen_marshal_free(returnValue);
+	returnValue = NULL;
+
+	// Marshaling cleanup of parameter '___message0' native representation
+	il2cpp_codegen_marshal_free(____message0_marshaled);
+	____message0_marshaled = NULL;
+
+	return _returnValue_unmarshaled;
+}
+// System.Void Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper/SWIGStringDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIGStringDelegate__ctor_m39AE1969D572DCB5A0266DC4EAE96243DFFEDE6D (SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&SWIGStringDelegate_Invoke_m2D64F3CEBF8E1B722FE1679E830742A423261D1E_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&SWIGStringDelegate_Invoke_m2D64F3CEBF8E1B722FE1679E830742A423261D1E_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&SWIGStringDelegate_Invoke_m2D64F3CEBF8E1B722FE1679E830742A423261D1E_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&SWIGStringDelegate_Invoke_m2D64F3CEBF8E1B722FE1679E830742A423261D1E_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&SWIGStringDelegate_Invoke_m2D64F3CEBF8E1B722FE1679E830742A423261D1E_Multicast;
+}
+// System.String Firebase.Auth.AuthUtilPINVOKE/SWIGStringHelper/SWIGStringDelegate::Invoke(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* SWIGStringDelegate_Invoke_m2D64F3CEBF8E1B722FE1679E830742A423261D1E (SWIGStringDelegate_t9CD01F3A48BC7BC15A65A0BB2B7DAC5DF7608820* __this, String_t* ___message0, const RuntimeMethod* method) 
+{
+	typedef String_t* (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
+	return ((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___message0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.IntPtr Firebase.Auth.AuthUtil::CreateAuthStateListener(Firebase.Auth.FirebaseAuth,Firebase.Auth.FirebaseAuth/StateChangedDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtil_CreateAuthStateListener_mD22744C56BD1CE6B28D72EF8C0C4E6EAD33419D6 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* ___state_changed_delegate1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_0 = ___auth0;
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_1;
+		L_1 = FirebaseAuth_getCPtr_mF3D3A8469B4C252267CB1EBAC51D24A9DD11B6B8(L_0, NULL);
+		StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* L_2 = ___state_changed_delegate1;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		intptr_t L_3;
+		L_3 = AuthUtilPINVOKE_CreateAuthStateListener_m0A51BCF7288AC201F2774CB5506D5F5DEFFD2682(L_1, L_2, NULL);
+		V_0 = L_3;
+		bool L_4;
+		L_4 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_4)
+		{
+			goto IL_001d;
+		}
+	}
+	{
+		Exception_t* L_5;
+		L_5 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AuthUtil_CreateAuthStateListener_mD22744C56BD1CE6B28D72EF8C0C4E6EAD33419D6_RuntimeMethod_var)));
+	}
+
+IL_001d:
+	{
+		intptr_t L_6 = V_0;
+		return L_6;
+	}
+}
+// System.Void Firebase.Auth.AuthUtil::DestroyAuthStateListener(Firebase.Auth.FirebaseAuth,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtil_DestroyAuthStateListener_m6F9EC8163EEEEEF16C95440A873991C3E90E2D83 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, intptr_t ___listener1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_0 = ___auth0;
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_1;
+		L_1 = FirebaseAuth_getCPtr_mF3D3A8469B4C252267CB1EBAC51D24A9DD11B6B8(L_0, NULL);
+		intptr_t L_2 = ___listener1;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		AuthUtilPINVOKE_DestroyAuthStateListener_m79297782C9683325F91FB03C0577B3B02664EC31(L_1, L_2, NULL);
+		bool L_3;
+		L_3 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_3)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		Exception_t* L_4;
+		L_4 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AuthUtil_DestroyAuthStateListener_m6F9EC8163EEEEEF16C95440A873991C3E90E2D83_RuntimeMethod_var)));
+	}
+
+IL_001c:
+	{
+		return;
+	}
+}
+// System.IntPtr Firebase.Auth.AuthUtil::CreateIdTokenListener(Firebase.Auth.FirebaseAuth,Firebase.Auth.FirebaseAuth/StateChangedDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t AuthUtil_CreateIdTokenListener_m8C6F2E7117ACC51D7CF40F116E11CD28609EE616 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* ___state_changed_delegate1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_0 = ___auth0;
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_1;
+		L_1 = FirebaseAuth_getCPtr_mF3D3A8469B4C252267CB1EBAC51D24A9DD11B6B8(L_0, NULL);
+		StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* L_2 = ___state_changed_delegate1;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		intptr_t L_3;
+		L_3 = AuthUtilPINVOKE_CreateIdTokenListener_m38F412B973371F0CFF8D891D71C97CE99022FDC5(L_1, L_2, NULL);
+		V_0 = L_3;
+		bool L_4;
+		L_4 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_4)
+		{
+			goto IL_001d;
+		}
+	}
+	{
+		Exception_t* L_5;
+		L_5 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AuthUtil_CreateIdTokenListener_m8C6F2E7117ACC51D7CF40F116E11CD28609EE616_RuntimeMethod_var)));
+	}
+
+IL_001d:
+	{
+		intptr_t L_6 = V_0;
+		return L_6;
+	}
+}
+// System.Void Firebase.Auth.AuthUtil::DestroyIdTokenListener(Firebase.Auth.FirebaseAuth,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void AuthUtil_DestroyIdTokenListener_m087ED37EF1A7E0FCBDC0EFD4D4AD649C5046A504 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, intptr_t ___listener1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_0 = ___auth0;
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_1;
+		L_1 = FirebaseAuth_getCPtr_mF3D3A8469B4C252267CB1EBAC51D24A9DD11B6B8(L_0, NULL);
+		intptr_t L_2 = ___listener1;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		AuthUtilPINVOKE_DestroyIdTokenListener_mACBDFF676A4BC45B7951C31647CFBDCED08D1B4D(L_1, L_2, NULL);
+		bool L_3;
+		L_3 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_3)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		Exception_t* L_4;
+		L_4 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&AuthUtil_DestroyIdTokenListener_m087ED37EF1A7E0FCBDC0EFD4D4AD649C5046A504_RuntimeMethod_var)));
+	}
+
+IL_001c:
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_FirebaseAuth_StateChangedFunction_m00EA0FD26C6875CD5AE555412B07B2590F621561(intptr_t ___appCPtr0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Managed method invocation
+	FirebaseAuth_StateChangedFunction_m00EA0FD26C6875CD5AE555412B07B2590F621561(___appCPtr0, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_FirebaseAuth_IdTokenChangedFunction_mAA679E88457386BCDC9EAF2045CCE3CDA56C10DA(intptr_t ___appCPtr0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Managed method invocation
+	FirebaseAuth_IdTokenChangedFunction_mAA679E88457386BCDC9EAF2045CCE3CDA56C10DA(___appCPtr0, NULL);
+
+}
+// System.Void Firebase.Auth.FirebaseAuth::.ctor(System.IntPtr,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth__ctor_mEC6DE61B81F05CB9FDE8A906A83F0E5F1399613C (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, intptr_t ___cPtr0, bool ___cMemoryOwn1, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		bool L_0 = ___cMemoryOwn1;
+		__this->___swigCMemOwn_1 = L_0;
+		intptr_t L_1 = ___cPtr0;
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_2), __this, L_1, /*hidden argument*/NULL);
+		__this->___swigCPtr_0 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___swigCPtr_0))->____wrapper_0), (void*)NULL);
+		return;
+	}
+}
+// System.Runtime.InteropServices.HandleRef Firebase.Auth.FirebaseAuth::getCPtr(Firebase.Auth.FirebaseAuth)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F FirebaseAuth_getCPtr_mF3D3A8469B4C252267CB1EBAC51D24A9DD11B6B8 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___obj0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_0 = ___obj0;
+		if (L_0)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		intptr_t L_1 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_2), NULL, L_1, /*hidden argument*/NULL);
+		G_B3_0 = L_2;
+		goto IL_001c;
+	}
+
+IL_0016:
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_3 = ___obj0;
+		NullCheck(L_3);
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_4 = L_3->___swigCPtr_0;
+		G_B3_0 = L_4;
+	}
+
+IL_001c:
+	{
+		return G_B3_0;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth::Finalize()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_Finalize_m014CBC2FDA405956BD72DEAE698953B3DC2C4F92 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, const RuntimeMethod* method) 
+{
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_000b:
+			{// begin finally (depth: 1)
+				Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2(__this, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			FirebaseAuth_Dispose_mB18CAF1EFC8848B2E9372C18B7E3A322E28B6E2B(__this, NULL);
+			goto IL_0012;
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0012:
+	{
+		return;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_Dispose_mB18CAF1EFC8848B2E9372C18B7E3A322E28B6E2B (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, const RuntimeMethod* method) 
+{
+	{
+		FirebaseAuth_DisposeInternal_m91A20FEFCF1EF71AC451CDF5E24AF3296C3CC4AA(__this, NULL);
+		return;
+	}
+}
+// Firebase.Auth.FirebaseAuth Firebase.Auth.FirebaseAuth::ProxyFromAppCPtr(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* FirebaseAuth_ProxyFromAppCPtr_mD5C867BF65F336BCB8A7F513BD9D476DA2821961 (intptr_t ___appCPtr0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_m2E0A935E599F11118B4620741CAFA61C7EB43F41_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* V_1 = NULL;
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* V_2 = NULL;
+	{
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* L_0 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___appCPtrToAuth_10;
+		V_0 = L_0;
+		RuntimeObject* L_1 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_002a:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_2 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+				Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* L_3 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___appCPtrToAuth_10;
+				intptr_t L_4 = ___appCPtr0;
+				NullCheck(L_3);
+				bool L_5;
+				L_5 = Dictionary_2_TryGetValue_m2E0A935E599F11118B4620741CAFA61C7EB43F41(L_3, L_4, (&V_1), Dictionary_2_TryGetValue_m2E0A935E599F11118B4620741CAFA61C7EB43F41_RuntimeMethod_var);
+				if (!L_5)
+				{
+					goto IL_0025_1;
+				}
+			}
+			{
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_6 = V_1;
+				V_2 = L_6;
+				goto IL_0033;
+			}
+
+IL_0025_1:
+			{
+				goto IL_0031;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0031:
+	{
+		return (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF*)NULL;
+	}
+
+IL_0033:
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_7 = V_2;
+		return L_7;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth::ThrowIfNull()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_ThrowIfNull_m75B5ACDD65C62406B8D55EBDD062B6A48795C065 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F* L_0 = (&__this->___swigCPtr_0);
+		intptr_t L_1;
+		L_1 = HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline(L_0, NULL);
+		intptr_t L_2 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+		bool L_3;
+		L_3 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271(L_1, L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0020;
+		}
+	}
+	{
+		NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB* L_4 = (NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&NullReferenceException_tBDE63A6D24569B964908408389070C6A9F5005BB_il2cpp_TypeInfo_var)));
+		NullCheck(L_4);
+		NullReferenceException__ctor_mD26D62094A5E49C18D817817E17FDFBC1D3BD752(L_4, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FirebaseAuth_ThrowIfNull_m75B5ACDD65C62406B8D55EBDD062B6A48795C065_RuntimeMethod_var)));
+	}
+
+IL_0020:
+	{
+		return;
+	}
+}
+// Firebase.Auth.FirebaseAuth Firebase.Auth.FirebaseAuth::GetAuth(Firebase.FirebaseApp)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* FirebaseAuth_GetAuth_m87E0F1B3A6841C85AEDF8ED9C916360BA063C081 (FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* ___app0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_mF7F504692CCBB0834A57249FFC09FFFD7709A5E7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_IdTokenChangedFunction_mAA679E88457386BCDC9EAF2045CCE3CDA56C10DA_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_OnAppDisposed_m2E2A8B66F4B39F27E3CEE795B182F2D50EDC4E48_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_StateChangedFunction_m00EA0FD26C6875CD5AE555412B07B2590F621561_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CGetAuthU3Ec__AnonStorey2_U3CU3Em__0_m3042D1D8E72EBA522750A55BDE1AE0B8B7755C67_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CGetAuthU3Ec__AnonStorey2_tEAB58A8D609E1F781E336920318773734331D016_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	U3CGetAuthU3Ec__AnonStorey2_tEAB58A8D609E1F781E336920318773734331D016* V_2 = NULL;
+	intptr_t V_3;
+	memset((&V_3), 0, sizeof(V_3));
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F V_4;
+	memset((&V_4), 0, sizeof(V_4));
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* V_5 = NULL;
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* G_B5_0 = NULL;
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* G_B5_1 = NULL;
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* G_B4_0 = NULL;
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* G_B4_1 = NULL;
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* G_B7_0 = NULL;
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* G_B7_1 = NULL;
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* G_B6_0 = NULL;
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* G_B6_1 = NULL;
+	{
+		U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_0 = (U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA*)il2cpp_codegen_object_new(U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		U3CGetAuthU3Ec__AnonStorey1__ctor_m1A90203CBFD90A06F025B06B8092E96FE268D0A1(L_0, NULL);
+		V_0 = L_0;
+		U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_1 = V_0;
+		FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* L_2 = ___app0;
+		NullCheck(L_1);
+		L_1->___app_0 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___app_0), (void*)L_2);
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* L_3 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___appCPtrToAuth_10;
+		V_1 = L_3;
+		RuntimeObject* L_4 = V_1;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_4, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0125:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_5 = V_1;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_5, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				U3CGetAuthU3Ec__AnonStorey2_tEAB58A8D609E1F781E336920318773734331D016* L_6 = (U3CGetAuthU3Ec__AnonStorey2_tEAB58A8D609E1F781E336920318773734331D016*)il2cpp_codegen_object_new(U3CGetAuthU3Ec__AnonStorey2_tEAB58A8D609E1F781E336920318773734331D016_il2cpp_TypeInfo_var);
+				NullCheck(L_6);
+				U3CGetAuthU3Ec__AnonStorey2__ctor_m1C92FEB5C25B75E2A78AAE9934D3D03C250B23D3(L_6, NULL);
+				V_2 = L_6;
+				U3CGetAuthU3Ec__AnonStorey2_tEAB58A8D609E1F781E336920318773734331D016* L_7 = V_2;
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_8 = V_0;
+				NullCheck(L_7);
+				L_7->___U3CU3Ef__refU241_1 = L_8;
+				Il2CppCodeGenWriteBarrier((void**)(&L_7->___U3CU3Ef__refU241_1), (void*)L_8);
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_9 = V_0;
+				NullCheck(L_9);
+				FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* L_10 = L_9->___app_0;
+				il2cpp_codegen_runtime_class_init_inline(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_11;
+				L_11 = FirebaseApp_getCPtr_m54B5DAC73BA43E79771E0181BEFD846BBE06C84F(L_10, NULL);
+				V_4 = L_11;
+				intptr_t L_12;
+				L_12 = HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline((&V_4), NULL);
+				V_3 = L_12;
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_13 = V_0;
+				intptr_t L_14 = V_3;
+				il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_15;
+				L_15 = FirebaseAuth_ProxyFromAppCPtr_mD5C867BF65F336BCB8A7F513BD9D476DA2821961(L_14, NULL);
+				NullCheck(L_13);
+				L_13->___auth_1 = L_15;
+				Il2CppCodeGenWriteBarrier((void**)(&L_13->___auth_1), (void*)L_15);
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_16 = V_0;
+				NullCheck(L_16);
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_17 = L_16->___auth_1;
+				if (!L_17)
+				{
+					goto IL_005f_1;
+				}
+			}
+			{
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_18 = V_0;
+				NullCheck(L_18);
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_19 = L_18->___auth_1;
+				V_5 = L_19;
+				goto IL_0133;
+			}
+
+IL_005f_1:
+			{
+				U3CGetAuthU3Ec__AnonStorey2_tEAB58A8D609E1F781E336920318773734331D016* L_20 = V_2;
+				Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_21 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+				NullCheck(L_21);
+				Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_21, L_20, (intptr_t)((void*)U3CGetAuthU3Ec__AnonStorey2_U3CU3Em__0_m3042D1D8E72EBA522750A55BDE1AE0B8B7755C67_RuntimeMethod_var), NULL);
+				il2cpp_codegen_runtime_class_init_inline(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+				FirebaseApp_TranslateDllNotFoundException_m8A53BF93797E69E0A396E5D387C8BE2FAC5A887E(L_21, NULL);
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_22 = V_0;
+				NullCheck(L_22);
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_23 = L_22->___auth_1;
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_24 = V_0;
+				NullCheck(L_24);
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_25 = L_24->___auth_1;
+				il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+				StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* L_26 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__mgU24cache0_11;
+				G_B4_0 = L_25;
+				G_B4_1 = L_23;
+				if (L_26)
+				{
+					G_B5_0 = L_25;
+					G_B5_1 = L_23;
+					goto IL_0094_1;
+				}
+			}
+			{
+				StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* L_27 = (StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051*)il2cpp_codegen_object_new(StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051_il2cpp_TypeInfo_var);
+				NullCheck(L_27);
+				StateChangedDelegate__ctor_m971B96650420F9DD96060A076F8D39527962C42F(L_27, NULL, (intptr_t)((void*)FirebaseAuth_StateChangedFunction_m00EA0FD26C6875CD5AE555412B07B2590F621561_RuntimeMethod_var), NULL);
+				il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+				((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__mgU24cache0_11 = L_27;
+				Il2CppCodeGenWriteBarrier((void**)(&((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__mgU24cache0_11), (void*)L_27);
+				G_B5_0 = G_B4_0;
+				G_B5_1 = G_B4_1;
+			}
+
+IL_0094_1:
+			{
+				il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+				StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* L_28 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__mgU24cache0_11;
+				intptr_t L_29;
+				L_29 = AuthUtil_CreateAuthStateListener_mD22744C56BD1CE6B28D72EF8C0C4E6EAD33419D6(G_B5_0, L_28, NULL);
+				NullCheck(G_B5_1);
+				G_B5_1->___authStateListener_4 = L_29;
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_30 = V_0;
+				NullCheck(L_30);
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_31 = L_30->___auth_1;
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_32 = V_0;
+				NullCheck(L_32);
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_33 = L_32->___auth_1;
+				StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* L_34 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__mgU24cache1_12;
+				G_B6_0 = L_33;
+				G_B6_1 = L_31;
+				if (L_34)
+				{
+					G_B7_0 = L_33;
+					G_B7_1 = L_31;
+					goto IL_00c7_1;
+				}
+			}
+			{
+				StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* L_35 = (StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051*)il2cpp_codegen_object_new(StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051_il2cpp_TypeInfo_var);
+				NullCheck(L_35);
+				StateChangedDelegate__ctor_m971B96650420F9DD96060A076F8D39527962C42F(L_35, NULL, (intptr_t)((void*)FirebaseAuth_IdTokenChangedFunction_mAA679E88457386BCDC9EAF2045CCE3CDA56C10DA_RuntimeMethod_var), NULL);
+				il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+				((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__mgU24cache1_12 = L_35;
+				Il2CppCodeGenWriteBarrier((void**)(&((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__mgU24cache1_12), (void*)L_35);
+				G_B7_0 = G_B6_0;
+				G_B7_1 = G_B6_1;
+			}
+
+IL_00c7_1:
+			{
+				il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+				StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* L_36 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__mgU24cache1_12;
+				intptr_t L_37;
+				L_37 = AuthUtil_CreateIdTokenListener_m8C6F2E7117ACC51D7CF40F116E11CD28609EE616(G_B7_0, L_36, NULL);
+				NullCheck(G_B7_1);
+				G_B7_1->___idTokenListener_5 = L_37;
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_38 = V_0;
+				NullCheck(L_38);
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_39 = L_38->___auth_1;
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_40 = V_0;
+				NullCheck(L_40);
+				FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* L_41 = L_40->___app_0;
+				NullCheck(L_39);
+				L_39->___appProxy_2 = L_41;
+				Il2CppCodeGenWriteBarrier((void**)(&L_39->___appProxy_2), (void*)L_41);
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_42 = V_0;
+				NullCheck(L_42);
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_43 = L_42->___auth_1;
+				intptr_t L_44 = V_3;
+				NullCheck(L_43);
+				L_43->___appCPtr_3 = L_44;
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_45 = V_0;
+				NullCheck(L_45);
+				FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* L_46 = L_45->___app_0;
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_47 = V_0;
+				NullCheck(L_47);
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_48 = L_47->___auth_1;
+				EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* L_49 = (EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82*)il2cpp_codegen_object_new(EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82_il2cpp_TypeInfo_var);
+				NullCheck(L_49);
+				EventHandler__ctor_m95444CE8D5A6F1AFC9793866C3FE884E732DCEB2(L_49, L_48, (intptr_t)((void*)FirebaseAuth_OnAppDisposed_m2E2A8B66F4B39F27E3CEE795B182F2D50EDC4E48_RuntimeMethod_var), NULL);
+				NullCheck(L_46);
+				FirebaseApp_add_AppDisposed_m849DD816EFE8D669DBFA139254D5E3C4D8C78F85(L_46, L_49, NULL);
+				Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* L_50 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___appCPtrToAuth_10;
+				intptr_t L_51 = V_3;
+				U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_52 = V_0;
+				NullCheck(L_52);
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_53 = L_52->___auth_1;
+				NullCheck(L_50);
+				Dictionary_2_set_Item_mF7F504692CCBB0834A57249FFC09FFFD7709A5E7(L_50, L_51, L_53, Dictionary_2_set_Item_mF7F504692CCBB0834A57249FFC09FFFD7709A5E7_RuntimeMethod_var);
+				goto IL_012c;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_012c:
+	{
+		U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_54 = V_0;
+		NullCheck(L_54);
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_55 = L_54->___auth_1;
+		return L_55;
+	}
+
+IL_0133:
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_56 = V_5;
+		return L_56;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth::OnAppDisposed(System.Object,System.EventArgs)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_OnAppDisposed_m2E2A8B66F4B39F27E3CEE795B182F2D50EDC4E48 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, RuntimeObject* ___sender0, EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377* ___eventArgs1, const RuntimeMethod* method) 
+{
+	{
+		FirebaseAuth_Dispose_mB18CAF1EFC8848B2E9372C18B7E3A322E28B6E2B(__this, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth::DisposeInternal()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_DisposeInternal_m91A20FEFCF1EF71AC451CDF5E24AF3296C3CC4AA (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Remove_mFDAF9A9CC24374B8CD161F5249847DD1AD3004D0_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_OnAppDisposed_m2E2A8B66F4B39F27E3CEE795B182F2D50EDC4E48_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	{
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* L_0 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___appCPtrToAuth_10;
+		V_0 = L_0;
+		RuntimeObject* L_1 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0116:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_2 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				il2cpp_codegen_runtime_class_init_inline(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+				RuntimeObject* L_3 = ((FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var))->___disposeLock_2;
+				V_1 = L_3;
+				RuntimeObject* L_4 = V_1;
+				Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_4, NULL);
+			}
+			{
+				auto __finallyBlock = il2cpp::utils::Finally([&]
+				{
+
+FINALLY_010a_1:
+					{// begin finally (depth: 2)
+						RuntimeObject* L_5 = V_1;
+						Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_5, NULL);
+						return;
+					}// end finally (depth: 2)
+				});
+				try
+				{// begin try (depth: 2)
+					{
+						il2cpp_codegen_runtime_class_init_inline(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+						GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+						HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F* L_6 = (&__this->___swigCPtr_0);
+						intptr_t L_7;
+						L_7 = HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline(L_6, NULL);
+						intptr_t L_8 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+						bool L_9;
+						L_9 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B(L_7, L_8, NULL);
+						if (!L_9)
+						{
+							goto IL_0105_2;
+						}
+					}
+					{
+						il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+						Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* L_10 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___appCPtrToAuth_10;
+						intptr_t L_11 = __this->___appCPtr_3;
+						NullCheck(L_10);
+						bool L_12;
+						L_12 = Dictionary_2_Remove_mFDAF9A9CC24374B8CD161F5249847DD1AD3004D0(L_10, L_11, Dictionary_2_Remove_mFDAF9A9CC24374B8CD161F5249847DD1AD3004D0_RuntimeMethod_var);
+						FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* L_13 = __this->___appProxy_2;
+						EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* L_14 = (EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82*)il2cpp_codegen_object_new(EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82_il2cpp_TypeInfo_var);
+						NullCheck(L_14);
+						EventHandler__ctor_m95444CE8D5A6F1AFC9793866C3FE884E732DCEB2(L_14, __this, (intptr_t)((void*)FirebaseAuth_OnAppDisposed_m2E2A8B66F4B39F27E3CEE795B182F2D50EDC4E48_RuntimeMethod_var), NULL);
+						NullCheck(L_13);
+						FirebaseApp_remove_AppDisposed_mAAF77EA50314A467CBB4481448C72FA9B7173289(L_13, L_14, NULL);
+						__this->___appProxy_2 = (FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25*)NULL;
+						Il2CppCodeGenWriteBarrier((void**)(&__this->___appProxy_2), (void*)(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25*)NULL);
+						intptr_t L_15 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+						__this->___appCPtr_3 = L_15;
+						FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_16 = __this->___currentUser_6;
+						if (!L_16)
+						{
+							goto IL_008f_2;
+						}
+					}
+					{
+						FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_17 = __this->___currentUser_6;
+						NullCheck(L_17);
+						FirebaseUser_Dispose_m27A4F8F111E40692F1C7D57D94F51BB3B50333DE(L_17, NULL);
+						__this->___currentUser_6 = (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A*)NULL;
+						Il2CppCodeGenWriteBarrier((void**)(&__this->___currentUser_6), (void*)(FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A*)NULL);
+					}
+
+IL_008f_2:
+					{
+						intptr_t L_18 = __this->___authStateListener_4;
+						intptr_t L_19 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+						bool L_20;
+						L_20 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B(L_18, L_19, NULL);
+						if (!L_20)
+						{
+							goto IL_00bb_2;
+						}
+					}
+					{
+						intptr_t L_21 = __this->___authStateListener_4;
+						AuthUtil_DestroyAuthStateListener_m6F9EC8163EEEEEF16C95440A873991C3E90E2D83(__this, L_21, NULL);
+						intptr_t L_22 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+						__this->___authStateListener_4 = L_22;
+					}
+
+IL_00bb_2:
+					{
+						intptr_t L_23 = __this->___idTokenListener_5;
+						intptr_t L_24 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+						bool L_25;
+						L_25 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B(L_23, L_24, NULL);
+						if (!L_25)
+						{
+							goto IL_00e7_2;
+						}
+					}
+					{
+						intptr_t L_26 = __this->___idTokenListener_5;
+						AuthUtil_DestroyIdTokenListener_m087ED37EF1A7E0FCBDC0EFD4D4AD649C5046A504(__this, L_26, NULL);
+						intptr_t L_27 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+						__this->___idTokenListener_5 = L_27;
+					}
+
+IL_00e7_2:
+					{
+						il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+						FirebaseAuth_ReleaseReferenceInternal_mC40BBDB8654D089090D0CD2FE6944B4C8CB07B4E(__this, NULL);
+						__this->___swigCMemOwn_1 = (bool)0;
+						intptr_t L_28 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+						HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_29;
+						memset((&L_29), 0, sizeof(L_29));
+						HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_29), NULL, L_28, /*hidden argument*/NULL);
+						__this->___swigCPtr_0 = L_29;
+						Il2CppCodeGenWriteBarrier((void**)&(((&__this->___swigCPtr_0))->____wrapper_0), (void*)NULL);
+					}
+
+IL_0105_2:
+					{
+						goto IL_0111_1;
+					}
+				}// end try (depth: 2)
+				catch(Il2CppExceptionWrapper& e)
+				{
+					__finallyBlock.StoreException(e.ex);
+				}
+			}
+
+IL_0111_1:
+			{
+				goto IL_011d;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_011d:
+	{
+		return;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth::ForwardStateChange(System.IntPtr,System.Action`1<Firebase.Auth.FirebaseAuth>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_ForwardStateChange_m9898EE4EC1826FA343E715A8C4EA25281C6D7759 (intptr_t ___appCPtr0, Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* ___stateChangeClosure1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CForwardStateChangeU3Ec__AnonStorey4_U3CU3Em__0_m28141DF6D9AD011E333CDB27F2A151DE348B859F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156* V_2 = NULL;
+	{
+		U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C* L_0 = (U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C*)il2cpp_codegen_object_new(U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		U3CForwardStateChangeU3Ec__AnonStorey3__ctor_mEA73CB3E5A468481EF32D587D4925FD314FBE379(L_0, NULL);
+		V_0 = L_0;
+		U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C* L_1 = V_0;
+		Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* L_2 = ___stateChangeClosure1;
+		NullCheck(L_1);
+		L_1->___stateChangeClosure_0 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___stateChangeClosure_0), (void*)L_2);
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* L_3 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___appCPtrToAuth_10;
+		V_1 = L_3;
+		RuntimeObject* L_4 = V_1;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_4, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0053:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_5 = V_1;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_5, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156* L_6 = (U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156*)il2cpp_codegen_object_new(U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156_il2cpp_TypeInfo_var);
+				NullCheck(L_6);
+				U3CForwardStateChangeU3Ec__AnonStorey4__ctor_m7CD4A08254B73B388F9109DDEED22B797B5E613F(L_6, NULL);
+				V_2 = L_6;
+				U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156* L_7 = V_2;
+				U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C* L_8 = V_0;
+				NullCheck(L_7);
+				L_7->___U3CU3Ef__refU243_1 = L_8;
+				Il2CppCodeGenWriteBarrier((void**)(&L_7->___U3CU3Ef__refU243_1), (void*)L_8);
+				U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156* L_9 = V_2;
+				intptr_t L_10 = ___appCPtr0;
+				il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_11;
+				L_11 = FirebaseAuth_ProxyFromAppCPtr_mD5C867BF65F336BCB8A7F513BD9D476DA2821961(L_10, NULL);
+				NullCheck(L_9);
+				L_9->___auth_0 = L_11;
+				Il2CppCodeGenWriteBarrier((void**)(&L_9->___auth_0), (void*)L_11);
+				U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156* L_12 = V_2;
+				NullCheck(L_12);
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_13 = L_12->___auth_0;
+				if (!L_13)
+				{
+					goto IL_004e_1;
+				}
+			}
+			{
+				U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156* L_14 = V_2;
+				Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_15 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+				NullCheck(L_15);
+				Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_15, L_14, (intptr_t)((void*)U3CForwardStateChangeU3Ec__AnonStorey4_U3CU3Em__0_m28141DF6D9AD011E333CDB27F2A151DE348B859F_RuntimeMethod_var), NULL);
+				ExceptionAggregator_Wrap_m634CB376212591B294956C0EEAECF47DA7D1DA73(L_15, NULL);
+			}
+
+IL_004e_1:
+			{
+				goto IL_005a;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_005a:
+	{
+		return;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth::StateChangedFunction(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_StateChangedFunction_m00EA0FD26C6875CD5AE555412B07B2590F621561 (intptr_t ___appCPtr0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_U3CStateChangedFunctionU3Em__0_mE3B323E2109877E22E67FC1ADA275CA93C265730_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	{
+		intptr_t L_0 = ___appCPtr0;
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* L_1 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__amU24cache0_13;
+		G_B1_0 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_0;
+			goto IL_0019;
+		}
+	}
+	{
+		Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* L_2 = (Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17*)il2cpp_codegen_object_new(Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		Action_1__ctor_mCEFE148B5861F0552A70B8F2B958AF20DB3B04BA(L_2, NULL, (intptr_t)((void*)FirebaseAuth_U3CStateChangedFunctionU3Em__0_mE3B323E2109877E22E67FC1ADA275CA93C265730_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__amU24cache0_13 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__amU24cache0_13), (void*)L_2);
+		G_B2_0 = G_B1_0;
+	}
+
+IL_0019:
+	{
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* L_3 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__amU24cache0_13;
+		FirebaseAuth_ForwardStateChange_m9898EE4EC1826FA343E715A8C4EA25281C6D7759(G_B2_0, L_3, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth::IdTokenChangedFunction(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_IdTokenChangedFunction_mAA679E88457386BCDC9EAF2045CCE3CDA56C10DA (intptr_t ___appCPtr0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_U3CIdTokenChangedFunctionU3Em__1_m4378C96FD9C47F6B4888242E61C6A15BC8B298FE_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	intptr_t G_B2_0;
+	memset((&G_B2_0), 0, sizeof(G_B2_0));
+	intptr_t G_B1_0;
+	memset((&G_B1_0), 0, sizeof(G_B1_0));
+	{
+		intptr_t L_0 = ___appCPtr0;
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* L_1 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__amU24cache1_14;
+		G_B1_0 = L_0;
+		if (L_1)
+		{
+			G_B2_0 = L_0;
+			goto IL_0019;
+		}
+	}
+	{
+		Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* L_2 = (Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17*)il2cpp_codegen_object_new(Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		Action_1__ctor_mCEFE148B5861F0552A70B8F2B958AF20DB3B04BA(L_2, NULL, (intptr_t)((void*)FirebaseAuth_U3CIdTokenChangedFunctionU3Em__1_m4378C96FD9C47F6B4888242E61C6A15BC8B298FE_RuntimeMethod_var), NULL);
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__amU24cache1_14 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__amU24cache1_14), (void*)L_2);
+		G_B2_0 = G_B1_0;
+	}
+
+IL_0019:
+	{
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* L_3 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___U3CU3Ef__amU24cache1_14;
+		FirebaseAuth_ForwardStateChange_m9898EE4EC1826FA343E715A8C4EA25281C6D7759(G_B2_0, L_3, NULL);
+		return;
+	}
+}
+// Firebase.Auth.FirebaseAuth Firebase.Auth.FirebaseAuth::get_DefaultInstance()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* FirebaseAuth_get_DefaultInstance_m86A4E32D8DCDB80079317B58210090F3D3B1711F (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* L_0;
+		L_0 = FirebaseApp_get_DefaultInstance_m2387909BEFA7CA8F51D87B62700EAE8DA6FC13A0(NULL);
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_1;
+		L_1 = FirebaseAuth_GetAuth_m87E0F1B3A6841C85AEDF8ED9C916360BA063C081(L_0, NULL);
+		return L_1;
+	}
+}
+// Firebase.Auth.FirebaseUser Firebase.Auth.FirebaseAuth::UpdateCurrentUser(Firebase.Auth.FirebaseUser)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* FirebaseAuth_UpdateCurrentUser_m8C0906D45788F454E7E19A8C929FEBA42792A06B (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* ___proxy0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* L_0 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___appCPtrToAuth_10;
+		V_0 = L_0;
+		RuntimeObject* L_1 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_008e:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_2 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_3 = ___proxy0;
+				if (L_3)
+				{
+					goto IL_001e_1;
+				}
+			}
+			{
+				__this->___currentUser_6 = (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A*)NULL;
+				Il2CppCodeGenWriteBarrier((void**)(&__this->___currentUser_6), (void*)(FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A*)NULL);
+				goto IL_0072_1;
+			}
+
+IL_001e_1:
+			{
+				FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_4 = __this->___currentUser_6;
+				if (L_4)
+				{
+					goto IL_0035_1;
+				}
+			}
+			{
+				FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_5 = ___proxy0;
+				__this->___currentUser_6 = L_5;
+				Il2CppCodeGenWriteBarrier((void**)(&__this->___currentUser_6), (void*)L_5);
+				goto IL_0072_1;
+			}
+
+IL_0035_1:
+			{
+				FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_6 = __this->___currentUser_6;
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_7;
+				L_7 = FirebaseUser_getCPtr_m7E40369A31F1A725E399F01966A02CAABF32A869(L_6, NULL);
+				V_1 = L_7;
+				intptr_t L_8;
+				L_8 = HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline((&V_1), NULL);
+				FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_9 = ___proxy0;
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_10;
+				L_10 = FirebaseUser_getCPtr_m7E40369A31F1A725E399F01966A02CAABF32A869(L_9, NULL);
+				V_2 = L_10;
+				intptr_t L_11;
+				L_11 = HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline((&V_2), NULL);
+				bool L_12;
+				L_12 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B(L_8, L_11, NULL);
+				if (!L_12)
+				{
+					goto IL_0072_1;
+				}
+			}
+			{
+				FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_13 = __this->___currentUser_6;
+				NullCheck(L_13);
+				FirebaseUser_Dispose_m27A4F8F111E40692F1C7D57D94F51BB3B50333DE(L_13, NULL);
+				FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_14 = ___proxy0;
+				__this->___currentUser_6 = L_14;
+				Il2CppCodeGenWriteBarrier((void**)(&__this->___currentUser_6), (void*)L_14);
+			}
+
+IL_0072_1:
+			{
+				FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_15 = __this->___currentUser_6;
+				if (!L_15)
+				{
+					goto IL_0089_1;
+				}
+			}
+			{
+				FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_16 = __this->___currentUser_6;
+				NullCheck(L_16);
+				L_16->___authProxy_2 = __this;
+				Il2CppCodeGenWriteBarrier((void**)(&L_16->___authProxy_2), (void*)__this);
+			}
+
+IL_0089_1:
+			{
+				goto IL_0095;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0095:
+	{
+		FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_17 = __this->___currentUser_6;
+		return L_17;
+	}
+}
+// Firebase.Auth.FirebaseUser Firebase.Auth.FirebaseAuth::get_CurrentUser()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* FirebaseAuth_get_CurrentUser_m99426341853624A9A11F81CFE5BEBCC293501ABF (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* V_0 = NULL;
+	FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* G_B3_0 = NULL;
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F* L_0 = (&__this->___swigCPtr_0);
+		intptr_t L_1;
+		L_1 = HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline(L_0, NULL);
+		intptr_t L_2 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+		bool L_3;
+		L_3 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B(L_1, L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_4;
+		L_4 = FirebaseAuth_get_CurrentUserInternal_m056E7E027AFCF6EB9C63FBCF9001DD6503E545AC(__this, NULL);
+		G_B3_0 = L_4;
+		goto IL_0026;
+	}
+
+IL_0025:
+	{
+		G_B3_0 = ((FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A*)(NULL));
+	}
+
+IL_0026:
+	{
+		V_0 = G_B3_0;
+		FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_5 = V_0;
+		FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_6;
+		L_6 = FirebaseAuth_UpdateCurrentUser_m8C0906D45788F454E7E19A8C929FEBA42792A06B(__this, L_5, NULL);
+		return L_6;
+	}
+}
+// System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser> Firebase.Auth.FirebaseAuth::SignInWithCredentialAsync(Firebase.Auth.Credential)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* FirebaseAuth_SignInWithCredentialAsync_m113AA2F02FEE5A28A9D49492AC5F33AA54A55D74 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* ___credential0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_1_t7A72BB5CDA51C7604122D1F351F54CD826121DA9_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskCompletionSource_1__ctor_m07417FCCF4B1AFC798B6E6689EF51B56E50957A9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskCompletionSource_1_get_Task_mF187F846976EC355B497BEF2732E7DB334DFF486_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Task_1_ContinueWith_m549608C19B9ED5ECA2FD9094527278477B3A2E38_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_U3CU3Em__0_m4C4D111C8E3F4175D23DE25C6ACC875276EDF9E4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C* V_0 = NULL;
+	{
+		U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C* L_0 = (U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C*)il2cpp_codegen_object_new(U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		U3CSignInWithCredentialAsyncU3Ec__AnonStorey7__ctor_m38B53913A81C62644172BDF8AC639FA367B50FD7(L_0, NULL);
+		V_0 = L_0;
+		U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C* L_1 = V_0;
+		NullCheck(L_1);
+		L_1->___U24this_1 = __this;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___U24this_1), (void*)__this);
+		FirebaseAuth_ThrowIfNull_m75B5ACDD65C62406B8D55EBDD062B6A48795C065(__this, NULL);
+		U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C* L_2 = V_0;
+		TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_3 = (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7*)il2cpp_codegen_object_new(TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7_il2cpp_TypeInfo_var);
+		NullCheck(L_3);
+		TaskCompletionSource_1__ctor_m07417FCCF4B1AFC798B6E6689EF51B56E50957A9(L_3, TaskCompletionSource_1__ctor_m07417FCCF4B1AFC798B6E6689EF51B56E50957A9_RuntimeMethod_var);
+		NullCheck(L_2);
+		L_2->___taskCompletionSource_0 = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&L_2->___taskCompletionSource_0), (void*)L_3);
+		Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* L_4 = ___credential0;
+		Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* L_5;
+		L_5 = FirebaseAuth_SignInWithCredentialInternalAsync_mAA7A7978B4084AF60EBA28BEA1A50FA1EBE16FC6(__this, L_4, NULL);
+		U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C* L_6 = V_0;
+		Action_1_t7A72BB5CDA51C7604122D1F351F54CD826121DA9* L_7 = (Action_1_t7A72BB5CDA51C7604122D1F351F54CD826121DA9*)il2cpp_codegen_object_new(Action_1_t7A72BB5CDA51C7604122D1F351F54CD826121DA9_il2cpp_TypeInfo_var);
+		NullCheck(L_7);
+		Action_1__ctor_mA1A3987C0999C379F2DE5C4FC11270A1C6B91007(L_7, L_6, (intptr_t)((void*)U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_U3CU3Em__0_m4C4D111C8E3F4175D23DE25C6ACC875276EDF9E4_RuntimeMethod_var), NULL);
+		NullCheck(L_5);
+		Task_t751C4CC3ECD055BABA8A0B6A5DFBB4283DCA8572* L_8;
+		L_8 = Task_1_ContinueWith_m549608C19B9ED5ECA2FD9094527278477B3A2E38(L_5, L_7, Task_1_ContinueWith_m549608C19B9ED5ECA2FD9094527278477B3A2E38_RuntimeMethod_var);
+		U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C* L_9 = V_0;
+		NullCheck(L_9);
+		TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_10 = L_9->___taskCompletionSource_0;
+		NullCheck(L_10);
+		Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* L_11;
+		L_11 = TaskCompletionSource_1_get_Task_mF187F846976EC355B497BEF2732E7DB334DFF486_inline(L_10, TaskCompletionSource_1_get_Task_mF187F846976EC355B497BEF2732E7DB334DFF486_RuntimeMethod_var);
+		return L_11;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth::CompleteFirebaseUserTask(System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser>,System.Threading.Tasks.TaskCompletionSource`1<Firebase.Auth.FirebaseUser>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_CompleteFirebaseUserTask_m8B737EC46AD5F532A0DE7E90341A5FBC3E28DFC8 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* ___task0, TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* ___taskCompletionSource1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskCompletionSourceCompat_1_SetException_mA8B5E5BD2B53FE86D96533E63D7F9409838A6A66_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskCompletionSource_1_SetCanceled_m3BCD8A3933D86F155005ACEC30431C292BE070CC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskCompletionSource_1_SetResult_m24FDB6300E1FD71FF3832D96E8668C8E9554DE7C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Task_1_get_Result_m26F14C4A359E9DF5528B9C5045782846D1ABE73F_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* L_0 = ___task0;
+		NullCheck(L_0);
+		bool L_1;
+		L_1 = Task_get_IsCanceled_m96A8D3F85158A9CB3AEA50A00A55BE4E0F0E21FA(L_0, NULL);
+		if (!L_1)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_2 = ___taskCompletionSource1;
+		NullCheck(L_2);
+		TaskCompletionSource_1_SetCanceled_m3BCD8A3933D86F155005ACEC30431C292BE070CC(L_2, TaskCompletionSource_1_SetCanceled_m3BCD8A3933D86F155005ACEC30431C292BE070CC_RuntimeMethod_var);
+		goto IL_0044;
+	}
+
+IL_0016:
+	{
+		Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* L_3 = ___task0;
+		NullCheck(L_3);
+		bool L_4;
+		L_4 = Task_get_IsFaulted_mC0AD3EA4EAF3B47C1F5FE9624541F0A00B9426D9(L_3, NULL);
+		if (!L_4)
+		{
+			goto IL_0032;
+		}
+	}
+	{
+		TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_5 = ___taskCompletionSource1;
+		Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* L_6 = ___task0;
+		NullCheck(L_6);
+		AggregateException_t51B6205846DFB356B94452702201DD239D44422F* L_7;
+		L_7 = Task_get_Exception_m11317CABA220E351C84B3E94B8A98F1565F42B45(L_6, NULL);
+		TaskCompletionSourceCompat_1_SetException_mA8B5E5BD2B53FE86D96533E63D7F9409838A6A66(L_5, L_7, TaskCompletionSourceCompat_1_SetException_mA8B5E5BD2B53FE86D96533E63D7F9409838A6A66_RuntimeMethod_var);
+		goto IL_0044;
+	}
+
+IL_0032:
+	{
+		TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_8 = ___taskCompletionSource1;
+		Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* L_9 = ___task0;
+		NullCheck(L_9);
+		FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_10;
+		L_10 = Task_1_get_Result_m26F14C4A359E9DF5528B9C5045782846D1ABE73F(L_9, Task_1_get_Result_m26F14C4A359E9DF5528B9C5045782846D1ABE73F_RuntimeMethod_var);
+		FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_11;
+		L_11 = FirebaseAuth_UpdateCurrentUser_m8C0906D45788F454E7E19A8C929FEBA42792A06B(__this, L_10, NULL);
+		NullCheck(L_8);
+		TaskCompletionSource_1_SetResult_m24FDB6300E1FD71FF3832D96E8668C8E9554DE7C(L_8, L_11, TaskCompletionSource_1_SetResult_m24FDB6300E1FD71FF3832D96E8668C8E9554DE7C_RuntimeMethod_var);
+	}
+
+IL_0044:
+	{
+		return;
+	}
+}
+// System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser> Firebase.Auth.FirebaseAuth::SignInWithCredentialInternalAsync(Firebase.Auth.Credential)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* FirebaseAuth_SignInWithCredentialInternalAsync_mAA7A7978B4084AF60EBA28BEA1A50FA1EBE16FC6 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* ___credential0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_0 = __this->___swigCPtr_0;
+		Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* L_1 = ___credential0;
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_2;
+		L_2 = Credential_getCPtr_m8E7872F98919E36F7A67DF50D27AE2B890D38CC1(L_1, NULL);
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		intptr_t L_3;
+		L_3 = AuthUtilPINVOKE_FirebaseAuth_SignInWithCredentialInternal_m3BA64866D0A1958123C6A0FEC1B77BEE1A2D6358(L_0, L_2, NULL);
+		V_0 = L_3;
+		bool L_4;
+		L_4 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_4)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		Exception_t* L_5;
+		L_5 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FirebaseAuth_SignInWithCredentialInternalAsync_mAA7A7978B4084AF60EBA28BEA1A50FA1EBE16FC6_RuntimeMethod_var)));
+	}
+
+IL_0022:
+	{
+		intptr_t L_6 = V_0;
+		Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* L_7 = (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236*)il2cpp_codegen_object_new(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+		NullCheck(L_7);
+		Future_User__ctor_m4921804BE72053DD67804F59F83DBDC31CC33B59(L_7, L_6, (bool)1, NULL);
+		il2cpp_codegen_runtime_class_init_inline(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+		Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* L_8;
+		L_8 = Future_User_GetTask_m6F04A551DD05AC7F83B046814B211FD1F94BE732(L_7, NULL);
+		return L_8;
+	}
+}
+// Firebase.Auth.FirebaseAuth Firebase.Auth.FirebaseAuth::GetAuthInternal(Firebase.FirebaseApp,Firebase.InitResult&)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* FirebaseAuth_GetAuthInternal_m55709A4143C7E2EC3108ACF3706A971567ECF5E4 (FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* ___app0, int32_t* ___init_result_out1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	intptr_t V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* V_2 = NULL;
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* V_3 = NULL;
+	FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* G_B4_0 = NULL;
+	{
+		V_0 = 0;
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0045:
+			{// begin finally (depth: 1)
+				int32_t* L_0 = ___init_result_out1;
+				int32_t L_1 = V_0;
+				*((int32_t*)L_0) = (int32_t)L_1;
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* L_2 = ___app0;
+				il2cpp_codegen_runtime_class_init_inline(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_3;
+				L_3 = FirebaseApp_getCPtr_m54B5DAC73BA43E79771E0181BEFD846BBE06C84F(L_2, NULL);
+				il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+				intptr_t L_4;
+				L_4 = AuthUtilPINVOKE_FirebaseAuth_GetAuthInternal_m3E83970E2674AEC5DDD01FD9818845156FE134AB(L_3, (&V_0), NULL);
+				V_1 = L_4;
+				intptr_t L_5 = V_1;
+				intptr_t L_6 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+				bool L_7;
+				L_7 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271(L_5, L_6, NULL);
+				if (!L_7)
+				{
+					goto IL_0026_1;
+				}
+			}
+			{
+				G_B4_0 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF*)(NULL));
+				goto IL_002d_1;
+			}
+
+IL_0026_1:
+			{
+				intptr_t L_8 = V_1;
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_9 = (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF*)il2cpp_codegen_object_new(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+				NullCheck(L_9);
+				FirebaseAuth__ctor_mEC6DE61B81F05CB9FDE8A906A83F0E5F1399613C(L_9, L_8, (bool)1, NULL);
+				G_B4_0 = L_9;
+			}
+
+IL_002d_1:
+			{
+				V_2 = G_B4_0;
+				bool L_10;
+				L_10 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+				if (!L_10)
+				{
+					goto IL_003e_1;
+				}
+			}
+			{
+				Exception_t* L_11;
+				L_11 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+				IL2CPP_RAISE_MANAGED_EXCEPTION(L_11, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FirebaseAuth_GetAuthInternal_m55709A4143C7E2EC3108ACF3706A971567ECF5E4_RuntimeMethod_var)));
+			}
+
+IL_003e_1:
+			{
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_12 = V_2;
+				V_3 = L_12;
+				goto IL_0049;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0049:
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_13 = V_3;
+		return L_13;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth::ReleaseReferenceInternal(Firebase.Auth.FirebaseAuth)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_ReleaseReferenceInternal_mC40BBDB8654D089090D0CD2FE6944B4C8CB07B4E (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___instance0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_0 = ___instance0;
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_1;
+		L_1 = FirebaseAuth_getCPtr_mF3D3A8469B4C252267CB1EBAC51D24A9DD11B6B8(L_0, NULL);
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		AuthUtilPINVOKE_FirebaseAuth_ReleaseReferenceInternal_mFED7F33D46743757B5DE19BF3D91C701F5671876(L_1, NULL);
+		bool L_2;
+		L_2 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_2)
+		{
+			goto IL_001b;
+		}
+	}
+	{
+		Exception_t* L_3;
+		L_3 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FirebaseAuth_ReleaseReferenceInternal_mC40BBDB8654D089090D0CD2FE6944B4C8CB07B4E_RuntimeMethod_var)));
+	}
+
+IL_001b:
+	{
+		return;
+	}
+}
+// Firebase.Auth.FirebaseUser Firebase.Auth.FirebaseAuth::get_CurrentUserInternal()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* FirebaseAuth_get_CurrentUserInternal_m056E7E027AFCF6EB9C63FBCF9001DD6503E545AC (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* V_1 = NULL;
+	FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* G_B3_0 = NULL;
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_0 = __this->___swigCPtr_0;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		intptr_t L_1;
+		L_1 = AuthUtilPINVOKE_FirebaseAuth_CurrentUserInternal_get_mB1ED6160407E8C4982746296099A9B1DE21D5DAC(L_0, NULL);
+		V_0 = L_1;
+		intptr_t L_2 = V_0;
+		intptr_t L_3 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+		bool L_4;
+		L_4 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271(L_2, L_3, NULL);
+		if (!L_4)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		G_B3_0 = ((FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A*)(NULL));
+		goto IL_0029;
+	}
+
+IL_0022:
+	{
+		intptr_t L_5 = V_0;
+		FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_6 = (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A*)il2cpp_codegen_object_new(FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A_il2cpp_TypeInfo_var);
+		NullCheck(L_6);
+		FirebaseUser__ctor_mD6A2E9077DE9A427BA26ACE7091EE8C4936EE809(L_6, L_5, (bool)0, NULL);
+		G_B3_0 = L_6;
+	}
+
+IL_0029:
+	{
+		V_1 = G_B3_0;
+		bool L_7;
+		L_7 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_7)
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		Exception_t* L_8;
+		L_8 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FirebaseAuth_get_CurrentUserInternal_m056E7E027AFCF6EB9C63FBCF9001DD6503E545AC_RuntimeMethod_var)));
+	}
+
+IL_003a:
+	{
+		FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_9 = V_1;
+		return L_9;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth__cctor_m82DDB910A74B0E1DCC58CAA46E60639DDC622BB6 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m6CA682461D2CF9256A108B618A7E89E731393F65_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* L_0 = (Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2*)il2cpp_codegen_object_new(Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		Dictionary_2__ctor_m6CA682461D2CF9256A108B618A7E89E731393F65(L_0, Dictionary_2__ctor_m6CA682461D2CF9256A108B618A7E89E731393F65_RuntimeMethod_var);
+		((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___appCPtrToAuth_10 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___appCPtrToAuth_10), (void*)L_0);
+		return;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth::<StateChangedFunction>m__0(Firebase.Auth.FirebaseAuth)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_U3CStateChangedFunctionU3Em__0_mE3B323E2109877E22E67FC1ADA275CA93C265730 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_0 = ___auth0;
+		NullCheck(L_0);
+		EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* L_1 = L_0->___stateChangedImpl_7;
+		if (!L_1)
+		{
+			goto IL_0041;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		Dictionary_2_tE6C974D759883C66869D32F24D139F20300122F2* L_2 = ((FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var))->___appCPtrToAuth_10;
+		V_0 = L_2;
+		RuntimeObject* L_3 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_3, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0029:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_4 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_4, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_5 = ___auth0;
+			FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_6 = ___auth0;
+			NullCheck(L_6);
+			FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_7;
+			L_7 = FirebaseAuth_get_CurrentUserInternal_m056E7E027AFCF6EB9C63FBCF9001DD6503E545AC(L_6, NULL);
+			NullCheck(L_5);
+			FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_8;
+			L_8 = FirebaseAuth_UpdateCurrentUser_m8C0906D45788F454E7E19A8C929FEBA42792A06B(L_5, L_7, NULL);
+			goto IL_0030;
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0030:
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_9 = ___auth0;
+		NullCheck(L_9);
+		EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* L_10 = L_9->___stateChangedImpl_7;
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_11 = ___auth0;
+		il2cpp_codegen_runtime_class_init_inline(EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377_il2cpp_TypeInfo_var);
+		EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377* L_12 = ((EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377_StaticFields*)il2cpp_codegen_static_fields_for(EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377_il2cpp_TypeInfo_var))->___Empty_0;
+		NullCheck(L_10);
+		EventHandler_Invoke_m9D3126CBE291A3E7E7C304094E1DA846832F9B96_inline(L_10, L_11, L_12, NULL);
+	}
+
+IL_0041:
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_13 = ___auth0;
+		NullCheck(L_13);
+		L_13->___persistentLoaded_9 = (bool)1;
+		return;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth::<IdTokenChangedFunction>m__1(Firebase.Auth.FirebaseAuth)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseAuth_U3CIdTokenChangedFunctionU3Em__1_m4378C96FD9C47F6B4888242E61C6A15BC8B298FE (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_0 = ___auth0;
+		NullCheck(L_0);
+		EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* L_1 = L_0->___idTokenChangedImpl_8;
+		if (!L_1)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_2 = ___auth0;
+		NullCheck(L_2);
+		EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* L_3 = L_2->___idTokenChangedImpl_8;
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_4 = ___auth0;
+		il2cpp_codegen_runtime_class_init_inline(EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377_il2cpp_TypeInfo_var);
+		EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377* L_5 = ((EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377_StaticFields*)il2cpp_codegen_static_fields_for(EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377_il2cpp_TypeInfo_var))->___Empty_0;
+		NullCheck(L_3);
+		EventHandler_Invoke_m9D3126CBE291A3E7E7C304094E1DA846832F9B96_inline(L_3, L_4, L_5, NULL);
+	}
+
+IL_001c:
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void StateChangedDelegate_Invoke_m1202665B970B49F5254C58F9B74D527796F8FEF4_Multicast(StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* __this, intptr_t ___authCPtr0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* currentDelegate = reinterpret_cast<StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, intptr_t, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___authCPtr0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void StateChangedDelegate_Invoke_m1202665B970B49F5254C58F9B74D527796F8FEF4_OpenInst(StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* __this, intptr_t ___authCPtr0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (intptr_t, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___authCPtr0, method);
+}
+void StateChangedDelegate_Invoke_m1202665B970B49F5254C58F9B74D527796F8FEF4_OpenStatic(StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* __this, intptr_t ___authCPtr0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (intptr_t, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___authCPtr0, method);
+}
+void StateChangedDelegate_Invoke_m1202665B970B49F5254C58F9B74D527796F8FEF4_OpenStaticInvoker(StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* __this, intptr_t ___authCPtr0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< intptr_t >::Invoke(__this->___method_ptr_0, method, NULL, ___authCPtr0);
+}
+void StateChangedDelegate_Invoke_m1202665B970B49F5254C58F9B74D527796F8FEF4_ClosedStaticInvoker(StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* __this, intptr_t ___authCPtr0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, intptr_t >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___authCPtr0);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051 (StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* __this, intptr_t ___authCPtr0, const RuntimeMethod* method)
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc)(intptr_t);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Native function invocation
+	il2cppPInvokeFunc(___authCPtr0);
+
+}
+// System.Void Firebase.Auth.FirebaseAuth/StateChangedDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StateChangedDelegate__ctor_m971B96650420F9DD96060A076F8D39527962C42F (StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&StateChangedDelegate_Invoke_m1202665B970B49F5254C58F9B74D527796F8FEF4_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&StateChangedDelegate_Invoke_m1202665B970B49F5254C58F9B74D527796F8FEF4_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&StateChangedDelegate_Invoke_m1202665B970B49F5254C58F9B74D527796F8FEF4_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		if (___object0 == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+		__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+	}
+	__this->___extra_arg_5 = (intptr_t)&StateChangedDelegate_Invoke_m1202665B970B49F5254C58F9B74D527796F8FEF4_Multicast;
+}
+// System.Void Firebase.Auth.FirebaseAuth/StateChangedDelegate::Invoke(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void StateChangedDelegate_Invoke_m1202665B970B49F5254C58F9B74D527796F8FEF4 (StateChangedDelegate_t5BEFB485EC0FAFB6678FE8F50A5153BAF0D4E051* __this, intptr_t ___authCPtr0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, intptr_t, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___authCPtr0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey1::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetAuthU3Ec__AnonStorey1__ctor_m1A90203CBFD90A06F025B06B8092E96FE268D0A1 (U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey2::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetAuthU3Ec__AnonStorey2__ctor_m1C92FEB5C25B75E2A78AAE9934D3D03C250B23D3 (U3CGetAuthU3Ec__AnonStorey2_tEAB58A8D609E1F781E336920318773734331D016* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth/<GetAuth>c__AnonStorey2::<>m__0()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetAuthU3Ec__AnonStorey2_U3CU3Em__0_m3042D1D8E72EBA522750A55BDE1AE0B8B7755C67 (U3CGetAuthU3Ec__AnonStorey2_tEAB58A8D609E1F781E336920318773734331D016* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_0 = __this->___U3CU3Ef__refU241_1;
+		U3CGetAuthU3Ec__AnonStorey1_t329D82B3F0AC125C1ABDE284373352C27E7098CA* L_1 = __this->___U3CU3Ef__refU241_1;
+		NullCheck(L_1);
+		FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25* L_2 = L_1->___app_0;
+		int32_t* L_3 = (&__this->___init_result_0);
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_4;
+		L_4 = FirebaseAuth_GetAuthInternal_m55709A4143C7E2EC3108ACF3706A971567ECF5E4(L_2, L_3, NULL);
+		NullCheck(L_0);
+		L_0->___auth_1 = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&L_0->___auth_1), (void*)L_4);
+		int32_t L_5 = __this->___init_result_0;
+		if (!L_5)
+		{
+			goto IL_0038;
+		}
+	}
+	{
+		int32_t L_6 = __this->___init_result_0;
+		InitializationException_t20C1D7EF5FABCAF5A71F226B433ABC58C64A1E2E* L_7 = (InitializationException_t20C1D7EF5FABCAF5A71F226B433ABC58C64A1E2E*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&InitializationException_t20C1D7EF5FABCAF5A71F226B433ABC58C64A1E2E_il2cpp_TypeInfo_var)));
+		NullCheck(L_7);
+		InitializationException__ctor_m68E3C1F4B8BE16E94441B47A815203360CC4E47D(L_7, L_6, NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_7, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&U3CGetAuthU3Ec__AnonStorey2_U3CU3Em__0_m3042D1D8E72EBA522750A55BDE1AE0B8B7755C67_RuntimeMethod_var)));
+	}
+
+IL_0038:
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.FirebaseAuth/<ForwardStateChange>c__AnonStorey3::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CForwardStateChangeU3Ec__AnonStorey3__ctor_mEA73CB3E5A468481EF32D587D4925FD314FBE379 (U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.FirebaseAuth/<ForwardStateChange>c__AnonStorey4::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CForwardStateChangeU3Ec__AnonStorey4__ctor_m7CD4A08254B73B388F9109DDEED22B797B5E613F (U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth/<ForwardStateChange>c__AnonStorey4::<>m__0()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CForwardStateChangeU3Ec__AnonStorey4_U3CU3Em__0_m28141DF6D9AD011E333CDB27F2A151DE348B859F (U3CForwardStateChangeU3Ec__AnonStorey4_t973E6B8F8093ED406F1B3E67438E89C50C081156* __this, const RuntimeMethod* method) 
+{
+	{
+		U3CForwardStateChangeU3Ec__AnonStorey3_t4133FB6C95D5E8D19D4E85A28544F32C02A4838C* L_0 = __this->___U3CU3Ef__refU243_1;
+		NullCheck(L_0);
+		Action_1_t2ACA44D91D1E3F346CE96ED2A9225182DAF52A17* L_1 = L_0->___stateChangeClosure_0;
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_2 = __this->___auth_0;
+		NullCheck(L_1);
+		Action_1_Invoke_m1E7F3EF0DE14DA642C9C76E520CCF3422001A3B0_inline(L_1, L_2, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.FirebaseAuth/<SignInWithCredentialAsync>c__AnonStorey7::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSignInWithCredentialAsyncU3Ec__AnonStorey7__ctor_m38B53913A81C62644172BDF8AC639FA367B50FD7 (U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.FirebaseAuth/<SignInWithCredentialAsync>c__AnonStorey7::<>m__0(System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser>)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_U3CU3Em__0_m4C4D111C8E3F4175D23DE25C6ACC875276EDF9E4 (U3CSignInWithCredentialAsyncU3Ec__AnonStorey7_t3EB64B8A956CFBF8D08E854B2688D5BF6AF7056C* __this, Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* ___task0, const RuntimeMethod* method) 
+{
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_0 = __this->___U24this_1;
+		Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* L_1 = ___task0;
+		TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_2 = __this->___taskCompletionSource_0;
+		NullCheck(L_0);
+		FirebaseAuth_CompleteFirebaseUserTask_m8B737EC46AD5F532A0DE7E90341A5FBC3E28DFC8(L_0, L_1, L_2, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.FirebaseUser::.ctor(System.IntPtr,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseUser__ctor_mD6A2E9077DE9A427BA26ACE7091EE8C4936EE809 (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* __this, intptr_t ___cPtr0, bool ___cMemoryOwn1, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		intptr_t L_0 = ___cPtr0;
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_1;
+		memset((&L_1), 0, sizeof(L_1));
+		HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_1), __this, L_0, /*hidden argument*/NULL);
+		__this->___swigCPtr_1 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___swigCPtr_1))->____wrapper_0), (void*)NULL);
+		return;
+	}
+}
+// System.Runtime.InteropServices.HandleRef Firebase.Auth.FirebaseUser::getCPtr(Firebase.Auth.FirebaseUser)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F FirebaseUser_getCPtr_m7E40369A31F1A725E399F01966A02CAABF32A869 (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* ___obj0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	{
+		FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_0 = ___obj0;
+		if (L_0)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		intptr_t L_1 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_2), NULL, L_1, /*hidden argument*/NULL);
+		G_B3_0 = L_2;
+		goto IL_001c;
+	}
+
+IL_0016:
+	{
+		FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_3 = ___obj0;
+		NullCheck(L_3);
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_4 = L_3->___swigCPtr_1;
+		G_B3_0 = L_4;
+	}
+
+IL_001c:
+	{
+		return G_B3_0;
+	}
+}
+// System.Void Firebase.Auth.FirebaseUser::Finalize()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseUser_Finalize_m908FF2EC55E19B275E9D1305B87696F263B5206D (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* __this, const RuntimeMethod* method) 
+{
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_000b:
+			{// begin finally (depth: 1)
+				Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2(__this, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			FirebaseUser_Dispose_m27A4F8F111E40692F1C7D57D94F51BB3B50333DE(__this, NULL);
+			goto IL_0012;
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0012:
+	{
+		return;
+	}
+}
+// System.Void Firebase.Auth.FirebaseUser::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void FirebaseUser_Dispose_m27A4F8F111E40692F1C7D57D94F51BB3B50333DE (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	{
+		il2cpp_codegen_runtime_class_init_inline(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		RuntimeObject* L_0 = ((FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var))->___disposeLock_2;
+		V_0 = L_0;
+		RuntimeObject* L_1 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_005f:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_2 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F* L_3 = (&__this->___swigCPtr_1);
+				intptr_t L_4;
+				L_4 = HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline(L_3, NULL);
+				intptr_t L_5 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+				bool L_6;
+				L_6 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B(L_4, L_5, NULL);
+				if (!L_6)
+				{
+					goto IL_0054_1;
+				}
+			}
+			{
+				bool L_7 = __this->___swigCMemOwn_0;
+				if (!L_7)
+				{
+					goto IL_0043_1;
+				}
+			}
+			{
+				__this->___swigCMemOwn_0 = (bool)0;
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_8 = __this->___swigCPtr_1;
+				il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+				AuthUtilPINVOKE_delete_FirebaseUser_m49FDDF59500F3E43F730B2043E1C95332F6F81DD(L_8, NULL);
+			}
+
+IL_0043_1:
+			{
+				intptr_t L_9 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_10;
+				memset((&L_10), 0, sizeof(L_10));
+				HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_10), NULL, L_9, /*hidden argument*/NULL);
+				__this->___swigCPtr_1 = L_10;
+				Il2CppCodeGenWriteBarrier((void**)&(((&__this->___swigCPtr_1))->____wrapper_0), (void*)NULL);
+			}
+
+IL_0054_1:
+			{
+				il2cpp_codegen_runtime_class_init_inline(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+				GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+				goto IL_0066;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0066:
+	{
+		return;
+	}
+}
+// System.String Firebase.Auth.FirebaseUser::get_PhoneNumber()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* FirebaseUser_get_PhoneNumber_m879165AF173CDC96FEF04ADA6580AF96B1A699D8 (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_0 = __this->___swigCPtr_1;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = AuthUtilPINVOKE_FirebaseUser_PhoneNumber_get_m233EB29AECA62DCCEE51A49F7B1907BFC0ACFAA3(L_0, NULL);
+		V_0 = L_1;
+		bool L_2;
+		L_2 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_2)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		Exception_t* L_3;
+		L_3 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FirebaseUser_get_PhoneNumber_m879165AF173CDC96FEF04ADA6580AF96B1A699D8_RuntimeMethod_var)));
+	}
+
+IL_001c:
+	{
+		String_t* L_4 = V_0;
+		return L_4;
+	}
+}
+// System.String Firebase.Auth.FirebaseUser::get_ProviderId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* FirebaseUser_get_ProviderId_m22843206D20375ADB027CF2A7FF81C4AC27C40A8 (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_0 = __this->___swigCPtr_1;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = AuthUtilPINVOKE_FirebaseUser_ProviderId_get_mDE50598B17BCA84D6C50ECDAF7AFA5A3EE743CD6(L_0, NULL);
+		V_0 = L_1;
+		bool L_2;
+		L_2 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_2)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		Exception_t* L_3;
+		L_3 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FirebaseUser_get_ProviderId_m22843206D20375ADB027CF2A7FF81C4AC27C40A8_RuntimeMethod_var)));
+	}
+
+IL_001c:
+	{
+		String_t* L_4 = V_0;
+		return L_4;
+	}
+}
+// System.String Firebase.Auth.FirebaseUser::get_UserId()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR String_t* FirebaseUser_get_UserId_mAF49403FBD3030631002AAC0B21BAE9E4F9473E0 (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	String_t* V_0 = NULL;
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_0 = __this->___swigCPtr_1;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		String_t* L_1;
+		L_1 = AuthUtilPINVOKE_FirebaseUser_UserId_get_m9AC71A907AB6237CCB8C73CB163FE659DC7D4006(L_0, NULL);
+		V_0 = L_1;
+		bool L_2;
+		L_2 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_2)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		Exception_t* L_3;
+		L_3 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&FirebaseUser_get_UserId_mAF49403FBD3030631002AAC0B21BAE9E4F9473E0_RuntimeMethod_var)));
+	}
+
+IL_001c:
+	{
+		String_t* L_4 = V_0;
+		return L_4;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.ForceResendingToken::.ctor(System.IntPtr,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceResendingToken__ctor_m0D6DFBA2FC29D1B3BA1EE59428F5783B6FC2A813 (ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* __this, intptr_t ___cPtr0, bool ___cMemoryOwn1, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		bool L_0 = ___cMemoryOwn1;
+		__this->___swigCMemOwn_1 = L_0;
+		intptr_t L_1 = ___cPtr0;
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_2), __this, L_1, /*hidden argument*/NULL);
+		__this->___swigCPtr_0 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___swigCPtr_0))->____wrapper_0), (void*)NULL);
+		return;
+	}
+}
+// System.Runtime.InteropServices.HandleRef Firebase.Auth.ForceResendingToken::getCPtr(Firebase.Auth.ForceResendingToken)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F ForceResendingToken_getCPtr_mB4C0DD60CDFA62DDD8DD041DA0983413FC7D6F69 (ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* ___obj0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	{
+		ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* L_0 = ___obj0;
+		if (L_0)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		intptr_t L_1 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_2), NULL, L_1, /*hidden argument*/NULL);
+		G_B3_0 = L_2;
+		goto IL_001c;
+	}
+
+IL_0016:
+	{
+		ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* L_3 = ___obj0;
+		NullCheck(L_3);
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_4 = L_3->___swigCPtr_0;
+		G_B3_0 = L_4;
+	}
+
+IL_001c:
+	{
+		return G_B3_0;
+	}
+}
+// System.Void Firebase.Auth.ForceResendingToken::Finalize()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceResendingToken_Finalize_mB37E72776053D0934F6062ED028E47171F7EF51B (ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* __this, const RuntimeMethod* method) 
+{
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_000b:
+			{// begin finally (depth: 1)
+				Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2(__this, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			ForceResendingToken_Dispose_m61E9016E40F2571A3DB20741D5FDCB6AF46F51FF(__this, NULL);
+			goto IL_0012;
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0012:
+	{
+		return;
+	}
+}
+// System.Void Firebase.Auth.ForceResendingToken::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ForceResendingToken_Dispose_m61E9016E40F2571A3DB20741D5FDCB6AF46F51FF (ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	{
+		il2cpp_codegen_runtime_class_init_inline(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		RuntimeObject* L_0 = ((FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var))->___disposeLock_2;
+		V_0 = L_0;
+		RuntimeObject* L_1 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_005f:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_2 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F* L_3 = (&__this->___swigCPtr_0);
+				intptr_t L_4;
+				L_4 = HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline(L_3, NULL);
+				intptr_t L_5 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+				bool L_6;
+				L_6 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B(L_4, L_5, NULL);
+				if (!L_6)
+				{
+					goto IL_0054_1;
+				}
+			}
+			{
+				bool L_7 = __this->___swigCMemOwn_1;
+				if (!L_7)
+				{
+					goto IL_0043_1;
+				}
+			}
+			{
+				__this->___swigCMemOwn_1 = (bool)0;
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_8 = __this->___swigCPtr_0;
+				il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+				AuthUtilPINVOKE_delete_ForceResendingToken_m18E6CE43B5A109C55871748835E56723A8D8D435(L_8, NULL);
+			}
+
+IL_0043_1:
+			{
+				intptr_t L_9 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_10;
+				memset((&L_10), 0, sizeof(L_10));
+				HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_10), NULL, L_9, /*hidden argument*/NULL);
+				__this->___swigCPtr_0 = L_10;
+				Il2CppCodeGenWriteBarrier((void**)&(((&__this->___swigCPtr_0))->____wrapper_0), (void*)NULL);
+			}
+
+IL_0054_1:
+			{
+				il2cpp_codegen_runtime_class_init_inline(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+				GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+				goto IL_0066;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0066:
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.PhoneAuthProviderInternal::.ctor(System.IntPtr,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProviderInternal__ctor_m1D8C04B0B1383E7771E8A8A93C17515407FC9607 (PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* __this, intptr_t ___cPtr0, bool ___cMemoryOwn1, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		bool L_0 = ___cMemoryOwn1;
+		__this->___swigCMemOwn_1 = L_0;
+		intptr_t L_1 = ___cPtr0;
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_2), __this, L_1, /*hidden argument*/NULL);
+		__this->___swigCPtr_0 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___swigCPtr_0))->____wrapper_0), (void*)NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProviderInternal::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProviderInternal_Dispose_m05D7DB5B9574219F8E6FDAC1E3D914E4A88E45E6 (PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	{
+		il2cpp_codegen_runtime_class_init_inline(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		RuntimeObject* L_0 = ((FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var))->___disposeLock_2;
+		V_0 = L_0;
+		RuntimeObject* L_1 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_005f:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_2 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F* L_3 = (&__this->___swigCPtr_0);
+				intptr_t L_4;
+				L_4 = HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline(L_3, NULL);
+				intptr_t L_5 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+				bool L_6;
+				L_6 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B(L_4, L_5, NULL);
+				if (!L_6)
+				{
+					goto IL_0054_1;
+				}
+			}
+			{
+				bool L_7 = __this->___swigCMemOwn_1;
+				if (!L_7)
+				{
+					goto IL_0043_1;
+				}
+			}
+			{
+				__this->___swigCMemOwn_1 = (bool)0;
+				MethodAccessException_tEE5D4A3F7FB5554F5D3848D4DFC7BA9429F7B7E0* L_8 = (MethodAccessException_tEE5D4A3F7FB5554F5D3848D4DFC7BA9429F7B7E0*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&MethodAccessException_tEE5D4A3F7FB5554F5D3848D4DFC7BA9429F7B7E0_il2cpp_TypeInfo_var)));
+				NullCheck(L_8);
+				MethodAccessException__ctor_m9680ABEB23DA1898812AF8AAA8FAF6F7CADD12B0(L_8, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralFDABCE729268A676A97D9D1EC324478A8E03CD75)), NULL);
+				IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PhoneAuthProviderInternal_Dispose_m05D7DB5B9574219F8E6FDAC1E3D914E4A88E45E6_RuntimeMethod_var)));
+			}
+
+IL_0043_1:
+			{
+				intptr_t L_9 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_10;
+				memset((&L_10), 0, sizeof(L_10));
+				HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_10), NULL, L_9, /*hidden argument*/NULL);
+				__this->___swigCPtr_0 = L_10;
+				Il2CppCodeGenWriteBarrier((void**)&(((&__this->___swigCPtr_0))->____wrapper_0), (void*)NULL);
+			}
+
+IL_0054_1:
+			{
+				il2cpp_codegen_runtime_class_init_inline(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+				GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+				goto IL_0066;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0066:
+	{
+		return;
+	}
+}
+// Firebase.Auth.Credential Firebase.Auth.PhoneAuthProviderInternal::GetCredential(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* PhoneAuthProviderInternal_GetCredential_m5A9B9FD4A37E7CAAF9682155B26F289D6909AA06 (PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* __this, String_t* ___verificationId0, String_t* ___verificationCode1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* V_0 = NULL;
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_0 = __this->___swigCPtr_0;
+		String_t* L_1 = ___verificationId0;
+		String_t* L_2 = ___verificationCode1;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		intptr_t L_3;
+		L_3 = AuthUtilPINVOKE_PhoneAuthProviderInternal_GetCredential_mFCACC5EF4DEE6668200113E1025C437D1E1746CA(L_0, L_1, L_2, NULL);
+		Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* L_4 = (Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1*)il2cpp_codegen_object_new(Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1_il2cpp_TypeInfo_var);
+		NullCheck(L_4);
+		Credential__ctor_m4A17C65E57E8B4CAA8F25248AA8E645B71F32B02(L_4, L_3, (bool)1, NULL);
+		V_0 = L_4;
+		bool L_5;
+		L_5 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_5)
+		{
+			goto IL_0024;
+		}
+	}
+	{
+		Exception_t* L_6;
+		L_6 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_6, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PhoneAuthProviderInternal_GetCredential_m5A9B9FD4A37E7CAAF9682155B26F289D6909AA06_RuntimeMethod_var)));
+	}
+
+IL_0024:
+	{
+		Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* L_7 = V_0;
+		return L_7;
+	}
+}
+// Firebase.Auth.PhoneAuthProviderInternal Firebase.Auth.PhoneAuthProviderInternal::GetInstance(Firebase.Auth.FirebaseAuth)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* PhoneAuthProviderInternal_GetInstance_mD0854A3A6F5DC04474992A154D89082E0AF997ED (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* V_0 = NULL;
+	{
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_0 = ___auth0;
+		il2cpp_codegen_runtime_class_init_inline(FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF_il2cpp_TypeInfo_var);
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_1;
+		L_1 = FirebaseAuth_getCPtr_mF3D3A8469B4C252267CB1EBAC51D24A9DD11B6B8(L_0, NULL);
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		intptr_t L_2;
+		L_2 = AuthUtilPINVOKE_PhoneAuthProviderInternal_GetInstance_m632B14F423442FF16C572D8FC1ED26DBC19D48F6(L_1, NULL);
+		PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* L_3 = (PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD*)il2cpp_codegen_object_new(PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD_il2cpp_TypeInfo_var);
+		NullCheck(L_3);
+		PhoneAuthProviderInternal__ctor_m1D8C04B0B1383E7771E8A8A93C17515407FC9607(L_3, L_2, (bool)0, NULL);
+		V_0 = L_3;
+		bool L_4;
+		L_4 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_4)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		Exception_t* L_5;
+		L_5 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PhoneAuthProviderInternal_GetInstance_mD0854A3A6F5DC04474992A154D89082E0AF997ED_RuntimeMethod_var)));
+	}
+
+IL_0022:
+	{
+		PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* L_6 = V_0;
+		return L_6;
+	}
+}
+// System.IntPtr Firebase.Auth.PhoneAuthProviderInternal::VerifyPhoneNumberInternal(System.String,System.UInt32,Firebase.Auth.ForceResendingToken,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t PhoneAuthProviderInternal_VerifyPhoneNumberInternal_m871309AB0A164294CBA047C7BDEDEFF8EA251139 (PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* __this, String_t* ___phone_number0, uint32_t ___auto_verify_time_out_ms1, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* ___token2, int32_t ___callback_id3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_0 = __this->___swigCPtr_0;
+		String_t* L_1 = ___phone_number0;
+		uint32_t L_2 = ___auto_verify_time_out_ms1;
+		ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* L_3 = ___token2;
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_4;
+		L_4 = ForceResendingToken_getCPtr_mB4C0DD60CDFA62DDD8DD041DA0983413FC7D6F69(L_3, NULL);
+		int32_t L_5 = ___callback_id3;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		intptr_t L_6;
+		L_6 = AuthUtilPINVOKE_PhoneAuthProviderInternal_VerifyPhoneNumberInternal_m8F5F220379B64594E5B29DA8CC8F6D13FB7C2B63(L_0, L_1, L_2, L_4, L_5, NULL);
+		V_0 = L_6;
+		bool L_7;
+		L_7 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_7)
+		{
+			goto IL_0026;
+		}
+	}
+	{
+		Exception_t* L_8;
+		L_8 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PhoneAuthProviderInternal_VerifyPhoneNumberInternal_m871309AB0A164294CBA047C7BDEDEFF8EA251139_RuntimeMethod_var)));
+	}
+
+IL_0026:
+	{
+		intptr_t L_9 = V_0;
+		return L_9;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProviderInternal::DestroyListenerImplInternal(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProviderInternal_DestroyListenerImplInternal_m66FF943897F01668957B7379EDAA9C80C7E1C462 (PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* __this, intptr_t ___listener0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_0 = __this->___swigCPtr_0;
+		intptr_t L_1 = ___listener0;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		AuthUtilPINVOKE_PhoneAuthProviderInternal_DestroyListenerImplInternal_mD925379203712DFED35B212AE3BB08BB4FFAED56(L_0, L_1, NULL);
+		bool L_2;
+		L_2 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_2)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		Exception_t* L_3;
+		L_3 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PhoneAuthProviderInternal_DestroyListenerImplInternal_m66FF943897F01668957B7379EDAA9C80C7E1C462_RuntimeMethod_var)));
+	}
+
+IL_001c:
+	{
+		return;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProviderInternal::SetCallbacks(Firebase.Auth.PhoneAuthProviderInternal/VerificationCompletedDelegate,Firebase.Auth.PhoneAuthProviderInternal/VerificationFailedDelegate,Firebase.Auth.PhoneAuthProviderInternal/CodeSentDelegate,Firebase.Auth.PhoneAuthProviderInternal/TimeOutDelegate)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProviderInternal_SetCallbacks_m82616675232E0DBBCB2E3A3EFB5A823953B0CA8F (VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* ___completedCallback0, VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* ___failedCallback1, CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* ___sentCallback2, TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* ___timeOutCallback3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* L_0 = ___completedCallback0;
+		VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* L_1 = ___failedCallback1;
+		CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* L_2 = ___sentCallback2;
+		TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* L_3 = ___timeOutCallback3;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		AuthUtilPINVOKE_PhoneAuthProviderInternal_SetCallbacks_m303A49078B2A09E6D63C22A5445465C74DDD85D4(L_0, L_1, L_2, L_3, NULL);
+		bool L_4;
+		L_4 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_4)
+		{
+			goto IL_0019;
+		}
+	}
+	{
+		Exception_t* L_5;
+		L_5 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&PhoneAuthProviderInternal_SetCallbacks_m82616675232E0DBBCB2E3A3EFB5A823953B0CA8F_RuntimeMethod_var)));
+	}
+
+IL_0019:
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void VerificationCompletedDelegate_Invoke_mB29E3CABBC96916A2354AEAE6123BAB493016476_Multicast(VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* __this, int32_t ___callbackId0, intptr_t ___credential1, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* currentDelegate = reinterpret_cast<VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, intptr_t, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___callbackId0, ___credential1, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void VerificationCompletedDelegate_Invoke_mB29E3CABBC96916A2354AEAE6123BAB493016476_OpenInst(VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* __this, int32_t ___callbackId0, intptr_t ___credential1, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (int32_t, intptr_t, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___callbackId0, ___credential1, method);
+}
+void VerificationCompletedDelegate_Invoke_mB29E3CABBC96916A2354AEAE6123BAB493016476_OpenStatic(VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* __this, int32_t ___callbackId0, intptr_t ___credential1, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (int32_t, intptr_t, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___callbackId0, ___credential1, method);
+}
+void VerificationCompletedDelegate_Invoke_mB29E3CABBC96916A2354AEAE6123BAB493016476_OpenStaticInvoker(VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* __this, int32_t ___callbackId0, intptr_t ___credential1, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< int32_t, intptr_t >::Invoke(__this->___method_ptr_0, method, NULL, ___callbackId0, ___credential1);
+}
+void VerificationCompletedDelegate_Invoke_mB29E3CABBC96916A2354AEAE6123BAB493016476_ClosedStaticInvoker(VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* __this, int32_t ___callbackId0, intptr_t ___credential1, const RuntimeMethod* method)
+{
+	InvokerActionInvoker3< RuntimeObject*, int32_t, intptr_t >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___callbackId0, ___credential1);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4 (VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* __this, int32_t ___callbackId0, intptr_t ___credential1, const RuntimeMethod* method)
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc)(int32_t, intptr_t);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Native function invocation
+	il2cppPInvokeFunc(___callbackId0, ___credential1);
+
+}
+// System.Void Firebase.Auth.PhoneAuthProviderInternal/VerificationCompletedDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VerificationCompletedDelegate__ctor_m155F0AA045C5E79AB3C4C0DE5649A0DDCF9F3AD5 (VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 2;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&VerificationCompletedDelegate_Invoke_mB29E3CABBC96916A2354AEAE6123BAB493016476_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&VerificationCompletedDelegate_Invoke_mB29E3CABBC96916A2354AEAE6123BAB493016476_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&VerificationCompletedDelegate_Invoke_mB29E3CABBC96916A2354AEAE6123BAB493016476_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		if (___object0 == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+		__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+	}
+	__this->___extra_arg_5 = (intptr_t)&VerificationCompletedDelegate_Invoke_mB29E3CABBC96916A2354AEAE6123BAB493016476_Multicast;
+}
+// System.Void Firebase.Auth.PhoneAuthProviderInternal/VerificationCompletedDelegate::Invoke(System.Int32,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VerificationCompletedDelegate_Invoke_mB29E3CABBC96916A2354AEAE6123BAB493016476 (VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* __this, int32_t ___callbackId0, intptr_t ___credential1, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, intptr_t, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___callbackId0, ___credential1, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void VerificationFailedDelegate_Invoke_m1C4A777948D5D9B6E233EB6283CB2EB8690E4BA1_Multicast(VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* __this, int32_t ___callbackId0, String_t* ___error1, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* currentDelegate = reinterpret_cast<VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, String_t*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___callbackId0, ___error1, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void VerificationFailedDelegate_Invoke_m1C4A777948D5D9B6E233EB6283CB2EB8690E4BA1_OpenInst(VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* __this, int32_t ___callbackId0, String_t* ___error1, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (int32_t, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___callbackId0, ___error1, method);
+}
+void VerificationFailedDelegate_Invoke_m1C4A777948D5D9B6E233EB6283CB2EB8690E4BA1_OpenStatic(VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* __this, int32_t ___callbackId0, String_t* ___error1, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (int32_t, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___callbackId0, ___error1, method);
+}
+void VerificationFailedDelegate_Invoke_m1C4A777948D5D9B6E233EB6283CB2EB8690E4BA1_OpenStaticInvoker(VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* __this, int32_t ___callbackId0, String_t* ___error1, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< int32_t, String_t* >::Invoke(__this->___method_ptr_0, method, NULL, ___callbackId0, ___error1);
+}
+void VerificationFailedDelegate_Invoke_m1C4A777948D5D9B6E233EB6283CB2EB8690E4BA1_ClosedStaticInvoker(VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* __this, int32_t ___callbackId0, String_t* ___error1, const RuntimeMethod* method)
+{
+	InvokerActionInvoker3< RuntimeObject*, int32_t, String_t* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___callbackId0, ___error1);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5 (VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* __this, int32_t ___callbackId0, String_t* ___error1, const RuntimeMethod* method)
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc)(int32_t, char*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Marshaling of parameter '___error1' to native representation
+	char* ____error1_marshaled = NULL;
+	____error1_marshaled = il2cpp_codegen_marshal_string(___error1);
+
+	// Native function invocation
+	il2cppPInvokeFunc(___callbackId0, ____error1_marshaled);
+
+	// Marshaling cleanup of parameter '___error1' native representation
+	il2cpp_codegen_marshal_free(____error1_marshaled);
+	____error1_marshaled = NULL;
+
+}
+// System.Void Firebase.Auth.PhoneAuthProviderInternal/VerificationFailedDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VerificationFailedDelegate__ctor_m72AFD93FB57C8910CE5DDE233B750613BE90A911 (VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 2;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&VerificationFailedDelegate_Invoke_m1C4A777948D5D9B6E233EB6283CB2EB8690E4BA1_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&VerificationFailedDelegate_Invoke_m1C4A777948D5D9B6E233EB6283CB2EB8690E4BA1_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&VerificationFailedDelegate_Invoke_m1C4A777948D5D9B6E233EB6283CB2EB8690E4BA1_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		if (___object0 == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+		__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+	}
+	__this->___extra_arg_5 = (intptr_t)&VerificationFailedDelegate_Invoke_m1C4A777948D5D9B6E233EB6283CB2EB8690E4BA1_Multicast;
+}
+// System.Void Firebase.Auth.PhoneAuthProviderInternal/VerificationFailedDelegate::Invoke(System.Int32,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VerificationFailedDelegate_Invoke_m1C4A777948D5D9B6E233EB6283CB2EB8690E4BA1 (VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* __this, int32_t ___callbackId0, String_t* ___error1, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___callbackId0, ___error1, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void CodeSentDelegate_Invoke_m53D23D0B1BE3982726DF1AAA0427A28D4A429418_Multicast(CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* __this, int32_t ___callbackId0, String_t* ___verificationId1, intptr_t ___token2, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* currentDelegate = reinterpret_cast<CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, String_t*, intptr_t, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___callbackId0, ___verificationId1, ___token2, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void CodeSentDelegate_Invoke_m53D23D0B1BE3982726DF1AAA0427A28D4A429418_OpenInst(CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* __this, int32_t ___callbackId0, String_t* ___verificationId1, intptr_t ___token2, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (int32_t, String_t*, intptr_t, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___callbackId0, ___verificationId1, ___token2, method);
+}
+void CodeSentDelegate_Invoke_m53D23D0B1BE3982726DF1AAA0427A28D4A429418_OpenStatic(CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* __this, int32_t ___callbackId0, String_t* ___verificationId1, intptr_t ___token2, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (int32_t, String_t*, intptr_t, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___callbackId0, ___verificationId1, ___token2, method);
+}
+void CodeSentDelegate_Invoke_m53D23D0B1BE3982726DF1AAA0427A28D4A429418_OpenStaticInvoker(CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* __this, int32_t ___callbackId0, String_t* ___verificationId1, intptr_t ___token2, const RuntimeMethod* method)
+{
+	InvokerActionInvoker3< int32_t, String_t*, intptr_t >::Invoke(__this->___method_ptr_0, method, NULL, ___callbackId0, ___verificationId1, ___token2);
+}
+void CodeSentDelegate_Invoke_m53D23D0B1BE3982726DF1AAA0427A28D4A429418_ClosedStaticInvoker(CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* __this, int32_t ___callbackId0, String_t* ___verificationId1, intptr_t ___token2, const RuntimeMethod* method)
+{
+	InvokerActionInvoker4< RuntimeObject*, int32_t, String_t*, intptr_t >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___callbackId0, ___verificationId1, ___token2);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735 (CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* __this, int32_t ___callbackId0, String_t* ___verificationId1, intptr_t ___token2, const RuntimeMethod* method)
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc)(int32_t, char*, intptr_t);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Marshaling of parameter '___verificationId1' to native representation
+	char* ____verificationId1_marshaled = NULL;
+	____verificationId1_marshaled = il2cpp_codegen_marshal_string(___verificationId1);
+
+	// Native function invocation
+	il2cppPInvokeFunc(___callbackId0, ____verificationId1_marshaled, ___token2);
+
+	// Marshaling cleanup of parameter '___verificationId1' native representation
+	il2cpp_codegen_marshal_free(____verificationId1_marshaled);
+	____verificationId1_marshaled = NULL;
+
+}
+// System.Void Firebase.Auth.PhoneAuthProviderInternal/CodeSentDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeSentDelegate__ctor_m39C6527D428C8A8703A37D961A0B72E98AFB7C8C (CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 3;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&CodeSentDelegate_Invoke_m53D23D0B1BE3982726DF1AAA0427A28D4A429418_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&CodeSentDelegate_Invoke_m53D23D0B1BE3982726DF1AAA0427A28D4A429418_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&CodeSentDelegate_Invoke_m53D23D0B1BE3982726DF1AAA0427A28D4A429418_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		if (___object0 == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+		__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+	}
+	__this->___extra_arg_5 = (intptr_t)&CodeSentDelegate_Invoke_m53D23D0B1BE3982726DF1AAA0427A28D4A429418_Multicast;
+}
+// System.Void Firebase.Auth.PhoneAuthProviderInternal/CodeSentDelegate::Invoke(System.Int32,System.String,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeSentDelegate_Invoke_m53D23D0B1BE3982726DF1AAA0427A28D4A429418 (CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* __this, int32_t ___callbackId0, String_t* ___verificationId1, intptr_t ___token2, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, String_t*, intptr_t, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___callbackId0, ___verificationId1, ___token2, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void TimeOutDelegate_Invoke_mB1DC3DEE9728013B36878C6FF863E63919E8F8F8_Multicast(TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* __this, int32_t ___callbackId0, String_t* ___verificationId1, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* currentDelegate = reinterpret_cast<TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, String_t*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___callbackId0, ___verificationId1, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void TimeOutDelegate_Invoke_mB1DC3DEE9728013B36878C6FF863E63919E8F8F8_OpenInst(TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* __this, int32_t ___callbackId0, String_t* ___verificationId1, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (int32_t, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___callbackId0, ___verificationId1, method);
+}
+void TimeOutDelegate_Invoke_mB1DC3DEE9728013B36878C6FF863E63919E8F8F8_OpenStatic(TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* __this, int32_t ___callbackId0, String_t* ___verificationId1, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (int32_t, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___callbackId0, ___verificationId1, method);
+}
+void TimeOutDelegate_Invoke_mB1DC3DEE9728013B36878C6FF863E63919E8F8F8_OpenStaticInvoker(TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* __this, int32_t ___callbackId0, String_t* ___verificationId1, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< int32_t, String_t* >::Invoke(__this->___method_ptr_0, method, NULL, ___callbackId0, ___verificationId1);
+}
+void TimeOutDelegate_Invoke_mB1DC3DEE9728013B36878C6FF863E63919E8F8F8_ClosedStaticInvoker(TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* __this, int32_t ___callbackId0, String_t* ___verificationId1, const RuntimeMethod* method)
+{
+	InvokerActionInvoker3< RuntimeObject*, int32_t, String_t* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___callbackId0, ___verificationId1);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427 (TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* __this, int32_t ___callbackId0, String_t* ___verificationId1, const RuntimeMethod* method)
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc)(int32_t, char*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Marshaling of parameter '___verificationId1' to native representation
+	char* ____verificationId1_marshaled = NULL;
+	____verificationId1_marshaled = il2cpp_codegen_marshal_string(___verificationId1);
+
+	// Native function invocation
+	il2cppPInvokeFunc(___callbackId0, ____verificationId1_marshaled);
+
+	// Marshaling cleanup of parameter '___verificationId1' native representation
+	il2cpp_codegen_marshal_free(____verificationId1_marshaled);
+	____verificationId1_marshaled = NULL;
+
+}
+// System.Void Firebase.Auth.PhoneAuthProviderInternal/TimeOutDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TimeOutDelegate__ctor_mC2EE55BD942A5E96A63CF5CD366C9A1F27283B37 (TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 2;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&TimeOutDelegate_Invoke_mB1DC3DEE9728013B36878C6FF863E63919E8F8F8_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&TimeOutDelegate_Invoke_mB1DC3DEE9728013B36878C6FF863E63919E8F8F8_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&TimeOutDelegate_Invoke_mB1DC3DEE9728013B36878C6FF863E63919E8F8F8_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		if (___object0 == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+		__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+	}
+	__this->___extra_arg_5 = (intptr_t)&TimeOutDelegate_Invoke_mB1DC3DEE9728013B36878C6FF863E63919E8F8F8_Multicast;
+}
+// System.Void Firebase.Auth.PhoneAuthProviderInternal/TimeOutDelegate::Invoke(System.Int32,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void TimeOutDelegate_Invoke_mB1DC3DEE9728013B36878C6FF863E63919E8F8F8 (TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* __this, int32_t ___callbackId0, String_t* ___verificationId1, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___callbackId0, ___verificationId1, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.Credential::.ctor(System.IntPtr,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Credential__ctor_m4A17C65E57E8B4CAA8F25248AA8E645B71F32B02 (Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* __this, intptr_t ___cPtr0, bool ___cMemoryOwn1, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		bool L_0 = ___cMemoryOwn1;
+		__this->___swigCMemOwn_1 = L_0;
+		intptr_t L_1 = ___cPtr0;
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_2), __this, L_1, /*hidden argument*/NULL);
+		__this->___swigCPtr_0 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___swigCPtr_0))->____wrapper_0), (void*)NULL);
+		return;
+	}
+}
+// System.Runtime.InteropServices.HandleRef Firebase.Auth.Credential::getCPtr(Firebase.Auth.Credential)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F Credential_getCPtr_m8E7872F98919E36F7A67DF50D27AE2B890D38CC1 (Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* ___obj0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F G_B3_0;
+	memset((&G_B3_0), 0, sizeof(G_B3_0));
+	{
+		Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* L_0 = ___obj0;
+		if (L_0)
+		{
+			goto IL_0016;
+		}
+	}
+	{
+		intptr_t L_1 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_2;
+		memset((&L_2), 0, sizeof(L_2));
+		HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_2), NULL, L_1, /*hidden argument*/NULL);
+		G_B3_0 = L_2;
+		goto IL_001c;
+	}
+
+IL_0016:
+	{
+		Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* L_3 = ___obj0;
+		NullCheck(L_3);
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_4 = L_3->___swigCPtr_0;
+		G_B3_0 = L_4;
+	}
+
+IL_001c:
+	{
+		return G_B3_0;
+	}
+}
+// System.Void Firebase.Auth.Credential::Finalize()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Credential_Finalize_mF29D83866FC90FBD5CF9D6932E5497A8AD475F69 (Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* __this, const RuntimeMethod* method) 
+{
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_000b:
+			{// begin finally (depth: 1)
+				Object_Finalize_mC98C96301CCABFE00F1A7EF8E15DF507CACD42B2(__this, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			Credential_Dispose_m442C8D4C0921BAB54013A17D1BBC9D4A340398BC(__this, NULL);
+			goto IL_0012;
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0012:
+	{
+		return;
+	}
+}
+// System.Void Firebase.Auth.Credential::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Credential_Dispose_m442C8D4C0921BAB54013A17D1BBC9D4A340398BC (Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	{
+		il2cpp_codegen_runtime_class_init_inline(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		RuntimeObject* L_0 = ((FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var))->___disposeLock_2;
+		V_0 = L_0;
+		RuntimeObject* L_1 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_005f:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_2 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F* L_3 = (&__this->___swigCPtr_0);
+				intptr_t L_4;
+				L_4 = HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline(L_3, NULL);
+				intptr_t L_5 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+				bool L_6;
+				L_6 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B(L_4, L_5, NULL);
+				if (!L_6)
+				{
+					goto IL_0054_1;
+				}
+			}
+			{
+				bool L_7 = __this->___swigCMemOwn_1;
+				if (!L_7)
+				{
+					goto IL_0043_1;
+				}
+			}
+			{
+				__this->___swigCMemOwn_1 = (bool)0;
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_8 = __this->___swigCPtr_0;
+				il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+				AuthUtilPINVOKE_delete_Credential_m9BBFD0335963236DDC1ACD3F4F34C50A395083E7(L_8, NULL);
+			}
+
+IL_0043_1:
+			{
+				intptr_t L_9 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_10;
+				memset((&L_10), 0, sizeof(L_10));
+				HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_10), NULL, L_9, /*hidden argument*/NULL);
+				__this->___swigCPtr_0 = L_10;
+				Il2CppCodeGenWriteBarrier((void**)&(((&__this->___swigCPtr_0))->____wrapper_0), (void*)NULL);
+			}
+
+IL_0054_1:
+			{
+				il2cpp_codegen_runtime_class_init_inline(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+				GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+				goto IL_0066;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0066:
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_Future_User_SWIG_CompletionDispatcher_m4D8780428EE377272E731A6E9988328C64CFC82E(int32_t ___key0)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Managed method invocation
+	Future_User_SWIG_CompletionDispatcher_m4D8780428EE377272E731A6E9988328C64CFC82E(___key0, NULL);
+
+}
+// System.Void Firebase.Auth.Future_User::.ctor(System.IntPtr,System.Boolean)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User__ctor_m4921804BE72053DD67804F59F83DBDC31CC33B59 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, intptr_t ___cPtr0, bool ___cMemoryOwn1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		intptr_t L_0 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+		__this->___callbackData_6 = L_0;
+		intptr_t L_1 = ___cPtr0;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		intptr_t L_2;
+		L_2 = AuthUtilPINVOKE_Future_User_SWIGUpcast_m8351BB3FFF59BBB0E79A615DE27479EE2D490B27(L_1, NULL);
+		bool L_3 = ___cMemoryOwn1;
+		FutureBase__ctor_m98C8AE4F030730C1CEE7E0B4A1816C623F2B9BE0(__this, L_2, L_3, NULL);
+		intptr_t L_4 = ___cPtr0;
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_5;
+		memset((&L_5), 0, sizeof(L_5));
+		HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_5), __this, L_4, /*hidden argument*/NULL);
+		__this->___swigCPtr_2 = L_5;
+		Il2CppCodeGenWriteBarrier((void**)&(((&__this->___swigCPtr_2))->____wrapper_0), (void*)NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.Future_User::Finalize()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User_Finalize_mD1517722224F8A17C4E6F0E77F1661CFD5DC9512 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, const RuntimeMethod* method) 
+{
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_000b:
+			{// begin finally (depth: 1)
+				FutureBase_Finalize_m9CD99D25C0199A337732E16288ABCE051A4D5CB7(__this, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			VirtualActionInvoker0::Invoke(5 /* System.Void Firebase.FutureBase::Dispose() */, __this);
+			goto IL_0012;
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0012:
+	{
+		return;
+	}
+}
+// System.Void Firebase.Auth.Future_User::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User_Dispose_m7200F8C217384E52AB62AF61ECE2CF8B5267A021 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	{
+		il2cpp_codegen_runtime_class_init_inline(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var);
+		RuntimeObject* L_0 = ((FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_StaticFields*)il2cpp_codegen_static_fields_for(FirebaseApp_tD23C437863A3502177988D1382B58820B0571A25_il2cpp_TypeInfo_var))->___disposeLock_2;
+		V_0 = L_0;
+		RuntimeObject* L_1 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0070:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_2 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F* L_3 = (&__this->___swigCPtr_2);
+				intptr_t L_4;
+				L_4 = HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline(L_3, NULL);
+				intptr_t L_5 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+				bool L_6;
+				L_6 = IntPtr_op_Inequality_m90EFC9C4CAD9A33E309F2DDF98EE4E1DD253637B(L_4, L_5, NULL);
+				if (!L_6)
+				{
+					goto IL_005f_1;
+				}
+			}
+			{
+				intptr_t L_7 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+				Future_User_SetCompletionData_m9B0F0C6E70D2635D44B671021F34588C0E995491(__this, L_7, NULL);
+				bool L_8 = ((FutureBase_tF38FE6B48C073E6DAD0949D535A166EE13CCAA36*)__this)->___swigCMemOwn_1;
+				if (!L_8)
+				{
+					goto IL_004e_1;
+				}
+			}
+			{
+				((FutureBase_tF38FE6B48C073E6DAD0949D535A166EE13CCAA36*)__this)->___swigCMemOwn_1 = (bool)0;
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_9 = __this->___swigCPtr_2;
+				il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+				AuthUtilPINVOKE_delete_Future_User_mDE5DCFBB612138DDA4A71F05AE25A3FC55385D53(L_9, NULL);
+			}
+
+IL_004e_1:
+			{
+				intptr_t L_10 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+				HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_11;
+				memset((&L_11), 0, sizeof(L_11));
+				HandleRef__ctor_m0298D55E5F35F77B6A6CCA75C8E828C3F3127DE7((&L_11), NULL, L_10, /*hidden argument*/NULL);
+				__this->___swigCPtr_2 = L_11;
+				Il2CppCodeGenWriteBarrier((void**)&(((&__this->___swigCPtr_2))->____wrapper_0), (void*)NULL);
+			}
+
+IL_005f_1:
+			{
+				il2cpp_codegen_runtime_class_init_inline(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+				GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+				FutureBase_Dispose_m32193D02DE4608C6C3EDF42F3D0495707DA4D15E(__this, NULL);
+				goto IL_0077;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0077:
+	{
+		return;
+	}
+}
+// System.Threading.Tasks.Task`1<Firebase.Auth.FirebaseUser> Firebase.Auth.Future_User::GetTask(Firebase.Auth.Future_User)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* Future_User_GetTask_m6F04A551DD05AC7F83B046814B211FD1F94BE732 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* ___fu0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseException_t9E9B64098EF276E794C8CFFFA87E23904F33F3ED_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskCompletionSource_1_SetException_m9E418F55F0F0FF8C793BB1BCAC6A5F84D29F8835_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskCompletionSource_1__ctor_m07417FCCF4B1AFC798B6E6689EF51B56E50957A9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskCompletionSource_1_get_Task_mF187F846976EC355B497BEF2732E7DB334DFF486_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CGetTaskU3Ec__AnonStorey0_U3CU3Em__0_m53BEA2BDEADC5676B93FA8BF4C9141036145EBE4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&_stringLiteralBDC976839D65581464FE3F4DB84C2D27603F0F18);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* V_0 = NULL;
+	{
+		U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* L_0 = (U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F*)il2cpp_codegen_object_new(U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		U3CGetTaskU3Ec__AnonStorey0__ctor_m780C8B6E006BC8E2A07490985D498E32104611E7(L_0, NULL);
+		V_0 = L_0;
+		U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* L_1 = V_0;
+		Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* L_2 = ___fu0;
+		NullCheck(L_1);
+		L_1->___fu_0 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&L_1->___fu_0), (void*)L_2);
+		U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* L_3 = V_0;
+		TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_4 = (TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7*)il2cpp_codegen_object_new(TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7_il2cpp_TypeInfo_var);
+		NullCheck(L_4);
+		TaskCompletionSource_1__ctor_m07417FCCF4B1AFC798B6E6689EF51B56E50957A9(L_4, TaskCompletionSource_1__ctor_m07417FCCF4B1AFC798B6E6689EF51B56E50957A9_RuntimeMethod_var);
+		NullCheck(L_3);
+		L_3->___tcs_1 = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&L_3->___tcs_1), (void*)L_4);
+		bool L_5;
+		L_5 = SWIGPendingException_get_Pending_m882B63921C8EAF5A22A08AFD6851BE6F4400A48C(NULL);
+		if (!L_5)
+		{
+			goto IL_003e;
+		}
+	}
+	{
+		U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* L_6 = V_0;
+		NullCheck(L_6);
+		TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_7 = L_6->___tcs_1;
+		Exception_t* L_8;
+		L_8 = SWIGPendingException_Retrieve_mAC5AB6C8BD341602F66565E1E8B2DAB5B03E172E(NULL);
+		NullCheck(L_7);
+		TaskCompletionSource_1_SetException_m9E418F55F0F0FF8C793BB1BCAC6A5F84D29F8835(L_7, L_8, TaskCompletionSource_1_SetException_m9E418F55F0F0FF8C793BB1BCAC6A5F84D29F8835_RuntimeMethod_var);
+		U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* L_9 = V_0;
+		NullCheck(L_9);
+		TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_10 = L_9->___tcs_1;
+		NullCheck(L_10);
+		Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* L_11;
+		L_11 = TaskCompletionSource_1_get_Task_mF187F846976EC355B497BEF2732E7DB334DFF486_inline(L_10, TaskCompletionSource_1_get_Task_mF187F846976EC355B497BEF2732E7DB334DFF486_RuntimeMethod_var);
+		return L_11;
+	}
+
+IL_003e:
+	{
+		U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* L_12 = V_0;
+		NullCheck(L_12);
+		Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* L_13 = L_12->___fu_0;
+		NullCheck(L_13);
+		int32_t L_14;
+		L_14 = FutureBase_status_mC75FD35438B176F95462D3A5D7D9194629211902(L_13, NULL);
+		if ((!(((uint32_t)L_14) == ((uint32_t)2))))
+		{
+			goto IL_0071;
+		}
+	}
+	{
+		U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* L_15 = V_0;
+		NullCheck(L_15);
+		TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_16 = L_15->___tcs_1;
+		FirebaseException_t9E9B64098EF276E794C8CFFFA87E23904F33F3ED* L_17 = (FirebaseException_t9E9B64098EF276E794C8CFFFA87E23904F33F3ED*)il2cpp_codegen_object_new(FirebaseException_t9E9B64098EF276E794C8CFFFA87E23904F33F3ED_il2cpp_TypeInfo_var);
+		NullCheck(L_17);
+		FirebaseException__ctor_m18D67DA955D2B4EA2BC58BCE0E96AC0A177DD70F(L_17, 0, _stringLiteralBDC976839D65581464FE3F4DB84C2D27603F0F18, NULL);
+		NullCheck(L_16);
+		TaskCompletionSource_1_SetException_m9E418F55F0F0FF8C793BB1BCAC6A5F84D29F8835(L_16, L_17, TaskCompletionSource_1_SetException_m9E418F55F0F0FF8C793BB1BCAC6A5F84D29F8835_RuntimeMethod_var);
+		U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* L_18 = V_0;
+		NullCheck(L_18);
+		TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_19 = L_18->___tcs_1;
+		NullCheck(L_19);
+		Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* L_20;
+		L_20 = TaskCompletionSource_1_get_Task_mF187F846976EC355B497BEF2732E7DB334DFF486_inline(L_19, TaskCompletionSource_1_get_Task_mF187F846976EC355B497BEF2732E7DB334DFF486_RuntimeMethod_var);
+		return L_20;
+	}
+
+IL_0071:
+	{
+		U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* L_21 = V_0;
+		NullCheck(L_21);
+		Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* L_22 = L_21->___fu_0;
+		U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* L_23 = V_0;
+		Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* L_24 = (Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C*)il2cpp_codegen_object_new(Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C_il2cpp_TypeInfo_var);
+		NullCheck(L_24);
+		Action__ctor_m36EB2EEF5DEC591F7A825B3DDEBE00060E132492(L_24, L_23, (intptr_t)((void*)U3CGetTaskU3Ec__AnonStorey0_U3CU3Em__0_m53BEA2BDEADC5676B93FA8BF4C9141036145EBE4_RuntimeMethod_var), NULL);
+		NullCheck(L_22);
+		Future_User_SetOnCompletionCallback_mE74D483740D50328FEED02B74BC8C4D36B072844(L_22, L_24, NULL);
+		U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* L_25 = V_0;
+		NullCheck(L_25);
+		TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_26 = L_25->___tcs_1;
+		NullCheck(L_26);
+		Task_1_tE57E3A2330CE37367B7296D598E85906D967FF5B* L_27;
+		L_27 = TaskCompletionSource_1_get_Task_mF187F846976EC355B497BEF2732E7DB334DFF486_inline(L_26, TaskCompletionSource_1_get_Task_mF187F846976EC355B497BEF2732E7DB334DFF486_RuntimeMethod_var);
+		return L_27;
+	}
+}
+// System.Void Firebase.Auth.Future_User::ThrowIfDisposed()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User_ThrowIfDisposed_m63693BBFEEC103A351DEBA56ADE6E028547A46E6 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F* L_0 = (&__this->___swigCPtr_2);
+		intptr_t L_1;
+		L_1 = HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline(L_0, NULL);
+		intptr_t L_2 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+		bool L_3;
+		L_3 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271(L_1, L_2, NULL);
+		if (!L_3)
+		{
+			goto IL_0025;
+		}
+	}
+	{
+		ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129* L_4 = (ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentNullException_t327031E412FAB2351B0022DD5DAD47E67E597129_il2cpp_TypeInfo_var)));
+		NullCheck(L_4);
+		ArgumentNullException__ctor_m444AE141157E333844FC1A9500224C2F9FD24F4B(L_4, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteralE952D19344D880EF06EC8AACBF9B79603FCE8F3A)), NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_4, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Future_User_ThrowIfDisposed_m63693BBFEEC103A351DEBA56ADE6E028547A46E6_RuntimeMethod_var)));
+	}
+
+IL_0025:
+	{
+		return;
+	}
+}
+// System.Void Firebase.Auth.Future_User::SetOnCompletionCallback(Firebase.Auth.Future_User/Action)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User_SetOnCompletionCallback_mE74D483740D50328FEED02B74BC8C4D36B072844 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* ___userCompletionCallback0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_mEC5C75419C4794BBD2BDC871F63F20C180956259_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_m0125750016304D2457B5851E166252BA80B34C2A_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Future_User_SWIG_CompletionDispatcher_m4D8780428EE377272E731A6E9988328C64CFC82E_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	RuntimeObject* V_1 = NULL;
+	{
+		Future_User_ThrowIfDisposed_m63693BBFEEC103A351DEBA56ADE6E028547A46E6(__this, NULL);
+		SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* L_0 = __this->___SWIG_CompletionCB_7;
+		if (L_0)
+		{
+			goto IL_0023;
+		}
+	}
+	{
+		SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* L_1 = (SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78*)il2cpp_codegen_object_new(SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		SWIG_CompletionDelegate__ctor_m230CBDCDB23532B178FCCEEFF97D4CB2B9402FD3(L_1, NULL, (intptr_t)((void*)Future_User_SWIG_CompletionDispatcher_m4D8780428EE377272E731A6E9988328C64CFC82E_RuntimeMethod_var), NULL);
+		__this->___SWIG_CompletionCB_7 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___SWIG_CompletionCB_7), (void*)L_1);
+	}
+
+IL_0023:
+	{
+		il2cpp_codegen_runtime_class_init_inline(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+		RuntimeObject* L_2 = ((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___CallbackLock_5;
+		V_1 = L_2;
+		RuntimeObject* L_3 = V_1;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_3, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0062:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_4 = V_1;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_4, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				il2cpp_codegen_runtime_class_init_inline(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+				Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732* L_5 = ((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___Callbacks_3;
+				if (L_5)
+				{
+					goto IL_0043_1;
+				}
+			}
+			{
+				Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732* L_6 = (Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732*)il2cpp_codegen_object_new(Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732_il2cpp_TypeInfo_var);
+				NullCheck(L_6);
+				Dictionary_2__ctor_mEC5C75419C4794BBD2BDC871F63F20C180956259(L_6, Dictionary_2__ctor_mEC5C75419C4794BBD2BDC871F63F20C180956259_RuntimeMethod_var);
+				il2cpp_codegen_runtime_class_init_inline(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+				((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___Callbacks_3 = L_6;
+				Il2CppCodeGenWriteBarrier((void**)(&((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___Callbacks_3), (void*)L_6);
+			}
+
+IL_0043_1:
+			{
+				il2cpp_codegen_runtime_class_init_inline(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+				int32_t L_7 = ((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___CallbackIndex_4;
+				int32_t L_8 = ((int32_t)il2cpp_codegen_add(L_7, 1));
+				((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___CallbackIndex_4 = L_8;
+				V_0 = L_8;
+				Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732* L_9 = ((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___Callbacks_3;
+				int32_t L_10 = V_0;
+				Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* L_11 = ___userCompletionCallback0;
+				NullCheck(L_9);
+				Dictionary_2_set_Item_m0125750016304D2457B5851E166252BA80B34C2A(L_9, L_10, L_11, Dictionary_2_set_Item_m0125750016304D2457B5851E166252BA80B34C2A_RuntimeMethod_var);
+				goto IL_0069;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0069:
+	{
+		SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* L_12 = __this->___SWIG_CompletionCB_7;
+		int32_t L_13 = V_0;
+		intptr_t L_14;
+		L_14 = Future_User_SWIG_OnCompletion_m4423B04C2D94704B96D6F9658E3A595B32281BE6(__this, L_12, L_13, NULL);
+		Future_User_SetCompletionData_m9B0F0C6E70D2635D44B671021F34588C0E995491(__this, L_14, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.Future_User::SetCompletionData(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User_SetCompletionData_m9B0F0C6E70D2635D44B671021F34588C0E995491 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, intptr_t ___data0, const RuntimeMethod* method) 
+{
+	{
+		Future_User_ThrowIfDisposed_m63693BBFEEC103A351DEBA56ADE6E028547A46E6(__this, NULL);
+		intptr_t L_0 = __this->___callbackData_6;
+		Future_User_SWIG_FreeCompletionData_m8F3A20ADF11FB34B93D0E2A10E9E6DDB6C3574D5(__this, L_0, NULL);
+		intptr_t L_1 = ___data0;
+		__this->___callbackData_6 = L_1;
+		return;
+	}
+}
+// System.Void Firebase.Auth.Future_User::SWIG_CompletionDispatcher(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User_SWIG_CompletionDispatcher_m4D8780428EE377272E731A6E9988328C64CFC82E (int32_t ___key0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Remove_mFA48B358BD9B09CBF4EB6578D59B3F9C16B167E4_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_m8DE99D67967291A3EA1E9FC95A5D2C7628E8E910_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	{
+		V_0 = (Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C*)NULL;
+		il2cpp_codegen_runtime_class_init_inline(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+		RuntimeObject* L_0 = ((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___CallbackLock_5;
+		V_1 = L_0;
+		RuntimeObject* L_1 = V_1;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_003b:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_2 = V_1;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				il2cpp_codegen_runtime_class_init_inline(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+				Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732* L_3 = ((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___Callbacks_3;
+				if (!L_3)
+				{
+					goto IL_0036_1;
+				}
+			}
+			{
+				il2cpp_codegen_runtime_class_init_inline(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+				Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732* L_4 = ((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___Callbacks_3;
+				int32_t L_5 = ___key0;
+				NullCheck(L_4);
+				bool L_6;
+				L_6 = Dictionary_2_TryGetValue_m8DE99D67967291A3EA1E9FC95A5D2C7628E8E910(L_4, L_5, (&V_0), Dictionary_2_TryGetValue_m8DE99D67967291A3EA1E9FC95A5D2C7628E8E910_RuntimeMethod_var);
+				if (!L_6)
+				{
+					goto IL_0036_1;
+				}
+			}
+			{
+				il2cpp_codegen_runtime_class_init_inline(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+				Dictionary_2_t105F85A15BF9481F3725B84078FC8A7B5DDC3732* L_7 = ((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___Callbacks_3;
+				int32_t L_8 = ___key0;
+				NullCheck(L_7);
+				bool L_9;
+				L_9 = Dictionary_2_Remove_mFA48B358BD9B09CBF4EB6578D59B3F9C16B167E4(L_7, L_8, Dictionary_2_Remove_mFA48B358BD9B09CBF4EB6578D59B3F9C16B167E4_RuntimeMethod_var);
+			}
+
+IL_0036_1:
+			{
+				goto IL_0042;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0042:
+	{
+		Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* L_10 = V_0;
+		if (!L_10)
+		{
+			goto IL_004e;
+		}
+	}
+	{
+		Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* L_11 = V_0;
+		NullCheck(L_11);
+		Action_Invoke_mD0A5243978A9C45E0F19C49CF290539F912DEECA_inline(L_11, NULL);
+	}
+
+IL_004e:
+	{
+		return;
+	}
+}
+// System.IntPtr Firebase.Auth.Future_User::SWIG_OnCompletion(Firebase.Auth.Future_User/SWIG_CompletionDelegate,System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR intptr_t Future_User_SWIG_OnCompletion_m4423B04C2D94704B96D6F9658E3A595B32281BE6 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* ___cs_callback0, int32_t ___cs_key1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_0 = __this->___swigCPtr_2;
+		SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* L_1 = ___cs_callback0;
+		int32_t L_2 = ___cs_key1;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		intptr_t L_3;
+		L_3 = AuthUtilPINVOKE_Future_User_SWIG_OnCompletion_m296C5844E099430387E2F721F1D6A24FD54AF941(L_0, L_1, L_2, NULL);
+		V_0 = L_3;
+		bool L_4;
+		L_4 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_4)
+		{
+			goto IL_001e;
+		}
+	}
+	{
+		Exception_t* L_5;
+		L_5 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_5, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Future_User_SWIG_OnCompletion_m4423B04C2D94704B96D6F9658E3A595B32281BE6_RuntimeMethod_var)));
+	}
+
+IL_001e:
+	{
+		intptr_t L_6 = V_0;
+		return L_6;
+	}
+}
+// System.Void Firebase.Auth.Future_User::SWIG_FreeCompletionData(System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User_SWIG_FreeCompletionData_m8F3A20ADF11FB34B93D0E2A10E9E6DDB6C3574D5 (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, intptr_t ___data0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_0 = __this->___swigCPtr_2;
+		intptr_t L_1 = ___data0;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		AuthUtilPINVOKE_Future_User_SWIG_FreeCompletionData_mCC85615B9EA0C81F14B6931EFEE22EE54688779A(L_0, L_1, NULL);
+		bool L_2;
+		L_2 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_2)
+		{
+			goto IL_001c;
+		}
+	}
+	{
+		Exception_t* L_3;
+		L_3 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Future_User_SWIG_FreeCompletionData_m8F3A20ADF11FB34B93D0E2A10E9E6DDB6C3574D5_RuntimeMethod_var)));
+	}
+
+IL_001c:
+	{
+		return;
+	}
+}
+// Firebase.Auth.FirebaseUser Firebase.Auth.Future_User::GetResult()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* Future_User_GetResult_mCC89E0C0C618E82468F3ECAC3EB96894290B5A2B (Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&IntPtr_t_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	intptr_t V_0;
+	memset((&V_0), 0, sizeof(V_0));
+	FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* V_1 = NULL;
+	FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* G_B3_0 = NULL;
+	{
+		HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F L_0 = __this->___swigCPtr_2;
+		il2cpp_codegen_runtime_class_init_inline(AuthUtilPINVOKE_t1F2E0415FF5D0F19282D5F618361E28FC401F7A6_il2cpp_TypeInfo_var);
+		intptr_t L_1;
+		L_1 = AuthUtilPINVOKE_Future_User_GetResult_m0C533833AEE8C39D03639B1C4E7118AF22C643F4(L_0, NULL);
+		V_0 = L_1;
+		intptr_t L_2 = V_0;
+		intptr_t L_3 = ((IntPtr_t_StaticFields*)il2cpp_codegen_static_fields_for(IntPtr_t_il2cpp_TypeInfo_var))->___Zero_1;
+		bool L_4;
+		L_4 = IntPtr_op_Equality_m7D9CDCDE9DC2A0C2C614633F4921E90187FAB271(L_2, L_3, NULL);
+		if (!L_4)
+		{
+			goto IL_0022;
+		}
+	}
+	{
+		G_B3_0 = ((FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A*)(NULL));
+		goto IL_0029;
+	}
+
+IL_0022:
+	{
+		intptr_t L_5 = V_0;
+		FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_6 = (FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A*)il2cpp_codegen_object_new(FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A_il2cpp_TypeInfo_var);
+		NullCheck(L_6);
+		FirebaseUser__ctor_mD6A2E9077DE9A427BA26ACE7091EE8C4936EE809(L_6, L_5, (bool)0, NULL);
+		G_B3_0 = L_6;
+	}
+
+IL_0029:
+	{
+		V_1 = G_B3_0;
+		bool L_7;
+		L_7 = SWIGPendingException_get_Pending_mFF0B94BEAD2C48E3CD3BB7EFB5EB23A0B6CF55EE(NULL);
+		if (!L_7)
+		{
+			goto IL_003a;
+		}
+	}
+	{
+		Exception_t* L_8;
+		L_8 = SWIGPendingException_Retrieve_m5AF2B72B0C255B87F0044137B357F55F50101D51(NULL);
+		IL2CPP_RAISE_MANAGED_EXCEPTION(L_8, ((RuntimeMethod*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Future_User_GetResult_mCC89E0C0C618E82468F3ECAC3EB96894290B5A2B_RuntimeMethod_var)));
+	}
+
+IL_003a:
+	{
+		FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_9 = V_1;
+		return L_9;
+	}
+}
+// System.Void Firebase.Auth.Future_User::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Future_User__cctor_m272E15A5111BCD75464C3C58B28A736273E51D2E (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&RuntimeObject_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___CallbackIndex_4 = 0;
+		RuntimeObject* L_0 = (RuntimeObject*)il2cpp_codegen_object_new(RuntimeObject_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(L_0, NULL);
+		((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___CallbackLock_5 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_StaticFields*)il2cpp_codegen_static_fields_for(Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236_il2cpp_TypeInfo_var))->___CallbackLock_5), (void*)L_0);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void Action_Invoke_mD0A5243978A9C45E0F19C49CF290539F912DEECA_Multicast(Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* __this, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* currentDelegate = reinterpret_cast<Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void Action_Invoke_mD0A5243978A9C45E0F19C49CF290539F912DEECA_OpenInst(Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* __this, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(method);
+}
+void Action_Invoke_mD0A5243978A9C45E0F19C49CF290539F912DEECA_OpenStatic(Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* __this, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(method);
+}
+void Action_Invoke_mD0A5243978A9C45E0F19C49CF290539F912DEECA_OpenStaticInvoker(Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* __this, const RuntimeMethod* method)
+{
+	InvokerActionInvoker0::Invoke(__this->___method_ptr_0, method, NULL);
+}
+void Action_Invoke_mD0A5243978A9C45E0F19C49CF290539F912DEECA_ClosedStaticInvoker(Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* __this, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< RuntimeObject* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C (Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* __this, const RuntimeMethod* method)
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc)();
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Native function invocation
+	il2cppPInvokeFunc();
+
+}
+// System.Void Firebase.Auth.Future_User/Action::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action__ctor_m36EB2EEF5DEC591F7A825B3DDEBE00060E132492 (Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 0;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&Action_Invoke_mD0A5243978A9C45E0F19C49CF290539F912DEECA_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&Action_Invoke_mD0A5243978A9C45E0F19C49CF290539F912DEECA_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&Action_Invoke_mD0A5243978A9C45E0F19C49CF290539F912DEECA_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		if (___object0 == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+		__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+	}
+	__this->___extra_arg_5 = (intptr_t)&Action_Invoke_mD0A5243978A9C45E0F19C49CF290539F912DEECA_Multicast;
+}
+// System.Void Firebase.Auth.Future_User/Action::Invoke()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Action_Invoke_mD0A5243978A9C45E0F19C49CF290539F912DEECA (Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* __this, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void SWIG_CompletionDelegate_Invoke_m2B9306AF3FF81D93F90BB7460F660398C0BC0EFF_Multicast(SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* __this, int32_t ___index0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* currentDelegate = reinterpret_cast<SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___index0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void SWIG_CompletionDelegate_Invoke_m2B9306AF3FF81D93F90BB7460F660398C0BC0EFF_OpenInst(SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* __this, int32_t ___index0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (int32_t, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___index0, method);
+}
+void SWIG_CompletionDelegate_Invoke_m2B9306AF3FF81D93F90BB7460F660398C0BC0EFF_OpenStatic(SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* __this, int32_t ___index0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (int32_t, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___index0, method);
+}
+void SWIG_CompletionDelegate_Invoke_m2B9306AF3FF81D93F90BB7460F660398C0BC0EFF_OpenStaticInvoker(SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* __this, int32_t ___index0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< int32_t >::Invoke(__this->___method_ptr_0, method, NULL, ___index0);
+}
+void SWIG_CompletionDelegate_Invoke_m2B9306AF3FF81D93F90BB7460F660398C0BC0EFF_ClosedStaticInvoker(SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* __this, int32_t ___index0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, int32_t >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___index0);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78 (SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* __this, int32_t ___index0, const RuntimeMethod* method)
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc)(int32_t);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Native function invocation
+	il2cppPInvokeFunc(___index0);
+
+}
+// System.Void Firebase.Auth.Future_User/SWIG_CompletionDelegate::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIG_CompletionDelegate__ctor_m230CBDCDB23532B178FCCEEFF97D4CB2B9402FD3 (SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&SWIG_CompletionDelegate_Invoke_m2B9306AF3FF81D93F90BB7460F660398C0BC0EFF_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&SWIG_CompletionDelegate_Invoke_m2B9306AF3FF81D93F90BB7460F660398C0BC0EFF_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&SWIG_CompletionDelegate_Invoke_m2B9306AF3FF81D93F90BB7460F660398C0BC0EFF_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		if (___object0 == NULL)
+			il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+		__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+		__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+	}
+	__this->___extra_arg_5 = (intptr_t)&SWIG_CompletionDelegate_Invoke_m2B9306AF3FF81D93F90BB7460F660398C0BC0EFF_Multicast;
+}
+// System.Void Firebase.Auth.Future_User/SWIG_CompletionDelegate::Invoke(System.Int32)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void SWIG_CompletionDelegate_Invoke_m2B9306AF3FF81D93F90BB7460F660398C0BC0EFF (SWIG_CompletionDelegate_tB4CF397F15014F9BEA59F667A633E7F832DB7C78* __this, int32_t ___index0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, int32_t, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___index0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.Future_User/<GetTask>c__AnonStorey0::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetTaskU3Ec__AnonStorey0__ctor_m780C8B6E006BC8E2A07490985D498E32104611E7 (U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.Future_User/<GetTask>c__AnonStorey0::<>m__0()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CGetTaskU3Ec__AnonStorey0_U3CU3Em__0_m53BEA2BDEADC5676B93FA8BF4C9141036145EBE4 (U3CGetTaskU3Ec__AnonStorey0_t45E1859D3D55F7EC044452A812C6CB94594B8D0F* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&FirebaseException_t9E9B64098EF276E794C8CFFFA87E23904F33F3ED_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskCompletionSource_1_SetCanceled_m3BCD8A3933D86F155005ACEC30431C292BE070CC_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskCompletionSource_1_SetException_m9E418F55F0F0FF8C793BB1BCAC6A5F84D29F8835_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TaskCompletionSource_1_SetResult_m24FDB6300E1FD71FF3832D96E8668C8E9554DE7C_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	Exception_t* V_1 = NULL;
+	il2cpp::utils::ExceptionSupportStack<RuntimeObject*, 1> __active_exceptions;
+	try
+	{// begin try (depth: 1)
+		{
+			Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* L_0 = __this->___fu_0;
+			NullCheck(L_0);
+			int32_t L_1;
+			L_1 = FutureBase_status_mC75FD35438B176F95462D3A5D7D9194629211902(L_0, NULL);
+			if ((!(((uint32_t)L_1) == ((uint32_t)2))))
+			{
+				goto IL_0021_1;
+			}
+		}
+		{
+			TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_2 = __this->___tcs_1;
+			NullCheck(L_2);
+			TaskCompletionSource_1_SetCanceled_m3BCD8A3933D86F155005ACEC30431C292BE070CC(L_2, TaskCompletionSource_1_SetCanceled_m3BCD8A3933D86F155005ACEC30431C292BE070CC_RuntimeMethod_var);
+			goto IL_006a_1;
+		}
+
+IL_0021_1:
+		{
+			Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* L_3 = __this->___fu_0;
+			NullCheck(L_3);
+			int32_t L_4;
+			L_4 = FutureBase_error_m47E3B5E0A43B4C19510A77B3658EE5D7D10B6030(L_3, NULL);
+			V_0 = L_4;
+			int32_t L_5 = V_0;
+			if (!L_5)
+			{
+				goto IL_0054_1;
+			}
+		}
+		{
+			TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_6 = __this->___tcs_1;
+			int32_t L_7 = V_0;
+			Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* L_8 = __this->___fu_0;
+			NullCheck(L_8);
+			String_t* L_9;
+			L_9 = FutureBase_error_message_m5CC18319253B1ECC3C8AC675B213A08B1755D527(L_8, NULL);
+			FirebaseException_t9E9B64098EF276E794C8CFFFA87E23904F33F3ED* L_10 = (FirebaseException_t9E9B64098EF276E794C8CFFFA87E23904F33F3ED*)il2cpp_codegen_object_new(FirebaseException_t9E9B64098EF276E794C8CFFFA87E23904F33F3ED_il2cpp_TypeInfo_var);
+			NullCheck(L_10);
+			FirebaseException__ctor_m18D67DA955D2B4EA2BC58BCE0E96AC0A177DD70F(L_10, L_7, L_9, NULL);
+			NullCheck(L_6);
+			TaskCompletionSource_1_SetException_m9E418F55F0F0FF8C793BB1BCAC6A5F84D29F8835(L_6, L_10, TaskCompletionSource_1_SetException_m9E418F55F0F0FF8C793BB1BCAC6A5F84D29F8835_RuntimeMethod_var);
+			goto IL_006a_1;
+		}
+
+IL_0054_1:
+		{
+			TaskCompletionSource_1_t7A8BB1FACC6B54730981FB9E5CE79C28AF19BEC7* L_11 = __this->___tcs_1;
+			Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* L_12 = __this->___fu_0;
+			NullCheck(L_12);
+			FirebaseUser_t119C5023B23CA61BCB1A51D0A2424DC7B4E42A3A* L_13;
+			L_13 = Future_User_GetResult_mCC89E0C0C618E82468F3ECAC3EB96894290B5A2B(L_12, NULL);
+			NullCheck(L_11);
+			TaskCompletionSource_1_SetResult_m24FDB6300E1FD71FF3832D96E8668C8E9554DE7C(L_11, L_13, TaskCompletionSource_1_SetResult_m24FDB6300E1FD71FF3832D96E8668C8E9554DE7C_RuntimeMethod_var);
+		}
+
+IL_006a_1:
+		{
+			goto IL_0086;
+		}
+	}// end try (depth: 1)
+	catch(Il2CppExceptionWrapper& e)
+	{
+		if(il2cpp_codegen_class_is_assignable_from (((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&Exception_t_il2cpp_TypeInfo_var)), il2cpp_codegen_object_class(e.ex)))
+		{
+			IL2CPP_PUSH_ACTIVE_EXCEPTION(e.ex);
+			goto CATCH_006f;
+		}
+		throw e;
+	}
+
+CATCH_006f:
+	{// begin catch(System.Exception)
+		V_1 = ((Exception_t*)IL2CPP_GET_ACTIVE_EXCEPTION(Exception_t*));
+		Exception_t* L_14 = V_1;
+		String_t* L_15;
+		L_15 = String_Format_mA8DBB4C2516B9723C5A41E6CB1E2FAF4BBE96DD8(((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral32E8916355B734142247F16D33AC51F0ABA2C28F)), L_14, NULL);
+		il2cpp_codegen_runtime_class_init_inline(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&LogUtil_t004F911611FD3AE3085F5CA8159A798C3CA16D39_il2cpp_TypeInfo_var)));
+		LogUtil_LogMessage_mA96CEACFEBC0F9B08D7F282A4E55685F6E803A49(4, L_15, NULL);
+		IL2CPP_POP_ACTIVE_EXCEPTION();
+		goto IL_0086;
+	}// end catch (depth: 1)
+
+IL_0086:
+	{
+		Future_User_t9D023CB6F4028F3276681CA0126A8206A5A9F236* L_16 = __this->___fu_0;
+		NullCheck(L_16);
+		VirtualActionInvoker0::Invoke(5 /* System.Void Firebase.FutureBase::Dispose() */, L_16);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_PhoneAuthProvider_VerificationCompletedHandler_m1908E067FBA7D0523B22DF76F34160260C9853A8(int32_t ___callbackId0, intptr_t ___credential1)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Managed method invocation
+	PhoneAuthProvider_VerificationCompletedHandler_m1908E067FBA7D0523B22DF76F34160260C9853A8(___callbackId0, ___credential1, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_PhoneAuthProvider_VerificationFailedHandler_m5C2381D34CDDDEC8B8ABEB91816F694C69389C89(int32_t ___callbackId0, char* ___error1)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___error1' to managed representation
+	String_t* ____error1_unmarshaled = NULL;
+	____error1_unmarshaled = il2cpp_codegen_marshal_string_result(___error1);
+
+	// Managed method invocation
+	PhoneAuthProvider_VerificationFailedHandler_m5C2381D34CDDDEC8B8ABEB91816F694C69389C89(___callbackId0, ____error1_unmarshaled, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_PhoneAuthProvider_CodeSentHandler_m0085620DFFF492AC07A692C3F1F1D5FDD9A1B10D(int32_t ___callbackId0, char* ___verificationId1, intptr_t ___token2)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___verificationId1' to managed representation
+	String_t* ____verificationId1_unmarshaled = NULL;
+	____verificationId1_unmarshaled = il2cpp_codegen_marshal_string_result(___verificationId1);
+
+	// Managed method invocation
+	PhoneAuthProvider_CodeSentHandler_m0085620DFFF492AC07A692C3F1F1D5FDD9A1B10D(___callbackId0, ____verificationId1_unmarshaled, ___token2, NULL);
+
+}
+extern "C" void DEFAULT_CALL ReversePInvokeWrapper_PhoneAuthProvider_TimeOutHandler_m23FEC91423C3DBADF29DB5BF6D13E1E936659AD7(int32_t ___callbackId0, char* ___verificationId1)
+{
+	il2cpp::vm::ScopedThreadAttacher _vmThreadHelper;
+
+	// Marshaling of parameter '___verificationId1' to managed representation
+	String_t* ____verificationId1_unmarshaled = NULL;
+	____verificationId1_unmarshaled = il2cpp_codegen_marshal_string_result(___verificationId1);
+
+	// Managed method invocation
+	PhoneAuthProvider_TimeOutHandler_m23FEC91423C3DBADF29DB5BF6D13E1E936659AD7(___callbackId0, ____verificationId1_unmarshaled, NULL);
+
+}
+// System.Void Firebase.Auth.PhoneAuthProvider::.ctor(Firebase.Auth.FirebaseAuth)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider__ctor_m909AA476B1361B9824979119CC373646A51878E2 (PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11* __this, FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m97E7D12C9590422F3ECCA246F7433E3879AE66B9_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* L_0 = (Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574*)il2cpp_codegen_object_new(Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		Dictionary_2__ctor_m97E7D12C9590422F3ECCA246F7433E3879AE66B9(L_0, Dictionary_2__ctor_m97E7D12C9590422F3ECCA246F7433E3879AE66B9_RuntimeMethod_var);
+		__this->___cppListeners_2 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___cppListeners_2), (void*)L_0);
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		PhoneAuthProvider_InitializeCallbacks_mCBF03370DF8830BAD66D92ADBBD0A2C71BE17A6D(NULL);
+		FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_1 = ___auth0;
+		PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* L_2;
+		L_2 = PhoneAuthProviderInternal_GetInstance_mD0854A3A6F5DC04474992A154D89082E0AF997ED(L_1, NULL);
+		__this->___InternalProvider_8 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&__this->___InternalProvider_8), (void*)L_2);
+		return;
+	}
+}
+// System.Int32 Firebase.Auth.PhoneAuthProvider::SaveCallbacks(Firebase.Auth.PhoneAuthProvider/VerificationCompleted,Firebase.Auth.PhoneAuthProvider/VerificationFailed,Firebase.Auth.PhoneAuthProvider/CodeSent,Firebase.Auth.PhoneAuthProvider/CodeAutoRetrievalTimeOut)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t PhoneAuthProvider_SaveCallbacks_mA0738FEBD4D6D566C1D702BC664F944F48FD1A66 (VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* ___verificationCompleted0, VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* ___verificationFailed1, CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* ___codeSent2, CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* ___timeOut3, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_set_Item_mE4759E7AD2DB6ABAFC8B05EDC7C19E97DA81F61F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* V_1 = NULL;
+	PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* V_2 = NULL;
+	RuntimeObject* V_3 = NULL;
+	{
+		il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		int32_t L_0 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___uidGenerator_0;
+		int32_t L_1 = L_0;
+		((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___uidGenerator_0 = ((int32_t)il2cpp_codegen_add(L_1, 1));
+		V_0 = L_1;
+		PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_2 = (PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54*)il2cpp_codegen_object_new(PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		PhoneAuthDelegates__ctor_m9E605B58247D0BE125651079AB0684975FBD2624(L_2, NULL);
+		V_2 = L_2;
+		PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_3 = V_2;
+		VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* L_4 = ___verificationCompleted0;
+		NullCheck(L_3);
+		L_3->___verificationCompleted_0 = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&L_3->___verificationCompleted_0), (void*)L_4);
+		PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_5 = V_2;
+		VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* L_6 = ___verificationFailed1;
+		NullCheck(L_5);
+		L_5->___verificationFailed_1 = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&L_5->___verificationFailed_1), (void*)L_6);
+		PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_7 = V_2;
+		CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* L_8 = ___codeSent2;
+		NullCheck(L_7);
+		L_7->___codeSent_2 = L_8;
+		Il2CppCodeGenWriteBarrier((void**)(&L_7->___codeSent_2), (void*)L_8);
+		PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_9 = V_2;
+		CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* L_10 = ___timeOut3;
+		NullCheck(L_9);
+		L_9->___timeOut_3 = L_10;
+		Il2CppCodeGenWriteBarrier((void**)(&L_9->___timeOut_3), (void*)L_10);
+		PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_11 = V_2;
+		V_1 = L_11;
+		Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* L_12 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___authCallbacks_1;
+		V_3 = L_12;
+		RuntimeObject* L_13 = V_3;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_13, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_004f:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_14 = V_3;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_14, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+			Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* L_15 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___authCallbacks_1;
+			int32_t L_16 = V_0;
+			PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_17 = V_1;
+			NullCheck(L_15);
+			Dictionary_2_set_Item_mE4759E7AD2DB6ABAFC8B05EDC7C19E97DA81F61F(L_15, L_16, L_17, Dictionary_2_set_Item_mE4759E7AD2DB6ABAFC8B05EDC7C19E97DA81F61F_RuntimeMethod_var);
+			goto IL_0056;
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0056:
+	{
+		int32_t L_18 = V_0;
+		return L_18;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProvider::VerificationCompletedHandler(System.Int32,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider_VerificationCompletedHandler_m1908E067FBA7D0523B22DF76F34160260C9853A8 (int32_t ___callbackId0, intptr_t ___credential1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CVerificationCompletedHandlerU3Ec__AnonStorey0_U3CU3Em__0_m3F8814B4BE72535A4274F10A34A062AE5CDFB478_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601* V_0 = NULL;
+	{
+		U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601* L_0 = (U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601*)il2cpp_codegen_object_new(U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		U3CVerificationCompletedHandlerU3Ec__AnonStorey0__ctor_m60ACAFE476A590F75EA8C7744A505F35D69DCDF6(L_0, NULL);
+		V_0 = L_0;
+		U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601* L_1 = V_0;
+		intptr_t L_2 = ___credential1;
+		NullCheck(L_1);
+		L_1->___credential_0 = L_2;
+		U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601* L_3 = V_0;
+		int32_t L_4 = ___callbackId0;
+		NullCheck(L_3);
+		L_3->___callbackId_1 = L_4;
+		U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601* L_5 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		NullCheck(L_6);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_6, L_5, (intptr_t)((void*)U3CVerificationCompletedHandlerU3Ec__AnonStorey0_U3CU3Em__0_m3F8814B4BE72535A4274F10A34A062AE5CDFB478_RuntimeMethod_var), NULL);
+		ExceptionAggregator_Wrap_m634CB376212591B294956C0EEAECF47DA7D1DA73(L_6, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProvider::VerificationFailedHandler(System.Int32,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider_VerificationFailedHandler_m5C2381D34CDDDEC8B8ABEB91816F694C69389C89 (int32_t ___callbackId0, String_t* ___error1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CVerificationFailedHandlerU3Ec__AnonStorey1_U3CU3Em__0_m920E4FD2328FFA8544A70E6FFB18CECE5BD9CAED_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B* V_0 = NULL;
+	{
+		U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B* L_0 = (U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B*)il2cpp_codegen_object_new(U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		U3CVerificationFailedHandlerU3Ec__AnonStorey1__ctor_mFE5BFB792F2EA117C9CBBDA5E557F1174441DBB5(L_0, NULL);
+		V_0 = L_0;
+		U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B* L_1 = V_0;
+		int32_t L_2 = ___callbackId0;
+		NullCheck(L_1);
+		L_1->___callbackId_0 = L_2;
+		U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B* L_3 = V_0;
+		String_t* L_4 = ___error1;
+		NullCheck(L_3);
+		L_3->___error_1 = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&L_3->___error_1), (void*)L_4);
+		U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B* L_5 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		NullCheck(L_6);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_6, L_5, (intptr_t)((void*)U3CVerificationFailedHandlerU3Ec__AnonStorey1_U3CU3Em__0_m920E4FD2328FFA8544A70E6FFB18CECE5BD9CAED_RuntimeMethod_var), NULL);
+		ExceptionAggregator_Wrap_m634CB376212591B294956C0EEAECF47DA7D1DA73(L_6, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProvider::CodeSentHandler(System.Int32,System.String,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider_CodeSentHandler_m0085620DFFF492AC07A692C3F1F1D5FDD9A1B10D (int32_t ___callbackId0, String_t* ___verificationId1, intptr_t ___token2, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CCodeSentHandlerU3Ec__AnonStorey2_U3CU3Em__0_mB0E3FC242CCCED9687AEEF5139C67B718458A320_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116* V_0 = NULL;
+	{
+		U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116* L_0 = (U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116*)il2cpp_codegen_object_new(U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		U3CCodeSentHandlerU3Ec__AnonStorey2__ctor_m655F2782363B9BA35F9F51A78C84414DF7A8282D(L_0, NULL);
+		V_0 = L_0;
+		U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116* L_1 = V_0;
+		intptr_t L_2 = ___token2;
+		NullCheck(L_1);
+		L_1->___token_0 = L_2;
+		U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116* L_3 = V_0;
+		int32_t L_4 = ___callbackId0;
+		NullCheck(L_3);
+		L_3->___callbackId_1 = L_4;
+		U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116* L_5 = V_0;
+		String_t* L_6 = ___verificationId1;
+		NullCheck(L_5);
+		L_5->___verificationId_2 = L_6;
+		Il2CppCodeGenWriteBarrier((void**)(&L_5->___verificationId_2), (void*)L_6);
+		U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116* L_7 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_8 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		NullCheck(L_8);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_8, L_7, (intptr_t)((void*)U3CCodeSentHandlerU3Ec__AnonStorey2_U3CU3Em__0_mB0E3FC242CCCED9687AEEF5139C67B718458A320_RuntimeMethod_var), NULL);
+		ExceptionAggregator_Wrap_m634CB376212591B294956C0EEAECF47DA7D1DA73(L_8, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProvider::TimeOutHandler(System.Int32,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider_TimeOutHandler_m23FEC91423C3DBADF29DB5BF6D13E1E936659AD7 (int32_t ___callbackId0, String_t* ___verificationId1, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CTimeOutHandlerU3Ec__AnonStorey3_U3CU3Em__0_mD1E7A68663FE18BA755228645E202F220C666AD2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0* V_0 = NULL;
+	{
+		U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0* L_0 = (U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0*)il2cpp_codegen_object_new(U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		U3CTimeOutHandlerU3Ec__AnonStorey3__ctor_m3B491C7D81F4E0A2060B43C2B1211D3FC7A002DF(L_0, NULL);
+		V_0 = L_0;
+		U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0* L_1 = V_0;
+		int32_t L_2 = ___callbackId0;
+		NullCheck(L_1);
+		L_1->___callbackId_0 = L_2;
+		U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0* L_3 = V_0;
+		String_t* L_4 = ___verificationId1;
+		NullCheck(L_3);
+		L_3->___verificationId_1 = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&L_3->___verificationId_1), (void*)L_4);
+		U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0* L_5 = V_0;
+		Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07* L_6 = (Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07*)il2cpp_codegen_object_new(Action_tD00B0A84D7945E50C2DFFC28EFEE6ED44ED2AD07_il2cpp_TypeInfo_var);
+		NullCheck(L_6);
+		Action__ctor_mBDC7B0B4A3F583B64C2896F01BDED360772F67DC(L_6, L_5, (intptr_t)((void*)U3CTimeOutHandlerU3Ec__AnonStorey3_U3CU3Em__0_mD1E7A68663FE18BA755228645E202F220C666AD2_RuntimeMethod_var), NULL);
+		ExceptionAggregator_Wrap_m634CB376212591B294956C0EEAECF47DA7D1DA73(L_6, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProvider::InitializeCallbacks()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider_InitializeCallbacks_mCBF03370DF8830BAD66D92ADBBD0A2C71BE17A6D (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		bool L_0 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___callbacksInitialized_7;
+		if (L_0)
+		{
+			goto IL_0029;
+		}
+	}
+	{
+		il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___callbacksInitialized_7 = (bool)1;
+		VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* L_1 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___verificationCompletedDelegate_3;
+		VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* L_2 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___verificationFailedDelegate_4;
+		CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* L_3 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___codeSentDelegate_5;
+		TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* L_4 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___timeOutDelegate_6;
+		PhoneAuthProviderInternal_SetCallbacks_m82616675232E0DBBCB2E3A3EFB5A823953B0CA8F(L_1, L_2, L_3, L_4, NULL);
+	}
+
+IL_0029:
+	{
+		return;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProvider::VerifyPhoneNumber(System.String,System.UInt32,Firebase.Auth.ForceResendingToken,Firebase.Auth.PhoneAuthProvider/VerificationCompleted,Firebase.Auth.PhoneAuthProvider/VerificationFailed,Firebase.Auth.PhoneAuthProvider/CodeSent,Firebase.Auth.PhoneAuthProvider/CodeAutoRetrievalTimeOut)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider_VerifyPhoneNumber_mCE1CED783F9E64894999DE15EA0BC5294A23F94B (PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11* __this, String_t* ___phoneNumber0, uint32_t ___autoVerifyTimeOutMs1, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* ___forceResendingToken2, VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* ___verificationCompleted3, VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* ___verificationFailed4, CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* ___codeSent5, CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* ___codeAutoRetrievalTimeOut6, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Add_mDFDFE0E001065CA7063719DB397A5C867C187EDD_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	int32_t V_0 = 0;
+	intptr_t V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	RuntimeObject* V_2 = NULL;
+	{
+		VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* L_0 = ___verificationCompleted3;
+		VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* L_1 = ___verificationFailed4;
+		CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* L_2 = ___codeSent5;
+		CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* L_3 = ___codeAutoRetrievalTimeOut6;
+		il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		int32_t L_4;
+		L_4 = PhoneAuthProvider_SaveCallbacks_mA0738FEBD4D6D566C1D702BC664F944F48FD1A66(L_0, L_1, L_2, L_3, NULL);
+		V_0 = L_4;
+		PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* L_5 = __this->___InternalProvider_8;
+		String_t* L_6 = ___phoneNumber0;
+		uint32_t L_7 = ___autoVerifyTimeOutMs1;
+		ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* L_8 = ___forceResendingToken2;
+		int32_t L_9 = V_0;
+		NullCheck(L_5);
+		intptr_t L_10;
+		L_10 = PhoneAuthProviderInternal_VerifyPhoneNumberInternal_m871309AB0A164294CBA047C7BDEDEFF8EA251139(L_5, L_6, L_7, L_8, L_9, NULL);
+		V_1 = L_10;
+		Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* L_11 = __this->___cppListeners_2;
+		V_2 = L_11;
+		RuntimeObject* L_12 = V_2;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_12, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_003d:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_13 = V_2;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_13, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* L_14 = __this->___cppListeners_2;
+			int32_t L_15 = V_0;
+			intptr_t L_16 = V_1;
+			NullCheck(L_14);
+			Dictionary_2_Add_mDFDFE0E001065CA7063719DB397A5C867C187EDD(L_14, L_15, L_16, Dictionary_2_Add_mDFDFE0E001065CA7063719DB397A5C867C187EDD_RuntimeMethod_var);
+			goto IL_0044;
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0044:
+	{
+		return;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProvider::Dispose()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider_Dispose_m8030AED5361B726920AF63071E30281AF156AED4 (PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Clear_m392FA02193C96CD50987578CD37BFADE5E7ED2DD_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_get_Values_mFC2D734F52A61003414411FC1DF844187214621C_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_Dispose_mAA8FA6A0FC9A7051595D4D0AE67B29062C060248_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_MoveNext_m3BAB7A1738C4096F06FB463B0E360D0532E65ADF_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Enumerator_get_Current_m1A0DB9A93FE0F6F7D12AED89A8A59DC1789BF42F_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ValueCollection_GetEnumerator_mF312F3965423FA5D86BCF7CE559E78AB64850807_RuntimeMethod_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	intptr_t V_1;
+	memset((&V_1), 0, sizeof(V_1));
+	Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1 V_2;
+	memset((&V_2), 0, sizeof(V_2));
+	{
+		Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* L_0 = __this->___cppListeners_2;
+		V_0 = L_0;
+		RuntimeObject* L_1 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0077:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_2 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* L_3 = __this->___cppListeners_2;
+				NullCheck(L_3);
+				ValueCollection_t9BB8A0119B0BBA328FF0FB53EC1025EA2C0FE349* L_4;
+				L_4 = Dictionary_2_get_Values_mFC2D734F52A61003414411FC1DF844187214621C(L_3, Dictionary_2_get_Values_mFC2D734F52A61003414411FC1DF844187214621C_RuntimeMethod_var);
+				NullCheck(L_4);
+				Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1 L_5;
+				L_5 = ValueCollection_GetEnumerator_mF312F3965423FA5D86BCF7CE559E78AB64850807(L_4, ValueCollection_GetEnumerator_mF312F3965423FA5D86BCF7CE559E78AB64850807_RuntimeMethod_var);
+				V_2 = L_5;
+			}
+			{
+				auto __finallyBlock = il2cpp::utils::Finally([&]
+				{
+
+FINALLY_0048_1:
+					{// begin finally (depth: 2)
+						Enumerator_Dispose_mAA8FA6A0FC9A7051595D4D0AE67B29062C060248((&V_2), Enumerator_Dispose_mAA8FA6A0FC9A7051595D4D0AE67B29062C060248_RuntimeMethod_var);
+						return;
+					}// end finally (depth: 2)
+				});
+				try
+				{// begin try (depth: 2)
+					{
+						goto IL_0037_2;
+					}
+
+IL_0023_2:
+					{
+						intptr_t L_6;
+						L_6 = Enumerator_get_Current_m1A0DB9A93FE0F6F7D12AED89A8A59DC1789BF42F_inline((&V_2), Enumerator_get_Current_m1A0DB9A93FE0F6F7D12AED89A8A59DC1789BF42F_RuntimeMethod_var);
+						V_1 = L_6;
+						PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* L_7 = __this->___InternalProvider_8;
+						intptr_t L_8 = V_1;
+						NullCheck(L_7);
+						PhoneAuthProviderInternal_DestroyListenerImplInternal_m66FF943897F01668957B7379EDAA9C80C7E1C462(L_7, L_8, NULL);
+					}
+
+IL_0037_2:
+					{
+						bool L_9;
+						L_9 = Enumerator_MoveNext_m3BAB7A1738C4096F06FB463B0E360D0532E65ADF((&V_2), Enumerator_MoveNext_m3BAB7A1738C4096F06FB463B0E360D0532E65ADF_RuntimeMethod_var);
+						if (L_9)
+						{
+							goto IL_0023_2;
+						}
+					}
+					{
+						goto IL_0056_1;
+					}
+				}// end try (depth: 2)
+				catch(Il2CppExceptionWrapper& e)
+				{
+					__finallyBlock.StoreException(e.ex);
+				}
+			}
+
+IL_0056_1:
+			{
+				Dictionary_2_t1162512424A1243A90AED7D6453F2F3658C97574* L_10 = __this->___cppListeners_2;
+				NullCheck(L_10);
+				Dictionary_2_Clear_m392FA02193C96CD50987578CD37BFADE5E7ED2DD(L_10, Dictionary_2_Clear_m392FA02193C96CD50987578CD37BFADE5E7ED2DD_RuntimeMethod_var);
+				PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* L_11 = __this->___InternalProvider_8;
+				NullCheck(L_11);
+				VirtualActionInvoker0::Invoke(5 /* System.Void Firebase.Auth.PhoneAuthProviderInternal::Dispose() */, L_11);
+				il2cpp_codegen_runtime_class_init_inline(GC_t920F9CF6EBB7C787E5010A4352E1B587F356DC58_il2cpp_TypeInfo_var);
+				GC_SuppressFinalize_m71815DBD5A0CD2EA1BE43317B08B7A14949EDC65(__this, NULL);
+				goto IL_007e;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_007e:
+	{
+		return;
+	}
+}
+// Firebase.Auth.PhoneAuthProvider Firebase.Auth.PhoneAuthProvider::GetInstance(Firebase.Auth.FirebaseAuth)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11* PhoneAuthProvider_GetInstance_mF480D2BD4750ECF56041ACA9D9308F16539B72F0 (FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* ___auth0, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_Add_mB5D533005E577A7C246F0F727C44F07C7374CF27_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_mBC922ED9464F76A4865E69F2424AFE1902138E39_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11* V_1 = NULL;
+	PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11* V_2 = NULL;
+	{
+		il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3* L_0 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___CachedProviders_9;
+		V_0 = L_0;
+		RuntimeObject* L_1 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_003a:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_2 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				V_1 = (PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11*)NULL;
+				il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+				Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3* L_3 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___CachedProviders_9;
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_4 = ___auth0;
+				NullCheck(L_3);
+				bool L_5;
+				L_5 = Dictionary_2_TryGetValue_mBC922ED9464F76A4865E69F2424AFE1902138E39(L_3, L_4, (&V_1), Dictionary_2_TryGetValue_mBC922ED9464F76A4865E69F2424AFE1902138E39_RuntimeMethod_var);
+				if (L_5)
+				{
+					goto IL_0033_1;
+				}
+			}
+			{
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_6 = ___auth0;
+				PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11* L_7 = (PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11*)il2cpp_codegen_object_new(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+				NullCheck(L_7);
+				PhoneAuthProvider__ctor_m909AA476B1361B9824979119CC373646A51878E2(L_7, L_6, NULL);
+				V_1 = L_7;
+				il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+				Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3* L_8 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___CachedProviders_9;
+				FirebaseAuth_tD2FC1EC1E5B6EF920276AFABA103B8B7E2AE2DAF* L_9 = ___auth0;
+				PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11* L_10 = V_1;
+				NullCheck(L_8);
+				Dictionary_2_Add_mB5D533005E577A7C246F0F727C44F07C7374CF27(L_8, L_9, L_10, Dictionary_2_Add_mB5D533005E577A7C246F0F727C44F07C7374CF27_RuntimeMethod_var);
+			}
+
+IL_0033_1:
+			{
+				PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11* L_11 = V_1;
+				V_2 = L_11;
+				goto IL_0041;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0041:
+	{
+		PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11* L_12 = V_2;
+		return L_12;
+	}
+}
+// Firebase.Auth.Credential Firebase.Auth.PhoneAuthProvider::GetCredential(System.String,System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* PhoneAuthProvider_GetCredential_m80ADA70385E57DF714719B2165E45B18F459E496 (PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11* __this, String_t* ___verificationId0, String_t* ___verificationCode1, const RuntimeMethod* method) 
+{
+	{
+		PhoneAuthProviderInternal_t155CCF6D78109E164BA5FFE25EC3415BCB6558BD* L_0 = __this->___InternalProvider_8;
+		String_t* L_1 = ___verificationId0;
+		String_t* L_2 = ___verificationCode1;
+		NullCheck(L_0);
+		Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* L_3;
+		L_3 = PhoneAuthProviderInternal_GetCredential_m5A9B9FD4A37E7CAAF9682155B26F289D6909AA06(L_0, L_1, L_2, NULL);
+		return L_3;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProvider::.cctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthProvider__cctor_m78ABE1905DCE88DCB5E2DA4EEACE2470E72379F4 (const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_m604C1E3A2EA5D7FA04C07FE4EA978556F4A8D9E2_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2__ctor_mDFE9D4590AFCD2C8E3D2D8AA4D98ECB3491E3228_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_CodeSentHandler_m0085620DFFF492AC07A692C3F1F1D5FDD9A1B10D_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_TimeOutHandler_m23FEC91423C3DBADF29DB5BF6D13E1E936659AD7_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_VerificationCompletedHandler_m1908E067FBA7D0523B22DF76F34160260C9853A8_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_VerificationFailedHandler_m5C2381D34CDDDEC8B8ABEB91816F694C69389C89_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	{
+		((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___uidGenerator_0 = 0;
+		Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* L_0 = (Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB*)il2cpp_codegen_object_new(Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB_il2cpp_TypeInfo_var);
+		NullCheck(L_0);
+		Dictionary_2__ctor_mDFE9D4590AFCD2C8E3D2D8AA4D98ECB3491E3228(L_0, Dictionary_2__ctor_mDFE9D4590AFCD2C8E3D2D8AA4D98ECB3491E3228_RuntimeMethod_var);
+		((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___authCallbacks_1 = L_0;
+		Il2CppCodeGenWriteBarrier((void**)(&((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___authCallbacks_1), (void*)L_0);
+		VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4* L_1 = (VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4*)il2cpp_codegen_object_new(VerificationCompletedDelegate_tF55B9109A15CAB9EF2CAECDEDA082D6FA15C10C4_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		VerificationCompletedDelegate__ctor_m155F0AA045C5E79AB3C4C0DE5649A0DDCF9F3AD5(L_1, NULL, (intptr_t)((void*)PhoneAuthProvider_VerificationCompletedHandler_m1908E067FBA7D0523B22DF76F34160260C9853A8_RuntimeMethod_var), NULL);
+		((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___verificationCompletedDelegate_3 = L_1;
+		Il2CppCodeGenWriteBarrier((void**)(&((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___verificationCompletedDelegate_3), (void*)L_1);
+		VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5* L_2 = (VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5*)il2cpp_codegen_object_new(VerificationFailedDelegate_t0774384FF44CDE5C89A4A85ED4C2CD6045F5CFD5_il2cpp_TypeInfo_var);
+		NullCheck(L_2);
+		VerificationFailedDelegate__ctor_m72AFD93FB57C8910CE5DDE233B750613BE90A911(L_2, NULL, (intptr_t)((void*)PhoneAuthProvider_VerificationFailedHandler_m5C2381D34CDDDEC8B8ABEB91816F694C69389C89_RuntimeMethod_var), NULL);
+		((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___verificationFailedDelegate_4 = L_2;
+		Il2CppCodeGenWriteBarrier((void**)(&((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___verificationFailedDelegate_4), (void*)L_2);
+		CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735* L_3 = (CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735*)il2cpp_codegen_object_new(CodeSentDelegate_t5FE776456B1600539EA3FCADF4F155821F843735_il2cpp_TypeInfo_var);
+		NullCheck(L_3);
+		CodeSentDelegate__ctor_m39C6527D428C8A8703A37D961A0B72E98AFB7C8C(L_3, NULL, (intptr_t)((void*)PhoneAuthProvider_CodeSentHandler_m0085620DFFF492AC07A692C3F1F1D5FDD9A1B10D_RuntimeMethod_var), NULL);
+		((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___codeSentDelegate_5 = L_3;
+		Il2CppCodeGenWriteBarrier((void**)(&((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___codeSentDelegate_5), (void*)L_3);
+		TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427* L_4 = (TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427*)il2cpp_codegen_object_new(TimeOutDelegate_t96FEFFA515EA85CB7B5C41E3413B7B8C168E2427_il2cpp_TypeInfo_var);
+		NullCheck(L_4);
+		TimeOutDelegate__ctor_mC2EE55BD942A5E96A63CF5CD366C9A1F27283B37(L_4, NULL, (intptr_t)((void*)PhoneAuthProvider_TimeOutHandler_m23FEC91423C3DBADF29DB5BF6D13E1E936659AD7_RuntimeMethod_var), NULL);
+		((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___timeOutDelegate_6 = L_4;
+		Il2CppCodeGenWriteBarrier((void**)(&((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___timeOutDelegate_6), (void*)L_4);
+		((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___callbacksInitialized_7 = (bool)0;
+		Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3* L_5 = (Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3*)il2cpp_codegen_object_new(Dictionary_2_t73A0A3401AA650C9358869829F00BC843404F6E3_il2cpp_TypeInfo_var);
+		NullCheck(L_5);
+		Dictionary_2__ctor_m604C1E3A2EA5D7FA04C07FE4EA978556F4A8D9E2(L_5, Dictionary_2__ctor_m604C1E3A2EA5D7FA04C07FE4EA978556F4A8D9E2_RuntimeMethod_var);
+		((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___CachedProviders_9 = L_5;
+		Il2CppCodeGenWriteBarrier((void**)(&((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___CachedProviders_9), (void*)L_5);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323_Multicast(VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* __this, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* ___credential0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* currentDelegate = reinterpret_cast<VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___credential0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323_OpenInst(VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* __this, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* ___credential0, const RuntimeMethod* method)
+{
+	NullCheck(___credential0);
+	typedef void (*FunctionPointerType) (Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___credential0, method);
+}
+void VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323_OpenStatic(VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* __this, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* ___credential0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___credential0, method);
+}
+void VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323_OpenStaticInvoker(VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* __this, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* ___credential0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* >::Invoke(__this->___method_ptr_0, method, NULL, ___credential0);
+}
+void VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323_ClosedStaticInvoker(VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* __this, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* ___credential0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___credential0);
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/VerificationCompleted::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VerificationCompleted__ctor_mF686D78E1EC31045C62231FB6E0015E25D3BCD8F (VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323_Multicast;
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/VerificationCompleted::Invoke(Firebase.Auth.Credential)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323 (VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* __this, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* ___credential0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___credential0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721_Multicast(VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* __this, String_t* ___error0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* currentDelegate = reinterpret_cast<VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___error0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721_OpenInst(VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* __this, String_t* ___error0, const RuntimeMethod* method)
+{
+	NullCheck(___error0);
+	typedef void (*FunctionPointerType) (String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___error0, method);
+}
+void VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721_OpenStatic(VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* __this, String_t* ___error0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___error0, method);
+}
+void VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721_OpenStaticInvoker(VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* __this, String_t* ___error0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< String_t* >::Invoke(__this->___method_ptr_0, method, NULL, ___error0);
+}
+void VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721_ClosedStaticInvoker(VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* __this, String_t* ___error0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, String_t* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___error0);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8 (VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* __this, String_t* ___error0, const RuntimeMethod* method)
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc)(char*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Marshaling of parameter '___error0' to native representation
+	char* ____error0_marshaled = NULL;
+	____error0_marshaled = il2cpp_codegen_marshal_string(___error0);
+
+	// Native function invocation
+	il2cppPInvokeFunc(____error0_marshaled);
+
+	// Marshaling cleanup of parameter '___error0' native representation
+	il2cpp_codegen_marshal_free(____error0_marshaled);
+	____error0_marshaled = NULL;
+
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/VerificationFailed::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VerificationFailed__ctor_mADE6F9B13B9C5038816F9F134772EE967133D03F (VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721_Multicast;
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/VerificationFailed::Invoke(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721 (VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* __this, String_t* ___error0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___error0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658_Multicast(CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* __this, String_t* ___verificationId0, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* ___forceResendingToken1, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* currentDelegate = reinterpret_cast<CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___verificationId0, ___forceResendingToken1, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658_OpenInst(CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* __this, String_t* ___verificationId0, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* ___forceResendingToken1, const RuntimeMethod* method)
+{
+	NullCheck(___verificationId0);
+	typedef void (*FunctionPointerType) (String_t*, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___verificationId0, ___forceResendingToken1, method);
+}
+void CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658_OpenStatic(CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* __this, String_t* ___verificationId0, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* ___forceResendingToken1, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (String_t*, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___verificationId0, ___forceResendingToken1, method);
+}
+void CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658_OpenStaticInvoker(CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* __this, String_t* ___verificationId0, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* ___forceResendingToken1, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< String_t*, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* >::Invoke(__this->___method_ptr_0, method, NULL, ___verificationId0, ___forceResendingToken1);
+}
+void CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658_ClosedStaticInvoker(CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* __this, String_t* ___verificationId0, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* ___forceResendingToken1, const RuntimeMethod* method)
+{
+	InvokerActionInvoker3< RuntimeObject*, String_t*, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___verificationId0, ___forceResendingToken1);
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/CodeSent::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeSent__ctor_m608063BD558B107334084BAA23822246BAE693DB (CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 2;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 1;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658_Multicast;
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/CodeSent::Invoke(System.String,Firebase.Auth.ForceResendingToken)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658 (CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* __this, String_t* ___verificationId0, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* ___forceResendingToken1, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___verificationId0, ___forceResendingToken1, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+void CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09_Multicast(CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* __this, String_t* ___verificationId0, const RuntimeMethod* method)
+{
+	il2cpp_array_size_t length = __this->___delegates_13->max_length;
+	Delegate_t** delegatesToInvoke = reinterpret_cast<Delegate_t**>(__this->___delegates_13->GetAddressAtUnchecked(0));
+	for (il2cpp_array_size_t i = 0; i < length; i++)
+	{
+		CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* currentDelegate = reinterpret_cast<CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E*>(delegatesToInvoke[i]);
+		typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
+		((FunctionPointerType)currentDelegate->___invoke_impl_1)((Il2CppObject*)currentDelegate->___method_code_6, ___verificationId0, reinterpret_cast<RuntimeMethod*>(currentDelegate->___method_3));
+	}
+}
+void CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09_OpenInst(CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* __this, String_t* ___verificationId0, const RuntimeMethod* method)
+{
+	NullCheck(___verificationId0);
+	typedef void (*FunctionPointerType) (String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___verificationId0, method);
+}
+void CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09_OpenStatic(CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* __this, String_t* ___verificationId0, const RuntimeMethod* method)
+{
+	typedef void (*FunctionPointerType) (String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___method_ptr_0)(___verificationId0, method);
+}
+void CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09_OpenStaticInvoker(CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* __this, String_t* ___verificationId0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker1< String_t* >::Invoke(__this->___method_ptr_0, method, NULL, ___verificationId0);
+}
+void CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09_ClosedStaticInvoker(CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* __this, String_t* ___verificationId0, const RuntimeMethod* method)
+{
+	InvokerActionInvoker2< RuntimeObject*, String_t* >::Invoke(__this->___method_ptr_0, method, NULL, __this->___m_target_2, ___verificationId0);
+}
+IL2CPP_EXTERN_C  void DelegatePInvokeWrapper_CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E (CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* __this, String_t* ___verificationId0, const RuntimeMethod* method)
+{
+	typedef void (DEFAULT_CALL *PInvokeFunc)(char*);
+	PInvokeFunc il2cppPInvokeFunc = reinterpret_cast<PInvokeFunc>(il2cpp_codegen_get_reverse_pinvoke_function_ptr(__this));
+	// Marshaling of parameter '___verificationId0' to native representation
+	char* ____verificationId0_marshaled = NULL;
+	____verificationId0_marshaled = il2cpp_codegen_marshal_string(___verificationId0);
+
+	// Native function invocation
+	il2cppPInvokeFunc(____verificationId0_marshaled);
+
+	// Marshaling cleanup of parameter '___verificationId0' native representation
+	il2cpp_codegen_marshal_free(____verificationId0_marshaled);
+	____verificationId0_marshaled = NULL;
+
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/CodeAutoRetrievalTimeOut::.ctor(System.Object,System.IntPtr)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeAutoRetrievalTimeOut__ctor_m3233797E15B1E7B16318F7857B32E728893ED6E4 (CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* __this, RuntimeObject* ___object0, intptr_t ___method1, const RuntimeMethod* method) 
+{
+	__this->___method_ptr_0 = il2cpp_codegen_get_virtual_call_method_pointer((RuntimeMethod*)___method1);
+	__this->___method_3 = ___method1;
+	__this->___m_target_2 = ___object0;
+	Il2CppCodeGenWriteBarrier((void**)(&__this->___m_target_2), (void*)___object0);
+	int parameterCount = il2cpp_codegen_method_parameter_count((RuntimeMethod*)___method1);
+	__this->___method_code_6 = (intptr_t)__this;
+	if (MethodIsStatic((RuntimeMethod*)___method1))
+	{
+		bool isOpen = parameterCount == 1;
+		if (il2cpp_codegen_call_method_via_invoker((RuntimeMethod*)___method1))
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09_OpenStaticInvoker;
+			else
+				__this->___invoke_impl_1 = (intptr_t)&CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09_ClosedStaticInvoker;
+		else
+			if (isOpen)
+				__this->___invoke_impl_1 = (intptr_t)&CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09_OpenStatic;
+			else
+				{
+					__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+					__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+				}
+	}
+	else
+	{
+		bool isOpen = parameterCount == 0;
+		if (isOpen)
+		{
+			__this->___invoke_impl_1 = (intptr_t)&CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09_OpenInst;
+		}
+		else
+		{
+			if (___object0 == NULL)
+				il2cpp_codegen_raise_exception(il2cpp_codegen_get_argument_exception(NULL, "Delegate to an instance method cannot have null 'this'."), NULL);
+			__this->___invoke_impl_1 = (intptr_t)__this->___method_ptr_0;
+			__this->___method_code_6 = (intptr_t)__this->___m_target_2;
+		}
+	}
+	__this->___extra_arg_5 = (intptr_t)&CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09_Multicast;
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/CodeAutoRetrievalTimeOut::Invoke(System.String)
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09 (CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* __this, String_t* ___verificationId0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___verificationId0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.PhoneAuthProvider/PhoneAuthDelegates::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void PhoneAuthDelegates__ctor_m9E605B58247D0BE125651079AB0684975FBD2624 (PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.PhoneAuthProvider/<VerificationCompletedHandler>c__AnonStorey0::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CVerificationCompletedHandlerU3Ec__AnonStorey0__ctor_m60ACAFE476A590F75EA8C7744A505F35D69DCDF6 (U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/<VerificationCompletedHandler>c__AnonStorey0::<>m__0()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CVerificationCompletedHandlerU3Ec__AnonStorey0_U3CU3Em__0_m3F8814B4BE72535A4274F10A34A062AE5CDFB478 (U3CVerificationCompletedHandlerU3Ec__AnonStorey0_t7775DCFB58D8DCA8A21002E8FDCF32EBE3C64601* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* V_2 = NULL;
+	{
+		intptr_t L_0 = __this->___credential_0;
+		Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* L_1 = (Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1*)il2cpp_codegen_object_new(Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		Credential__ctor_m4A17C65E57E8B4CAA8F25248AA8E645B71F32B02(L_1, L_0, (bool)1, NULL);
+		V_0 = L_1;
+		il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* L_2 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___authCallbacks_1;
+		V_1 = L_2;
+		RuntimeObject* L_3 = V_1;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_3, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0057:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_4 = V_1;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_4, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+				Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* L_5 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___authCallbacks_1;
+				int32_t L_6 = __this->___callbackId_1;
+				NullCheck(L_5);
+				bool L_7;
+				L_7 = Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1(L_5, L_6, (&V_2), Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1_RuntimeMethod_var);
+				if (!L_7)
+				{
+					goto IL_004c_1;
+				}
+			}
+			{
+				PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_8 = V_2;
+				NullCheck(L_8);
+				VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* L_9 = L_8->___verificationCompleted_0;
+				if (!L_9)
+				{
+					goto IL_004c_1;
+				}
+			}
+			{
+				PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_10 = V_2;
+				NullCheck(L_10);
+				VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* L_11 = L_10->___verificationCompleted_0;
+				Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* L_12 = V_0;
+				NullCheck(L_11);
+				VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323_inline(L_11, L_12, NULL);
+				goto IL_0052_1;
+			}
+
+IL_004c_1:
+			{
+				Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* L_13 = V_0;
+				NullCheck(L_13);
+				Credential_Dispose_m442C8D4C0921BAB54013A17D1BBC9D4A340398BC(L_13, NULL);
+			}
+
+IL_0052_1:
+			{
+				goto IL_005e;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_005e:
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.PhoneAuthProvider/<VerificationFailedHandler>c__AnonStorey1::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CVerificationFailedHandlerU3Ec__AnonStorey1__ctor_mFE5BFB792F2EA117C9CBBDA5E557F1174441DBB5 (U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/<VerificationFailedHandler>c__AnonStorey1::<>m__0()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CVerificationFailedHandlerU3Ec__AnonStorey1_U3CU3Em__0_m920E4FD2328FFA8544A70E6FFB18CECE5BD9CAED (U3CVerificationFailedHandlerU3Ec__AnonStorey1_t6A1AA29A8C2BEA9B1DE86AE6C3C62B1CD208995B* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* V_1 = NULL;
+	{
+		il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* L_0 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___authCallbacks_1;
+		V_0 = L_0;
+		RuntimeObject* L_1 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0044:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_2 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+				Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* L_3 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___authCallbacks_1;
+				int32_t L_4 = __this->___callbackId_0;
+				NullCheck(L_3);
+				bool L_5;
+				L_5 = Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1(L_3, L_4, (&V_1), Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1_RuntimeMethod_var);
+				if (!L_5)
+				{
+					goto IL_003f_1;
+				}
+			}
+			{
+				PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_6 = V_1;
+				NullCheck(L_6);
+				VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* L_7 = L_6->___verificationFailed_1;
+				if (!L_7)
+				{
+					goto IL_003f_1;
+				}
+			}
+			{
+				PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_8 = V_1;
+				NullCheck(L_8);
+				VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* L_9 = L_8->___verificationFailed_1;
+				String_t* L_10 = __this->___error_1;
+				NullCheck(L_9);
+				VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721_inline(L_9, L_10, NULL);
+			}
+
+IL_003f_1:
+			{
+				goto IL_004b;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_004b:
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.PhoneAuthProvider/<CodeSentHandler>c__AnonStorey2::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCodeSentHandlerU3Ec__AnonStorey2__ctor_m655F2782363B9BA35F9F51A78C84414DF7A8282D (U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/<CodeSentHandler>c__AnonStorey2::<>m__0()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CCodeSentHandlerU3Ec__AnonStorey2_U3CU3Em__0_mB0E3FC242CCCED9687AEEF5139C67B718458A320 (U3CCodeSentHandlerU3Ec__AnonStorey2_t968201CCC2028270E24B9F543B50E556F916D116* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015_il2cpp_TypeInfo_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* V_0 = NULL;
+	RuntimeObject* V_1 = NULL;
+	PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* V_2 = NULL;
+	{
+		intptr_t L_0 = __this->___token_0;
+		ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* L_1 = (ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015*)il2cpp_codegen_object_new(ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015_il2cpp_TypeInfo_var);
+		NullCheck(L_1);
+		ForceResendingToken__ctor_m0D6DFBA2FC29D1B3BA1EE59428F5783B6FC2A813(L_1, L_0, (bool)1, NULL);
+		V_0 = L_1;
+		il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* L_2 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___authCallbacks_1;
+		V_1 = L_2;
+		RuntimeObject* L_3 = V_1;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_3, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_005d:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_4 = V_1;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_4, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+				Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* L_5 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___authCallbacks_1;
+				int32_t L_6 = __this->___callbackId_1;
+				NullCheck(L_5);
+				bool L_7;
+				L_7 = Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1(L_5, L_6, (&V_2), Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1_RuntimeMethod_var);
+				if (!L_7)
+				{
+					goto IL_0052_1;
+				}
+			}
+			{
+				PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_8 = V_2;
+				NullCheck(L_8);
+				CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* L_9 = L_8->___codeSent_2;
+				if (!L_9)
+				{
+					goto IL_0052_1;
+				}
+			}
+			{
+				PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_10 = V_2;
+				NullCheck(L_10);
+				CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* L_11 = L_10->___codeSent_2;
+				String_t* L_12 = __this->___verificationId_2;
+				ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* L_13 = V_0;
+				NullCheck(L_11);
+				CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658_inline(L_11, L_12, L_13, NULL);
+				goto IL_0058_1;
+			}
+
+IL_0052_1:
+			{
+				ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* L_14 = V_0;
+				NullCheck(L_14);
+				ForceResendingToken_Dispose_m61E9016E40F2571A3DB20741D5FDCB6AF46F51FF(L_14, NULL);
+			}
+
+IL_0058_1:
+			{
+				goto IL_0064;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_0064:
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+#ifdef __clang__
+#pragma clang diagnostic push
+#pragma clang diagnostic ignored "-Winvalid-offsetof"
+#pragma clang diagnostic ignored "-Wunused-variable"
+#endif
+// System.Void Firebase.Auth.PhoneAuthProvider/<TimeOutHandler>c__AnonStorey3::.ctor()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTimeOutHandlerU3Ec__AnonStorey3__ctor_m3B491C7D81F4E0A2060B43C2B1211D3FC7A002DF (U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0* __this, const RuntimeMethod* method) 
+{
+	{
+		Object__ctor_mE837C6B9FA8C6D5D109F4B2EC885D79919AC0EA2(__this, NULL);
+		return;
+	}
+}
+// System.Void Firebase.Auth.PhoneAuthProvider/<TimeOutHandler>c__AnonStorey3::<>m__0()
+IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void U3CTimeOutHandlerU3Ec__AnonStorey3_U3CU3Em__0_mD1E7A68663FE18BA755228645E202F220C666AD2 (U3CTimeOutHandlerU3Ec__AnonStorey3_t76544B80F0C0AE302B3739CD5E5EBCB5FD5C65A0* __this, const RuntimeMethod* method) 
+{
+	static bool s_Il2CppMethodInitialized;
+	if (!s_Il2CppMethodInitialized)
+	{
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1_RuntimeMethod_var);
+		il2cpp_codegen_initialize_runtime_metadata((uintptr_t*)&PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		s_Il2CppMethodInitialized = true;
+	}
+	RuntimeObject* V_0 = NULL;
+	PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* V_1 = NULL;
+	{
+		il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+		Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* L_0 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___authCallbacks_1;
+		V_0 = L_0;
+		RuntimeObject* L_1 = V_0;
+		Monitor_Enter_m759A82E6E56E06C313A9AF4679E304E0D58ABB93(L_1, NULL);
+	}
+	{
+		auto __finallyBlock = il2cpp::utils::Finally([&]
+		{
+
+FINALLY_0044:
+			{// begin finally (depth: 1)
+				RuntimeObject* L_2 = V_0;
+				Monitor_Exit_m05B2CF037E2214B3208198C282490A2A475653FA(L_2, NULL);
+				return;
+			}// end finally (depth: 1)
+		});
+		try
+		{// begin try (depth: 1)
+			{
+				il2cpp_codegen_runtime_class_init_inline(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var);
+				Dictionary_2_t744458D5578D45C02F5535D6CC4CD1CF8012C5BB* L_3 = ((PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_StaticFields*)il2cpp_codegen_static_fields_for(PhoneAuthProvider_t21AD7AFDB8048F880A424C0A8E4EDEBFC3C9DE11_il2cpp_TypeInfo_var))->___authCallbacks_1;
+				int32_t L_4 = __this->___callbackId_0;
+				NullCheck(L_3);
+				bool L_5;
+				L_5 = Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1(L_3, L_4, (&V_1), Dictionary_2_TryGetValue_m14B18CEC8799229014E49E9418EFF92FC6E04EE1_RuntimeMethod_var);
+				if (!L_5)
+				{
+					goto IL_003f_1;
+				}
+			}
+			{
+				PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_6 = V_1;
+				NullCheck(L_6);
+				CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* L_7 = L_6->___timeOut_3;
+				if (!L_7)
+				{
+					goto IL_003f_1;
+				}
+			}
+			{
+				PhoneAuthDelegates_tAF4435EFB837B62CBC6603F94139CC7DE665BF54* L_8 = V_1;
+				NullCheck(L_8);
+				CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* L_9 = L_8->___timeOut_3;
+				String_t* L_10 = __this->___verificationId_1;
+				NullCheck(L_9);
+				CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09_inline(L_9, L_10, NULL);
+			}
+
+IL_003f_1:
+			{
+				goto IL_004b;
+			}
+		}// end try (depth: 1)
+		catch(Il2CppExceptionWrapper& e)
+		{
+			__finallyBlock.StoreException(e.ex);
+		}
+	}
+
+IL_004b:
+	{
+		return;
+	}
+}
+#ifdef __clang__
+#pragma clang diagnostic pop
+#endif
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t HandleRef_get_Handle_m2055005E349E895499E1B3B826C89228FFAC4C17_inline (HandleRef_t4B05E32B68797F702257D4E838B85A976313F08F* __this, const RuntimeMethod* method) 
+{
+	{
+		intptr_t L_0 = __this->____handle_1;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void EventHandler_Invoke_m9D3126CBE291A3E7E7C304094E1DA846832F9B96_inline (EventHandler_tC6323FD7E6163F965259C33D72612C0E5B9BAB82* __this, RuntimeObject* ___sender0, EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377* ___e1, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, EventArgs_t37273F03EAC87217701DD431B190FBD84AD7C377*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___sender0, ___e1, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_Invoke_mD0A5243978A9C45E0F19C49CF290539F912DEECA_inline (Action_tD73236A0B99956CAA0E15FAAFA848B02E8C8541C* __this, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void VerificationCompleted_Invoke_m84FE341D797AB8288120D8A6F1DFD5009988D323_inline (VerificationCompleted_t003A4A4AAC4341245378F369D7064A0DB53AABD0* __this, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1* ___credential0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, Credential_t32FB2E0F8AAA0B6895D10531CE82C9FBD27E27D1*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___credential0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void VerificationFailed_Invoke_m1DAE2F9907EF948C1017E056440F5FEA5AE50721_inline (VerificationFailed_t56C5EF9C73FFFF3A45710A8A27F75086F1E6F4E8* __this, String_t* ___error0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___error0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CodeSent_Invoke_m38CAA315E43C1D24ED526845904E750DE51E8658_inline (CodeSent_t0D599FACEEE704B076B9DE47DA7972D0EFA851EF* __this, String_t* ___verificationId0, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015* ___forceResendingToken1, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, ForceResendingToken_tBBF1A85A1C20D0BAC3056F21BA580E6958813015*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___verificationId0, ___forceResendingToken1, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void CodeAutoRetrievalTimeOut_Invoke_m901307F0E2387A77DD91C6068FB84C43985F3E09_inline (CodeAutoRetrievalTimeOut_t94E750DB4BFF28626ABBD841B872AE088A38080E* __this, String_t* ___verificationId0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, String_t*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___verificationId0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* TaskCompletionSource_1_get_Task_mF44990297C25C7DBE1E65241C03D0120CB551552_gshared_inline (TaskCompletionSource_1_tB4EF81F69CCF7C4F0D956F9B26127C0634A24A37* __this, const RuntimeMethod* method) 
+{
+	{
+		Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2* L_0 = (Task_1_t0C4CD3A5BB93A184420D73218644C56C70FDA7E2*)__this->____task_0;
+		return L_0;
+	}
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void Action_1_Invoke_mF2422B2DD29F74CE66F791C3F68E288EC7C3DB9E_gshared_inline (Action_1_t6F9EB113EB3F16226AEF811A2744F4111C116C87* __this, RuntimeObject* ___obj0, const RuntimeMethod* method) 
+{
+	typedef void (*FunctionPointerType) (RuntimeObject*, RuntimeObject*, const RuntimeMethod*);
+	((FunctionPointerType)__this->___invoke_impl_1)((Il2CppObject*)__this->___method_code_6, ___obj0, reinterpret_cast<RuntimeMethod*>(__this->___method_3));
+}
+IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR intptr_t Enumerator_get_Current_m1A0DB9A93FE0F6F7D12AED89A8A59DC1789BF42F_gshared_inline (Enumerator_tE207334BD3A87678BF24B37367231EE348A1ECD1* __this, const RuntimeMethod* method) 
+{
+	{
+		intptr_t L_0 = (intptr_t)__this->____currentValue_3;
+		return L_0;
+	}
+}

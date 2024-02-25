@@ -199,7 +199,12 @@ public class formdataplug : MonoBehaviour, IRecyclableScrollRectDataSource
         }
         else if (question == Type1Question.place)
         {
-            KeyValuePair<string, string> data = new KeyValuePair<string, string>(question.ToString(), field.text+"|"+seccond_field);
+
+            string val = field.text;
+
+            if (seccond_field.text.Length > 1) val = val + seccond_field.text;
+
+            KeyValuePair<string, string> data = new KeyValuePair<string, string>(question.ToString(), val);
            
 
 

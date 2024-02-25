@@ -114,7 +114,7 @@ public class LoginScreenView : MonoBehaviour
                 , (string txt) =>
                 {
 
-                    MobileUtils.ShowNativeNotification("Account created", txt, "Ok");
+                 //   MobileUtils.ShowNativeNotification("Account created", txt, "Ok");
 
                     DOTween
        .Sequence().AppendCallback(() => {

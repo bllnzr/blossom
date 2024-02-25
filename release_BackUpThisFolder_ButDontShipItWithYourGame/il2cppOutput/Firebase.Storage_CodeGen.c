@@ -1,0 +1,1146 @@
+﻿#include "pch-c.h"
+#ifndef _MSC_VER
+# include <alloca.h>
+#else
+# include <malloc.h>
+#endif
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+extern const RuntimeMethod* Future_Size_SWIG_CompletionDispatcher_mBBA1AB4E9E4E99823A2FB5FFFD6C93B01C1AEEED_RuntimeMethod_var;
+extern const RuntimeMethod* Future_StorageMetadata_SWIG_CompletionDispatcher_m52F37A7D8EC471325B7C5FACC544D1215D809020_RuntimeMethod_var;
+extern const RuntimeMethod* MonitorControllerInternal_OnPaused_mBDD358D7CDA5EEF6F488E70FAE5369908F99C3F0_RuntimeMethod_var;
+extern const RuntimeMethod* MonitorControllerInternal_OnProgress_mF858396F9F72596FAD0E69C16DA596D1E09CB9AA_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingApplicationException_m042DB1D2B393D1EFACE6207BC2B910A09F04CD97_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingArgumentException_mA250FCAD3EB6430ECA11334E6326889B79804FA8_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingArgumentNullException_m7759298EE23B95B8312C155E19107FE1839072C4_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_mB6A64D32EF528045B6BDAD4BEB8E38C24803AD42_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingArithmeticException_m5D41A9EAFB9E0E1A9F8C719514F0A56E9B7ED1FF_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingDivideByZeroException_m16856599679ABE44900F0A9DC559735E32FF2F82_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingIOException_mE467413975CF2FDDD9AF637B6B8583DD260F978B_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m0641C3EA994E4B62C2B0B542840AABD0BD8450D7_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingInvalidCastException_mC652B01C423A58602ACDA2CA717E3110D81DA901_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingInvalidOperationException_m1D2DDCD27656E2796D127761AF6D430D94FFCADF_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingNullReferenceException_m24FD156B15456C76394765992384C4DF2926DF82_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingOutOfMemoryException_m0E6F400E42E90325FA3B0D5C807F94DD41E31802_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingOverflowException_m22928B659BB862A5C6421E9E120E7953CF3B3A44_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingSystemException_m08E0AD3DFEA48AC9EEDD7A4E293B311133BF34E8_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGStringHelper_CreateString_m25C98DCE6725AB3BCB43ADB1A556CFC910862A98_RuntimeMethod_var;
+
+
+
+// 0x00000001 System.Void Firebase.Storage.StorageInternalPINVOKE::.cctor()
+extern void StorageInternalPINVOKE__cctor_m0F2965AD3911C9E5D4454F81FEB1503ADF1403A7 (void);
+// 0x00000002 System.IntPtr Firebase.Storage.StorageInternalPINVOKE::Future_StorageMetadata_SWIG_OnCompletion(System.Runtime.InteropServices.HandleRef,Firebase.Storage.Future_StorageMetadata/SWIG_CompletionDelegate,System.Int32)
+extern void StorageInternalPINVOKE_Future_StorageMetadata_SWIG_OnCompletion_m6077FBE8140253E2D2E9E01C896B59BB2566DCF6 (void);
+// 0x00000003 System.Void Firebase.Storage.StorageInternalPINVOKE::Future_StorageMetadata_SWIG_FreeCompletionData(System.Runtime.InteropServices.HandleRef,System.IntPtr)
+extern void StorageInternalPINVOKE_Future_StorageMetadata_SWIG_FreeCompletionData_m8A24793E1398270DDA8FB50E5A57A3C37683D2B1 (void);
+// 0x00000004 System.IntPtr Firebase.Storage.StorageInternalPINVOKE::Future_StorageMetadata_GetResult(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_Future_StorageMetadata_GetResult_m7596E328B2B10ABFDEC5CC60C357B422E13B3FEB (void);
+// 0x00000005 System.Void Firebase.Storage.StorageInternalPINVOKE::delete_Future_StorageMetadata(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_delete_Future_StorageMetadata_m12E864B73012E8A164A939BDB024595966D29AB6 (void);
+// 0x00000006 System.IntPtr Firebase.Storage.StorageInternalPINVOKE::Future_Size_SWIG_OnCompletion(System.Runtime.InteropServices.HandleRef,Firebase.Storage.Future_Size/SWIG_CompletionDelegate,System.Int32)
+extern void StorageInternalPINVOKE_Future_Size_SWIG_OnCompletion_mCBB644B74ABC7D619E88A8AE6C83EBB3463E9361 (void);
+// 0x00000007 System.Void Firebase.Storage.StorageInternalPINVOKE::Future_Size_SWIG_FreeCompletionData(System.Runtime.InteropServices.HandleRef,System.IntPtr)
+extern void StorageInternalPINVOKE_Future_Size_SWIG_FreeCompletionData_m0DB6076C4EEE87BD18BFFDDE4ACB9C1169D5D89B (void);
+// 0x00000008 System.UInt32 Firebase.Storage.StorageInternalPINVOKE::Future_Size_GetResult(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_Future_Size_GetResult_m298FD2B46F6088FAF2C4B86F4276319B9D53C54A (void);
+// 0x00000009 System.Void Firebase.Storage.StorageInternalPINVOKE::delete_Future_Size(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_delete_Future_Size_mE62677782E01D55AD14443C8C9DDAA6FF916FCA7 (void);
+// 0x0000000A System.Void Firebase.Storage.StorageInternalPINVOKE::delete_ControllerInternal(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_delete_ControllerInternal_mD0A0ED89A8717F7113363D85A01E352A569E7D0A (void);
+// 0x0000000B System.Boolean Firebase.Storage.StorageInternalPINVOKE::ControllerInternal_Cancel(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_ControllerInternal_Cancel_mE96160430C465418F0922078B560C605E112D461 (void);
+// 0x0000000C System.Void Firebase.Storage.StorageInternalPINVOKE::delete_MetadataInternal(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_delete_MetadataInternal_m7D9DEF32DD8BB127223234C979B7DB5341B21C18 (void);
+// 0x0000000D System.String Firebase.Storage.StorageInternalPINVOKE::MetadataInternal_Md5Hash_get(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_MetadataInternal_Md5Hash_get_mDCEB49D6539F792B07B1885EB2B6CBED8F6D28B4 (void);
+// 0x0000000E System.IntPtr Firebase.Storage.StorageInternalPINVOKE::MetadataInternal_CopyCppObject(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_MetadataInternal_CopyCppObject_m60F50060493429AACD25FE5B0406D685522832FB (void);
+// 0x0000000F System.Void Firebase.Storage.StorageInternalPINVOKE::delete_StorageReferenceInternal(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_delete_StorageReferenceInternal_m7EC3E2D36E8D1DB1CE0D7D738C2DC9193A3E629E (void);
+// 0x00000010 System.IntPtr Firebase.Storage.StorageInternalPINVOKE::StorageReferenceInternal_Child__SWIG_0(System.Runtime.InteropServices.HandleRef,System.String)
+extern void StorageInternalPINVOKE_StorageReferenceInternal_Child__SWIG_0_mC216F98A0E01BEEB1EFAB2F4D99F7AE119A6B842 (void);
+// 0x00000011 System.String Firebase.Storage.StorageInternalPINVOKE::StorageReferenceInternal_Bucket_get(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_StorageReferenceInternal_Bucket_get_m5C0FB1EC9D5396A3189CCBC3FCF5147BB1AAD856 (void);
+// 0x00000012 System.String Firebase.Storage.StorageInternalPINVOKE::StorageReferenceInternal_FullPath_get(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_StorageReferenceInternal_FullPath_get_m511AA82847C6B1CF473577AB8A49000AEC0EF342 (void);
+// 0x00000013 System.Boolean Firebase.Storage.StorageInternalPINVOKE::StorageReferenceInternal_IsValid_get(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_StorageReferenceInternal_IsValid_get_m98AC6FCC439EEDCB1AAEC9DCF7D0DBC4F80865AF (void);
+// 0x00000014 System.IntPtr Firebase.Storage.StorageInternalPINVOKE::StorageReferenceInternal_GetFileUsingMonitorController(System.Runtime.InteropServices.HandleRef,System.String,System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_StorageReferenceInternal_GetFileUsingMonitorController_mDB687150E0ED4BC3A159B0804F07572E05DC4BCC (void);
+// 0x00000015 System.IntPtr Firebase.Storage.StorageInternalPINVOKE::StorageReferenceInternal_PutBytesUsingMonitorController(System.Runtime.InteropServices.HandleRef,System.IntPtr,System.UInt32,System.Runtime.InteropServices.HandleRef,System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_StorageReferenceInternal_PutBytesUsingMonitorController_mE532144C37BCED7A437E21C07E7F8316A5667DAA (void);
+// 0x00000016 System.IntPtr Firebase.Storage.StorageInternalPINVOKE::new_MonitorControllerInternal(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_new_MonitorControllerInternal_mE945D9F84F558544E19937786267C599194ADA3C (void);
+// 0x00000017 System.Void Firebase.Storage.StorageInternalPINVOKE::delete_MonitorControllerInternal(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_delete_MonitorControllerInternal_mFBEF6CC4761F170C39174AA2DB52058265501494 (void);
+// 0x00000018 System.Void Firebase.Storage.StorageInternalPINVOKE::MonitorControllerInternal_SetPausedEvent(System.Runtime.InteropServices.HandleRef,Firebase.Storage.MonitorControllerInternal/MonitorControllerEventDelegate,System.IntPtr)
+extern void StorageInternalPINVOKE_MonitorControllerInternal_SetPausedEvent_mE5A432337DD0C68A8F78A5F6DF68627A328B660A (void);
+// 0x00000019 System.Void Firebase.Storage.StorageInternalPINVOKE::MonitorControllerInternal_SetProgressEvent(System.Runtime.InteropServices.HandleRef,Firebase.Storage.MonitorControllerInternal/MonitorControllerEventDelegate,System.IntPtr)
+extern void StorageInternalPINVOKE_MonitorControllerInternal_SetProgressEvent_m5663750F99E3DFF8213B0457D1BA09A7969EA425 (void);
+// 0x0000001A System.IntPtr Firebase.Storage.StorageInternalPINVOKE::MonitorControllerInternal_Controller_get(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_MonitorControllerInternal_Controller_get_m6B2264264E80064261F74F5476E19C18973A1317 (void);
+// 0x0000001B System.Int64 Firebase.Storage.StorageInternalPINVOKE::MonitorControllerInternal_BytesTransferred_get(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_MonitorControllerInternal_BytesTransferred_get_mE68B46FA8E6F391360DF42AE6DC02E96B875BD58 (void);
+// 0x0000001C System.Int64 Firebase.Storage.StorageInternalPINVOKE::MonitorControllerInternal_TotalByteCount_get(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_MonitorControllerInternal_TotalByteCount_get_mBD622D0F778E5EE63330DBFC8DBB094C1C341F23 (void);
+// 0x0000001D System.IntPtr Firebase.Storage.StorageInternalPINVOKE::FirebaseStorageInternal_GetReferenceFromUrl__SWIG_0(System.Runtime.InteropServices.HandleRef,System.String)
+extern void StorageInternalPINVOKE_FirebaseStorageInternal_GetReferenceFromUrl__SWIG_0_mCD3C3E37608FE22FFB3A401982557B2EFF33A9DF (void);
+// 0x0000001E System.IntPtr Firebase.Storage.StorageInternalPINVOKE::FirebaseStorageInternal_GetInstanceInternal(System.Runtime.InteropServices.HandleRef,System.String,System.Int32&)
+extern void StorageInternalPINVOKE_FirebaseStorageInternal_GetInstanceInternal_m6B3FE8FC3DAEC62E87B37F4E572AAB2F70E80EE1 (void);
+// 0x0000001F System.Void Firebase.Storage.StorageInternalPINVOKE::FirebaseStorageInternal_ReleaseReferenceInternal(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_FirebaseStorageInternal_ReleaseReferenceInternal_mAD3911ECA3716197E8B078C30AEFF53D98D3A908 (void);
+// 0x00000020 System.IntPtr Firebase.Storage.StorageInternalPINVOKE::FirebaseStorageInternal_App_get(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_FirebaseStorageInternal_App_get_mC656458F11190DA28B011BCA2AF7FB76AB80494F (void);
+// 0x00000021 System.String Firebase.Storage.StorageInternalPINVOKE::FirebaseStorageInternal_Url_get(System.Runtime.InteropServices.HandleRef)
+extern void StorageInternalPINVOKE_FirebaseStorageInternal_Url_get_m940A2C770290475EE696E9AC9F8EA3EDB29E3B14 (void);
+// 0x00000022 System.IntPtr Firebase.Storage.StorageInternalPINVOKE::Future_StorageMetadata_SWIGUpcast(System.IntPtr)
+extern void StorageInternalPINVOKE_Future_StorageMetadata_SWIGUpcast_mA90C886E37C0A4F2CDBD37D5D03D608AF66D448F (void);
+// 0x00000023 System.IntPtr Firebase.Storage.StorageInternalPINVOKE::Future_Size_SWIGUpcast(System.IntPtr)
+extern void StorageInternalPINVOKE_Future_Size_SWIGUpcast_mFB529C25E033951F48413828250B8101732DC4F4 (void);
+// 0x00000024 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::.cctor()
+extern void SWIGExceptionHelper__cctor_m57882804AB19295FF09DCE01689C86994FA6EA83 (void);
+// 0x00000025 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::.ctor()
+extern void SWIGExceptionHelper__ctor_mAD73726452D2B9A7610ED82C4B6868D0C424C849 (void);
+// 0x00000026 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SWIGRegisterExceptionCallbacks_StorageInternal(Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionDelegate)
+extern void SWIGExceptionHelper_SWIGRegisterExceptionCallbacks_StorageInternal_m51BDE70D0F8120FB4A1B1248A83C0B9AA9D0E315 (void);
+// 0x00000027 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SWIGRegisterExceptionCallbacksArgument_StorageInternal(Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate,Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate,Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate)
+extern void SWIGExceptionHelper_SWIGRegisterExceptionCallbacksArgument_StorageInternal_m233EE52CA80C53E40D500B3FA9D7EFE47983E54C (void);
+// 0x00000028 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingApplicationException(System.String)
+extern void SWIGExceptionHelper_SetPendingApplicationException_m042DB1D2B393D1EFACE6207BC2B910A09F04CD97 (void);
+// 0x00000029 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingArithmeticException(System.String)
+extern void SWIGExceptionHelper_SetPendingArithmeticException_m5D41A9EAFB9E0E1A9F8C719514F0A56E9B7ED1FF (void);
+// 0x0000002A System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingDivideByZeroException(System.String)
+extern void SWIGExceptionHelper_SetPendingDivideByZeroException_m16856599679ABE44900F0A9DC559735E32FF2F82 (void);
+// 0x0000002B System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingIndexOutOfRangeException(System.String)
+extern void SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m0641C3EA994E4B62C2B0B542840AABD0BD8450D7 (void);
+// 0x0000002C System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingInvalidCastException(System.String)
+extern void SWIGExceptionHelper_SetPendingInvalidCastException_mC652B01C423A58602ACDA2CA717E3110D81DA901 (void);
+// 0x0000002D System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingInvalidOperationException(System.String)
+extern void SWIGExceptionHelper_SetPendingInvalidOperationException_m1D2DDCD27656E2796D127761AF6D430D94FFCADF (void);
+// 0x0000002E System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingIOException(System.String)
+extern void SWIGExceptionHelper_SetPendingIOException_mE467413975CF2FDDD9AF637B6B8583DD260F978B (void);
+// 0x0000002F System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingNullReferenceException(System.String)
+extern void SWIGExceptionHelper_SetPendingNullReferenceException_m24FD156B15456C76394765992384C4DF2926DF82 (void);
+// 0x00000030 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingOutOfMemoryException(System.String)
+extern void SWIGExceptionHelper_SetPendingOutOfMemoryException_m0E6F400E42E90325FA3B0D5C807F94DD41E31802 (void);
+// 0x00000031 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingOverflowException(System.String)
+extern void SWIGExceptionHelper_SetPendingOverflowException_m22928B659BB862A5C6421E9E120E7953CF3B3A44 (void);
+// 0x00000032 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingSystemException(System.String)
+extern void SWIGExceptionHelper_SetPendingSystemException_m08E0AD3DFEA48AC9EEDD7A4E293B311133BF34E8 (void);
+// 0x00000033 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingArgumentException(System.String,System.String)
+extern void SWIGExceptionHelper_SetPendingArgumentException_mA250FCAD3EB6430ECA11334E6326889B79804FA8 (void);
+// 0x00000034 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingArgumentNullException(System.String,System.String)
+extern void SWIGExceptionHelper_SetPendingArgumentNullException_m7759298EE23B95B8312C155E19107FE1839072C4 (void);
+// 0x00000035 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper::SetPendingArgumentOutOfRangeException(System.String,System.String)
+extern void SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_mB6A64D32EF528045B6BDAD4BEB8E38C24803AD42 (void);
+// 0x00000036 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionDelegate::.ctor(System.Object,System.IntPtr)
+extern void ExceptionDelegate__ctor_m86E2FD1C496126EFCE130E23D2CD3191BBA96FB7 (void);
+// 0x00000037 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionDelegate::Invoke(System.String)
+extern void ExceptionDelegate_Invoke_m7248F2A105990113CFEAB586BF0E4F868E753F27 (void);
+// 0x00000038 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate::.ctor(System.Object,System.IntPtr)
+extern void ExceptionArgumentDelegate__ctor_m69BA8206F7E1253E502E36629F0AD6E37282EE6A (void);
+// 0x00000039 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate::Invoke(System.String,System.String)
+extern void ExceptionArgumentDelegate_Invoke_m33E23E680B50CD43FEB46921260C0E9C4AA8DE56 (void);
+// 0x0000003A System.Boolean Firebase.Storage.StorageInternalPINVOKE/SWIGPendingException::get_Pending()
+extern void SWIGPendingException_get_Pending_m84BD86C625F7C1788C1290779E585E5210A84D86 (void);
+// 0x0000003B System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGPendingException::Set(System.Exception)
+extern void SWIGPendingException_Set_m0D37269D669BF596507C2577D1163DA4D008A630 (void);
+// 0x0000003C System.Exception Firebase.Storage.StorageInternalPINVOKE/SWIGPendingException::Retrieve()
+extern void SWIGPendingException_Retrieve_m3C24D272DFC476AEBAC00B409FE02DF75722EFB6 (void);
+// 0x0000003D System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGStringHelper::.cctor()
+extern void SWIGStringHelper__cctor_m635B787E13B3CD3B4EBB1B561B9E6B5C806B3B2F (void);
+// 0x0000003E System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGStringHelper::.ctor()
+extern void SWIGStringHelper__ctor_m742C1F69A35C651EA7707D33CFDCF5C602DD81E3 (void);
+// 0x0000003F System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGStringHelper::SWIGRegisterStringCallback_StorageInternal(Firebase.Storage.StorageInternalPINVOKE/SWIGStringHelper/SWIGStringDelegate)
+extern void SWIGStringHelper_SWIGRegisterStringCallback_StorageInternal_m93E039C055D42F278FC1780C4A1B11930F9F0EB4 (void);
+// 0x00000040 System.String Firebase.Storage.StorageInternalPINVOKE/SWIGStringHelper::CreateString(System.String)
+extern void SWIGStringHelper_CreateString_m25C98DCE6725AB3BCB43ADB1A556CFC910862A98 (void);
+// 0x00000041 System.Void Firebase.Storage.StorageInternalPINVOKE/SWIGStringHelper/SWIGStringDelegate::.ctor(System.Object,System.IntPtr)
+extern void SWIGStringDelegate__ctor_mC5F68D7CA10A84812D4C8AF241FC7628F3EB0AD4 (void);
+// 0x00000042 System.String Firebase.Storage.StorageInternalPINVOKE/SWIGStringHelper/SWIGStringDelegate::Invoke(System.String)
+extern void SWIGStringDelegate_Invoke_m3D7648538AED70BD4A337DCE5D52E729A9F061C7 (void);
+// 0x00000043 System.Void Firebase.Storage.FirebaseStorageInternal::.ctor(System.IntPtr,System.Boolean)
+extern void FirebaseStorageInternal__ctor_mB8F9788F57268947777E0C442C9C2BF3370CFE6E (void);
+// 0x00000044 System.Runtime.InteropServices.HandleRef Firebase.Storage.FirebaseStorageInternal::getCPtr(Firebase.Storage.FirebaseStorageInternal)
+extern void FirebaseStorageInternal_getCPtr_mD4723C5453AC418FEBE423D632EA65C1CF3AFED8 (void);
+// 0x00000045 System.Void Firebase.Storage.FirebaseStorageInternal::Finalize()
+extern void FirebaseStorageInternal_Finalize_m08E3C8A4DCBBEAD55985B914BCF993BEE7BE3237 (void);
+// 0x00000046 System.Void Firebase.Storage.FirebaseStorageInternal::Dispose()
+extern void FirebaseStorageInternal_Dispose_m8BE167067EB4C1FBF823331DE520C441E5AF0B1F (void);
+// 0x00000047 System.String Firebase.Storage.FirebaseStorageInternal::get_InstanceKey()
+extern void FirebaseStorageInternal_get_InstanceKey_m9F8ABBA175A15B51661EF6112C1BF06CAD267F4C (void);
+// 0x00000048 System.Void Firebase.Storage.FirebaseStorageInternal::SetSwigCMemOwn(System.Boolean)
+extern void FirebaseStorageInternal_SetSwigCMemOwn_mE268A0AD6F3528EC65D486EC1F0B228D84D96629 (void);
+// 0x00000049 Firebase.Storage.StorageReferenceInternal Firebase.Storage.FirebaseStorageInternal::GetReferenceFromUrl(System.String)
+extern void FirebaseStorageInternal_GetReferenceFromUrl_mD87D0E190A05F5109F7CEF39C08B2731E9C3188E (void);
+// 0x0000004A Firebase.Storage.FirebaseStorageInternal Firebase.Storage.FirebaseStorageInternal::GetInstanceInternal(Firebase.FirebaseApp,System.String,Firebase.InitResult&)
+extern void FirebaseStorageInternal_GetInstanceInternal_m1A51C89841E064C55E86D56D05FCEB3FBF1206C6 (void);
+// 0x0000004B System.Void Firebase.Storage.FirebaseStorageInternal::ReleaseReferenceInternal(Firebase.Storage.FirebaseStorageInternal)
+extern void FirebaseStorageInternal_ReleaseReferenceInternal_m8ED46F85804D22BD6C3688CCACEDB6BDC67275E2 (void);
+// 0x0000004C Firebase.FirebaseApp Firebase.Storage.FirebaseStorageInternal::get_App()
+extern void FirebaseStorageInternal_get_App_mA92F711407E7D883382645FCF479370018821AF3 (void);
+// 0x0000004D System.String Firebase.Storage.FirebaseStorageInternal::get_Url()
+extern void FirebaseStorageInternal_get_Url_mB62A11FAF14E963FF2A843A45705CEE209636744 (void);
+// 0x0000004E System.Void Firebase.Storage.MonitorControllerInternal::.ctor(System.IntPtr,System.Boolean)
+extern void MonitorControllerInternal__ctor_m07BBD7C415977EED84A543412A64085D691857CE (void);
+// 0x0000004F System.Void Firebase.Storage.MonitorControllerInternal::.ctor(Firebase.Storage.StorageReferenceInternal)
+extern void MonitorControllerInternal__ctor_m4543289BDCEF361572E9E8CF52F33BE44AFFDDC8 (void);
+// 0x00000050 System.Runtime.InteropServices.HandleRef Firebase.Storage.MonitorControllerInternal::getCPtr(Firebase.Storage.MonitorControllerInternal)
+extern void MonitorControllerInternal_getCPtr_m517055ADC6E2710F0844373D5EE8E717407923D5 (void);
+// 0x00000051 System.Void Firebase.Storage.MonitorControllerInternal::Finalize()
+extern void MonitorControllerInternal_Finalize_m126EBBB992001C1725EDF8F680EB2BFD873366CD (void);
+// 0x00000052 System.Void Firebase.Storage.MonitorControllerInternal::Dispose()
+extern void MonitorControllerInternal_Dispose_m94397A0B893C4AEED35B9894E7956F7AB5FAB066 (void);
+// 0x00000053 System.Void Firebase.Storage.MonitorControllerInternal::add_Progress(System.EventHandler`1<System.EventArgs>)
+extern void MonitorControllerInternal_add_Progress_m652BAED64B4ED1C7A2D12729FAAED59323BA0CD7 (void);
+// 0x00000054 System.Void Firebase.Storage.MonitorControllerInternal::remove_Progress(System.EventHandler`1<System.EventArgs>)
+extern void MonitorControllerInternal_remove_Progress_m73CA3822C2A6E1BB74D0453022B414D56EFA3879 (void);
+// 0x00000055 Firebase.Storage.MonitorControllerInternal Firebase.Storage.MonitorControllerInternal::Create(Firebase.Storage.StorageReferenceInternal)
+extern void MonitorControllerInternal_Create_m950938F8217171426C5E4BBFB33F7344EC42F231 (void);
+// 0x00000056 System.Void Firebase.Storage.MonitorControllerInternal::OnPaused(System.IntPtr)
+extern void MonitorControllerInternal_OnPaused_mBDD358D7CDA5EEF6F488E70FAE5369908F99C3F0 (void);
+// 0x00000057 System.Void Firebase.Storage.MonitorControllerInternal::OnProgress(System.IntPtr)
+extern void MonitorControllerInternal_OnProgress_mF858396F9F72596FAD0E69C16DA596D1E09CB9AA (void);
+// 0x00000058 Firebase.Storage.MonitorControllerInternal Firebase.Storage.MonitorControllerInternal::ProxyFromCPtr(System.IntPtr)
+extern void MonitorControllerInternal_ProxyFromCPtr_m4D2A8F65D53480E76AF30E625208FC4D20E31418 (void);
+// 0x00000059 System.Void Firebase.Storage.MonitorControllerInternal::RegisterCancellationToken(System.Threading.CancellationToken)
+extern void MonitorControllerInternal_RegisterCancellationToken_m160A85989E342B389B9D5E6DA512673CBD60BFBB (void);
+// 0x0000005A System.Void Firebase.Storage.MonitorControllerInternal::SetPausedEvent(Firebase.Storage.MonitorControllerInternal/MonitorControllerEventDelegate,System.IntPtr)
+extern void MonitorControllerInternal_SetPausedEvent_m95714591DC4A41A47FB103A4360ECBCC829FA676 (void);
+// 0x0000005B System.Void Firebase.Storage.MonitorControllerInternal::SetProgressEvent(Firebase.Storage.MonitorControllerInternal/MonitorControllerEventDelegate,System.IntPtr)
+extern void MonitorControllerInternal_SetProgressEvent_m9AA0721906693DEF20A8C987849BEF2F06A5F1AF (void);
+// 0x0000005C Firebase.Storage.ControllerInternal Firebase.Storage.MonitorControllerInternal::get_Controller()
+extern void MonitorControllerInternal_get_Controller_m0461769E0F35F535F0F05E53CF4540E0ABA8DEA1 (void);
+// 0x0000005D System.Int64 Firebase.Storage.MonitorControllerInternal::get_BytesTransferred()
+extern void MonitorControllerInternal_get_BytesTransferred_mCA96605ACE9FDEE2BD99851607BA6D31260EAC81 (void);
+// 0x0000005E System.Int64 Firebase.Storage.MonitorControllerInternal::get_TotalByteCount()
+extern void MonitorControllerInternal_get_TotalByteCount_mCFAFEAE13ACEB3CFA1485326F8056F262192932C (void);
+// 0x0000005F System.Void Firebase.Storage.MonitorControllerInternal::.cctor()
+extern void MonitorControllerInternal__cctor_m1C5178EEC74AC6355D9A47BFBB058D32F8429DF6 (void);
+// 0x00000060 System.Void Firebase.Storage.MonitorControllerInternal::<RegisterCancellationToken>m__0()
+extern void MonitorControllerInternal_U3CRegisterCancellationTokenU3Em__0_m48265341E9B71BFE1D0E6B2330EF885D752CF04E (void);
+// 0x00000061 System.Void Firebase.Storage.MonitorControllerInternal/MonitorControllerEventDelegate::.ctor(System.Object,System.IntPtr)
+extern void MonitorControllerEventDelegate__ctor_mA2669DFF545D16AA737C1E0477C557529DEED4D8 (void);
+// 0x00000062 System.Void Firebase.Storage.MonitorControllerInternal/MonitorControllerEventDelegate::Invoke(System.IntPtr)
+extern void MonitorControllerEventDelegate_Invoke_m54FB171F4F0A47F8FA2B998F2463A4B22E67E07A (void);
+// 0x00000063 System.Void Firebase.Storage.MonitorControllerInternal/<Create>c__AnonStorey0::.ctor()
+extern void U3CCreateU3Ec__AnonStorey0__ctor_m0A6D1619EB81D2EEDD8CE0D5E26016141638F66E (void);
+// 0x00000064 System.Void Firebase.Storage.MonitorControllerInternal/<Create>c__AnonStorey0::<>m__0()
+extern void U3CCreateU3Ec__AnonStorey0_U3CU3Em__0_m1B2DE375291CC1326060DBF481023D6752197642 (void);
+// 0x00000065 System.Void Firebase.Storage.MonitorControllerInternal/<Create>c__AnonStorey0::<>m__1()
+extern void U3CCreateU3Ec__AnonStorey0_U3CU3Em__1_m244F4085B785BF631B221AB775FEF01619A0E652 (void);
+// 0x00000066 System.Void Firebase.Storage.MonitorControllerInternal/<OnPaused>c__AnonStorey1::.ctor()
+extern void U3COnPausedU3Ec__AnonStorey1__ctor_mF21BA882283F37AD839CFCFD59A1B7829FBF3394 (void);
+// 0x00000067 System.Void Firebase.Storage.MonitorControllerInternal/<OnPaused>c__AnonStorey1::<>m__0()
+extern void U3COnPausedU3Ec__AnonStorey1_U3CU3Em__0_m098D5257AA37DB90B6F194568A33E9E6B4917DE4 (void);
+// 0x00000068 System.Void Firebase.Storage.MonitorControllerInternal/<OnProgress>c__AnonStorey2::.ctor()
+extern void U3COnProgressU3Ec__AnonStorey2__ctor_mFBB7A4A48A0647C9FC41D9FD565B7D5E67050834 (void);
+// 0x00000069 System.Void Firebase.Storage.MonitorControllerInternal/<OnProgress>c__AnonStorey2::<>m__0()
+extern void U3COnProgressU3Ec__AnonStorey2_U3CU3Em__0_mF5EA626D5986185BBFF0AE611B1CE6FABC37E2A4 (void);
+// 0x0000006A System.Void Firebase.Storage.StorageReferenceInternal::.ctor(System.IntPtr,System.Boolean)
+extern void StorageReferenceInternal__ctor_m7C41AA5A3F5475ECA398D40758FF6DA37718B677 (void);
+// 0x0000006B System.Runtime.InteropServices.HandleRef Firebase.Storage.StorageReferenceInternal::getCPtr(Firebase.Storage.StorageReferenceInternal)
+extern void StorageReferenceInternal_getCPtr_m6397B6DAD2D231ACFDD5F8924C030D85D0D5C020 (void);
+// 0x0000006C System.Void Firebase.Storage.StorageReferenceInternal::Finalize()
+extern void StorageReferenceInternal_Finalize_m841C4C27BBBDB8F3E51D1284F168B6E8AF4208F2 (void);
+// 0x0000006D System.Void Firebase.Storage.StorageReferenceInternal::Dispose()
+extern void StorageReferenceInternal_Dispose_m8DA06D2B1F391F8A18795B32192DB3C46829A1DA (void);
+// 0x0000006E Firebase.Storage.StorageReferenceInternal Firebase.Storage.StorageReferenceInternal::Child(System.String)
+extern void StorageReferenceInternal_Child_mB1AFC34728CA3C083BC6FBC74AF0CE9CCE2DC375 (void);
+// 0x0000006F System.String Firebase.Storage.StorageReferenceInternal::get_Bucket()
+extern void StorageReferenceInternal_get_Bucket_m7C7737DC9A4D22049E4C6338515E229935A68BF5 (void);
+// 0x00000070 System.String Firebase.Storage.StorageReferenceInternal::get_FullPath()
+extern void StorageReferenceInternal_get_FullPath_mE93027973F851741548644FA6CE90911FB02FC42 (void);
+// 0x00000071 System.Boolean Firebase.Storage.StorageReferenceInternal::get_IsValid()
+extern void StorageReferenceInternal_get_IsValid_m00ADACF700EC5777285450BBD2AC3AC8349DA171 (void);
+// 0x00000072 System.Threading.Tasks.Task`1<System.Int64> Firebase.Storage.StorageReferenceInternal::GetFileUsingMonitorControllerAsync(System.String,Firebase.Storage.MonitorControllerInternal)
+extern void StorageReferenceInternal_GetFileUsingMonitorControllerAsync_m171F78D644A5ECADAE103408C5888F333B509115 (void);
+// 0x00000073 System.Threading.Tasks.Task`1<Firebase.Storage.MetadataInternal> Firebase.Storage.StorageReferenceInternal::PutBytesUsingMonitorControllerAsync(System.IntPtr,System.UInt32,Firebase.Storage.MetadataInternal,Firebase.Storage.MonitorControllerInternal)
+extern void StorageReferenceInternal_PutBytesUsingMonitorControllerAsync_m259F2FB46F307ECF793B4C8BBAB354E6C495F9DA (void);
+// 0x00000074 System.Void Firebase.Storage.MetadataInternal::.ctor(System.IntPtr,System.Boolean)
+extern void MetadataInternal__ctor_mA4CE29186CC0F08E8D933452C5307B74519A8E15 (void);
+// 0x00000075 System.Runtime.InteropServices.HandleRef Firebase.Storage.MetadataInternal::getCPtr(Firebase.Storage.MetadataInternal)
+extern void MetadataInternal_getCPtr_m966E3620F96F8494C183653DB49B162ED2D1E34A (void);
+// 0x00000076 System.Void Firebase.Storage.MetadataInternal::Finalize()
+extern void MetadataInternal_Finalize_m9D04F5A8F4ED655C9D0171FF3C52EFE0618B29C4 (void);
+// 0x00000077 System.Void Firebase.Storage.MetadataInternal::Dispose()
+extern void MetadataInternal_Dispose_m4644316E686BF6909C406DCF075D6A76D73F0D55 (void);
+// 0x00000078 Firebase.Storage.MetadataInternal Firebase.Storage.MetadataInternal::Copy()
+extern void MetadataInternal_Copy_mD45DCFF2D5F2B28E08E3E81B7B44DFACF566AFF8 (void);
+// 0x00000079 System.String Firebase.Storage.MetadataInternal::get_Md5Hash()
+extern void MetadataInternal_get_Md5Hash_m0EAE8B7652C3E353ED4665A70D2184CCE9A42531 (void);
+// 0x0000007A Firebase.Storage.MetadataInternal Firebase.Storage.MetadataInternal::CopyCppObject()
+extern void MetadataInternal_CopyCppObject_m13B09EC8E1EDB885ABB8ECA9E2D360961BEF2984 (void);
+// 0x0000007B System.Void Firebase.Storage.ControllerInternal::.ctor(System.IntPtr,System.Boolean)
+extern void ControllerInternal__ctor_mE65334E90F476180D4F4C3C82FFC22B5B936A0FD (void);
+// 0x0000007C System.Void Firebase.Storage.ControllerInternal::Finalize()
+extern void ControllerInternal_Finalize_m458EB6FDFE767509179F302E7D0F20DE39611944 (void);
+// 0x0000007D System.Void Firebase.Storage.ControllerInternal::Dispose()
+extern void ControllerInternal_Dispose_m4424E8ED119B6AFA570C3E1CB311FA8B14967A02 (void);
+// 0x0000007E System.Boolean Firebase.Storage.ControllerInternal::Cancel()
+extern void ControllerInternal_Cancel_m6FC1F4C8477F4630E0A6856A0BDC3549E370C2FB (void);
+// 0x0000007F System.Void Firebase.Storage.Future_Size::.ctor(System.IntPtr,System.Boolean)
+extern void Future_Size__ctor_mC88487D3A18B2F348C6FE10DFA643787B1FABB43 (void);
+// 0x00000080 System.Void Firebase.Storage.Future_Size::Finalize()
+extern void Future_Size_Finalize_m0CBBF313D5A9795C2697B38A3567D827A9DC71AD (void);
+// 0x00000081 System.Void Firebase.Storage.Future_Size::Dispose()
+extern void Future_Size_Dispose_m390ADA94B08B2B6D6F3312BE61A35C2A98A7B65D (void);
+// 0x00000082 System.Threading.Tasks.Task`1<System.Int64> Firebase.Storage.Future_Size::GetTask(Firebase.Storage.Future_Size)
+extern void Future_Size_GetTask_m1C791835D954253CE27C414E78A6CCF397B09626 (void);
+// 0x00000083 System.Void Firebase.Storage.Future_Size::ThrowIfDisposed()
+extern void Future_Size_ThrowIfDisposed_m74BE534A3DB93C0CD45347095EADC3AE2601FD73 (void);
+// 0x00000084 System.Void Firebase.Storage.Future_Size::SetOnCompletionCallback(Firebase.Storage.Future_Size/Action)
+extern void Future_Size_SetOnCompletionCallback_mE66310D88D04989FBFC946CBC45FAA9180799C97 (void);
+// 0x00000085 System.Void Firebase.Storage.Future_Size::SetCompletionData(System.IntPtr)
+extern void Future_Size_SetCompletionData_mED2E9280FDE183D90717CD42B976732A3A93DE98 (void);
+// 0x00000086 System.Void Firebase.Storage.Future_Size::SWIG_CompletionDispatcher(System.Int32)
+extern void Future_Size_SWIG_CompletionDispatcher_mBBA1AB4E9E4E99823A2FB5FFFD6C93B01C1AEEED (void);
+// 0x00000087 System.IntPtr Firebase.Storage.Future_Size::SWIG_OnCompletion(Firebase.Storage.Future_Size/SWIG_CompletionDelegate,System.Int32)
+extern void Future_Size_SWIG_OnCompletion_m07AD6DB26B83C9FD06A107B86167169F73442ED9 (void);
+// 0x00000088 System.Void Firebase.Storage.Future_Size::SWIG_FreeCompletionData(System.IntPtr)
+extern void Future_Size_SWIG_FreeCompletionData_mB925AA756A57CC9612DBDFAE65036992BDB73510 (void);
+// 0x00000089 System.UInt32 Firebase.Storage.Future_Size::GetResult()
+extern void Future_Size_GetResult_m45289E372F72F851D07AF1CC5809313734CE6B5F (void);
+// 0x0000008A System.Void Firebase.Storage.Future_Size::.cctor()
+extern void Future_Size__cctor_mF8B0DE512B2B92A3F78A5799A02E68574614C74B (void);
+// 0x0000008B System.Void Firebase.Storage.Future_Size/Action::.ctor(System.Object,System.IntPtr)
+extern void Action__ctor_m13E9BF90E758B3C5BB100DFE94358BEE4DC451E6 (void);
+// 0x0000008C System.Void Firebase.Storage.Future_Size/Action::Invoke()
+extern void Action_Invoke_mBD387DA91FCF742B6C69FC8F9E351D6144A43DC9 (void);
+// 0x0000008D System.Void Firebase.Storage.Future_Size/SWIG_CompletionDelegate::.ctor(System.Object,System.IntPtr)
+extern void SWIG_CompletionDelegate__ctor_mC87BF6A6E5F44D998B47C942004E63A476B090CC (void);
+// 0x0000008E System.Void Firebase.Storage.Future_Size/SWIG_CompletionDelegate::Invoke(System.Int32)
+extern void SWIG_CompletionDelegate_Invoke_mCD4E84711C0308C8F8AE4507BFE6F7C59E352A7D (void);
+// 0x0000008F System.Void Firebase.Storage.Future_Size/<GetTask>c__AnonStorey0::.ctor()
+extern void U3CGetTaskU3Ec__AnonStorey0__ctor_m9A6C3747B11B143A2CF522A7CA24B9EFFFF490B8 (void);
+// 0x00000090 System.Void Firebase.Storage.Future_Size/<GetTask>c__AnonStorey0::<>m__0()
+extern void U3CGetTaskU3Ec__AnonStorey0_U3CU3Em__0_mF2A85FD29E6100C9BF6B99D55F8875748B536ACE (void);
+// 0x00000091 System.Void Firebase.Storage.Future_StorageMetadata::.ctor(System.IntPtr,System.Boolean)
+extern void Future_StorageMetadata__ctor_mFCFB5D011D997F93873D1B1BD53E6457689E18B9 (void);
+// 0x00000092 System.Void Firebase.Storage.Future_StorageMetadata::Finalize()
+extern void Future_StorageMetadata_Finalize_mBC426D0E9738AC2AC51951282FDD49FFC3F866B5 (void);
+// 0x00000093 System.Void Firebase.Storage.Future_StorageMetadata::Dispose()
+extern void Future_StorageMetadata_Dispose_m0C5E3643AC968209AF3C0FD1F03C0DA9DC109893 (void);
+// 0x00000094 System.Threading.Tasks.Task`1<Firebase.Storage.MetadataInternal> Firebase.Storage.Future_StorageMetadata::GetTask(Firebase.Storage.Future_StorageMetadata)
+extern void Future_StorageMetadata_GetTask_m9497E6880372D403C23E259A815653E2B3C7A1EE (void);
+// 0x00000095 System.Void Firebase.Storage.Future_StorageMetadata::ThrowIfDisposed()
+extern void Future_StorageMetadata_ThrowIfDisposed_mF29CC0C8025F21287DA7DE41836B615366D27C71 (void);
+// 0x00000096 System.Void Firebase.Storage.Future_StorageMetadata::SetOnCompletionCallback(Firebase.Storage.Future_StorageMetadata/Action)
+extern void Future_StorageMetadata_SetOnCompletionCallback_m6D72A831799523DF3B6DEA6519F1BE701EF21526 (void);
+// 0x00000097 System.Void Firebase.Storage.Future_StorageMetadata::SetCompletionData(System.IntPtr)
+extern void Future_StorageMetadata_SetCompletionData_m835A5416FFF4D691424F719F83DAABE2B3B9DB15 (void);
+// 0x00000098 System.Void Firebase.Storage.Future_StorageMetadata::SWIG_CompletionDispatcher(System.Int32)
+extern void Future_StorageMetadata_SWIG_CompletionDispatcher_m52F37A7D8EC471325B7C5FACC544D1215D809020 (void);
+// 0x00000099 System.IntPtr Firebase.Storage.Future_StorageMetadata::SWIG_OnCompletion(Firebase.Storage.Future_StorageMetadata/SWIG_CompletionDelegate,System.Int32)
+extern void Future_StorageMetadata_SWIG_OnCompletion_m2A0AF2267F0344423020E6F2015BA108E406DEDE (void);
+// 0x0000009A System.Void Firebase.Storage.Future_StorageMetadata::SWIG_FreeCompletionData(System.IntPtr)
+extern void Future_StorageMetadata_SWIG_FreeCompletionData_m4839F9FE1ED185D266193C5DF72053BBA2B60510 (void);
+// 0x0000009B Firebase.Storage.MetadataInternal Firebase.Storage.Future_StorageMetadata::GetResult()
+extern void Future_StorageMetadata_GetResult_mCF0AB3E9A23B5E437E6DAA5546CFBFAED5FDD019 (void);
+// 0x0000009C System.Void Firebase.Storage.Future_StorageMetadata::.cctor()
+extern void Future_StorageMetadata__cctor_mEF48AB7A3C33EE4BE27CF33094A4075DC4C69B8B (void);
+// 0x0000009D System.Void Firebase.Storage.Future_StorageMetadata/Action::.ctor(System.Object,System.IntPtr)
+extern void Action__ctor_m03553B9C045E31EFBDE3915C303F281FA94FB500 (void);
+// 0x0000009E System.Void Firebase.Storage.Future_StorageMetadata/Action::Invoke()
+extern void Action_Invoke_m9DA1856D5C0EE9CDEE9353C6A90F0818D1C166FB (void);
+// 0x0000009F System.Void Firebase.Storage.Future_StorageMetadata/SWIG_CompletionDelegate::.ctor(System.Object,System.IntPtr)
+extern void SWIG_CompletionDelegate__ctor_m969528A1CA76C1142FEB4373A17B53EF105F384B (void);
+// 0x000000A0 System.Void Firebase.Storage.Future_StorageMetadata/SWIG_CompletionDelegate::Invoke(System.Int32)
+extern void SWIG_CompletionDelegate_Invoke_mED3E17C5B15FF44335BD9BCB2698558C9012A6B5 (void);
+// 0x000000A1 System.Void Firebase.Storage.Future_StorageMetadata/<GetTask>c__AnonStorey0::.ctor()
+extern void U3CGetTaskU3Ec__AnonStorey0__ctor_m4B8D768C1E12B37A7A4D4A75A60C9CB64D25201A (void);
+// 0x000000A2 System.Void Firebase.Storage.Future_StorageMetadata/<GetTask>c__AnonStorey0::<>m__0()
+extern void U3CGetTaskU3Ec__AnonStorey0_U3CU3Em__0_m4972C8E3715C6F306B9F9C85B080BC7FFEC56F95 (void);
+// 0x000000A3 System.Void Firebase.Storage.UploadState::.ctor(Firebase.Storage.StorageReference,System.Int64)
+extern void UploadState__ctor_m7A30FB6F9EEC0EC4DBAED235B69009E2C6182EF9 (void);
+// 0x000000A4 Firebase.Storage.Internal.TransferState Firebase.Storage.UploadState::get_State()
+extern void UploadState_get_State_m94C2A1A202B7E228FFA9BED5FB6A8BBD9111F258 (void);
+// 0x000000A5 System.Void Firebase.Storage.UploadState::set_State(Firebase.Storage.Internal.TransferState)
+extern void UploadState_set_State_m62E4EAFD171BECFA8BCCB7254F314CECC15E9CBD (void);
+// 0x000000A6 System.Void Firebase.Storage.StorageReference::.ctor(Firebase.Storage.FirebaseStorage,Firebase.Storage.StorageReferenceInternal)
+extern void StorageReference__ctor_m0D0BBD2A92AFDEF8268F669CC8D1D3E74E384C2E (void);
+// 0x000000A7 Firebase.Storage.Internal.ModuleLogger Firebase.Storage.StorageReference::get_Logger()
+extern void StorageReference_get_Logger_m65B058F84D93470E90DD8454FCD759E5E4D53ABE (void);
+// 0x000000A8 System.Void Firebase.Storage.StorageReference::set_Logger(Firebase.Storage.Internal.ModuleLogger)
+extern void StorageReference_set_Logger_mFA430AB56C163BC0EC0F4F69201D440BBF590789 (void);
+// 0x000000A9 System.String Firebase.Storage.StorageReference::get_Path()
+extern void StorageReference_get_Path_m23006656BF5776DAC29630E641369A740F333C27 (void);
+// 0x000000AA System.String Firebase.Storage.StorageReference::get_Bucket()
+extern void StorageReference_get_Bucket_m17BFF3774E2064931D6673E7FBB05299611BDB22 (void);
+// 0x000000AB Firebase.Storage.StorageReference Firebase.Storage.StorageReference::Child(System.String)
+extern void StorageReference_Child_m9F88459EAF9C20A744124271AB52DCE825FD0B68 (void);
+// 0x000000AC System.Threading.Tasks.Task`1<Firebase.Storage.MetadataInternal> Firebase.Storage.StorageReference::PutBytesUsingMonitorControllerAsync(System.IntPtr,System.UInt32,Firebase.Storage.MetadataInternal,Firebase.Storage.MonitorControllerInternal,System.Threading.CancellationToken)
+extern void StorageReference_PutBytesUsingMonitorControllerAsync_m89077D5BBCA7C181D2F532E50603B76CB4A01CAC (void);
+// 0x000000AD System.Threading.Tasks.Task`1<Firebase.Storage.StorageMetadata> Firebase.Storage.StorageReference::PutBytesUsingCompletionSourceAsync(System.Byte[],Firebase.Storage.MetadataChange,System.IProgress`1<Firebase.Storage.UploadState>,System.Threading.CancellationToken,System.Uri,System.Threading.Tasks.TaskCompletionSource`1<Firebase.Storage.StorageMetadata>)
+extern void StorageReference_PutBytesUsingCompletionSourceAsync_mB241C36D75DA8B0886733C224DA7BF3B1C648638 (void);
+// 0x000000AE System.Threading.Tasks.Task`1<Firebase.Storage.StorageMetadata> Firebase.Storage.StorageReference::PutStreamAsync(System.IO.Stream,Firebase.Storage.MetadataChange,System.IProgress`1<Firebase.Storage.UploadState>,System.Threading.CancellationToken,System.Uri)
+extern void StorageReference_PutStreamAsync_m29EF0855E1C6B1D71604AEE3FE08233202D87002 (void);
+// 0x000000AF System.Threading.Tasks.Task`1<System.Int64> Firebase.Storage.StorageReference::GetFileUsingMonitorControllerAsync(System.String,Firebase.Storage.MonitorControllerInternal,System.Threading.CancellationToken)
+extern void StorageReference_GetFileUsingMonitorControllerAsync_m8435FE93F53898A6634BE9A5C72DDF5AC07981BF (void);
+// 0x000000B0 System.Threading.Tasks.Task Firebase.Storage.StorageReference::GetFileAsync(System.String,System.IProgress`1<Firebase.Storage.DownloadState>,System.Threading.CancellationToken)
+extern void StorageReference_GetFileAsync_m2497F6F2F3507FFC1CA44C2C3EFFFDED84149E1F (void);
+// 0x000000B1 System.String Firebase.Storage.StorageReference::ToString()
+extern void StorageReference_ToString_m09E63E06152F8351F89268C6DE0A35A5F4C8B0B3 (void);
+// 0x000000B2 System.Boolean Firebase.Storage.StorageReference::Equals(System.Object)
+extern void StorageReference_Equals_m12EC7D8FA3D1E7CBEA6AE21486AF60A7D733D779 (void);
+// 0x000000B3 System.Int32 Firebase.Storage.StorageReference::GetHashCode()
+extern void StorageReference_GetHashCode_mD11BCEA0CB329C7FB4165BDBF6F9321992C1D25F (void);
+// 0x000000B4 Firebase.Storage.StorageReferenceInternal Firebase.Storage.StorageReference::get_Internal()
+extern void StorageReference_get_Internal_mDD8DFC623E89E8F540685EC02832A1B31DD4B7AF (void);
+// 0x000000B5 System.Void Firebase.Storage.StorageReference::set_Internal(Firebase.Storage.StorageReferenceInternal)
+extern void StorageReference_set_Internal_m402EC4C5726D40B65F6AC62A605948E4FCBF72A2 (void);
+// 0x000000B6 O Firebase.Storage.StorageReference::CompleteTask(System.Threading.Tasks.Task`1<I>,System.Threading.Tasks.TaskCompletionSource`1<O>,System.Func`1<O>,System.String,System.Boolean)
+// 0x000000B7 System.Threading.Tasks.Task Firebase.Storage.StorageReference::<GetFileAsync>m__0(System.Threading.Tasks.Task`1<System.Int64>)
+extern void StorageReference_U3CGetFileAsyncU3Em__0_m0252404EAFBF6795BA275CF1A664E35FD08BBD3F (void);
+// 0x000000B8 System.Void Firebase.Storage.StorageReference/TaskCompletionStatus::.ctor(System.Threading.Tasks.Task,System.String,Firebase.Storage.Internal.ModuleLogger)
+extern void TaskCompletionStatus__ctor_m7D45E6CCAF8D0EF3FEA456728EE59F33EE03B849 (void);
+// 0x000000B9 System.Boolean Firebase.Storage.StorageReference/TaskCompletionStatus::get_IsSuccessful()
+extern void TaskCompletionStatus_get_IsSuccessful_mB45EF6750B3ECD983FFB129274225970484A4041 (void);
+// 0x000000BA System.Void Firebase.Storage.StorageReference/TaskCompletionStatus::set_IsSuccessful(System.Boolean)
+extern void TaskCompletionStatus_set_IsSuccessful_m6745734841831C728391AD0884789B32AFD46BE5 (void);
+// 0x000000BB System.Boolean Firebase.Storage.StorageReference/TaskCompletionStatus::get_IsCanceled()
+extern void TaskCompletionStatus_get_IsCanceled_mF0AEC4C6D2371F500E7EC8C574FD8C5E92E92F5C (void);
+// 0x000000BC System.Void Firebase.Storage.StorageReference/TaskCompletionStatus::set_IsCanceled(System.Boolean)
+extern void TaskCompletionStatus_set_IsCanceled_m4CD7735AB8B5CB74137EF0C026F854F4FCF22320 (void);
+// 0x000000BD System.Exception Firebase.Storage.StorageReference/TaskCompletionStatus::get_Exception()
+extern void TaskCompletionStatus_get_Exception_mDAE26D6ECD96B64AA20E1E1810E4638E514B8323 (void);
+// 0x000000BE System.Void Firebase.Storage.StorageReference/TaskCompletionStatus::set_Exception(System.Exception)
+extern void TaskCompletionStatus_set_Exception_mC2F34AFE1565AE4297EB84CC650E22FC05ECB7E4 (void);
+// 0x000000BF System.Threading.Tasks.Task Firebase.Storage.StorageReference/TaskCompletionStatus::ToTask()
+extern void TaskCompletionStatus_ToTask_m7326A42C9A720B90F3653CEDAC85922F034855CA (void);
+// 0x000000C0 System.Void Firebase.Storage.StorageReference/<PutBytesUsingMonitorControllerAsync>c__AnonStorey0::.ctor()
+extern void U3CPutBytesUsingMonitorControllerAsyncU3Ec__AnonStorey0__ctor_m73976AE4011C82C851C3016E3B3E35507E0A29E4 (void);
+// 0x000000C1 System.Threading.Tasks.Task`1<Firebase.Storage.MetadataInternal> Firebase.Storage.StorageReference/<PutBytesUsingMonitorControllerAsync>c__AnonStorey0::<>m__0(System.Threading.Tasks.Task`1<Firebase.Storage.MetadataInternal>)
+extern void U3CPutBytesUsingMonitorControllerAsyncU3Ec__AnonStorey0_U3CU3Em__0_m83084DADDF8B6355A870CE8ACACF74CF3EC4D0AE (void);
+// 0x000000C2 System.Void Firebase.Storage.StorageReference/<PutBytesUsingCompletionSourceAsync>c__AnonStorey1::.ctor()
+extern void U3CPutBytesUsingCompletionSourceAsyncU3Ec__AnonStorey1__ctor_mAB11E644ED608DED1C16F1794C939DD84A296582 (void);
+// 0x000000C3 System.Void Firebase.Storage.StorageReference/<PutBytesUsingCompletionSourceAsync>c__AnonStorey1::<>m__0(System.Threading.Tasks.Task`1<Firebase.Storage.MetadataInternal>)
+extern void U3CPutBytesUsingCompletionSourceAsyncU3Ec__AnonStorey1_U3CU3Em__0_mCF31A904095C9FE56E1C81CD11C46846DD97DFB9 (void);
+// 0x000000C4 System.Void Firebase.Storage.StorageReference/<PutBytesUsingCompletionSourceAsync>c__AnonStorey1/<PutBytesUsingCompletionSourceAsync>c__AnonStorey2::.ctor()
+extern void U3CPutBytesUsingCompletionSourceAsyncU3Ec__AnonStorey2__ctor_mD6C7B1FFCC31DF1151AF38254F1AFBB12D67356A (void);
+// 0x000000C5 Firebase.Storage.StorageMetadata Firebase.Storage.StorageReference/<PutBytesUsingCompletionSourceAsync>c__AnonStorey1/<PutBytesUsingCompletionSourceAsync>c__AnonStorey2::<>m__0()
+extern void U3CPutBytesUsingCompletionSourceAsyncU3Ec__AnonStorey2_U3CU3Em__0_m759F669A6985D4DABC2CDFEBFE51DA830CA45FDC (void);
+// 0x000000C6 System.Void Firebase.Storage.StorageReference/<PutStreamAsync>c__AnonStorey7::.ctor()
+extern void U3CPutStreamAsyncU3Ec__AnonStorey7__ctor_mD40447746C711D90686E9E41DCA8479EF64299D9 (void);
+// 0x000000C7 System.Void Firebase.Storage.StorageReference/<PutStreamAsync>c__AnonStorey7::<>m__0()
+extern void U3CPutStreamAsyncU3Ec__AnonStorey7_U3CU3Em__0_m3F4FDB470013F25B1BA92094B86F4493BC939DB6 (void);
+// 0x000000C8 System.Void Firebase.Storage.StorageReference/<GetFileUsingMonitorControllerAsync>c__AnonStorey11::.ctor()
+extern void U3CGetFileUsingMonitorControllerAsyncU3Ec__AnonStorey11__ctor_mC0B9AC459FA83BA6C7B41E5EF499C5344A06C917 (void);
+// 0x000000C9 System.Threading.Tasks.Task`1<System.Int64> Firebase.Storage.StorageReference/<GetFileUsingMonitorControllerAsync>c__AnonStorey11::<>m__0(System.Threading.Tasks.Task`1<System.Int64>)
+extern void U3CGetFileUsingMonitorControllerAsyncU3Ec__AnonStorey11_U3CU3Em__0_m71A87DA3F3FE42D2AFC89BBCCEB667667B5B6D70 (void);
+// 0x000000CA System.Void Firebase.Storage.StorageException::.ctor(System.Int32,System.Int32,System.String)
+extern void StorageException__ctor_m1C50CA3E9AB10B78C3EA30236C8A31A03DD5BD48 (void);
+// 0x000000CB Firebase.Storage.StorageException Firebase.Storage.StorageException::CreateFromException(System.Exception)
+extern void StorageException_CreateFromException_mF4F4775B52295C5AA2BCA4B301FD47B8C114934B (void);
+// 0x000000CC System.Int32 Firebase.Storage.StorageException::get_ErrorCode()
+extern void StorageException_get_ErrorCode_m367DAF20516775D0457A43901E20C3F07E923844 (void);
+// 0x000000CD System.Void Firebase.Storage.StorageException::set_ErrorCode(System.Int32)
+extern void StorageException_set_ErrorCode_m6252AC128D59813BFE4A3D32CB7B8B58C0B8065B (void);
+// 0x000000CE System.Void Firebase.Storage.StorageException::set_HttpResultCode(System.Int32)
+extern void StorageException_set_HttpResultCode_mE727F5DB24D69C862ADE21D0F3B6323FD90FF427 (void);
+// 0x000000CF System.String Firebase.Storage.StorageException::GetErrorMessageForCode(System.Int32)
+extern void StorageException_GetErrorMessageForCode_mC71355BE307007C13C4D25FECC4130BDAC90E5E8 (void);
+// 0x000000D0 System.Void Firebase.Storage.StorageException::.cctor()
+extern void StorageException__cctor_m756F4F75827B2D8680D00DBDE50313AFD1F59484 (void);
+// 0x000000D1 System.Void Firebase.Storage.StorageMetadata::.ctor(Firebase.Storage.StorageReference,Firebase.Storage.MetadataInternal)
+extern void StorageMetadata__ctor_m7AF336FB4C5310097EBAFA40F5B332C701328112 (void);
+// 0x000000D2 System.Void Firebase.Storage.StorageMetadata::.ctor(Firebase.Storage.StorageMetadata)
+extern void StorageMetadata__ctor_mD8A77353315CE3E2D1D4E3257899BC6720E99607 (void);
+// 0x000000D3 System.String Firebase.Storage.StorageMetadata::get_Md5Hash()
+extern void StorageMetadata_get_Md5Hash_mA3BB9E0C886BC7CBF6BBA3E47E295DE6FE41EB2B (void);
+// 0x000000D4 Firebase.Storage.MetadataInternal Firebase.Storage.StorageMetadata::get_Internal()
+extern void StorageMetadata_get_Internal_m35F6560111B20AB36C9AC958BE01FF86A54E82D9 (void);
+// 0x000000D5 System.Void Firebase.Storage.StorageMetadata::set_Internal(Firebase.Storage.MetadataInternal)
+extern void StorageMetadata_set_Internal_mD9179DF0133524D7831D94BC26BB06FD077A6918 (void);
+// 0x000000D6 Firebase.Storage.MetadataInternal Firebase.Storage.StorageMetadata::GetMetadataInternal(Firebase.Storage.StorageMetadata)
+extern void StorageMetadata_GetMetadataInternal_m6256F3234229FAA8F70C0EBC6AFCEDA83F3A79C1 (void);
+// 0x000000D7 Firebase.Storage.MetadataInternal Firebase.Storage.StorageMetadata::BuildMetadataInternal(Firebase.Storage.MetadataChange)
+extern void StorageMetadata_BuildMetadataInternal_m0740A588B22E3CAAE8EBB4511115DF892A784FBE (void);
+// 0x000000D8 System.Void Firebase.Storage.StorageMetadata::.cctor()
+extern void StorageMetadata__cctor_m1FF3FF285FBA8F146FAF968D3FDDDF06844A3FD1 (void);
+// 0x000000D9 Firebase.Storage.StorageMetadata Firebase.Storage.MetadataChange::Build()
+extern void MetadataChange_Build_m1FFA055B4688E95EEA20EE375D0EA89ED2585C81 (void);
+// 0x000000DA Firebase.Storage.StorageMetadata Firebase.Storage.MetadataChange::Build(Firebase.Storage.MetadataChange)
+extern void MetadataChange_Build_m7AAF0DFFF68848912D0C7A3C105722C03EB2B5CD (void);
+// 0x000000DB System.Void Firebase.Storage.Internal.TransferStateUpdater`1::.ctor(Firebase.Storage.StorageReference,System.IProgress`1<T>,T,Firebase.Storage.Internal.TransferState)
+// 0x000000DC System.Void Firebase.Storage.Internal.TransferStateUpdater`1::SetMetadata(Firebase.Storage.StorageMetadata)
+// 0x000000DD T Firebase.Storage.Internal.TransferStateUpdater`1::get_ProgressState()
+// 0x000000DE System.Void Firebase.Storage.Internal.TransferStateUpdater`1::set_ProgressState(T)
+// 0x000000DF Firebase.Storage.MonitorControllerInternal Firebase.Storage.Internal.TransferStateUpdater`1::get_MonitorController()
+// 0x000000E0 System.Void Firebase.Storage.Internal.TransferStateUpdater`1::set_MonitorController(Firebase.Storage.MonitorControllerInternal)
+// 0x000000E1 System.Void Firebase.Storage.Internal.TransferStateUpdater`1::<TransferStateUpdater>m__0(System.Object,System.EventArgs)
+// 0x000000E2 System.Void Firebase.Storage.Internal.TransferState::.ctor(Firebase.Storage.StorageReference)
+extern void TransferState__ctor_m9CAB7CC3C2905E1928ACF4B42CE87F91A8B1489D (void);
+// 0x000000E3 System.Int64 Firebase.Storage.Internal.TransferState::get_BytesTransferred()
+extern void TransferState_get_BytesTransferred_m4CFAFE5DE48DDF381875271B9A0AE8AA16AD163F (void);
+// 0x000000E4 System.Void Firebase.Storage.Internal.TransferState::set_BytesTransferred(System.Int64)
+extern void TransferState_set_BytesTransferred_mA45D1FDC951B9E674B2980B6A14C04DBF3CB5FBD (void);
+// 0x000000E5 System.Int64 Firebase.Storage.Internal.TransferState::get_TotalByteCount()
+extern void TransferState_get_TotalByteCount_m6E12DA641B74F5CA38B27DA49CA6E558A50A551F (void);
+// 0x000000E6 System.Void Firebase.Storage.Internal.TransferState::set_TotalByteCount(System.Int64)
+extern void TransferState_set_TotalByteCount_m4324E98F79A2E7E05B2033A725CA3A4B00453107 (void);
+// 0x000000E7 System.Void Firebase.Storage.Internal.TransferState::set_UploadSessionUri(System.Uri)
+extern void TransferState_set_UploadSessionUri_mF78FC087C816F9809BE0B1D3E4F2E19BC8CC5D5F (void);
+// 0x000000E8 System.Void Firebase.Storage.Internal.TransferState::set_Metadata(Firebase.Storage.StorageMetadata)
+extern void TransferState_set_Metadata_mB2A78DF2DD23CACC76285EB91807E88450525F75 (void);
+// 0x000000E9 System.Void Firebase.Storage.Internal.TransferState::set_Reference(Firebase.Storage.StorageReference)
+extern void TransferState_set_Reference_m8AC2162B64A17F99BE093C632D04695AA312FDA7 (void);
+// 0x000000EA System.Void Firebase.Storage.Internal.Preconditions::CheckArgument(System.Boolean,System.String)
+extern void Preconditions_CheckArgument_m03D63F0BC7E9E33C06DCC1023ACC39A46BB6DA44 (void);
+// 0x000000EB System.Void Firebase.Storage.Internal.ModuleLogger::.ctor(Firebase.Storage.Internal.ModuleLogger)
+extern void ModuleLogger__ctor_m64B63C3ABE700A1F9BA947FFEE57605EBB4C5850 (void);
+// 0x000000EC System.Void Firebase.Storage.Internal.ModuleLogger::Finalize()
+extern void ModuleLogger_Finalize_mC6B7BF79CCD9A25BA7A164BB1531360A4068036D (void);
+// 0x000000ED Firebase.LogLevel Firebase.Storage.Internal.ModuleLogger::get_Level()
+extern void ModuleLogger_get_Level_m0AEE610FD8DA98169E801F769BC567589DE54791 (void);
+// 0x000000EE System.Void Firebase.Storage.Internal.ModuleLogger::set_Level(Firebase.LogLevel)
+extern void ModuleLogger_set_Level_m1DC27F4C2EC96609D9050B868F8B71467AB4A916 (void);
+// 0x000000EF System.String Firebase.Storage.Internal.ModuleLogger::get_Tag()
+extern void ModuleLogger_get_Tag_m9F24A98C3F04C66363235C1C339DF611D346378A (void);
+// 0x000000F0 System.Void Firebase.Storage.Internal.ModuleLogger::set_Tag(System.String)
+extern void ModuleLogger_set_Tag_m93B4431C1F0B91205E7CC9B7EDACACA49C97E42F (void);
+// 0x000000F1 System.Void Firebase.Storage.Internal.ModuleLogger::LogMessage(Firebase.LogLevel,System.String)
+extern void ModuleLogger_LogMessage_m568B4169C0A0FA2CA4FF4E6E076870F07131DA3B (void);
+// 0x000000F2 System.Void Firebase.Storage.Internal.ModuleLogger::.cctor()
+extern void ModuleLogger__cctor_m8AC0D8D50EA2CCDE411F55CE6281B6DCB8C19FB3 (void);
+// 0x000000F3 System.Void Firebase.Storage.FirebaseStorage::.ctor(Firebase.Storage.FirebaseStorageInternal,Firebase.FirebaseApp)
+extern void FirebaseStorage__ctor_mD53DDAA91E21368E464FF0BA1E1B171D896C976A (void);
+// 0x000000F4 System.Void Firebase.Storage.FirebaseStorage::Finalize()
+extern void FirebaseStorage_Finalize_mE086B6BB55BD1E3AFDCDAC5A5BF3AFB657D42634 (void);
+// 0x000000F5 System.Void Firebase.Storage.FirebaseStorage::Dispose()
+extern void FirebaseStorage_Dispose_mF3522116DDF143F6DFAF767D3CBF3092FADA4A6F (void);
+// 0x000000F6 System.Void Firebase.Storage.FirebaseStorage::OnAppDisposed(System.Object,System.EventArgs)
+extern void FirebaseStorage_OnAppDisposed_mD8FEA28499BCE475237BF7945AA3BCD6C7A2D878 (void);
+// 0x000000F7 System.Void Firebase.Storage.FirebaseStorage::ThrowIfNull()
+extern void FirebaseStorage_ThrowIfNull_mD51129BAA96196E2F019C3F8402FC21A928CD4EA (void);
+// 0x000000F8 Firebase.Storage.Internal.ModuleLogger Firebase.Storage.FirebaseStorage::get_Logger()
+extern void FirebaseStorage_get_Logger_m47F60ACF93F3A0BA8C660B1B566F61BBF30BE391 (void);
+// 0x000000F9 System.Void Firebase.Storage.FirebaseStorage::set_Logger(Firebase.Storage.Internal.ModuleLogger)
+extern void FirebaseStorage_set_Logger_m19C7C11321677C2320D1D066CCBBB6F37B3E00F3 (void);
+// 0x000000FA Firebase.Storage.FirebaseStorage Firebase.Storage.FirebaseStorage::get_DefaultInstance()
+extern void FirebaseStorage_get_DefaultInstance_m952DFCAD322579C0B618C41909810A192DEAE935 (void);
+// 0x000000FB Firebase.Storage.FirebaseStorage Firebase.Storage.FirebaseStorage::GetInstance(Firebase.FirebaseApp,System.String)
+extern void FirebaseStorage_GetInstance_mF22FB095388AD14E96ADCCD31813DFF7851162DE (void);
+// 0x000000FC Firebase.Storage.FirebaseStorage Firebase.Storage.FirebaseStorage::FindByKey(System.String)
+extern void FirebaseStorage_FindByKey_mB71281FFAA2F8E31D108454779F2AE78391212A5 (void);
+// 0x000000FD Firebase.Storage.FirebaseStorage Firebase.Storage.FirebaseStorage::GetInstanceInternal(Firebase.FirebaseApp,System.String)
+extern void FirebaseStorage_GetInstanceInternal_mA7D56C3871CB3AE383D84A80F47AA3481FEAF41B (void);
+// 0x000000FE Firebase.Storage.StorageReferenceInternal Firebase.Storage.FirebaseStorage::ValidateStorageReferenceInternal(Firebase.Storage.StorageReferenceInternal,System.String)
+extern void FirebaseStorage_ValidateStorageReferenceInternal_m3A99931B9C0121E5E0DE93D7998ED449E15F8E5F (void);
+// 0x000000FF Firebase.Storage.StorageReference Firebase.Storage.FirebaseStorage::GetReferenceFromUrl(System.String)
+extern void FirebaseStorage_GetReferenceFromUrl_m62E1995DDD883BAB36CED64EADE346BA8EA4421A (void);
+// 0x00000100 System.Void Firebase.Storage.FirebaseStorage::.cctor()
+extern void FirebaseStorage__cctor_m2BC27FEF980857AB4BB2593E5DAED9F611331395 (void);
+// 0x00000101 System.Void Firebase.Storage.DownloadState::.ctor(Firebase.Storage.StorageReference,System.Int64)
+extern void DownloadState__ctor_mC6F6CA27F5D22956D424D6D7C7F96E7EDF6BF16A (void);
+// 0x00000102 Firebase.Storage.Internal.TransferState Firebase.Storage.DownloadState::get_State()
+extern void DownloadState_get_State_m133D3FEAC8F841EFF72483432430574070148DE0 (void);
+// 0x00000103 System.Void Firebase.Storage.DownloadState::set_State(Firebase.Storage.Internal.TransferState)
+extern void DownloadState_set_State_m880931F308B944DC8865E4B2749C5E6BF83EFDD0 (void);
+static Il2CppMethodPointer s_methodPointers[259] = 
+{
+	StorageInternalPINVOKE__cctor_m0F2965AD3911C9E5D4454F81FEB1503ADF1403A7,
+	StorageInternalPINVOKE_Future_StorageMetadata_SWIG_OnCompletion_m6077FBE8140253E2D2E9E01C896B59BB2566DCF6,
+	StorageInternalPINVOKE_Future_StorageMetadata_SWIG_FreeCompletionData_m8A24793E1398270DDA8FB50E5A57A3C37683D2B1,
+	StorageInternalPINVOKE_Future_StorageMetadata_GetResult_m7596E328B2B10ABFDEC5CC60C357B422E13B3FEB,
+	StorageInternalPINVOKE_delete_Future_StorageMetadata_m12E864B73012E8A164A939BDB024595966D29AB6,
+	StorageInternalPINVOKE_Future_Size_SWIG_OnCompletion_mCBB644B74ABC7D619E88A8AE6C83EBB3463E9361,
+	StorageInternalPINVOKE_Future_Size_SWIG_FreeCompletionData_m0DB6076C4EEE87BD18BFFDDE4ACB9C1169D5D89B,
+	StorageInternalPINVOKE_Future_Size_GetResult_m298FD2B46F6088FAF2C4B86F4276319B9D53C54A,
+	StorageInternalPINVOKE_delete_Future_Size_mE62677782E01D55AD14443C8C9DDAA6FF916FCA7,
+	StorageInternalPINVOKE_delete_ControllerInternal_mD0A0ED89A8717F7113363D85A01E352A569E7D0A,
+	StorageInternalPINVOKE_ControllerInternal_Cancel_mE96160430C465418F0922078B560C605E112D461,
+	StorageInternalPINVOKE_delete_MetadataInternal_m7D9DEF32DD8BB127223234C979B7DB5341B21C18,
+	StorageInternalPINVOKE_MetadataInternal_Md5Hash_get_mDCEB49D6539F792B07B1885EB2B6CBED8F6D28B4,
+	StorageInternalPINVOKE_MetadataInternal_CopyCppObject_m60F50060493429AACD25FE5B0406D685522832FB,
+	StorageInternalPINVOKE_delete_StorageReferenceInternal_m7EC3E2D36E8D1DB1CE0D7D738C2DC9193A3E629E,
+	StorageInternalPINVOKE_StorageReferenceInternal_Child__SWIG_0_mC216F98A0E01BEEB1EFAB2F4D99F7AE119A6B842,
+	StorageInternalPINVOKE_StorageReferenceInternal_Bucket_get_m5C0FB1EC9D5396A3189CCBC3FCF5147BB1AAD856,
+	StorageInternalPINVOKE_StorageReferenceInternal_FullPath_get_m511AA82847C6B1CF473577AB8A49000AEC0EF342,
+	StorageInternalPINVOKE_StorageReferenceInternal_IsValid_get_m98AC6FCC439EEDCB1AAEC9DCF7D0DBC4F80865AF,
+	StorageInternalPINVOKE_StorageReferenceInternal_GetFileUsingMonitorController_mDB687150E0ED4BC3A159B0804F07572E05DC4BCC,
+	StorageInternalPINVOKE_StorageReferenceInternal_PutBytesUsingMonitorController_mE532144C37BCED7A437E21C07E7F8316A5667DAA,
+	StorageInternalPINVOKE_new_MonitorControllerInternal_mE945D9F84F558544E19937786267C599194ADA3C,
+	StorageInternalPINVOKE_delete_MonitorControllerInternal_mFBEF6CC4761F170C39174AA2DB52058265501494,
+	StorageInternalPINVOKE_MonitorControllerInternal_SetPausedEvent_mE5A432337DD0C68A8F78A5F6DF68627A328B660A,
+	StorageInternalPINVOKE_MonitorControllerInternal_SetProgressEvent_m5663750F99E3DFF8213B0457D1BA09A7969EA425,
+	StorageInternalPINVOKE_MonitorControllerInternal_Controller_get_m6B2264264E80064261F74F5476E19C18973A1317,
+	StorageInternalPINVOKE_MonitorControllerInternal_BytesTransferred_get_mE68B46FA8E6F391360DF42AE6DC02E96B875BD58,
+	StorageInternalPINVOKE_MonitorControllerInternal_TotalByteCount_get_mBD622D0F778E5EE63330DBFC8DBB094C1C341F23,
+	StorageInternalPINVOKE_FirebaseStorageInternal_GetReferenceFromUrl__SWIG_0_mCD3C3E37608FE22FFB3A401982557B2EFF33A9DF,
+	StorageInternalPINVOKE_FirebaseStorageInternal_GetInstanceInternal_m6B3FE8FC3DAEC62E87B37F4E572AAB2F70E80EE1,
+	StorageInternalPINVOKE_FirebaseStorageInternal_ReleaseReferenceInternal_mAD3911ECA3716197E8B078C30AEFF53D98D3A908,
+	StorageInternalPINVOKE_FirebaseStorageInternal_App_get_mC656458F11190DA28B011BCA2AF7FB76AB80494F,
+	StorageInternalPINVOKE_FirebaseStorageInternal_Url_get_m940A2C770290475EE696E9AC9F8EA3EDB29E3B14,
+	StorageInternalPINVOKE_Future_StorageMetadata_SWIGUpcast_mA90C886E37C0A4F2CDBD37D5D03D608AF66D448F,
+	StorageInternalPINVOKE_Future_Size_SWIGUpcast_mFB529C25E033951F48413828250B8101732DC4F4,
+	SWIGExceptionHelper__cctor_m57882804AB19295FF09DCE01689C86994FA6EA83,
+	SWIGExceptionHelper__ctor_mAD73726452D2B9A7610ED82C4B6868D0C424C849,
+	SWIGExceptionHelper_SWIGRegisterExceptionCallbacks_StorageInternal_m51BDE70D0F8120FB4A1B1248A83C0B9AA9D0E315,
+	SWIGExceptionHelper_SWIGRegisterExceptionCallbacksArgument_StorageInternal_m233EE52CA80C53E40D500B3FA9D7EFE47983E54C,
+	SWIGExceptionHelper_SetPendingApplicationException_m042DB1D2B393D1EFACE6207BC2B910A09F04CD97,
+	SWIGExceptionHelper_SetPendingArithmeticException_m5D41A9EAFB9E0E1A9F8C719514F0A56E9B7ED1FF,
+	SWIGExceptionHelper_SetPendingDivideByZeroException_m16856599679ABE44900F0A9DC559735E32FF2F82,
+	SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m0641C3EA994E4B62C2B0B542840AABD0BD8450D7,
+	SWIGExceptionHelper_SetPendingInvalidCastException_mC652B01C423A58602ACDA2CA717E3110D81DA901,
+	SWIGExceptionHelper_SetPendingInvalidOperationException_m1D2DDCD27656E2796D127761AF6D430D94FFCADF,
+	SWIGExceptionHelper_SetPendingIOException_mE467413975CF2FDDD9AF637B6B8583DD260F978B,
+	SWIGExceptionHelper_SetPendingNullReferenceException_m24FD156B15456C76394765992384C4DF2926DF82,
+	SWIGExceptionHelper_SetPendingOutOfMemoryException_m0E6F400E42E90325FA3B0D5C807F94DD41E31802,
+	SWIGExceptionHelper_SetPendingOverflowException_m22928B659BB862A5C6421E9E120E7953CF3B3A44,
+	SWIGExceptionHelper_SetPendingSystemException_m08E0AD3DFEA48AC9EEDD7A4E293B311133BF34E8,
+	SWIGExceptionHelper_SetPendingArgumentException_mA250FCAD3EB6430ECA11334E6326889B79804FA8,
+	SWIGExceptionHelper_SetPendingArgumentNullException_m7759298EE23B95B8312C155E19107FE1839072C4,
+	SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_mB6A64D32EF528045B6BDAD4BEB8E38C24803AD42,
+	ExceptionDelegate__ctor_m86E2FD1C496126EFCE130E23D2CD3191BBA96FB7,
+	ExceptionDelegate_Invoke_m7248F2A105990113CFEAB586BF0E4F868E753F27,
+	ExceptionArgumentDelegate__ctor_m69BA8206F7E1253E502E36629F0AD6E37282EE6A,
+	ExceptionArgumentDelegate_Invoke_m33E23E680B50CD43FEB46921260C0E9C4AA8DE56,
+	SWIGPendingException_get_Pending_m84BD86C625F7C1788C1290779E585E5210A84D86,
+	SWIGPendingException_Set_m0D37269D669BF596507C2577D1163DA4D008A630,
+	SWIGPendingException_Retrieve_m3C24D272DFC476AEBAC00B409FE02DF75722EFB6,
+	SWIGStringHelper__cctor_m635B787E13B3CD3B4EBB1B561B9E6B5C806B3B2F,
+	SWIGStringHelper__ctor_m742C1F69A35C651EA7707D33CFDCF5C602DD81E3,
+	SWIGStringHelper_SWIGRegisterStringCallback_StorageInternal_m93E039C055D42F278FC1780C4A1B11930F9F0EB4,
+	SWIGStringHelper_CreateString_m25C98DCE6725AB3BCB43ADB1A556CFC910862A98,
+	SWIGStringDelegate__ctor_mC5F68D7CA10A84812D4C8AF241FC7628F3EB0AD4,
+	SWIGStringDelegate_Invoke_m3D7648538AED70BD4A337DCE5D52E729A9F061C7,
+	FirebaseStorageInternal__ctor_mB8F9788F57268947777E0C442C9C2BF3370CFE6E,
+	FirebaseStorageInternal_getCPtr_mD4723C5453AC418FEBE423D632EA65C1CF3AFED8,
+	FirebaseStorageInternal_Finalize_m08E3C8A4DCBBEAD55985B914BCF993BEE7BE3237,
+	FirebaseStorageInternal_Dispose_m8BE167067EB4C1FBF823331DE520C441E5AF0B1F,
+	FirebaseStorageInternal_get_InstanceKey_m9F8ABBA175A15B51661EF6112C1BF06CAD267F4C,
+	FirebaseStorageInternal_SetSwigCMemOwn_mE268A0AD6F3528EC65D486EC1F0B228D84D96629,
+	FirebaseStorageInternal_GetReferenceFromUrl_mD87D0E190A05F5109F7CEF39C08B2731E9C3188E,
+	FirebaseStorageInternal_GetInstanceInternal_m1A51C89841E064C55E86D56D05FCEB3FBF1206C6,
+	FirebaseStorageInternal_ReleaseReferenceInternal_m8ED46F85804D22BD6C3688CCACEDB6BDC67275E2,
+	FirebaseStorageInternal_get_App_mA92F711407E7D883382645FCF479370018821AF3,
+	FirebaseStorageInternal_get_Url_mB62A11FAF14E963FF2A843A45705CEE209636744,
+	MonitorControllerInternal__ctor_m07BBD7C415977EED84A543412A64085D691857CE,
+	MonitorControllerInternal__ctor_m4543289BDCEF361572E9E8CF52F33BE44AFFDDC8,
+	MonitorControllerInternal_getCPtr_m517055ADC6E2710F0844373D5EE8E717407923D5,
+	MonitorControllerInternal_Finalize_m126EBBB992001C1725EDF8F680EB2BFD873366CD,
+	MonitorControllerInternal_Dispose_m94397A0B893C4AEED35B9894E7956F7AB5FAB066,
+	MonitorControllerInternal_add_Progress_m652BAED64B4ED1C7A2D12729FAAED59323BA0CD7,
+	MonitorControllerInternal_remove_Progress_m73CA3822C2A6E1BB74D0453022B414D56EFA3879,
+	MonitorControllerInternal_Create_m950938F8217171426C5E4BBFB33F7344EC42F231,
+	MonitorControllerInternal_OnPaused_mBDD358D7CDA5EEF6F488E70FAE5369908F99C3F0,
+	MonitorControllerInternal_OnProgress_mF858396F9F72596FAD0E69C16DA596D1E09CB9AA,
+	MonitorControllerInternal_ProxyFromCPtr_m4D2A8F65D53480E76AF30E625208FC4D20E31418,
+	MonitorControllerInternal_RegisterCancellationToken_m160A85989E342B389B9D5E6DA512673CBD60BFBB,
+	MonitorControllerInternal_SetPausedEvent_m95714591DC4A41A47FB103A4360ECBCC829FA676,
+	MonitorControllerInternal_SetProgressEvent_m9AA0721906693DEF20A8C987849BEF2F06A5F1AF,
+	MonitorControllerInternal_get_Controller_m0461769E0F35F535F0F05E53CF4540E0ABA8DEA1,
+	MonitorControllerInternal_get_BytesTransferred_mCA96605ACE9FDEE2BD99851607BA6D31260EAC81,
+	MonitorControllerInternal_get_TotalByteCount_mCFAFEAE13ACEB3CFA1485326F8056F262192932C,
+	MonitorControllerInternal__cctor_m1C5178EEC74AC6355D9A47BFBB058D32F8429DF6,
+	MonitorControllerInternal_U3CRegisterCancellationTokenU3Em__0_m48265341E9B71BFE1D0E6B2330EF885D752CF04E,
+	MonitorControllerEventDelegate__ctor_mA2669DFF545D16AA737C1E0477C557529DEED4D8,
+	MonitorControllerEventDelegate_Invoke_m54FB171F4F0A47F8FA2B998F2463A4B22E67E07A,
+	U3CCreateU3Ec__AnonStorey0__ctor_m0A6D1619EB81D2EEDD8CE0D5E26016141638F66E,
+	U3CCreateU3Ec__AnonStorey0_U3CU3Em__0_m1B2DE375291CC1326060DBF481023D6752197642,
+	U3CCreateU3Ec__AnonStorey0_U3CU3Em__1_m244F4085B785BF631B221AB775FEF01619A0E652,
+	U3COnPausedU3Ec__AnonStorey1__ctor_mF21BA882283F37AD839CFCFD59A1B7829FBF3394,
+	U3COnPausedU3Ec__AnonStorey1_U3CU3Em__0_m098D5257AA37DB90B6F194568A33E9E6B4917DE4,
+	U3COnProgressU3Ec__AnonStorey2__ctor_mFBB7A4A48A0647C9FC41D9FD565B7D5E67050834,
+	U3COnProgressU3Ec__AnonStorey2_U3CU3Em__0_mF5EA626D5986185BBFF0AE611B1CE6FABC37E2A4,
+	StorageReferenceInternal__ctor_m7C41AA5A3F5475ECA398D40758FF6DA37718B677,
+	StorageReferenceInternal_getCPtr_m6397B6DAD2D231ACFDD5F8924C030D85D0D5C020,
+	StorageReferenceInternal_Finalize_m841C4C27BBBDB8F3E51D1284F168B6E8AF4208F2,
+	StorageReferenceInternal_Dispose_m8DA06D2B1F391F8A18795B32192DB3C46829A1DA,
+	StorageReferenceInternal_Child_mB1AFC34728CA3C083BC6FBC74AF0CE9CCE2DC375,
+	StorageReferenceInternal_get_Bucket_m7C7737DC9A4D22049E4C6338515E229935A68BF5,
+	StorageReferenceInternal_get_FullPath_mE93027973F851741548644FA6CE90911FB02FC42,
+	StorageReferenceInternal_get_IsValid_m00ADACF700EC5777285450BBD2AC3AC8349DA171,
+	StorageReferenceInternal_GetFileUsingMonitorControllerAsync_m171F78D644A5ECADAE103408C5888F333B509115,
+	StorageReferenceInternal_PutBytesUsingMonitorControllerAsync_m259F2FB46F307ECF793B4C8BBAB354E6C495F9DA,
+	MetadataInternal__ctor_mA4CE29186CC0F08E8D933452C5307B74519A8E15,
+	MetadataInternal_getCPtr_m966E3620F96F8494C183653DB49B162ED2D1E34A,
+	MetadataInternal_Finalize_m9D04F5A8F4ED655C9D0171FF3C52EFE0618B29C4,
+	MetadataInternal_Dispose_m4644316E686BF6909C406DCF075D6A76D73F0D55,
+	MetadataInternal_Copy_mD45DCFF2D5F2B28E08E3E81B7B44DFACF566AFF8,
+	MetadataInternal_get_Md5Hash_m0EAE8B7652C3E353ED4665A70D2184CCE9A42531,
+	MetadataInternal_CopyCppObject_m13B09EC8E1EDB885ABB8ECA9E2D360961BEF2984,
+	ControllerInternal__ctor_mE65334E90F476180D4F4C3C82FFC22B5B936A0FD,
+	ControllerInternal_Finalize_m458EB6FDFE767509179F302E7D0F20DE39611944,
+	ControllerInternal_Dispose_m4424E8ED119B6AFA570C3E1CB311FA8B14967A02,
+	ControllerInternal_Cancel_m6FC1F4C8477F4630E0A6856A0BDC3549E370C2FB,
+	Future_Size__ctor_mC88487D3A18B2F348C6FE10DFA643787B1FABB43,
+	Future_Size_Finalize_m0CBBF313D5A9795C2697B38A3567D827A9DC71AD,
+	Future_Size_Dispose_m390ADA94B08B2B6D6F3312BE61A35C2A98A7B65D,
+	Future_Size_GetTask_m1C791835D954253CE27C414E78A6CCF397B09626,
+	Future_Size_ThrowIfDisposed_m74BE534A3DB93C0CD45347095EADC3AE2601FD73,
+	Future_Size_SetOnCompletionCallback_mE66310D88D04989FBFC946CBC45FAA9180799C97,
+	Future_Size_SetCompletionData_mED2E9280FDE183D90717CD42B976732A3A93DE98,
+	Future_Size_SWIG_CompletionDispatcher_mBBA1AB4E9E4E99823A2FB5FFFD6C93B01C1AEEED,
+	Future_Size_SWIG_OnCompletion_m07AD6DB26B83C9FD06A107B86167169F73442ED9,
+	Future_Size_SWIG_FreeCompletionData_mB925AA756A57CC9612DBDFAE65036992BDB73510,
+	Future_Size_GetResult_m45289E372F72F851D07AF1CC5809313734CE6B5F,
+	Future_Size__cctor_mF8B0DE512B2B92A3F78A5799A02E68574614C74B,
+	Action__ctor_m13E9BF90E758B3C5BB100DFE94358BEE4DC451E6,
+	Action_Invoke_mBD387DA91FCF742B6C69FC8F9E351D6144A43DC9,
+	SWIG_CompletionDelegate__ctor_mC87BF6A6E5F44D998B47C942004E63A476B090CC,
+	SWIG_CompletionDelegate_Invoke_mCD4E84711C0308C8F8AE4507BFE6F7C59E352A7D,
+	U3CGetTaskU3Ec__AnonStorey0__ctor_m9A6C3747B11B143A2CF522A7CA24B9EFFFF490B8,
+	U3CGetTaskU3Ec__AnonStorey0_U3CU3Em__0_mF2A85FD29E6100C9BF6B99D55F8875748B536ACE,
+	Future_StorageMetadata__ctor_mFCFB5D011D997F93873D1B1BD53E6457689E18B9,
+	Future_StorageMetadata_Finalize_mBC426D0E9738AC2AC51951282FDD49FFC3F866B5,
+	Future_StorageMetadata_Dispose_m0C5E3643AC968209AF3C0FD1F03C0DA9DC109893,
+	Future_StorageMetadata_GetTask_m9497E6880372D403C23E259A815653E2B3C7A1EE,
+	Future_StorageMetadata_ThrowIfDisposed_mF29CC0C8025F21287DA7DE41836B615366D27C71,
+	Future_StorageMetadata_SetOnCompletionCallback_m6D72A831799523DF3B6DEA6519F1BE701EF21526,
+	Future_StorageMetadata_SetCompletionData_m835A5416FFF4D691424F719F83DAABE2B3B9DB15,
+	Future_StorageMetadata_SWIG_CompletionDispatcher_m52F37A7D8EC471325B7C5FACC544D1215D809020,
+	Future_StorageMetadata_SWIG_OnCompletion_m2A0AF2267F0344423020E6F2015BA108E406DEDE,
+	Future_StorageMetadata_SWIG_FreeCompletionData_m4839F9FE1ED185D266193C5DF72053BBA2B60510,
+	Future_StorageMetadata_GetResult_mCF0AB3E9A23B5E437E6DAA5546CFBFAED5FDD019,
+	Future_StorageMetadata__cctor_mEF48AB7A3C33EE4BE27CF33094A4075DC4C69B8B,
+	Action__ctor_m03553B9C045E31EFBDE3915C303F281FA94FB500,
+	Action_Invoke_m9DA1856D5C0EE9CDEE9353C6A90F0818D1C166FB,
+	SWIG_CompletionDelegate__ctor_m969528A1CA76C1142FEB4373A17B53EF105F384B,
+	SWIG_CompletionDelegate_Invoke_mED3E17C5B15FF44335BD9BCB2698558C9012A6B5,
+	U3CGetTaskU3Ec__AnonStorey0__ctor_m4B8D768C1E12B37A7A4D4A75A60C9CB64D25201A,
+	U3CGetTaskU3Ec__AnonStorey0_U3CU3Em__0_m4972C8E3715C6F306B9F9C85B080BC7FFEC56F95,
+	UploadState__ctor_m7A30FB6F9EEC0EC4DBAED235B69009E2C6182EF9,
+	UploadState_get_State_m94C2A1A202B7E228FFA9BED5FB6A8BBD9111F258,
+	UploadState_set_State_m62E4EAFD171BECFA8BCCB7254F314CECC15E9CBD,
+	StorageReference__ctor_m0D0BBD2A92AFDEF8268F669CC8D1D3E74E384C2E,
+	StorageReference_get_Logger_m65B058F84D93470E90DD8454FCD759E5E4D53ABE,
+	StorageReference_set_Logger_mFA430AB56C163BC0EC0F4F69201D440BBF590789,
+	StorageReference_get_Path_m23006656BF5776DAC29630E641369A740F333C27,
+	StorageReference_get_Bucket_m17BFF3774E2064931D6673E7FBB05299611BDB22,
+	StorageReference_Child_m9F88459EAF9C20A744124271AB52DCE825FD0B68,
+	StorageReference_PutBytesUsingMonitorControllerAsync_m89077D5BBCA7C181D2F532E50603B76CB4A01CAC,
+	StorageReference_PutBytesUsingCompletionSourceAsync_mB241C36D75DA8B0886733C224DA7BF3B1C648638,
+	StorageReference_PutStreamAsync_m29EF0855E1C6B1D71604AEE3FE08233202D87002,
+	StorageReference_GetFileUsingMonitorControllerAsync_m8435FE93F53898A6634BE9A5C72DDF5AC07981BF,
+	StorageReference_GetFileAsync_m2497F6F2F3507FFC1CA44C2C3EFFFDED84149E1F,
+	StorageReference_ToString_m09E63E06152F8351F89268C6DE0A35A5F4C8B0B3,
+	StorageReference_Equals_m12EC7D8FA3D1E7CBEA6AE21486AF60A7D733D779,
+	StorageReference_GetHashCode_mD11BCEA0CB329C7FB4165BDBF6F9321992C1D25F,
+	StorageReference_get_Internal_mDD8DFC623E89E8F540685EC02832A1B31DD4B7AF,
+	StorageReference_set_Internal_m402EC4C5726D40B65F6AC62A605948E4FCBF72A2,
+	NULL,
+	StorageReference_U3CGetFileAsyncU3Em__0_m0252404EAFBF6795BA275CF1A664E35FD08BBD3F,
+	TaskCompletionStatus__ctor_m7D45E6CCAF8D0EF3FEA456728EE59F33EE03B849,
+	TaskCompletionStatus_get_IsSuccessful_mB45EF6750B3ECD983FFB129274225970484A4041,
+	TaskCompletionStatus_set_IsSuccessful_m6745734841831C728391AD0884789B32AFD46BE5,
+	TaskCompletionStatus_get_IsCanceled_mF0AEC4C6D2371F500E7EC8C574FD8C5E92E92F5C,
+	TaskCompletionStatus_set_IsCanceled_m4CD7735AB8B5CB74137EF0C026F854F4FCF22320,
+	TaskCompletionStatus_get_Exception_mDAE26D6ECD96B64AA20E1E1810E4638E514B8323,
+	TaskCompletionStatus_set_Exception_mC2F34AFE1565AE4297EB84CC650E22FC05ECB7E4,
+	TaskCompletionStatus_ToTask_m7326A42C9A720B90F3653CEDAC85922F034855CA,
+	U3CPutBytesUsingMonitorControllerAsyncU3Ec__AnonStorey0__ctor_m73976AE4011C82C851C3016E3B3E35507E0A29E4,
+	U3CPutBytesUsingMonitorControllerAsyncU3Ec__AnonStorey0_U3CU3Em__0_m83084DADDF8B6355A870CE8ACACF74CF3EC4D0AE,
+	U3CPutBytesUsingCompletionSourceAsyncU3Ec__AnonStorey1__ctor_mAB11E644ED608DED1C16F1794C939DD84A296582,
+	U3CPutBytesUsingCompletionSourceAsyncU3Ec__AnonStorey1_U3CU3Em__0_mCF31A904095C9FE56E1C81CD11C46846DD97DFB9,
+	U3CPutBytesUsingCompletionSourceAsyncU3Ec__AnonStorey2__ctor_mD6C7B1FFCC31DF1151AF38254F1AFBB12D67356A,
+	U3CPutBytesUsingCompletionSourceAsyncU3Ec__AnonStorey2_U3CU3Em__0_m759F669A6985D4DABC2CDFEBFE51DA830CA45FDC,
+	U3CPutStreamAsyncU3Ec__AnonStorey7__ctor_mD40447746C711D90686E9E41DCA8479EF64299D9,
+	U3CPutStreamAsyncU3Ec__AnonStorey7_U3CU3Em__0_m3F4FDB470013F25B1BA92094B86F4493BC939DB6,
+	U3CGetFileUsingMonitorControllerAsyncU3Ec__AnonStorey11__ctor_mC0B9AC459FA83BA6C7B41E5EF499C5344A06C917,
+	U3CGetFileUsingMonitorControllerAsyncU3Ec__AnonStorey11_U3CU3Em__0_m71A87DA3F3FE42D2AFC89BBCCEB667667B5B6D70,
+	StorageException__ctor_m1C50CA3E9AB10B78C3EA30236C8A31A03DD5BD48,
+	StorageException_CreateFromException_mF4F4775B52295C5AA2BCA4B301FD47B8C114934B,
+	StorageException_get_ErrorCode_m367DAF20516775D0457A43901E20C3F07E923844,
+	StorageException_set_ErrorCode_m6252AC128D59813BFE4A3D32CB7B8B58C0B8065B,
+	StorageException_set_HttpResultCode_mE727F5DB24D69C862ADE21D0F3B6323FD90FF427,
+	StorageException_GetErrorMessageForCode_mC71355BE307007C13C4D25FECC4130BDAC90E5E8,
+	StorageException__cctor_m756F4F75827B2D8680D00DBDE50313AFD1F59484,
+	StorageMetadata__ctor_m7AF336FB4C5310097EBAFA40F5B332C701328112,
+	StorageMetadata__ctor_mD8A77353315CE3E2D1D4E3257899BC6720E99607,
+	StorageMetadata_get_Md5Hash_mA3BB9E0C886BC7CBF6BBA3E47E295DE6FE41EB2B,
+	StorageMetadata_get_Internal_m35F6560111B20AB36C9AC958BE01FF86A54E82D9,
+	StorageMetadata_set_Internal_mD9179DF0133524D7831D94BC26BB06FD077A6918,
+	StorageMetadata_GetMetadataInternal_m6256F3234229FAA8F70C0EBC6AFCEDA83F3A79C1,
+	StorageMetadata_BuildMetadataInternal_m0740A588B22E3CAAE8EBB4511115DF892A784FBE,
+	StorageMetadata__cctor_m1FF3FF285FBA8F146FAF968D3FDDDF06844A3FD1,
+	MetadataChange_Build_m1FFA055B4688E95EEA20EE375D0EA89ED2585C81,
+	MetadataChange_Build_m7AAF0DFFF68848912D0C7A3C105722C03EB2B5CD,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	NULL,
+	TransferState__ctor_m9CAB7CC3C2905E1928ACF4B42CE87F91A8B1489D,
+	TransferState_get_BytesTransferred_m4CFAFE5DE48DDF381875271B9A0AE8AA16AD163F,
+	TransferState_set_BytesTransferred_mA45D1FDC951B9E674B2980B6A14C04DBF3CB5FBD,
+	TransferState_get_TotalByteCount_m6E12DA641B74F5CA38B27DA49CA6E558A50A551F,
+	TransferState_set_TotalByteCount_m4324E98F79A2E7E05B2033A725CA3A4B00453107,
+	TransferState_set_UploadSessionUri_mF78FC087C816F9809BE0B1D3E4F2E19BC8CC5D5F,
+	TransferState_set_Metadata_mB2A78DF2DD23CACC76285EB91807E88450525F75,
+	TransferState_set_Reference_m8AC2162B64A17F99BE093C632D04695AA312FDA7,
+	Preconditions_CheckArgument_m03D63F0BC7E9E33C06DCC1023ACC39A46BB6DA44,
+	ModuleLogger__ctor_m64B63C3ABE700A1F9BA947FFEE57605EBB4C5850,
+	ModuleLogger_Finalize_mC6B7BF79CCD9A25BA7A164BB1531360A4068036D,
+	ModuleLogger_get_Level_m0AEE610FD8DA98169E801F769BC567589DE54791,
+	ModuleLogger_set_Level_m1DC27F4C2EC96609D9050B868F8B71467AB4A916,
+	ModuleLogger_get_Tag_m9F24A98C3F04C66363235C1C339DF611D346378A,
+	ModuleLogger_set_Tag_m93B4431C1F0B91205E7CC9B7EDACACA49C97E42F,
+	ModuleLogger_LogMessage_m568B4169C0A0FA2CA4FF4E6E076870F07131DA3B,
+	ModuleLogger__cctor_m8AC0D8D50EA2CCDE411F55CE6281B6DCB8C19FB3,
+	FirebaseStorage__ctor_mD53DDAA91E21368E464FF0BA1E1B171D896C976A,
+	FirebaseStorage_Finalize_mE086B6BB55BD1E3AFDCDAC5A5BF3AFB657D42634,
+	FirebaseStorage_Dispose_mF3522116DDF143F6DFAF767D3CBF3092FADA4A6F,
+	FirebaseStorage_OnAppDisposed_mD8FEA28499BCE475237BF7945AA3BCD6C7A2D878,
+	FirebaseStorage_ThrowIfNull_mD51129BAA96196E2F019C3F8402FC21A928CD4EA,
+	FirebaseStorage_get_Logger_m47F60ACF93F3A0BA8C660B1B566F61BBF30BE391,
+	FirebaseStorage_set_Logger_m19C7C11321677C2320D1D066CCBBB6F37B3E00F3,
+	FirebaseStorage_get_DefaultInstance_m952DFCAD322579C0B618C41909810A192DEAE935,
+	FirebaseStorage_GetInstance_mF22FB095388AD14E96ADCCD31813DFF7851162DE,
+	FirebaseStorage_FindByKey_mB71281FFAA2F8E31D108454779F2AE78391212A5,
+	FirebaseStorage_GetInstanceInternal_mA7D56C3871CB3AE383D84A80F47AA3481FEAF41B,
+	FirebaseStorage_ValidateStorageReferenceInternal_m3A99931B9C0121E5E0DE93D7998ED449E15F8E5F,
+	FirebaseStorage_GetReferenceFromUrl_m62E1995DDD883BAB36CED64EADE346BA8EA4421A,
+	FirebaseStorage__cctor_m2BC27FEF980857AB4BB2593E5DAED9F611331395,
+	DownloadState__ctor_mC6F6CA27F5D22956D424D6D7C7F96E7EDF6BF16A,
+	DownloadState_get_State_m133D3FEAC8F841EFF72483432430574070148DE0,
+	DownloadState_set_State_m880931F308B944DC8865E4B2749C5E6BF83EFDD0,
+};
+static const int32_t s_InvokerIndices[259] = 
+{
+	9922,
+	8161,
+	9059,
+	9447,
+	9738,
+	8161,
+	9059,
+	9654,
+	9738,
+	9738,
+	9291,
+	9738,
+	9515,
+	9447,
+	9738,
+	8823,
+	9515,
+	9515,
+	9291,
+	8160,
+	7267,
+	9447,
+	9738,
+	8412,
+	8412,
+	9447,
+	9431,
+	9431,
+	8823,
+	8159,
+	9738,
+	9447,
+	9515,
+	9450,
+	9450,
+	9922,
+	6630,
+	6785,
+	8482,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9114,
+	9114,
+	9114,
+	3232,
+	5417,
+	3232,
+	3238,
+	9857,
+	9743,
+	9885,
+	9922,
+	6630,
+	9743,
+	9525,
+	3232,
+	4873,
+	3181,
+	9380,
+	6630,
+	6630,
+	6507,
+	5324,
+	4873,
+	8238,
+	9743,
+	6507,
+	6507,
+	3181,
+	5417,
+	9380,
+	6630,
+	6630,
+	5417,
+	5417,
+	9525,
+	9741,
+	9741,
+	9521,
+	5327,
+	3232,
+	3232,
+	6507,
+	6474,
+	6474,
+	9922,
+	6630,
+	3232,
+	5391,
+	6630,
+	6630,
+	6630,
+	6630,
+	6630,
+	6630,
+	6630,
+	3181,
+	9380,
+	6630,
+	6630,
+	4873,
+	6507,
+	6507,
+	6409,
+	2554,
+	1019,
+	3181,
+	9380,
+	6630,
+	6630,
+	6507,
+	6507,
+	6507,
+	3181,
+	6630,
+	6630,
+	6409,
+	3181,
+	6630,
+	6630,
+	9525,
+	6630,
+	5417,
+	5391,
+	9739,
+	2480,
+	5391,
+	6613,
+	9922,
+	3232,
+	6630,
+	3232,
+	5389,
+	6630,
+	6630,
+	3181,
+	6630,
+	6630,
+	9525,
+	6630,
+	5417,
+	5391,
+	9739,
+	2480,
+	5391,
+	6507,
+	9922,
+	3232,
+	6630,
+	3232,
+	5389,
+	6630,
+	6630,
+	3231,
+	6507,
+	5417,
+	3238,
+	6507,
+	5417,
+	6507,
+	6507,
+	4873,
+	501,
+	258,
+	522,
+	1531,
+	1531,
+	6507,
+	4031,
+	6473,
+	6507,
+	5417,
+	0,
+	4873,
+	1817,
+	6409,
+	5324,
+	6409,
+	5324,
+	6507,
+	5417,
+	6507,
+	6630,
+	4873,
+	6630,
+	5417,
+	6630,
+	6507,
+	6630,
+	6630,
+	6630,
+	4873,
+	1729,
+	9525,
+	6473,
+	5389,
+	5389,
+	9519,
+	9922,
+	3238,
+	5417,
+	6507,
+	6507,
+	5417,
+	9525,
+	9525,
+	9922,
+	6507,
+	9525,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	0,
+	5417,
+	6474,
+	5390,
+	6474,
+	5390,
+	5417,
+	5417,
+	5417,
+	9051,
+	5417,
+	6630,
+	6473,
+	5389,
+	6507,
+	5417,
+	3008,
+	9922,
+	3238,
+	6630,
+	6630,
+	3238,
+	6630,
+	6507,
+	5417,
+	9885,
+	8883,
+	9525,
+	8883,
+	2554,
+	4873,
+	9922,
+	3231,
+	6507,
+	5417,
+};
+static const Il2CppTokenIndexMethodTuple s_reversePInvokeIndices[19] = 
+{
+	{ 0x06000028, 110,  (void**)&SWIGExceptionHelper_SetPendingApplicationException_m042DB1D2B393D1EFACE6207BC2B910A09F04CD97_RuntimeMethod_var, 0 },
+	{ 0x06000029, 114,  (void**)&SWIGExceptionHelper_SetPendingArithmeticException_m5D41A9EAFB9E0E1A9F8C719514F0A56E9B7ED1FF_RuntimeMethod_var, 0 },
+	{ 0x0600002A, 115,  (void**)&SWIGExceptionHelper_SetPendingDivideByZeroException_m16856599679ABE44900F0A9DC559735E32FF2F82_RuntimeMethod_var, 0 },
+	{ 0x0600002B, 117,  (void**)&SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m0641C3EA994E4B62C2B0B542840AABD0BD8450D7_RuntimeMethod_var, 0 },
+	{ 0x0600002C, 118,  (void**)&SWIGExceptionHelper_SetPendingInvalidCastException_mC652B01C423A58602ACDA2CA717E3110D81DA901_RuntimeMethod_var, 0 },
+	{ 0x0600002D, 119,  (void**)&SWIGExceptionHelper_SetPendingInvalidOperationException_m1D2DDCD27656E2796D127761AF6D430D94FFCADF_RuntimeMethod_var, 0 },
+	{ 0x0600002E, 116,  (void**)&SWIGExceptionHelper_SetPendingIOException_mE467413975CF2FDDD9AF637B6B8583DD260F978B_RuntimeMethod_var, 0 },
+	{ 0x0600002F, 120,  (void**)&SWIGExceptionHelper_SetPendingNullReferenceException_m24FD156B15456C76394765992384C4DF2926DF82_RuntimeMethod_var, 0 },
+	{ 0x06000030, 121,  (void**)&SWIGExceptionHelper_SetPendingOutOfMemoryException_m0E6F400E42E90325FA3B0D5C807F94DD41E31802_RuntimeMethod_var, 0 },
+	{ 0x06000031, 122,  (void**)&SWIGExceptionHelper_SetPendingOverflowException_m22928B659BB862A5C6421E9E120E7953CF3B3A44_RuntimeMethod_var, 0 },
+	{ 0x06000032, 123,  (void**)&SWIGExceptionHelper_SetPendingSystemException_m08E0AD3DFEA48AC9EEDD7A4E293B311133BF34E8_RuntimeMethod_var, 0 },
+	{ 0x06000033, 111,  (void**)&SWIGExceptionHelper_SetPendingArgumentException_mA250FCAD3EB6430ECA11334E6326889B79804FA8_RuntimeMethod_var, 0 },
+	{ 0x06000034, 112,  (void**)&SWIGExceptionHelper_SetPendingArgumentNullException_m7759298EE23B95B8312C155E19107FE1839072C4_RuntimeMethod_var, 0 },
+	{ 0x06000035, 113,  (void**)&SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_mB6A64D32EF528045B6BDAD4BEB8E38C24803AD42_RuntimeMethod_var, 0 },
+	{ 0x06000040, 124,  (void**)&SWIGStringHelper_CreateString_m25C98DCE6725AB3BCB43ADB1A556CFC910862A98_RuntimeMethod_var, 0 },
+	{ 0x06000056, 21,  (void**)&MonitorControllerInternal_OnPaused_mBDD358D7CDA5EEF6F488E70FAE5369908F99C3F0_RuntimeMethod_var, 0 },
+	{ 0x06000057, 22,  (void**)&MonitorControllerInternal_OnProgress_mF858396F9F72596FAD0E69C16DA596D1E09CB9AA_RuntimeMethod_var, 0 },
+	{ 0x06000086, 17,  (void**)&Future_Size_SWIG_CompletionDispatcher_mBBA1AB4E9E4E99823A2FB5FFFD6C93B01C1AEEED_RuntimeMethod_var, 0 },
+	{ 0x06000098, 18,  (void**)&Future_StorageMetadata_SWIG_CompletionDispatcher_m52F37A7D8EC471325B7C5FACC544D1215D809020_RuntimeMethod_var, 0 },
+};
+static const Il2CppTokenRangePair s_rgctxIndices[2] = 
+{
+	{ 0x02000026, { 7, 7 } },
+	{ 0x060000B6, { 0, 7 } },
+};
+extern const uint32_t g_rgctx_Func_1_t35B9C907F94287F777A0414CD9A25FD49E6616CC;
+extern const uint32_t g_rgctx_Func_1_Invoke_mC62BF8FFF0483D5F68DA0CD1FF96B1103ED386A7;
+extern const uint32_t g_rgctx_O_t1E49572E6A76DD3E35CA9659C590BC4CDC7EEA5A;
+extern const uint32_t g_rgctx_TaskCompletionSource_1_t4D004953D8BEBD3ECBCFA2DFC2037886D7A4BDF4;
+extern const uint32_t g_rgctx_TaskCompletionSource_1_SetResult_m6D0FC74B5C50403FC191FDC36C06697F8323D815;
+extern const uint32_t g_rgctx_TaskCompletionSource_1_SetCanceled_mDE32B1BF3CB1F6E856FB8B42F67AEF0EF21FE135;
+extern const uint32_t g_rgctx_TaskCompletionSource_1_SetException_m4B12C575AF8DFD1F03CFB9B0EA4647F95ADFFDB2;
+extern const uint32_t g_rgctx_TransferStateUpdater_1_set_ProgressState_m5772B17CEDA2006562F814AE476241AC1C3F8030;
+extern const uint32_t g_rgctx_TransferStateUpdater_1_set_MonitorController_mBE42DA2056BE5F1870EEB928CCCE5DBE430C9FB0;
+extern const uint32_t g_rgctx_TransferStateUpdater_1_get_MonitorController_m3089321C0F188770532816D5DFBBE283D4C62456;
+extern const uint32_t g_rgctx_TransferStateUpdater_1_U3CTransferStateUpdaterU3Em__0_mE23B4AEB16C73A14046C90B365274E4D8168DEA4;
+extern const uint32_t g_rgctx_TransferStateUpdater_1_get_ProgressState_m5ECF9DA18AFC91248E8395E1CDFDD2114A092D73;
+extern const uint32_t g_rgctx_IProgress_1_t4711875D104B0A9D7FD8BB50078D0DD2F43DED95;
+extern const uint32_t g_rgctx_IProgress_1_Report_m32AC306CD752D02F9CB11784B1F00F86F0FFB9E0;
+static const Il2CppRGCTXDefinition s_rgctxValues[14] = 
+{
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_Func_1_t35B9C907F94287F777A0414CD9A25FD49E6616CC },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_Func_1_Invoke_mC62BF8FFF0483D5F68DA0CD1FF96B1103ED386A7 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_O_t1E49572E6A76DD3E35CA9659C590BC4CDC7EEA5A },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_TaskCompletionSource_1_t4D004953D8BEBD3ECBCFA2DFC2037886D7A4BDF4 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_TaskCompletionSource_1_SetResult_m6D0FC74B5C50403FC191FDC36C06697F8323D815 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_TaskCompletionSource_1_SetCanceled_mDE32B1BF3CB1F6E856FB8B42F67AEF0EF21FE135 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_TaskCompletionSource_1_SetException_m4B12C575AF8DFD1F03CFB9B0EA4647F95ADFFDB2 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_TransferStateUpdater_1_set_ProgressState_m5772B17CEDA2006562F814AE476241AC1C3F8030 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_TransferStateUpdater_1_set_MonitorController_mBE42DA2056BE5F1870EEB928CCCE5DBE430C9FB0 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_TransferStateUpdater_1_get_MonitorController_m3089321C0F188770532816D5DFBBE283D4C62456 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_TransferStateUpdater_1_U3CTransferStateUpdaterU3Em__0_mE23B4AEB16C73A14046C90B365274E4D8168DEA4 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_TransferStateUpdater_1_get_ProgressState_m5ECF9DA18AFC91248E8395E1CDFDD2114A092D73 },
+	{ (Il2CppRGCTXDataType)2, (const void *)&g_rgctx_IProgress_1_t4711875D104B0A9D7FD8BB50078D0DD2F43DED95 },
+	{ (Il2CppRGCTXDataType)3, (const void *)&g_rgctx_IProgress_1_Report_m32AC306CD752D02F9CB11784B1F00F86F0FFB9E0 },
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Firebase_Storage_CodeGenModule;
+const Il2CppCodeGenModule g_Firebase_Storage_CodeGenModule = 
+{
+	"Firebase.Storage.dll",
+	259,
+	s_methodPointers,
+	0,
+	NULL,
+	s_InvokerIndices,
+	19,
+	s_reversePInvokeIndices,
+	2,
+	s_rgctxIndices,
+	14,
+	s_rgctxValues,
+	NULL,
+	NULL, // module initializer,
+	NULL,
+	NULL,
+	NULL,
+};

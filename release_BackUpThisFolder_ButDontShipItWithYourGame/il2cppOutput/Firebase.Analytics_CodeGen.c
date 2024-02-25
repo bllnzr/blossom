@@ -1,0 +1,310 @@
+﻿#include "pch-c.h"
+#ifndef _MSC_VER
+# include <alloca.h>
+#else
+# include <malloc.h>
+#endif
+
+
+#include "codegen/il2cpp-codegen-metadata.h"
+
+
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingApplicationException_m4937E684176D259F9F0DDDB49A51C7E5EF2A2689_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingArgumentException_m2A871F3A9A9CF2EC436E658A8A588511D87E8472_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingArgumentNullException_m83641808A82547F6BF8D6D2286D8A9EC40C4CAFC_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_m6F5CD59C2BF8544A10EB93D610B4C02359BFED72_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingArithmeticException_m5C60C270EC9D9D8BBE94305DEEF34790542787AC_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingDivideByZeroException_m462486421E7D016951F2DC4DA9221D883CDA1BD5_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingIOException_mBEFF0726B066D5CBD849F285B0D8380BE999FB14_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m46EED3094E45A0F2C567F294041C913B4A0BA38D_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingInvalidCastException_m1BD4471332877E6BC3E11595C262566A9ABD06C4_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingInvalidOperationException_m3065F3AC2CE1821CAFA23546704E6BAB34449FC9_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingNullReferenceException_m789A56567632FCDC0A253BC9E3CA0DAC44568D1C_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingOutOfMemoryException_mE1A227D1D30CEBE9863562343AFEB0BCC2B44B2F_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingOverflowException_mCC4ABF49EC27A94568C5D32FB4FDAC9A434D1358_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGExceptionHelper_SetPendingSystemException_mE08DD6F21A4BA8A16D1FF2E995E5FC9B1AFE56FA_RuntimeMethod_var;
+extern const RuntimeMethod* SWIGStringHelper_CreateString_mF82959F2314ECD2B42B1F2D83B86A0AFEBA507C8_RuntimeMethod_var;
+
+
+
+// 0x00000001 System.Void Firebase.Analytics.FirebaseAnalytics::.cctor()
+extern void FirebaseAnalytics__cctor_mC245C283209D04E164172DD540ACA071E394B5F0 (void);
+// 0x00000002 System.String Firebase.Analytics.FirebaseAnalytics::get_EventScreenView()
+extern void FirebaseAnalytics_get_EventScreenView_m8AE772E2A96EF90B710EDCB460199EE37C247395 (void);
+// 0x00000003 System.String Firebase.Analytics.FirebaseAnalytics::get_EventViewItem()
+extern void FirebaseAnalytics_get_EventViewItem_mB0430E2CED9650F051111B7EA81C184B756E0823 (void);
+// 0x00000004 System.String Firebase.Analytics.FirebaseAnalytics::get_EventSelectItem()
+extern void FirebaseAnalytics_get_EventSelectItem_m26ABD1832B2325103329449F49A209F295C607BB (void);
+// 0x00000005 System.String Firebase.Analytics.FirebaseAnalytics::get_ParameterItemId()
+extern void FirebaseAnalytics_get_ParameterItemId_mAE800CB257D4F89F1C1C262A4EC36FF9F0C9487F (void);
+// 0x00000006 System.String Firebase.Analytics.FirebaseAnalytics::get_ParameterScreenClass()
+extern void FirebaseAnalytics_get_ParameterScreenClass_mF923C617832D5679DAC976E4615FE3EE7E04BA1A (void);
+// 0x00000007 System.String Firebase.Analytics.FirebaseAnalytics::get_ParameterScreenName()
+extern void FirebaseAnalytics_get_ParameterScreenName_m7336A7F43F0D2E3A7EE4DB2BDF7EB3910EE8F4B7 (void);
+// 0x00000008 System.String Firebase.Analytics.FirebaseAnalytics::get_ParameterItemListID()
+extern void FirebaseAnalytics_get_ParameterItemListID_mDD4A631A56A1F63817B87B57C597CC69B45E035C (void);
+// 0x00000009 System.Void Firebase.Analytics.FirebaseAnalytics::LogEvent(System.String,System.String,System.String)
+extern void FirebaseAnalytics_LogEvent_mA350D9389C4D8F84FFEBE3486D3A23F83745122A (void);
+// 0x0000000A System.Void Firebase.Analytics.FirebaseAnalytics::LogEvent(System.String)
+extern void FirebaseAnalytics_LogEvent_mFEABBB5FA78A17D2BC6D79D44B3710CA93874C37 (void);
+// 0x0000000B System.Void Firebase.Analytics.FirebaseAnalytics::LogEvent(System.String,Firebase.Analytics.Parameter[])
+extern void FirebaseAnalytics_LogEvent_m27351A3469E8FBC2446717BED1A31193588BC42D (void);
+// 0x0000000C System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE::.cctor()
+extern void FirebaseAnalyticsPINVOKE__cctor_m87FB410E902EF5394802748921696842BCC41D3D (void);
+// 0x0000000D System.String Firebase.Analytics.FirebaseAnalyticsPINVOKE::kEventScreenView_get()
+extern void FirebaseAnalyticsPINVOKE_kEventScreenView_get_mC4D6520B289B408315586402917867A3A44194D9 (void);
+// 0x0000000E System.String Firebase.Analytics.FirebaseAnalyticsPINVOKE::kEventViewItem_get()
+extern void FirebaseAnalyticsPINVOKE_kEventViewItem_get_mEC20E52FF93D75FBA73CBE82713E6728B327A6DB (void);
+// 0x0000000F System.String Firebase.Analytics.FirebaseAnalyticsPINVOKE::kEventSelectItem_get()
+extern void FirebaseAnalyticsPINVOKE_kEventSelectItem_get_mA9CCBED8A7EB5DDA008C23283A4CDAF1C13A1F44 (void);
+// 0x00000010 System.String Firebase.Analytics.FirebaseAnalyticsPINVOKE::kParameterItemId_get()
+extern void FirebaseAnalyticsPINVOKE_kParameterItemId_get_m4ECA2C407BF6247B341F14E6B6785B031D69F615 (void);
+// 0x00000011 System.String Firebase.Analytics.FirebaseAnalyticsPINVOKE::kParameterScreenClass_get()
+extern void FirebaseAnalyticsPINVOKE_kParameterScreenClass_get_m8A734E4F6C0F5EAA9175C10D9552CB44C23F6745 (void);
+// 0x00000012 System.String Firebase.Analytics.FirebaseAnalyticsPINVOKE::kParameterScreenName_get()
+extern void FirebaseAnalyticsPINVOKE_kParameterScreenName_get_m0B4E7E434EDE6A409FD3F89B975B6C4D0494C51E (void);
+// 0x00000013 System.String Firebase.Analytics.FirebaseAnalyticsPINVOKE::kParameterItemListID_get()
+extern void FirebaseAnalyticsPINVOKE_kParameterItemListID_get_m5D83A5701AADAC1B4F23A132480D83D6C89DF492 (void);
+// 0x00000014 System.IntPtr Firebase.Analytics.FirebaseAnalyticsPINVOKE::new_Parameter__SWIG_0(System.String,System.String)
+extern void FirebaseAnalyticsPINVOKE_new_Parameter__SWIG_0_m27BDCC2D980AE8B0F3BB631F4FAA90E5523AE93F (void);
+// 0x00000015 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE::delete_Parameter(System.Runtime.InteropServices.HandleRef)
+extern void FirebaseAnalyticsPINVOKE_delete_Parameter_mD048E0587B80B58C8F0B7E84509770AC4F126C5B (void);
+// 0x00000016 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE::LogEvent__SWIG_0(System.String,System.String,System.String)
+extern void FirebaseAnalyticsPINVOKE_LogEvent__SWIG_0_m9E481252F0A98F928A47D703A477D2A2D037C910 (void);
+// 0x00000017 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE::LogEvent__SWIG_4(System.String)
+extern void FirebaseAnalyticsPINVOKE_LogEvent__SWIG_4_m76665A43138046DFCB5FDEE6A6906B09A11216BC (void);
+// 0x00000018 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE::LogEvent__SWIG_5(System.String,System.IntPtr,System.Int32)
+extern void FirebaseAnalyticsPINVOKE_LogEvent__SWIG_5_mA16DEE74EB70A05DCD702CEC0681804B4E4D8676 (void);
+// 0x00000019 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::.cctor()
+extern void SWIGExceptionHelper__cctor_mA893DDC4C9889DB01619DC9F9A6CB1B93F832027 (void);
+// 0x0000001A System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::.ctor()
+extern void SWIGExceptionHelper__ctor_m0977C2538183A07492F33E8A112CF065035D66D1 (void);
+// 0x0000001B System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SWIGRegisterExceptionCallbacks_FirebaseAnalytics(Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionDelegate,Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionDelegate)
+extern void SWIGExceptionHelper_SWIGRegisterExceptionCallbacks_FirebaseAnalytics_mF8715CBD59523BCA3E745ED907B0A110542BCE01 (void);
+// 0x0000001C System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SWIGRegisterExceptionCallbacksArgument_FirebaseAnalytics(Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate,Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate,Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate)
+extern void SWIGExceptionHelper_SWIGRegisterExceptionCallbacksArgument_FirebaseAnalytics_m64B92800747A1DF0624B22252A0DF5C4450FDF95 (void);
+// 0x0000001D System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingApplicationException(System.String)
+extern void SWIGExceptionHelper_SetPendingApplicationException_m4937E684176D259F9F0DDDB49A51C7E5EF2A2689 (void);
+// 0x0000001E System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingArithmeticException(System.String)
+extern void SWIGExceptionHelper_SetPendingArithmeticException_m5C60C270EC9D9D8BBE94305DEEF34790542787AC (void);
+// 0x0000001F System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingDivideByZeroException(System.String)
+extern void SWIGExceptionHelper_SetPendingDivideByZeroException_m462486421E7D016951F2DC4DA9221D883CDA1BD5 (void);
+// 0x00000020 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingIndexOutOfRangeException(System.String)
+extern void SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m46EED3094E45A0F2C567F294041C913B4A0BA38D (void);
+// 0x00000021 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingInvalidCastException(System.String)
+extern void SWIGExceptionHelper_SetPendingInvalidCastException_m1BD4471332877E6BC3E11595C262566A9ABD06C4 (void);
+// 0x00000022 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingInvalidOperationException(System.String)
+extern void SWIGExceptionHelper_SetPendingInvalidOperationException_m3065F3AC2CE1821CAFA23546704E6BAB34449FC9 (void);
+// 0x00000023 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingIOException(System.String)
+extern void SWIGExceptionHelper_SetPendingIOException_mBEFF0726B066D5CBD849F285B0D8380BE999FB14 (void);
+// 0x00000024 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingNullReferenceException(System.String)
+extern void SWIGExceptionHelper_SetPendingNullReferenceException_m789A56567632FCDC0A253BC9E3CA0DAC44568D1C (void);
+// 0x00000025 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingOutOfMemoryException(System.String)
+extern void SWIGExceptionHelper_SetPendingOutOfMemoryException_mE1A227D1D30CEBE9863562343AFEB0BCC2B44B2F (void);
+// 0x00000026 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingOverflowException(System.String)
+extern void SWIGExceptionHelper_SetPendingOverflowException_mCC4ABF49EC27A94568C5D32FB4FDAC9A434D1358 (void);
+// 0x00000027 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingSystemException(System.String)
+extern void SWIGExceptionHelper_SetPendingSystemException_mE08DD6F21A4BA8A16D1FF2E995E5FC9B1AFE56FA (void);
+// 0x00000028 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingArgumentException(System.String,System.String)
+extern void SWIGExceptionHelper_SetPendingArgumentException_m2A871F3A9A9CF2EC436E658A8A588511D87E8472 (void);
+// 0x00000029 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingArgumentNullException(System.String,System.String)
+extern void SWIGExceptionHelper_SetPendingArgumentNullException_m83641808A82547F6BF8D6D2286D8A9EC40C4CAFC (void);
+// 0x0000002A System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper::SetPendingArgumentOutOfRangeException(System.String,System.String)
+extern void SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_m6F5CD59C2BF8544A10EB93D610B4C02359BFED72 (void);
+// 0x0000002B System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionDelegate::.ctor(System.Object,System.IntPtr)
+extern void ExceptionDelegate__ctor_mC19FB60B6C5D3DAD0A175B4415682C68755C4DBA (void);
+// 0x0000002C System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionDelegate::Invoke(System.String)
+extern void ExceptionDelegate_Invoke_m04F81A1F411CB5CE0C9E3B773A56840A31A6D45C (void);
+// 0x0000002D System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate::.ctor(System.Object,System.IntPtr)
+extern void ExceptionArgumentDelegate__ctor_m0A03D3E7CBEE3D095D5B2BA83466B053C0C21BBE (void);
+// 0x0000002E System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGExceptionHelper/ExceptionArgumentDelegate::Invoke(System.String,System.String)
+extern void ExceptionArgumentDelegate_Invoke_m1F2056A3878B433B7BBE59429E796F7733A70B0B (void);
+// 0x0000002F System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGPendingException::Set(System.Exception)
+extern void SWIGPendingException_Set_m0D69283A740E826969387F6E718986068375B73E (void);
+// 0x00000030 System.Exception Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGPendingException::Retrieve()
+extern void SWIGPendingException_Retrieve_m1D44BBBB6046736C0B7AD2F3B3E29D07C8F9A519 (void);
+// 0x00000031 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGStringHelper::.cctor()
+extern void SWIGStringHelper__cctor_m8F9D8E42769ED661BCA623252521BA2459075CB6 (void);
+// 0x00000032 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGStringHelper::.ctor()
+extern void SWIGStringHelper__ctor_m3730C9B37CEFF8DA8A55EB601BCE6CA5ABA77D4D (void);
+// 0x00000033 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGStringHelper::SWIGRegisterStringCallback_FirebaseAnalytics(Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGStringHelper/SWIGStringDelegate)
+extern void SWIGStringHelper_SWIGRegisterStringCallback_FirebaseAnalytics_m4558265C93BD347FD1FD0D5E1AD886C7252627A9 (void);
+// 0x00000034 System.String Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGStringHelper::CreateString(System.String)
+extern void SWIGStringHelper_CreateString_mF82959F2314ECD2B42B1F2D83B86A0AFEBA507C8 (void);
+// 0x00000035 System.Void Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGStringHelper/SWIGStringDelegate::.ctor(System.Object,System.IntPtr)
+extern void SWIGStringDelegate__ctor_m90DEDB63030E111981EAA108CDE8AEEAE71D4C91 (void);
+// 0x00000036 System.String Firebase.Analytics.FirebaseAnalyticsPINVOKE/SWIGStringHelper/SWIGStringDelegate::Invoke(System.String)
+extern void SWIGStringDelegate_Invoke_m47EA104E396B4E59322268A79A82694DCCE1E100 (void);
+// 0x00000037 System.Void Firebase.Analytics.Parameter::.ctor(System.IntPtr,System.Boolean)
+extern void Parameter__ctor_m645D10D57442DF831C9E028821C94B94A0E58FA1 (void);
+// 0x00000038 System.Void Firebase.Analytics.Parameter::.ctor(System.String,System.String)
+extern void Parameter__ctor_m71889DACE276FEFBBA79A6FD792C9B3D70107E7A (void);
+// 0x00000039 System.Runtime.InteropServices.HandleRef Firebase.Analytics.Parameter::getCPtr(Firebase.Analytics.Parameter)
+extern void Parameter_getCPtr_mCE6F6C1ED39D2FC6715C9A483403B018F3613053 (void);
+// 0x0000003A System.Void Firebase.Analytics.Parameter::Finalize()
+extern void Parameter_Finalize_m65A60722D2B177FFCCD12A2D78091C5748E3BFBB (void);
+// 0x0000003B System.Void Firebase.Analytics.Parameter::Dispose()
+extern void Parameter_Dispose_mC99B13B274CA4268C94264E6F3B627B3777225A8 (void);
+static Il2CppMethodPointer s_methodPointers[59] = 
+{
+	FirebaseAnalytics__cctor_mC245C283209D04E164172DD540ACA071E394B5F0,
+	FirebaseAnalytics_get_EventScreenView_m8AE772E2A96EF90B710EDCB460199EE37C247395,
+	FirebaseAnalytics_get_EventViewItem_mB0430E2CED9650F051111B7EA81C184B756E0823,
+	FirebaseAnalytics_get_EventSelectItem_m26ABD1832B2325103329449F49A209F295C607BB,
+	FirebaseAnalytics_get_ParameterItemId_mAE800CB257D4F89F1C1C262A4EC36FF9F0C9487F,
+	FirebaseAnalytics_get_ParameterScreenClass_mF923C617832D5679DAC976E4615FE3EE7E04BA1A,
+	FirebaseAnalytics_get_ParameterScreenName_m7336A7F43F0D2E3A7EE4DB2BDF7EB3910EE8F4B7,
+	FirebaseAnalytics_get_ParameterItemListID_mDD4A631A56A1F63817B87B57C597CC69B45E035C,
+	FirebaseAnalytics_LogEvent_mA350D9389C4D8F84FFEBE3486D3A23F83745122A,
+	FirebaseAnalytics_LogEvent_mFEABBB5FA78A17D2BC6D79D44B3710CA93874C37,
+	FirebaseAnalytics_LogEvent_m27351A3469E8FBC2446717BED1A31193588BC42D,
+	FirebaseAnalyticsPINVOKE__cctor_m87FB410E902EF5394802748921696842BCC41D3D,
+	FirebaseAnalyticsPINVOKE_kEventScreenView_get_mC4D6520B289B408315586402917867A3A44194D9,
+	FirebaseAnalyticsPINVOKE_kEventViewItem_get_mEC20E52FF93D75FBA73CBE82713E6728B327A6DB,
+	FirebaseAnalyticsPINVOKE_kEventSelectItem_get_mA9CCBED8A7EB5DDA008C23283A4CDAF1C13A1F44,
+	FirebaseAnalyticsPINVOKE_kParameterItemId_get_m4ECA2C407BF6247B341F14E6B6785B031D69F615,
+	FirebaseAnalyticsPINVOKE_kParameterScreenClass_get_m8A734E4F6C0F5EAA9175C10D9552CB44C23F6745,
+	FirebaseAnalyticsPINVOKE_kParameterScreenName_get_m0B4E7E434EDE6A409FD3F89B975B6C4D0494C51E,
+	FirebaseAnalyticsPINVOKE_kParameterItemListID_get_m5D83A5701AADAC1B4F23A132480D83D6C89DF492,
+	FirebaseAnalyticsPINVOKE_new_Parameter__SWIG_0_m27BDCC2D980AE8B0F3BB631F4FAA90E5523AE93F,
+	FirebaseAnalyticsPINVOKE_delete_Parameter_mD048E0587B80B58C8F0B7E84509770AC4F126C5B,
+	FirebaseAnalyticsPINVOKE_LogEvent__SWIG_0_m9E481252F0A98F928A47D703A477D2A2D037C910,
+	FirebaseAnalyticsPINVOKE_LogEvent__SWIG_4_m76665A43138046DFCB5FDEE6A6906B09A11216BC,
+	FirebaseAnalyticsPINVOKE_LogEvent__SWIG_5_mA16DEE74EB70A05DCD702CEC0681804B4E4D8676,
+	SWIGExceptionHelper__cctor_mA893DDC4C9889DB01619DC9F9A6CB1B93F832027,
+	SWIGExceptionHelper__ctor_m0977C2538183A07492F33E8A112CF065035D66D1,
+	SWIGExceptionHelper_SWIGRegisterExceptionCallbacks_FirebaseAnalytics_mF8715CBD59523BCA3E745ED907B0A110542BCE01,
+	SWIGExceptionHelper_SWIGRegisterExceptionCallbacksArgument_FirebaseAnalytics_m64B92800747A1DF0624B22252A0DF5C4450FDF95,
+	SWIGExceptionHelper_SetPendingApplicationException_m4937E684176D259F9F0DDDB49A51C7E5EF2A2689,
+	SWIGExceptionHelper_SetPendingArithmeticException_m5C60C270EC9D9D8BBE94305DEEF34790542787AC,
+	SWIGExceptionHelper_SetPendingDivideByZeroException_m462486421E7D016951F2DC4DA9221D883CDA1BD5,
+	SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m46EED3094E45A0F2C567F294041C913B4A0BA38D,
+	SWIGExceptionHelper_SetPendingInvalidCastException_m1BD4471332877E6BC3E11595C262566A9ABD06C4,
+	SWIGExceptionHelper_SetPendingInvalidOperationException_m3065F3AC2CE1821CAFA23546704E6BAB34449FC9,
+	SWIGExceptionHelper_SetPendingIOException_mBEFF0726B066D5CBD849F285B0D8380BE999FB14,
+	SWIGExceptionHelper_SetPendingNullReferenceException_m789A56567632FCDC0A253BC9E3CA0DAC44568D1C,
+	SWIGExceptionHelper_SetPendingOutOfMemoryException_mE1A227D1D30CEBE9863562343AFEB0BCC2B44B2F,
+	SWIGExceptionHelper_SetPendingOverflowException_mCC4ABF49EC27A94568C5D32FB4FDAC9A434D1358,
+	SWIGExceptionHelper_SetPendingSystemException_mE08DD6F21A4BA8A16D1FF2E995E5FC9B1AFE56FA,
+	SWIGExceptionHelper_SetPendingArgumentException_m2A871F3A9A9CF2EC436E658A8A588511D87E8472,
+	SWIGExceptionHelper_SetPendingArgumentNullException_m83641808A82547F6BF8D6D2286D8A9EC40C4CAFC,
+	SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_m6F5CD59C2BF8544A10EB93D610B4C02359BFED72,
+	ExceptionDelegate__ctor_mC19FB60B6C5D3DAD0A175B4415682C68755C4DBA,
+	ExceptionDelegate_Invoke_m04F81A1F411CB5CE0C9E3B773A56840A31A6D45C,
+	ExceptionArgumentDelegate__ctor_m0A03D3E7CBEE3D095D5B2BA83466B053C0C21BBE,
+	ExceptionArgumentDelegate_Invoke_m1F2056A3878B433B7BBE59429E796F7733A70B0B,
+	SWIGPendingException_Set_m0D69283A740E826969387F6E718986068375B73E,
+	SWIGPendingException_Retrieve_m1D44BBBB6046736C0B7AD2F3B3E29D07C8F9A519,
+	SWIGStringHelper__cctor_m8F9D8E42769ED661BCA623252521BA2459075CB6,
+	SWIGStringHelper__ctor_m3730C9B37CEFF8DA8A55EB601BCE6CA5ABA77D4D,
+	SWIGStringHelper_SWIGRegisterStringCallback_FirebaseAnalytics_m4558265C93BD347FD1FD0D5E1AD886C7252627A9,
+	SWIGStringHelper_CreateString_mF82959F2314ECD2B42B1F2D83B86A0AFEBA507C8,
+	SWIGStringDelegate__ctor_m90DEDB63030E111981EAA108CDE8AEEAE71D4C91,
+	SWIGStringDelegate_Invoke_m47EA104E396B4E59322268A79A82694DCCE1E100,
+	Parameter__ctor_m645D10D57442DF831C9E028821C94B94A0E58FA1,
+	Parameter__ctor_m71889DACE276FEFBBA79A6FD792C9B3D70107E7A,
+	Parameter_getCPtr_mCE6F6C1ED39D2FC6715C9A483403B018F3613053,
+	Parameter_Finalize_m65A60722D2B177FFCCD12A2D78091C5748E3BFBB,
+	Parameter_Dispose_mC99B13B274CA4268C94264E6F3B627B3777225A8,
+};
+static const int32_t s_InvokerIndices[59] = 
+{
+	9922,
+	9885,
+	9885,
+	9885,
+	9885,
+	9885,
+	9885,
+	9885,
+	8482,
+	9743,
+	9114,
+	9922,
+	9885,
+	9885,
+	9885,
+	9885,
+	9885,
+	9885,
+	9885,
+	8833,
+	9738,
+	8482,
+	9743,
+	8475,
+	9922,
+	6630,
+	6785,
+	8482,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9743,
+	9114,
+	9114,
+	9114,
+	3232,
+	5417,
+	3232,
+	3238,
+	9743,
+	9885,
+	9922,
+	6630,
+	9743,
+	9525,
+	3232,
+	4873,
+	3181,
+	3238,
+	9380,
+	6630,
+	6630,
+};
+static const Il2CppTokenIndexMethodTuple s_reversePInvokeIndices[15] = 
+{
+	{ 0x0600001D, 79,  (void**)&SWIGExceptionHelper_SetPendingApplicationException_m4937E684176D259F9F0DDDB49A51C7E5EF2A2689_RuntimeMethod_var, 0 },
+	{ 0x0600001E, 83,  (void**)&SWIGExceptionHelper_SetPendingArithmeticException_m5C60C270EC9D9D8BBE94305DEEF34790542787AC_RuntimeMethod_var, 0 },
+	{ 0x0600001F, 84,  (void**)&SWIGExceptionHelper_SetPendingDivideByZeroException_m462486421E7D016951F2DC4DA9221D883CDA1BD5_RuntimeMethod_var, 0 },
+	{ 0x06000020, 86,  (void**)&SWIGExceptionHelper_SetPendingIndexOutOfRangeException_m46EED3094E45A0F2C567F294041C913B4A0BA38D_RuntimeMethod_var, 0 },
+	{ 0x06000021, 87,  (void**)&SWIGExceptionHelper_SetPendingInvalidCastException_m1BD4471332877E6BC3E11595C262566A9ABD06C4_RuntimeMethod_var, 0 },
+	{ 0x06000022, 88,  (void**)&SWIGExceptionHelper_SetPendingInvalidOperationException_m3065F3AC2CE1821CAFA23546704E6BAB34449FC9_RuntimeMethod_var, 0 },
+	{ 0x06000023, 85,  (void**)&SWIGExceptionHelper_SetPendingIOException_mBEFF0726B066D5CBD849F285B0D8380BE999FB14_RuntimeMethod_var, 0 },
+	{ 0x06000024, 89,  (void**)&SWIGExceptionHelper_SetPendingNullReferenceException_m789A56567632FCDC0A253BC9E3CA0DAC44568D1C_RuntimeMethod_var, 0 },
+	{ 0x06000025, 90,  (void**)&SWIGExceptionHelper_SetPendingOutOfMemoryException_mE1A227D1D30CEBE9863562343AFEB0BCC2B44B2F_RuntimeMethod_var, 0 },
+	{ 0x06000026, 91,  (void**)&SWIGExceptionHelper_SetPendingOverflowException_mCC4ABF49EC27A94568C5D32FB4FDAC9A434D1358_RuntimeMethod_var, 0 },
+	{ 0x06000027, 92,  (void**)&SWIGExceptionHelper_SetPendingSystemException_mE08DD6F21A4BA8A16D1FF2E995E5FC9B1AFE56FA_RuntimeMethod_var, 0 },
+	{ 0x06000028, 80,  (void**)&SWIGExceptionHelper_SetPendingArgumentException_m2A871F3A9A9CF2EC436E658A8A588511D87E8472_RuntimeMethod_var, 0 },
+	{ 0x06000029, 81,  (void**)&SWIGExceptionHelper_SetPendingArgumentNullException_m83641808A82547F6BF8D6D2286D8A9EC40C4CAFC_RuntimeMethod_var, 0 },
+	{ 0x0600002A, 82,  (void**)&SWIGExceptionHelper_SetPendingArgumentOutOfRangeException_m6F5CD59C2BF8544A10EB93D610B4C02359BFED72_RuntimeMethod_var, 0 },
+	{ 0x06000034, 93,  (void**)&SWIGStringHelper_CreateString_mF82959F2314ECD2B42B1F2D83B86A0AFEBA507C8_RuntimeMethod_var, 0 },
+};
+IL2CPP_EXTERN_C const Il2CppCodeGenModule g_Firebase_Analytics_CodeGenModule;
+const Il2CppCodeGenModule g_Firebase_Analytics_CodeGenModule = 
+{
+	"Firebase.Analytics.dll",
+	59,
+	s_methodPointers,
+	0,
+	NULL,
+	s_InvokerIndices,
+	15,
+	s_reversePInvokeIndices,
+	0,
+	NULL,
+	0,
+	NULL,
+	NULL,
+	NULL, // module initializer,
+	NULL,
+	NULL,
+	NULL,
+};

@@ -139,11 +139,9 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   namelabel: {fileID: 114011147505171528}
-  relation: {fileID: 0}
   distance: {fileID: 114829743335247972}
   profileimage: {fileID: 5312885339538582341}
   firebase: {fileID: 0}
-  hider: {fileID: 3617789701190342295}
 --- !u!1 &1221441952231560
 GameObject:
   m_ObjectHideFlags: 0
@@ -394,7 +392,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &4501645867874115985
 RectTransform:
   m_ObjectHideFlags: 0
@@ -471,7 +469,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &7749226009050497401
 RectTransform:
   m_ObjectHideFlags: 0

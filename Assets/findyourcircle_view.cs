@@ -22,7 +22,7 @@ public class findyourcircle_view : MonoBehaviour, IRecyclableScrollRectDataSourc
     private List<float> _dist_List = new List<float>();
     void Start()
     {
-
+       
         firebase = GetComponentInParent<Firebase_Provider>();
 
         Debug.Log("distamce is " + getdistancebetwin(28.618340f, 77.078447f, 28.625379f, 77.067175f));
@@ -33,31 +33,34 @@ public class findyourcircle_view : MonoBehaviour, IRecyclableScrollRectDataSourc
 
         loding.SetActive(true);
 
-#if UNITY_EDITOR
-           test();
-        
-#endif
+
     }
 
     void test()
     {
-        _idList.Add("JfMyWkTmDWYNa9WakdCkDDI5jS23");
+       // _idList.Add("JfMyWkTmDWYNa9WakdCkDDI5jS23");
 
-        _recyclableScrollRect.DataSource = this;
+       // _recyclableScrollRect.DataSource = this;
 
-        addcircle(1, 1, "JfMyWkTmDWYNa9WakdCkDDI5jS23", 1);
+        addcircle(.1f, .1f, "JfMyWkTmDWYNa9WakdCkDDI5jS23", 1);
     }
 
+    List<GameObject> plotted_circs = new List<GameObject>();
     public void addcircle(float lat , float lon , string id , float dist)
     {
+        Debug.Log("adding circle");
      GameObject circ =   Instantiate(democircle, plot(lat, lon),transform.rotation,outercircle);
+        Debug.Log("added circle");
+        plotted_circs.Add(circ);
         circ.SetActive(true);
-        circ.GetComponent<RectTransform>().anchoredPosition = new Vector2(plot(lat, lon).x, plot(lat, lon).y);
+        circ.GetComponent<RectTransform>().anchoredPosition = new Vector2(Mathf.Clamp(plot(lat, lon).x,outercircle.rect.xMin, outercircle.rect.xMax/2), Mathf.Clamp(plot(lat, lon).y, outercircle.rect.yMin, outercircle.rect.yMax/2));
         
         circ.GetComponent<profilecircle>().firebase = firebase;
         circ.GetComponent<profilecircle>().filter = filter;
         circ.GetComponent<profilecircle>().dist = dist;
         circ.GetComponent<profilecircle>().setup(id);
+        
+
     }
     public Vector3 plot(float lat , float lon)
     {
@@ -101,8 +104,8 @@ public class findyourcircle_view : MonoBehaviour, IRecyclableScrollRectDataSourc
         currentlon = Input.location.lastData.longitude;
 #if UNITY_EDITOR
 
-        currentlat = 0f;
-        currentlon = 0f;
+        currentlat = 28.61861177062988f;
+        currentlon = 77.069580078125f;
 
 #endif
         maxlat = currentlat;
@@ -153,67 +156,188 @@ public class findyourcircle_view : MonoBehaviour, IRecyclableScrollRectDataSourc
     {
         //Casting to the implemented Cell
         var item = cell as profilecell;
-        item.ConfigureCell(_idList[index], index , firebase , filter , _dist_List[index]);
+        item.ConfigureCell(_idList[index], index , firebase, filtered_users[_idList[index]], _dist_List[index] );
         Debug.Log( "added id " + _idList[index].ToString());
 
     }
 
     public profiles_filter filter;
-    
-    public List< string > plotlocations()
+
+    Dictionary<string, Dictionary<string, object>> cached_locs = new Dictionary<string, Dictionary<string, object>>();
+    Dictionary<string, Dictionary<string, object>> filtered_users = new Dictionary<string, Dictionary<string, object>>();
+    public void plotlocations()
     {
 
-        var locationdata = new List<string>();
+       
        
         firebase
        .getlocations
        ( 
           (data) =>
           {
-
-              foreach(var prof in data)
-              {
-                  var lat = prof.Value["latitude"];
-
-                  var lon = prof.Value["longitude"];
-
-                float distance =   getdistance( float.Parse( lat.ToString()) , float.Parse(lon.ToString()));
-
-                  Debug.Log("Distance loc data " + distance);
-
-                  
-                  if (distance <= filter.inst_.maxDistance && prof.Key != firebase.auth.CurrentUser.UserId) 
-                  {
-                      locationdata.Add(prof.Key);
-                      _dist_List.Add(distance);
-                      Debug.Log("Added loc data " + prof.Key);
-                      _idList = locationdata;
-                     
-                      addcircle(float.Parse(lat.ToString()), float.Parse(lon.ToString()),prof.Key,distance);
-
-
-
-                  }
-                 
-
-                 
-
-
-              }
-              _recyclableScrollRect.DataSource = this;
-
+              Debug.Log("Total locs " + data.Count);
+              cached_locs = data;
           }
            
            
            
        );
 
+      
+
+
+
         loding.SetActive(false);
-        return locationdata;
+        populate_views();
 
 
     }
 
+    public void populate_views()
+    {
+        var locationdata = new List<string>();
+        Debug.Log("Filter dstance " + filter.inst_.maxDistance);
+        int i = 0;
+        _idList.Clear();
+        _dist_List.Clear();
+        foreach (var cir in plotted_circs) Destroy(cir);
+        plotted_circs.Clear();
+        filtered_users.Clear();
+
+#if UNITY_EDITOR
+        test();
+
+#endif
+
+        foreach (var prof in cached_locs)
+        {
+            Debug.Log(i + " Distance loc data " + prof.Key);
+            var cell_data = prof.Value;
+            var lat = prof.Value["latitude"];
+
+            var lon = prof.Value["longitude"];
+
+            float distance = getdistance(float.Parse(lat.ToString()), float.Parse(lon.ToString()));
+
+            Debug.Log(i + " Distance loc data " + distance);
+#if UNITY_EDITOR
+            string key = "editor_test";
+#else
+ string key = firebase.auth.CurrentUser.UserId;
+
+
+#endif
+
+
+            if (distance <= filter.inst_.maxDistance && prof.Key != key)
+            {
+                bool filter_pass = false;
+
+                firebase.getotheruserdata ( prof.Key ,
+      (data) =>
+      {
+          Debug.Log("Total locs " + data.Count);
+
+
+          var birthday = System.DateTime.Parse(data["brthday"].ToString());
+          var cal_age = System.DateTime.Now.Year - birthday.Year;
+
+          string aut = data["Type"].ToString();
+
+
+
+
+
+          //------------------------Filters debug---------------------------//
+          Debug.Log("------------------------------Filters Debug Start---------------------------------------------");
+          Debug.Log("Type " + data["Type"].ToString() + " " + filter.inst_.type.ToString() );
+          Debug.Log(data["Type"].ToString() == filter.inst_.type);
+          Debug.Log("gender " + data["gender"].ToString() + " " + filter.inst_.gender() );
+          Debug.Log(data["gender"].ToString() == filter.inst_.gender());
+          Debug.Log("age " + cal_age + " " + filter.inst_.minAge + filter.inst_.maxAge);
+          Debug.Log(cal_age >= filter.inst_.minAge);
+          Debug.Log(cal_age <= filter.inst_.maxAge);
+          Debug.Log("place " + data["place"].ToString() + " " + filter.inst_.nationality);
+          Debug.Log(data["place"].ToString() == filter.inst_.nationality);
+          Debug.Log("auti " + aut + " " + filter.inst_.type.ToString());
+          Debug.Log(aut == filter.inst_.type);
+          Debug.Log("senitivity " + data["nurodiversity"].ToString() + " " + filter.inst_.senstivity);
+          Debug.Log(data["nurodiversity"].ToString().Contains(filter.inst_.senstivity));
+          Debug.Log("distance " + distance + " " + filter.inst_.maxDistance.ToString());
+          Debug.Log(distance >= filter.inst_.minDistance);
+          Debug.Log(distance <= filter.inst_.maxDistance);
+          Debug.Log("------------------------------Filters End---------------------------------------------");
+          //---------------------------------------------------//
+
+
+
+
+          if (data["Type"].ToString() == filter.inst_.type
+                && data["gender"].ToString() == filter.inst_.gender()
+                && cal_age >= filter.inst_.minAge
+                && cal_age <= filter.inst_.maxAge
+                && data["place"].ToString() == filter.inst_.nationality
+                && data["nurodiversity"].ToString().Contains(filter.inst_.senstivity)
+                && distance >= filter.inst_.minDistance
+                && distance <= filter.inst_.maxDistance)
+          {
+              Debug.Log("Filtered in " + prof.Key);
+              filter_pass = true;
+              filtered_users.Add(prof.Key, data);
+
+
+              if (filter_pass)
+              {
+                  Debug.Log(i + " accepting loc");
+                  locationdata.Add(prof.Key);
+                  _dist_List.Add(distance);
+                  Debug.Log("Added loc data " + prof.Key);
+                  _idList = locationdata;
+
+                  addcircle(float.Parse(lat.ToString()), float.Parse(lon.ToString()), prof.Key, distance);
+              }
+
+          }
+          else
+          {
+              Debug.Log("Filtered out " + prof.Key);
+              filter_pass = false;
+          }
+
+      },
+       (error) =>
+       {
+           Debug.Log("Error finding user " + error);
+
+       });
+
+
+
+
+
+
+
+            }
+            else
+            {
+                Debug.Log(i + " rejecting loc");
+            }
+
+         
+
+           
+
+
+
+            i++;
+
+
+        }
+        
+        _recyclableScrollRect.DataSource = this;
+        _recyclableScrollRect.Initialize(this);
+        _recyclableScrollRect.ReloadData();
+    }
     public float getdistance(float lat , float lon)
     {
 

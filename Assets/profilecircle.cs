@@ -21,6 +21,7 @@ public class profilecircle : MonoBehaviour
     string relation_text;
     private void Start()
     {
+        Debug.Log("Profile circ spaned");
       var trans =  GetComponent<RectTransform>();
 
         if(trans.position.x<0)
@@ -31,18 +32,18 @@ public class profilecircle : MonoBehaviour
         {
             box.GetComponent<RectTransform>().position.Set(-140, 0,0);
         }
-        StartCoroutine(waitfordata());
+        // StartCoroutine(waitfordata());
+        apply_filter();
     }
 
     public GameObject hider;
     public  profiles_filter filter;
     public float dist;
-    IEnumerator waitfordata()
+   public void apply_filter()
     {
 
         Debug.Log("Type -"  + filter.inst_.type);
-        while (true)
-        {
+        
 
 
             if (cell_data.ContainsKey("Type"))
@@ -88,8 +89,8 @@ public class profilecircle : MonoBehaviour
 
 
             }
-            yield return new WaitForSeconds(1f);
-        }
+           // yield return new WaitForSeconds(1f);
+        
 
 
     }
@@ -179,7 +180,7 @@ public class profilecircle : MonoBehaviour
                 else
                 {
                     relation_text = "";
-                    var birthday = System.DateTime.Parse(data["birthday"].ToString());
+                    var birthday = System.DateTime.Parse(data["brthday"].ToString());
                     int cal_age = System.DateTime.Now.Year - birthday.Year;
                     
                     age_ = cal_age;

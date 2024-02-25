@@ -150,13 +150,13 @@ public class ValidatedInputField : MonoBehaviour
         {
             if (minTexLen != -1 && field.Value.Length < minTexLen)
             {
-                field.DisplayErrorMessage("Too short.");
+                field.DisplayErrorMessage("Error: Required field !");
                 return false;
             }
 
             if (maxTenLen != -1 && field.InputField.text.Length > maxTenLen)
             {
-                field.DisplayErrorMessage("Too long.");
+                field.DisplayErrorMessage("Error: Too long.");
                 return false;
             }
 

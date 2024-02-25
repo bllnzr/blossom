@@ -63,16 +63,15 @@ public class chat_view : MonoBehaviour, IRecyclableScrollRectDataSource
                 _idList.Add(el.Key);
                 _idName.Add(el.Value.ToString());
                 dummyid = el.Key;
+
             }
 
-#if UNITY_EDITOR //for debugging
-            for(int i =0; i<10; i++)
-            {
-                _idList.Add(dummyid.ToString());
-                _idName.Add(i.ToString());
-            }
+         
+            
+          
+
             _recyclableScrollRect.DataSource = this;
-#endif
+
 
 
 

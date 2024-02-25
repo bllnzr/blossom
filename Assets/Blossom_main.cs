@@ -19,15 +19,13 @@ public class Blossom_main : MonoBehaviour
     public Firebase_Provider firebase;
     void Start()
     {
-#if UNITY_EDITOR
 
-#endif
         // introScreenController
         Debug.Log("entering main loop");
-        Application.targetFrameRate = 60;
+        Application.targetFrameRate = 120;
                     WindowController
                           .Instance
-                          .ShowScreen(typeof(findyourcircle_controller), true);
+                          .ShowScreen(typeof(introScreenController), true);
                 
        
     }

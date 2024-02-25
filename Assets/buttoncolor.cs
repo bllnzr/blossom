@@ -17,6 +17,8 @@ public class buttoncolor : MonoBehaviour
         update();
         if (GetComponentInParent<profilesetupview>() != null) keep_checking = true;
         StartCoroutine(WaitAndUpdate(Random.Range(.1f, .5f)));
+     
+        
 
     }
 
